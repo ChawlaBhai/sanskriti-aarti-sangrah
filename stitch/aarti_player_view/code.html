@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Saffron Sangrah - Aarti Player</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700;900&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "on-secondary-container": "#5c2000",
+                "on-error": "#ffffff",
+                "secondary": "#a23f00",
+                "surface": "#faf9f8",
+                "surface-container": "#eeeeed",
+                "on-background": "#1a1c1c",
+                "tertiary-fixed": "#ffdf9a",
+                "on-primary-fixed": "#2e1500",
+                "surface-container-lowest": "#ffffff",
+                "outline": "#887364",
+                "secondary-container": "#fc7127",
+                "surface-container-low": "#f4f3f2",
+                "on-tertiary": "#ffffff",
+                "error": "#ba1a1a",
+                "inverse-on-surface": "#f1f0f0",
+                "secondary-fixed": "#ffdbcd",
+                "primary-fixed": "#ffdcc2",
+                "surface-container-high": "#e9e8e7",
+                "secondary-fixed-dim": "#ffb595",
+                "on-secondary-fixed-variant": "#7c2e00",
+                "primary-fixed-dim": "#ffb77a",
+                "primary": "#8f4e00",
+                "on-secondary": "#ffffff",
+                "on-surface": "#1a1c1c",
+                "primary-container": "#ff9933",
+                "on-tertiary-fixed-variant": "#5a4300",
+                "surface-tint": "#8f4e00",
+                "on-surface-variant": "#554336",
+                "inverse-primary": "#ffb77a",
+                "surface-dim": "#dadad9",
+                "outline-variant": "#dbc2b0",
+                "on-tertiary-fixed": "#251a00",
+                "surface-bright": "#faf9f8",
+                "on-tertiary-container": "#574100",
+                "on-primary-container": "#693800",
+                "on-primary": "#ffffff",
+                "tertiary-container": "#deaa00",
+                "on-primary-fixed-variant": "#6d3a00",
+                "surface-variant": "#e3e2e1",
+                "tertiary-fixed-dim": "#f8be00",
+                "on-error-container": "#93000a",
+                "on-secondary-fixed": "#351000",
+                "surface-container-highest": "#e3e2e1",
+                "inverse-surface": "#2f3130",
+                "background": "#faf9f8",
+                "tertiary": "#785a00",
+                "error-container": "#ffdad6"
+              },
+              fontFamily: {
+                "headline": ["Noto Serif", "serif"],
+                "body": ["Manrope", "sans-serif"],
+                "label": ["Manrope", "sans-serif"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .lyrics-gradient {
+            mask-image: linear-gradient(to bottom, transparent, black 15%, black 85%, transparent);
+        }
+        /* Custom scrollbar for subtle aesthetic */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body overflow-hidden h-screen flex flex-col">
+<!-- TopAppBar Navigation Shell -->
+<header class="fixed top-0 w-full z-50 bg-[#faf9f8]/80 dark:bg-[#1a1c1c]/80 backdrop-blur-xl shadow-[0_4px_24px_rgba(85,67,54,0.06)] flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center overflow-hidden">
+<img alt="User Profile" class="w-full h-auto" data-alt="Close-up portrait of a serene person in warm golden hour light with a soft blurred background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCZ17eHz-2b7d4HG7RA9timBGJDiGAID9OTmuX3Ftz59u9_TpCKdef9j4l3HC3lKak3qyTWwi8nyvHWtOLvJK-pV3SPJTe-BnkXQJh79XPh7voGAAOuVWM7Z9ZikMsQJRtsSgBxmz-WMkFzSFSkl2ucOTF-HAYnkSO6m7v6dq8yOL_dUQWY42lpJbuoDUSCBTKkZksAhq0cLdEhVDlFAbJWXpdaQA5eeHMthZUXPx9GtLzJY7w3GEo-EwTR06oTEydIVGZha_qFjE"/>
+</div>
+<h1 class="font-serif text-2xl font-black text-[#8f4e00] dark:text-[#ff9933]">संस्कृति</h1>
+</div>
+<div class="flex gap-4">
+<button class="hover:bg-[#eeeeed] dark:hover:bg-[#333535] transition-colors active:scale-95 transition-transform duration-200 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-[#8f4e00] dark:text-[#ff9933]" data-icon="settings">settings</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 flex flex-col relative pt-16">
+<!-- Background Deity Image Layer -->
+<div class="absolute inset-0 z-0 opacity-20 overflow-hidden">
+<img alt="Lord Ganesha Backdrop" class="w-full h-full object-cover scale-110 blur-sm" data-alt="Magnificent stone statue of Lord Ganesha with intricate details bathed in soft cinematic morning sunlight and incense smoke" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCULU7z7BXjCIRu30nIc6GHxtftyO7dzCMok0eZrLi9ochqg7R88KEj5tpHil_LQfR-58vlczhTfZqXt5em1eEiMY1pkja-EW7zlQQDYLvTrjSJdzkKixt6nRFeqW5-A16iqBMJo5wJzfG96CG6AGl-jCi_UbyrQamPYDKOUl3q5ccieMV9VEhimN9PpgmTvG4Mvvf4mBI65mfeI4TzlqkPhxJG9UUP-M_r4TeXoyHZWiBe9CkmFr67BhCHa3l1OOFj6U3ho-L07o0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-surface"></div>
+</div>
+<!-- Hero Deity Segment (Editorial Layout) -->
+<section class="relative z-10 px-6 pt-8 pb-4 flex flex-col md:flex-row gap-8 items-center md:items-end">
+<div class="w-48 h-64 md:w-64 md:h-80 rounded-2xl overflow-hidden shadow-2xl rotate-2 transition-transform hover:rotate-0 duration-500">
+<img alt="Main Deity Image" class="w-full h-full object-cover" data-alt="Intricate golden idol of a Hindu deity with vibrant flower offerings and warm flickering lamp light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGuJSD49VB-qh9KbjmHzPArPmi9z4hQfNkuLsMuoFZRg_zFP_hYsf3dGbkuQmZx4Xn3tWKTeA4Scfor045VWj3gXbk_WBIkSoIAF2tJxbaphNzflBsoyPtcqf78KeFV-X-iydfzpEKGq1pIPSGpXT3lY7Fq_NXtYI8sZSRhbiHoMYuHoxk3hLBzoySJxy6JIjC0Y9NWlsv384AMXdYoPuRnlwu93r2s59hWAJcXpeCoQ1StEPGqjycLan4IFwhsQOXs4abl1CTyUo"/>
+</div>
+<div class="flex-1 text-center md:text-left">
+<span class="font-label text-secondary font-bold tracking-widest uppercase text-xs mb-2 block">Now Chanting</span>
+<h2 class="font-headline text-4xl md:text-6xl text-primary font-bold mb-2">Ganesh Aarti</h2>
+<p class="font-body text-on-surface-variant max-w-md">Jai Ganesh Deva, Mata Jaki Parvati, Pita Mahadeva. A devotional hymn dedicated to the Lord of Wisdom.</p>
+</div>
+</section>
+<!-- Lyrics Section (The Lyric Scroller) -->
+<section class="flex-1 relative z-10 overflow-y-auto no-scrollbar lyrics-gradient px-6 py-12 flex flex-col items-center">
+<div class="max-w-2xl w-full space-y-8 text-center">
+<p class="font-headline text-2xl md:text-3xl text-on-surface-variant opacity-30 leading-relaxed transition-all duration-700">Jai Ganesh Jai Ganesh Jai Ganesh Deva</p>
+<p class="font-headline text-2xl md:text-3xl text-on-surface-variant opacity-50 leading-relaxed transition-all duration-700">Mata Jaki Parvati Pita Mahadeva</p>
+<!-- Current Line Highlighter -->
+<div class="relative py-4">
+<div class="absolute -inset-x-4 inset-y-0 bg-primary-container/10 blur-2xl rounded-full"></div>
+<p class="font-headline text-3xl md:text-5xl text-primary font-black leading-tight relative drop-shadow-sm">
+                        Ek dant dayavant, char bhuja dhari
+                    </p>
+</div>
+<p class="font-headline text-2xl md:text-3xl text-on-surface-variant opacity-50 leading-relaxed transition-all duration-700">Mathe tilak sohe, muse ki savari</p>
+<p class="font-headline text-2xl md:text-3xl text-on-surface-variant opacity-30 leading-relaxed transition-all duration-700">Pan chadhe, phul chadhe aur chadhe meva</p>
+<p class="font-headline text-2xl md:text-3xl text-on-surface-variant opacity-20 leading-relaxed transition-all duration-700">Ladduan ka bhog lage, sant kare seva</p>
+<div class="h-32"></div> <!-- Spacer for scrolling -->
+</div>
+</section>
+</main>
+<!-- Floating Playback Controls (Glassmorphism Card) -->
+<footer class="fixed bottom-8 left-1/2 -translate-x-1/2 w-[95%] max-w-3xl z-50">
+<div class="bg-surface-container-low/80 backdrop-blur-2xl rounded-[2.5rem] p-4 md:p-6 shadow-[0_20px_50px_rgba(85,67,54,0.15)] flex flex-col gap-4">
+<!-- Seek Bar -->
+<div class="w-full px-4 group">
+<div class="flex justify-between text-[10px] font-bold text-on-surface-variant/60 uppercase tracking-tighter mb-1">
+<span>1:42</span>
+<span>3:50</span>
+</div>
+<div class="relative h-1.5 bg-surface-variant rounded-full overflow-hidden">
+<div class="absolute top-0 left-0 h-full w-[45%] bg-gradient-to-r from-primary to-primary-container rounded-full"></div>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<!-- Left: Additional Actions -->
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="format_size">format_size</span>
+</button>
+<button class="hidden md:flex flex-col items-center justify-center px-4 py-1.5 rounded-full bg-tertiary-container/20 text-tertiary font-bold text-[10px] uppercase tracking-wider">
+<span>Chant Mode</span>
+<span class="w-1 h-1 bg-tertiary rounded-full mt-0.5"></span>
+</button>
+</div>
+<!-- Center: Main Playback Controls -->
+<div class="flex items-center gap-6 md:gap-8">
+<button class="text-primary hover:scale-110 active:scale-90 transition-all">
+<span class="material-symbols-outlined text-[28px]" data-icon="skip_previous">skip_previous</span>
+</button>
+<button class="w-16 h-16 md:w-20 md:h-20 rounded-full bg-gradient-to-br from-primary to-primary-container flex items-center justify-center text-on-primary shadow-lg shadow-primary-container/40 hover:scale-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[40px]" data-icon="pause" data-weight="fill">pause</span>
+</button>
+<button class="text-primary hover:scale-110 active:scale-90 transition-all">
+<span class="material-symbols-outlined text-[28px]" data-icon="skip_next">skip_next</span>
+</button>
+</div>
+<!-- Right: Repeat/Loop -->
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-primary bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-[22px]" data-icon="repeat_one">repeat_one</span>
+</button>
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-[22px]" data-icon="share">share</span>
+</button>
+</div>
+</div>
+</div>
+</footer>
+<!-- Subtle Texture Overlay -->
+<div class="fixed inset-0 pointer-events-none z-[60] opacity-[0.03] mix-blend-multiply">
+<svg height="100%" width="100%" xmlns="http://www.w3.org/2000/svg">
+<filter id="noise">
+<feturbulence basefrequency="0.6" numoctaves="3" stitchtiles="stitch" type="fractalNoise"></feturbulence>
+<fecolormatrix type="saturate" values="0"></fecolormatrix>
+</filter>
+<rect filter="url(#noise)" height="100%" width="100%"></rect>
+</svg>
+</div>
+</body></html>

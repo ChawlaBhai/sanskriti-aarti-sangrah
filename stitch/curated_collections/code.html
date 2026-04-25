@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sanskriti - Curated for You</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "outline-variant": "#dbc2b0",
+              "on-tertiary-fixed-variant": "#5a4300",
+              "on-error": "#ffffff",
+              "primary": "#8f4e00",
+              "on-secondary-container": "#5c2000",
+              "primary-fixed-dim": "#ffb77a",
+              "primary-container": "#ff9933",
+              "on-primary-fixed-variant": "#6d3a00",
+              "tertiary-fixed-dim": "#f8be00",
+              "surface-bright": "#faf9f8",
+              "tertiary": "#785a00",
+              "on-primary": "#ffffff",
+              "on-surface-variant": "#554336",
+              "surface-container-lowest": "#ffffff",
+              "inverse-on-surface": "#f1f0f0",
+              "on-tertiary": "#ffffff",
+              "on-surface": "#1a1c1c",
+              "on-primary-container": "#693800",
+              "secondary-container": "#fc7127",
+              "surface-tint": "#8f4e00",
+              "tertiary-container": "#deaa00",
+              "error": "#ba1a1a",
+              "surface-variant": "#e3e2e1",
+              "on-secondary-fixed": "#351000",
+              "inverse-primary": "#ffb77a",
+              "surface-container-high": "#e9e8e7",
+              "error-container": "#ffdad6",
+              "background": "#faf9f8",
+              "surface": "#faf9f8",
+              "surface-container-low": "#f4f3f2",
+              "tertiary-fixed": "#ffdf9a",
+              "on-tertiary-fixed": "#251a00",
+              "secondary-fixed": "#ffdbcd",
+              "on-secondary-fixed-variant": "#7c2e00",
+              "surface-dim": "#dadad9",
+              "on-primary-fixed": "#2e1500",
+              "on-background": "#1a1c1c",
+              "on-tertiary-container": "#574100",
+              "secondary-fixed-dim": "#ffb595",
+              "on-secondary": "#ffffff",
+              "secondary": "#a23f00",
+              "on-error-container": "#93000a",
+              "primary-fixed": "#ffdcc2",
+              "outline": "#887364",
+              "inverse-surface": "#2f3130",
+              "surface-container": "#eeeeed",
+              "surface-container-highest": "#e3e2e1"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .mandala-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M50 0c2.8 12.5 12.5 22.2 25 25 12.5 2.8 22.2 12.5 25 25-12.5 2.8-22.2 12.5-25 25-2.8 12.5-12.5 22.2-25 25-2.8-12.5-12.5-22.2-25-25-12.5-2.8-22.2-12.5-25-25 12.5-2.8 22.2-12.5 25-25 2.8-12.5 12.5-22.2 25-25z' fill='%238f4e00' fill-opacity='0.03'/%3E%3C/svg%3E");
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-surface min-h-screen flex flex-col overflow-x-hidden">
+<!-- Top Navigation / Header (Supressed but includes Skip button as per prompt) -->
+<header class="fixed top-0 w-full z-50 flex justify-end px-6 py-6">
+<button class="text-on-surface-variant font-label text-sm font-semibold tracking-wider uppercase hover:text-primary transition-colors">
+            Skip
+        </button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col items-center justify-center px-8 pt-20 pb-12 relative">
+<!-- Abstract Background Mandala -->
+<div class="absolute inset-0 mandala-pattern opacity-40 -z-10 pointer-events-none"></div>
+<!-- Visual Representation: Floating Category Cards (Asymmetric Bento-ish Layout) -->
+<div class="w-full max-w-md grid grid-cols-12 gap-4 mb-16 relative h-80">
+<!-- God Category Card -->
+<div class="col-span-7 row-span-2 bg-surface-container-lowest rounded-xl shadow-lg shadow-on-surface-variant/5 p-4 transform -rotate-3 translate-y-4 border-l-4 border-primary/20">
+<div class="h-32 w-full rounded-lg bg-surface-container-low mb-3 overflow-hidden">
+<img class="w-full h-full object-cover grayscale-[20%] opacity-90" data-alt="Close up of a beautifully carved stone statue of Ganesha with soft sunlight and incense smoke in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKIJRfHUZdEKP8wacKmafbamhOho4ZkN5YXvITgp6yGbMMECuDdLtU1-cLKY4SIL-Hl-UVnt88_wZLQzcVCrVq4iN_09VoLrJG8vSOmZzOIMxJ-_-N89lD3MyeEM67l4sGSesrCjm2S24MFf7Dwtn9Q4mOdPfw1EOrEzQPLPKEQYKBj2n-xSTefgpA54q1Qqudvk_8MW55bsNZJLTiuTI6e1btgm_OTsUQXBqcoNUiQwCqP9Aivc1vJ0Ay0ocbI9MvPODsTMd-OL4"/>
+</div>
+<p class="font-headline text-lg text-primary">Gods</p>
+<p class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant/60">124 Collections</p>
+</div>
+<!-- Purposes Category Card -->
+<div class="col-span-5 bg-surface-container-lowest rounded-xl shadow-md shadow-on-surface-variant/5 p-3 transform rotate-6 -translate-x-2 border-l-4 border-secondary-container/20">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-secondary text-sm">auto_awesome</span>
+<p class="font-headline text-sm text-secondary">Purposes</p>
+</div>
+<p class="text-[10px] leading-tight text-on-surface-variant/80">Healing, Peace, &amp; Prosperity</p>
+</div>
+<!-- Daily Rituals Card -->
+<div class="col-span-5 bg-surface-container-lowest rounded-xl shadow-md shadow-on-surface-variant/5 p-3 transform -rotate-6 translate-x-4 border-l-4 border-tertiary-container/20">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-tertiary text-sm">schedule</span>
+<p class="font-headline text-sm text-tertiary">Daily Rituals</p>
+</div>
+<p class="text-[10px] leading-tight text-on-surface-variant/80">Morning Aartis &amp; Evening Chants</p>
+</div>
+<!-- Occasions Card (Small Accent) -->
+<div class="absolute -bottom-4 right-8 bg-surface-container-lowest rounded-lg shadow-xl p-3 transform rotate-12 border-l-4 border-primary-container/20">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-xs">celebration</span>
+<p class="font-headline text-xs text-on-primary-container">Festivals</p>
+</div>
+</div>
+</div>
+<!-- Text Section -->
+<div class="text-center max-w-sm">
+<h1 class="font-headline text-3xl md:text-4xl text-primary mb-6 leading-tight">
+                Curated for You
+            </h1>
+<p class="font-body text-on-surface-variant text-base leading-relaxed mb-12">
+                Find your peace with curated collections organized by deities, occasions, and daily rituals.
+            </p>
+</div>
+<!-- Pagination Dots -->
+<div class="flex gap-2 mb-12">
+<div class="w-2 h-2 rounded-full bg-surface-variant"></div>
+<div class="w-6 h-2 rounded-full bg-primary-container"></div>
+<div class="w-2 h-2 rounded-full bg-surface-variant"></div>
+</div>
+</main>
+<!-- Footer Action -->
+<footer class="p-8 flex flex-col gap-4 max-w-md mx-auto w-full mb-8">
+<button class="w-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-label font-bold py-5 rounded-full shadow-lg shadow-primary/20 active:scale-95 transition-transform duration-200 uppercase tracking-widest text-sm">
+            Next
+        </button>
+</footer>
+<!-- Progress Backdrop Ornament -->
+<div class="fixed bottom-0 left-0 w-full overflow-hidden pointer-events-none -z-20 opacity-10">
+<svg class="w-full h-auto translate-y-1/2" viewbox="0 0 400 200">
+<path d="M0,100 C100,50 300,150 400,100 L400,200 L0,200 Z" fill="url(#grad1)"></path>
+<defs>
+<lineargradient id="grad1" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" style="stop-color:#8f4e00;stop-opacity:1"></stop>
+<stop offset="100%" style="stop-color:#ff9933;stop-opacity:1"></stop>
+</lineargradient>
+</defs>
+</svg>
+</div>
+</body></html>

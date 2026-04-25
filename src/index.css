@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased bg-orange-50 dark:bg-zinc-950 text-slate-900 dark:text-slate-50 overflow-x-hidden;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+  }
+}
+
+html.lang-hindi {
+  font-size: 104%;
+}
+
+@layer utilities {
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .p-mobile-balanced {
+    padding: 1rem;
+  }
+  @media (min-width: 640px) {
+    .p-mobile-balanced {
+      padding: 1.25rem;
+    }
+  }
+  
+  .card-radius {
+    border-radius: 1.5rem;
+  }
+  @media (min-width: 640px) {
+    .card-radius {
+      border-radius: 2rem;
+    }
+  }
+}
+
+.page-transition {
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}

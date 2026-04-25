@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Saffron Sangrah - Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700;900&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-container": "#5c2000",
+              "on-error": "#ffffff",
+              "secondary": "#a23f00",
+              "surface": "#faf9f8",
+              "surface-container": "#eeeeed",
+              "on-background": "#1a1c1c",
+              "tertiary-fixed": "#ffdf9a",
+              "on-primary-fixed": "#2e1500",
+              "surface-container-lowest": "#ffffff",
+              "outline": "#887364",
+              "secondary-container": "#fc7127",
+              "surface-container-low": "#f4f3f2",
+              "on-tertiary": "#ffffff",
+              "error": "#ba1a1a",
+              "inverse-on-surface": "#f1f0f0",
+              "secondary-fixed": "#ffdbcd",
+              "primary-fixed": "#ffdcc2",
+              "surface-container-high": "#e9e8e7",
+              "secondary-fixed-dim": "#ffb595",
+              "on-secondary-fixed-variant": "#7c2e00",
+              "primary-fixed-dim": "#ffb77a",
+              "primary": "#8f4e00",
+              "on-secondary": "#ffffff",
+              "on-surface": "#1a1c1c",
+              "primary-container": "#ff9933",
+              "on-tertiary-fixed-variant": "#5a4300",
+              "surface-tint": "#8f4e00",
+              "on-surface-variant": "#554336",
+              "inverse-primary": "#ffb77a",
+              "surface-dim": "#dadad9",
+              "outline-variant": "#dbc2b0",
+              "on-tertiary-fixed": "#251a00",
+              "surface-bright": "#faf9f8",
+              "on-tertiary-container": "#574100",
+              "on-primary-container": "#693800",
+              "on-primary": "#ffffff",
+              "tertiary-container": "#deaa00",
+              "on-primary-fixed-variant": "#6d3a00",
+              "surface-variant": "#e3e2e1",
+              "tertiary-fixed-dim": "#f8be00",
+              "on-error-container": "#93000a",
+              "on-secondary-fixed": "#351000",
+              "surface-container-highest": "#e3e2e1",
+              "inverse-surface": "#2f3130",
+              "background": "#faf9f8",
+              "tertiary": "#785a00",
+              "error-container": "#ffdad6"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- TopAppBar Shell -->
+<header class="fixed top-0 w-full z-50 bg-[#faf9f8]/80 dark:bg-[#1a1c1c]/80 backdrop-blur-xl shadow-[0_4px_24px_rgba(85,67,54,0.06)]">
+<div class="flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary overflow-hidden">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</div>
+<h1 class="font-serif text-2xl font-black text-[#8f4e00] dark:text-[#ff9933]">संस्कृति</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 text-[#554336] dark:text-[#dbc2b0] hover:bg-[#eeeeed] dark:hover:bg-[#333535] transition-colors active:scale-95 transition-transform duration-200 rounded-full">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-4xl mx-auto">
+<!-- Welcome Section -->
+<section class="mb-10">
+<p class="font-label text-sm uppercase tracking-[0.2em] text-on-surface-variant/70 mb-1">Pranam, Devotee</p>
+<h2 class="font-headline text-4xl font-bold text-primary tracking-tight">Find Your Peace</h2>
+</section>
+<!-- Featured Aarti of the Day (Bento Style) -->
+<section class="mb-12">
+<div class="relative group overflow-hidden rounded-[2.5rem] bg-surface-container-low shadow-sm aspect-[4/5] md:aspect-[16/9]">
+<img alt="Lord Ganesha Idol" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of a golden Lord Ganesha idol with intricate jewelry and flowers under warm, dramatic devotional spotlighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAauUQWGFFKocJhJTZA-bylEBPv6_sAa7OTWVm-R-QnmXMh43mXWNJSlJUCC2lPBJHTuT4AFt5-9afuVOeIken31RgcSCCGHH46LRgTdw8XRxqVCh2Pi29WiCw69xiloMU2L6s8ymqyVtd2cvy03u2yK-_bEunaOzrRaKxWun9sVtGrXaJCqTV-GIkBrTGSYbFz9-JgsmESTYPuRK-HopcQv7iho-6BS3_7umInftRv0jkLAYdAZo3qBZiOu7gD47EXV4vDkV5mto"/>
+<!-- Tonal Overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+<div>
+<div class="inline-flex items-center px-3 py-1 bg-tertiary-container/30 backdrop-blur-md rounded-full mb-3">
+<span class="material-symbols-outlined text-tertiary-fixed text-sm mr-2" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="text-white text-xs font-bold tracking-widest uppercase">Aarti of the Day</span>
+</div>
+<h3 class="font-headline text-4xl text-white mb-2">Shree Ganesha Aarti</h3>
+<p class="text-white/80 font-body text-lg max-w-md">Invoke blessings and wisdom with the sacred chants of Ganpati Bappa.</p>
+</div>
+<button class="w-16 h-16 rounded-full bg-gradient-to-br from-[#ff9933] to-[#8f4e00] flex items-center justify-center text-white shadow-lg active:scale-90 transition-all duration-300">
+<span class="material-symbols-outlined text-3xl" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Explore Categories -->
+<section class="mb-12">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-headline text-2xl font-bold text-on-surface">Explore Categories</h3>
+<button class="text-primary text-sm font-bold tracking-wide flex items-center gap-1 hover:underline">
+                    View All <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="flex gap-4 overflow-x-auto no-scrollbar -mx-6 px-6 pb-2">
+<button class="whitespace-nowrap px-6 py-3 rounded-2xl bg-primary-container text-on-primary-container font-bold text-sm shadow-sm transition-transform active:scale-95">
+                    By God
+                </button>
+<button class="whitespace-nowrap px-6 py-3 rounded-2xl bg-surface-container-high text-on-surface-variant font-semibold text-sm hover:bg-surface-variant transition-colors active:scale-95">
+                    By Day
+                </button>
+<button class="whitespace-nowrap px-6 py-3 rounded-2xl bg-surface-container-high text-on-surface-variant font-semibold text-sm hover:bg-surface-variant transition-colors active:scale-95">
+                    By Purpose
+                </button>
+<button class="whitespace-nowrap px-6 py-3 rounded-2xl bg-surface-container-high text-on-surface-variant font-semibold text-sm hover:bg-surface-variant transition-colors active:scale-95">
+                    Popular
+                </button>
+<button class="whitespace-nowrap px-6 py-3 rounded-2xl bg-surface-container-high text-on-surface-variant font-semibold text-sm hover:bg-surface-variant transition-colors active:scale-95">
+                    Recent
+                </button>
+</div>
+</section>
+<!-- Popular Bhajans -->
+<section class="mb-8">
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-6">Popular Bhajans</h3>
+<div class="space-y-4">
+<!-- Bhajan Item 1 -->
+<div class="group flex items-center p-4 rounded-3xl bg-surface-container-lowest shadow-[0_4px_20px_rgba(85,67,54,0.03)] hover:shadow-md transition-all border-l-4 border-tertiary-container">
+<div class="w-14 h-14 rounded-2xl bg-surface-container overflow-hidden mr-4 flex-shrink-0">
+<img alt="Hanuman Chalisa" class="w-full h-full object-cover" data-alt="An artistic illustration of Lord Hanuman in a meditative pose with a soft glowing aura and divine atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKHwFKraPXyqYSWaf3sF7ZBG_O7RWp576SUVSQyIMSHP6d_Zv5YdMxjKUzIqxMyVv4m3VrPexfCMxXORrPW5ULHB2JpyOs1vth1vsFZ5KYhCT013He79BGefcoYHRxhGYl63jbx_lMRuLRfVnkJol0b_XFQVd7NX2rgUknTgq7OuGy4LcqjFkzj9fW5nSIQ4at7Vk--acQ_DaCFZrtdkK67OORIM00npzeNaDM-81z9Tg-jjNvv6LdTO-8_7TyZ97xAU7aGGaz5Ls"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-bold text-on-surface text-lg">Hanuman Chalisa</h4>
+<p class="text-on-surface-variant/70 text-sm font-medium">Traditional • 9:45</p>
+</div>
+<button class="p-2 text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+<button class="ml-2 w-10 h-10 rounded-full bg-primary-fixed/30 flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<!-- Bhajan Item 2 -->
+<div class="group flex items-center p-4 rounded-3xl bg-surface-container-lowest shadow-[0_4px_20px_rgba(85,67,54,0.03)] hover:shadow-md transition-all border-l-4 border-secondary-container">
+<div class="w-14 h-14 rounded-2xl bg-surface-container overflow-hidden mr-4 flex-shrink-0">
+<img alt="Om Namah Shivaya" class="w-full h-full object-cover" data-alt="Minimalist artistic representation of a Shiva Lingam with sacred ash marks and a single Bael leaf in serene lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBNyzT8lOWAw9-77ufXL5lCqHxyQ6GFo-ehEwZ0VJSFOy3VipP8CaJ5kxjb3sE3lZY6b6iBGTWnoFsDO1n3AXGm63spC_PSztCFVsRrJFkBE7qhhFwkd1syKMMTgcYmBOV6e7Z6qR8jUu9G80w89JyUV3NzxknJaUkTnJrvGMFhIwaQD1xFDYDJRl6Ryiok0v6oNBBOYUM15lYdmSiLlPL-jb3vRUognLsCaUlpZC7JR1Ku5eIJh2b_Wa7cyNA0ovhSDeqn31tplA"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-bold text-on-surface text-lg">Om Namah Shivaya</h4>
+<p class="text-on-surface-variant/70 text-sm font-medium">Chant • 11:20</p>
+</div>
+<button class="p-2 text-outline-variant active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+<button class="ml-2 w-10 h-10 rounded-full bg-primary-fixed/30 flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<!-- Bhajan Item 3 -->
+<div class="group flex items-center p-4 rounded-3xl bg-surface-container-lowest shadow-[0_4px_20px_rgba(85,67,54,0.03)] hover:shadow-md transition-all border-l-4 border-primary-container">
+<div class="w-14 h-14 rounded-2xl bg-surface-container overflow-hidden mr-4 flex-shrink-0">
+<img alt="Vishnu Sahasranamam" class="w-full h-full object-cover" data-alt="Golden patterns representing the cosmic form of Lord Vishnu with divine light filtering through celestial clouds" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCp4T7yWXn1hhYKDzNKK63M7XIiV7m5SmQh4ZASXq9Sv1r7m-ZeImr3st88yqYhIuKTlIyuymjIuVfIujaNJ8X8RfdYg9xB7RT1o5wwMnka8GOL9Huq_Vv5R7eKUqCgJJ3jq63x0rVBiwwUrxWeVbwlxnBX44F9uhGwEtVLMfWTq9RXPx6QfSnKSMwQNp04dcNolNxbzmkhW52d4b6Rofr9I1ubBqYQ9vfxaJ-guQuyavkjID4g1elnz0NskamDIE390ogA-X0ZVbc"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-bold text-on-surface text-lg">Vishnu Sahasranamam</h4>
+<p class="text-on-surface-variant/70 text-sm font-medium">Vedic Chant • 25:00</p>
+</div>
+<button class="p-2 text-outline-variant active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+<button class="ml-2 w-10 h-10 rounded-full bg-primary-fixed/30 flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar Shell -->
+<nav class="fixed bottom-0 left-0 w-full h-20 flex justify-around items-center px-4 pb-2 bg-[#faf9f8]/90 dark:bg-[#1a1c1c]/90 backdrop-blur-lg border-t border-[#dbc2b0]/15 shadow-[0_-4px_24px_rgba(85,67,54,0.04)] rounded-t-[2rem] z-50">
+<!-- Home Tab - Active -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#ff9933]/20 to-[#8f4e00]/10 text-[#8f4e00] dark:text-[#ff9933] rounded-2xl px-5 py-2 active:scale-90 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-sans text-[10px] font-semibold uppercase tracking-wider mt-1">Home</span>
+</a>
+<!-- Categories Tab -->
+<a class="flex flex-col items-center justify-center text-[#554336] dark:text-[#dbc2b0] opacity-70 hover:bg-[#eeeeed] dark:hover:bg-[#333535] rounded-2xl p-2 active:scale-90 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="font-sans text-[10px] font-semibold uppercase tracking-wider mt-1">Categories</span>
+</a>
+<!-- Search Tab -->
+<a class="flex flex-col items-center justify-center text-[#554336] dark:text-[#dbc2b0] opacity-70 hover:bg-[#eeeeed] dark:hover:bg-[#333535] rounded-2xl p-2 active:scale-90 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-sans text-[10px] font-semibold uppercase tracking-wider mt-1">Search</span>
+</a>
+<!-- Favorites Tab -->
+<a class="flex flex-col items-center justify-center text-[#554336] dark:text-[#dbc2b0] opacity-70 hover:bg-[#eeeeed] dark:hover:bg-[#333535] rounded-2xl p-2 active:scale-90 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="font-sans text-[10px] font-semibold uppercase tracking-wider mt-1">Favorites</span>
+</a>
+</nav>
+<!-- Floating Action Button Contextual Check: Suppressed for Discovery page as per Shell Visibility Rules unless a specific action like "Pray Now" is required. No FAB rendered to maintain clean editorial look. -->
+</body></html>

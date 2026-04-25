@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+
+<html class="light" lang="hi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>संस्कृति - Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "outline-variant": "#dbc2b0",
+              "on-tertiary-fixed-variant": "#5a4300",
+              "on-error": "#ffffff",
+              "primary": "#8f4e00",
+              "on-secondary-container": "#5c2000",
+              "primary-fixed-dim": "#ffb77a",
+              "primary-container": "#ff9933",
+              "on-primary-fixed-variant": "#6d3a00",
+              "tertiary-fixed-dim": "#f8be00",
+              "surface-bright": "#faf9f8",
+              "tertiary": "#785a00",
+              "on-primary": "#ffffff",
+              "on-surface-variant": "#554336",
+              "surface-container-lowest": "#ffffff",
+              "inverse-on-surface": "#f1f0f0",
+              "on-tertiary": "#ffffff",
+              "on-surface": "#1a1c1c",
+              "on-primary-container": "#693800",
+              "secondary-container": "#fc7127",
+              "surface-tint": "#8f4e00",
+              "tertiary-container": "#deaa00",
+              "error": "#ba1a1a",
+              "surface-variant": "#e3e2e1",
+              "on-secondary-fixed": "#351000",
+              "inverse-primary": "#ffb77a",
+              "surface-container-high": "#e9e8e7",
+              "error-container": "#ffdad6",
+              "background": "#faf9f8",
+              "surface": "#faf9f8",
+              "surface-container-low": "#f4f3f2",
+              "tertiary-fixed": "#ffdf9a",
+              "on-tertiary-fixed": "#251a00",
+              "secondary-fixed": "#ffdbcd",
+              "on-secondary-fixed-variant": "#7c2e00",
+              "surface-dim": "#dadad9",
+              "on-primary-fixed": "#2e1500",
+              "on-background": "#1a1c1c",
+              "on-tertiary-container": "#574100",
+              "secondary-fixed-dim": "#ffb595",
+              "on-secondary": "#ffffff",
+              "secondary": "#a23f00",
+              "on-error-container": "#93000a",
+              "primary-fixed": "#ffdcc2",
+              "outline": "#887364",
+              "inverse-surface": "#2f3130",
+              "surface-container": "#eeeeed",
+              "surface-container-highest": "#e3e2e1"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .mandala-bg {
+            background-image: url("data:image/svg+xml,%3Csvg width='200' height='200' viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M100 0c55.23 0 100 44.77 100 100s-44.77 100-100 100S0 155.23 0 100 44.77 0 100 0zm0 20c-44.18 0-80 35.82-80 80s35.82 80 80 80 80-35.82 80-80-35.82-80-80-80z' fill='%238f4e00' fill-opacity='0.03'/%3E%3C/svg%3E");
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-surface min-h-screen flex flex-col">
+<main class="flex-grow flex flex-col items-center justify-center px-6 relative overflow-hidden">
+<!-- Background Decoration -->
+<div class="absolute inset-0 mandala-bg opacity-40 pointer-events-none"></div>
+<div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-primary-container/10 blur-3xl"></div>
+<div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-tertiary-container/10 blur-3xl"></div>
+<!-- Content Shell -->
+<div class="w-full max-w-md z-10 space-y-12">
+<!-- Logo Section -->
+<div class="flex flex-col items-center text-center space-y-4">
+<div class="w-20 h-20 bg-gradient-to-br from-primary to-primary-container rounded-full flex items-center justify-center shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-on-primary text-4xl" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<h1 class="font-headline text-5xl font-bold tracking-tight text-primary">संस्कृति</h1>
+<p class="text-on-surface-variant font-medium tracking-wide">Connecting Tradition with the Modern World</p>
+</div>
+<!-- Login Card -->
+<div class="bg-surface-container-lowest p-8 rounded-[2.5rem] shadow-sm shadow-on-surface-variant/5 border border-outline-variant/10">
+<div class="space-y-8">
+<div class="space-y-2">
+<h2 class="text-2xl font-headline font-bold text-on-surface">Welcome back</h2>
+<p class="text-on-surface-variant text-sm">Enter your phone number to continue your spiritual journey.</p>
+</div>
+<!-- Input Group -->
+<div class="space-y-6">
+<div class="relative group">
+<label class="block text-xs font-bold uppercase tracking-widest text-primary mb-2 ml-1">Phone Number</label>
+<div class="flex items-center bg-surface-container rounded-2xl px-4 py-4 focus-within:ring-2 focus-within:ring-primary/20 transition-all duration-300">
+<div class="flex items-center pr-3 border-r border-outline-variant/30">
+<span class="text-on-surface font-semibold">+91</span>
+<span class="material-symbols-outlined text-on-surface-variant text-sm ml-1" data-icon="keyboard_arrow_down">keyboard_arrow_down</span>
+</div>
+<input class="w-full bg-transparent border-none focus:ring-0 text-on-surface font-semibold text-lg ml-3 placeholder:text-on-surface-variant/40" maxlength="10" placeholder="00000 00000" type="tel"/>
+</div>
+</div>
+<p class="text-center text-sm text-on-surface-variant/80 px-4">
+                            We'll send you an <span class="text-primary font-bold">OTP</span> to verify your account.
+                        </p>
+<!-- Primary CTA -->
+<button class="w-full h-16 bg-gradient-to-r from-primary to-primary-container text-on-primary rounded-full font-bold text-lg shadow-lg shadow-primary/25 active:scale-95 transition-transform duration-200 flex items-center justify-center space-x-2">
+<span>Send OTP</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Footer Quote/Text -->
+<div class="text-center space-y-6">
+<div class="flex items-center justify-center space-x-2 opacity-40">
+<div class="h-[1px] w-8 bg-on-surface-variant"></div>
+<span class="material-symbols-outlined text-sm" data-icon="settings_heart">settings_heart</span>
+<div class="h-[1px] w-8 bg-on-surface-variant"></div>
+</div>
+<p class="text-on-surface-variant italic text-sm font-headline">"True knowledge leads to peace."</p>
+</div>
+</div>
+</main>
+<!-- Support Footer -->
+<footer class="py-8 px-6 text-center">
+<p class="text-xs text-on-surface-variant/60 font-medium uppercase tracking-[0.2em]">
+            By continuing, you agree to our Terms and Privacy Policy
+        </p>
+</footer>
+</body></html>

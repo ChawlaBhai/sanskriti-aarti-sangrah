@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Saffron Sangrah - Category Directory</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700;900&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-secondary-container": "#ffdcc2",
+                        "on-error": "#ffffff",
+                        "secondary": "#ffb595",
+                        "surface": "#1a1c1c",
+                        "surface-container": "#2f3130",
+                        "on-background": "#e3e2e1",
+                        "tertiary-fixed": "#ffdf9a",
+                        "on-primary-fixed": "#2e1500",
+                        "surface-container-lowest": "#0f1111",
+                        "outline": "#9f8d82",
+                        "secondary-container": "#7c2e00",
+                        "surface-container-low": "#1d1f1f",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ffb4ab",
+                        "inverse-on-surface": "#1a1c1c",
+                        "secondary-fixed": "#ffdbcd",
+                        "primary-fixed": "#ffdcc2",
+                        "surface-container-high": "#282a2a",
+                        "secondary-fixed-dim": "#ffb595",
+                        "on-secondary-fixed-variant": "#ffdbcd",
+                        "primary-fixed-dim": "#ffb77a",
+                        "primary": "#ff9933",
+                        "on-secondary": "#5c2000",
+                        "on-surface": "#e3e2e1",
+                        "primary-container": "#6d3a00",
+                        "on-tertiary-fixed-variant": "#5a4300",
+                        "surface-tint": "#ffb77a",
+                        "on-surface-variant": "#dbc2b0",
+                        "inverse-primary": "#8f4e00",
+                        "surface-dim": "#111414",
+                        "outline-variant": "#554336",
+                        "on-tertiary-fixed": "#251a00",
+                        "surface-bright": "#373a3a",
+                        "on-tertiary-container": "#ffdf9a",
+                        "on-primary-container": "#ffdcc2",
+                        "on-primary": "#4d2700",
+                        "tertiary-container": "#5a4300",
+                        "on-primary-fixed-variant": "#6d3a00",
+                        "surface-variant": "#554336",
+                        "tertiary-fixed-dim": "#f8be00",
+                        "on-error-container": "#ffdad6",
+                        "on-secondary-fixed": "#351000",
+                        "surface-container-highest": "#333535",
+                        "inverse-surface": "#e3e2e1",
+                        "background": "#1a1c1c",
+                        "tertiary": "#f8be00",
+                        "error-container": "#93000a"
+                    },
+                    fontFamily: {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopAppBar Execution from JSON -->
+<header class="fixed top-0 w-full z-50 bg-[#1a1c1c]/80 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.4)]">
+<div class="flex justify-between items-center px-6 h-16 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-3 active:scale-95 transition-transform duration-200">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</div>
+<h1 class="font-serif text-2xl font-black text-[#ff9933]">संस्कृति</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-[#dbc2b0] hover:bg-[#333535] transition-colors rounded-full active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-7xl mx-auto">
+<!-- Search Section -->
+<section class="mb-12">
+<div class="relative max-w-2xl mx-auto">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline" data-icon="search">search</span>
+</div>
+<input class="w-full bg-surface-container-high border-none rounded-xl py-4 pl-12 pr-4 text-on-surface focus:ring-2 focus:ring-primary/20 transition-all placeholder:text-outline/60" placeholder="Search for Aarti, Chalisa, or Deities..." type="text"/>
+</div>
+</section>
+<!-- Deity Directory: Bento Grid Style -->
+<section class="mb-16">
+<div class="flex items-baseline justify-between mb-8">
+<h2 class="font-headline text-3xl font-bold text-primary">Sacred Deities</h2>
+<span class="text-label text-sm font-semibold uppercase tracking-widest text-outline">Explore Pantheon</span>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
+<!-- Ganesha -->
+<div class="group relative overflow-hidden bg-surface-container-low rounded-xl p-6 shadow-sm border-l-4 border-tertiary-container hover:shadow-md hover:bg-surface-container-high transition-all cursor-pointer">
+<div class="mb-4 text-tertiary">
+<span class="material-symbols-outlined text-4xl" data-icon="pest_control_rodent">pest_control_rodent</span>
+</div>
+<h3 class="font-headline text-xl font-bold text-on-surface">Ganesha</h3>
+<p class="text-sm text-outline mt-1">Lord of Beginnings</p>
+</div>
+<!-- Shiva -->
+<div class="group relative overflow-hidden bg-surface-container-low rounded-xl p-6 shadow-sm border-l-4 border-[#5c85aa] hover:shadow-md hover:bg-surface-container-high transition-all cursor-pointer">
+<div class="mb-4 text-[#5c85aa]">
+<span class="material-symbols-outlined text-4xl" data-icon="self_improvement">self_improvement</span>
+</div>
+<h3 class="font-headline text-xl font-bold text-on-surface">Shiva</h3>
+<p class="text-sm text-outline mt-1">The Transformer</p>
+</div>
+<!-- Vishnu -->
+<div class="group relative overflow-hidden bg-surface-container-low rounded-xl p-6 shadow-sm border-l-4 border-[#4d8a43] hover:shadow-md hover:bg-surface-container-high transition-all cursor-pointer">
+<div class="mb-4 text-[#4d8a43]">
+<span class="material-symbols-outlined text-4xl" data-icon="progress_activity">progress_activity</span>
+</div>
+<h3 class="font-headline text-xl font-bold text-on-surface">Vishnu</h3>
+<p class="text-sm text-outline mt-1">The Preserver</p>
+</div>
+<!-- Durga -->
+<div class="group relative overflow-hidden bg-surface-container-low rounded-xl p-6 shadow-sm border-l-4 border-[#ff5e5e] hover:shadow-md hover:bg-surface-container-high transition-all cursor-pointer">
+<div class="mb-4 text-[#ff5e5e]">
+<span class="material-symbols-outlined text-4xl" data-icon="cruelty_free">cruelty_free</span>
+</div>
+<h3 class="font-headline text-xl font-bold text-on-surface">Durga</h3>
+<p class="text-sm text-outline mt-1">The Divine Mother</p>
+</div>
+<!-- Hanuman -->
+<div class="group relative overflow-hidden bg-surface-container-low rounded-xl p-6 shadow-sm border-l-4 border-[#ff9133] hover:shadow-md hover:bg-surface-container-high transition-all cursor-pointer">
+<div class="mb-4 text-[#ff9133]">
+<span class="material-symbols-outlined text-4xl" data-icon="hardware">hardware</span>
+</div>
+<h3 class="font-headline text-xl font-bold text-on-surface">Hanuman</h3>
+<p class="text-sm text-outline mt-1">Strength &amp; Devotion</p>
+</div>
+<!-- Saraswati -->
+<div class="group relative overflow-hidden bg-surface-container-low rounded-xl p-6 shadow-sm border-l-4 border-[#eeeeed] hover:shadow-md hover:bg-surface-container-high transition-all cursor-pointer">
+<div class="mb-4 text-[#ff9933]">
+<span class="material-symbols-outlined text-4xl" data-icon="graphic_eq">graphic_eq</span>
+</div>
+<h3 class="font-headline text-xl font-bold text-on-surface">Saraswati</h3>
+<p class="text-sm text-outline mt-1">Knowledge &amp; Arts</p>
+</div>
+</div>
+</section>
+<!-- Occasions Section: Horizontal Editorial Scroll -->
+<section class="mb-16">
+<h2 class="font-headline text-3xl font-bold text-primary mb-8">Festive Occasions</h2>
+<div class="flex gap-6 overflow-x-auto pb-4 hide-scrollbar">
+<!-- Ganesh Chaturthi -->
+<div class="flex-none w-72 h-96 relative rounded-3xl overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="vibrant Ganesh Chaturthi festival scene with clay idol and orange marigold flowers in warm golden lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsKK3iDynb0H_s7nVFYFBaWTL44J7I-fT8Varv_iSBbU8F1D-MFETgbvW5EbzH14MOzyyd9TFalgKFZCREorcMF1compYMqrVbWo-t1IJc7aMHWuFf7Wy2OZEY1WRA2ljq9J6tTvMS5jMpTNOIMozj9zE19MWAbZPCqY5kZBQQSWaN9yAiUrXj8gUX5anFMacJzO0hrvrHDOYM3rQUKg79a4uvUEavfdAtsvodn2tlu3IjONcRnNWLyYK-zPiGeHxBHYhawIgwK6Q"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0f1111] via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<span class="bg-primary-container/90 text-on-primary-container text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-3 inline-block">Upcoming</span>
+<h3 class="font-headline text-2xl font-bold text-white">Ganesh Chaturthi</h3>
+</div>
+</div>
+<!-- Navratri -->
+<div class="flex-none w-72 h-96 relative rounded-3xl overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="energetic Navratri dance celebration with colorful traditional attire and bright circular patterns in soft twilight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUtGUfLciSqyvlpe4ubA9CsZCYItZbjTOZwxYauqDID7yhd4TGQgAUbz2ha7fi6RmARwAIiD3eebJ21KICtNLOgKMcMHxuAGKEcMQjukutfIkfBsLXGdt8QrI-0lTcgvzzpWxxdrYmpZGaeaRcAiXQquwpiDONhRW36j7uJpID49YSePJNx3cPcXP-TqMhrfTBZczyjY5pdq0r5hmbMgJ_yh2bnBmimutU8vJ60mrguX_yU2Dz-Iixt3ssANbxelNWmjl7I2qCJZA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0f1111] via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<h3 class="font-headline text-2xl font-bold text-white">Navratri</h3>
+</div>
+</div>
+<!-- Diwali -->
+<div class="flex-none w-72 h-96 relative rounded-3xl overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="serene Diwali night with rows of glowing clay oil lamps or diyas on a stone floor with warm ambient light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIurWwQQ-aaYG_Na5KrqffTkcSMDbbPJmQ0mEQJHtk6NcQFsDSzkPZCo4zNnhhtEBgOC9PtAu_LjSz08GsDtE98CNsQ_rLQ0N312LrPomPd2hBPAD36hfq-5_ZCdsdyBLfuNy7U0uy5PP1diPzKXIQxTtEAnWb7smyEMYedqzhuAQ1SATXl2vFyTmLmuzZm3fD0-1dlibf_bQr2HEqBsBy6b-mdRRUGF2fLvrnP32JAfpri-koRqGJSQgtqsMAplow-nWSqVp3ohY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0f1111] via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<h3 class="font-headline text-2xl font-bold text-white">Diwali</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- Days of the Week: Minimalist Tonal Layout -->
+<section class="mb-16">
+<h2 class="font-headline text-3xl font-bold text-primary mb-8">Days of the Week</h2>
+<div class="space-y-3">
+<div class="flex items-center justify-between p-5 bg-surface-container-low hover:bg-surface-container transition-colors rounded-2xl group cursor-pointer">
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 flex items-center justify-center bg-surface-container-high rounded-full text-primary shadow-sm">
+<span class="font-headline text-lg font-black">M</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface text-lg">Monday (Somwar)</h4>
+<p class="text-sm text-on-surface-variant/70">Dedicated to Lord Shiva</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</div>
+<div class="flex items-center justify-between p-5 bg-surface-container-low hover:bg-surface-container transition-colors rounded-2xl group cursor-pointer">
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 flex items-center justify-center bg-surface-container-high rounded-full text-primary shadow-sm">
+<span class="font-headline text-lg font-black">T</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface text-lg">Tuesday (Mangalwar)</h4>
+<p class="text-sm text-on-surface-variant/70">Dedicated to Lord Hanuman</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</div>
+<div class="flex items-center justify-between p-5 bg-surface-container-low hover:bg-surface-container transition-colors rounded-2xl group cursor-pointer">
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 flex items-center justify-center bg-surface-container-high rounded-full text-primary shadow-sm">
+<span class="font-headline text-lg font-black">W</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface text-lg">Wednesday (Budhwar)</h4>
+<p class="text-sm text-on-surface-variant/70">Dedicated to Lord Ganesha</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</div>
+<div class="flex items-center justify-between p-5 bg-surface-container-low hover:bg-surface-container transition-colors rounded-2xl group cursor-pointer">
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 flex items-center justify-center bg-surface-container-high rounded-full text-primary shadow-sm">
+<span class="font-headline text-lg font-black">T</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface text-lg">Thursday (Guruwar)</h4>
+<p class="text-sm text-on-surface-variant/70">Dedicated to Lord Vishnu &amp; Brihaspati</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</div>
+<div class="flex items-center justify-between p-5 bg-surface-container-low hover:bg-surface-container transition-colors rounded-2xl group cursor-pointer">
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 flex items-center justify-center bg-surface-container-high rounded-full text-primary shadow-sm">
+<span class="font-headline text-lg font-black">F</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface text-lg">Friday (Shukrawar)</h4>
+<p class="text-sm text-on-surface-variant/70">Dedicated to Goddess Durga &amp; Lakshmi</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar Execution from JSON -->
+<nav class="fixed bottom-0 left-0 w-full h-20 flex justify-around items-center px-4 pb-2 bg-[#1a1c1c]/90 backdrop-blur-lg border-t border-[#dbc2b0]/15 shadow-[0_-4px_24px_rgba(0,0,0,0.4)] z-50 rounded-t-[2rem]">
+<!-- Home Item -->
+<a class="flex flex-col items-center justify-center text-[#dbc2b0] opacity-70 hover:bg-[#333535] rounded-2xl px-5 py-2 active:scale-90 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-sans text-[10px] font-semibold uppercase tracking-wider mt-1">Home</span>
+</a>
+<!-- Categories Item (ACTIVE) -->
+<a class="flex flex-col items-center justify-center bg-[#ff9933]/20 text-[#ff9933] rounded-2xl px-5 py-2 active:scale-90 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view" data-weight="fill" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+<span class="font-sans text-[10px] font-semibold uppercase tracking-wider mt-1">Categories</span>
+</a>
+<!-- Search Item -->
+<a class="flex flex-col items-center justify-center text-[#dbc2b0] opacity-70 hover:bg-[#333535] rounded-2xl px-5 py-2 active:scale-90 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-sans text-[10px] font-semibold uppercase tracking-wider mt-1">Search</span>
+</a>
+<!-- Favorites Item -->
+<a class="flex flex-col items-center justify-center text-[#dbc2b0] opacity-70 hover:bg-[#333535] rounded-2xl px-5 py-2 active:scale-90 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="font-sans text-[10px] font-semibold uppercase tracking-wider mt-1">Favorites</span>
+</a>
+</nav>
+</body></html>
