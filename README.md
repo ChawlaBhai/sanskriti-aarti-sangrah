@@ -52,8 +52,8 @@ In a world full of distractions and data-hungry apps, **Sanskriti** stands out b
 
 Ready to experience peace? Download the latest stable version here:
 
-[**⬇️ Download Sanskriti v1.0.0 (APK)**](https://github.com/USERNAME/sanskriti-aarti-sangrah/releases/download/v1.0.0/sanskriti-v1.0.0.apk)  
-*(Replace USERNAME with your GitHub profile after pushing)*
+[**⬇️ Download Sanskriti v1.0.0 (APK)**](https://github.com/ChawlaBhai/sanskriti-aarti-sangrah/releases/download/v1.0.0/sanskriti-v1.0.0.apk)  
+*(Replace with your actual release link after pushing)*
 
 ---
 
@@ -78,7 +78,7 @@ This project is built with cutting-edge web technologies and wrapped for mobile:
 ### Steps
 1. **Clone the repo**
    ```bash
-   git clone https://github.com/USERNAME/sanskriti-aarti-sangrah.git
+   git clone https://github.com/ChawlaBhai/sanskriti-aarti-sangrah.git
    ```
 2. **Install Dependencies**
    ```bash
