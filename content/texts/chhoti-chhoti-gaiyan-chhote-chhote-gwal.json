@@ -1,0 +1,99 @@
+{
+  "id": "chhoti-chhoti-gaiyan-chhote-chhote-gwal",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "छोटी छोटी गैया छोटे छोटे ग्वाल",
+  "title_en": "Chhoti Chhoti Gaiyan Chhote Chhote Gwal",
+  "alt": [
+    "choti choti gaiya chote chote gwal",
+    "chhoti chhoti gaiya",
+    "छोटी छोटी गइयाँ छोटे छोटे ग्वाल",
+    "bachchon ka bhajan"
+  ],
+  "lang": "braj",
+  "author": "ब्रज का लोकगीत",
+  "rank": 1,
+  "about": "बच्चों का सबसे प्यारा कृष्ण भजन। छोटी गायें, छोटे ग्वाले और बीच में नन्हे मदन गोपाल।",
+  "about_en": "The children's favourite Krishna bhajan: little cows, little cowherds, and little Madan Gopal in the middle.",
+  "when": "भजन-कीर्तन में, कभी भी",
+  "days": [],
+  "festivals": [
+    "janmashtami",
+    "gopashtami"
+  ],
+  "mood": "leela",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "छोटी छोटी गैया, छोटे छोटे ग्वाल ।",
+        "छोटो सो मेरो मदन गोपाल ॥"
+      ],
+      "meaning": "छोटी-छोटी गायें हैं, छोटे-छोटे ग्वाले हैं और मेरा मदन गोपाल भी छोटा सा है।",
+      "meaning_en": "Little cows, little cowherd boys, and my Madan Gopal is a little one too."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "आगे आगे गैया पीछे पीछे ग्वाल ।",
+        "बीच में मेरो मदन गोपाल ॥"
+      ],
+      "n": 1,
+      "meaning": "आगे-आगे गायें चल रही हैं, पीछे-पीछे ग्वाले और बीच में मेरे मदन गोपाल।",
+      "meaning_en": "The cows walk in front, the boys behind, and my Madan Gopal in the middle."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कारी कारी गैया, गोरे गोरे ग्वाल ।",
+        "श्याम बरन मेरो मदन गोपाल ॥"
+      ],
+      "n": 2,
+      "meaning": "गायें काली-काली हैं, ग्वाले गोरे-गोरे हैं और मेरे मदन गोपाल साँवले हैं।",
+      "meaning_en": "The cows are black, the boys are fair, and my Madan Gopal is dark."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "घास खाए गैया, दूध पीवे ग्वाल ।",
+        "माखन खावे मेरो मदन गोपाल ॥"
+      ],
+      "n": 3,
+      "meaning": "गायें घास खाती हैं, ग्वाले दूध पीते हैं और मेरे मदन गोपाल माखन खाते हैं।",
+      "meaning_en": "The cows eat grass, the boys drink milk, and my Madan Gopal eats butter."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "छोटी छोटी लकुटी, छोटे छोटे हाथ ।",
+        "बंसी बजावे मेरो मदन गोपाल ॥"
+      ],
+      "n": 4,
+      "meaning": "छोटी सी लाठी है, छोटे-छोटे हाथ हैं और मेरे मदन गोपाल बंसी बजाते हैं।",
+      "meaning_en": "A little stick, little hands, and my Madan Gopal plays the flute."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "छोटी छोटी सखियाँ, मधुबन बाग ।",
+        "रास रचावे मेरो मदन गोपाल ॥"
+      ],
+      "n": 5,
+      "meaning": "छोटी-छोटी सखियाँ हैं, मधुबन का बाग है और मेरे मदन गोपाल रास रचाते हैं।",
+      "meaning_en": "Little girl friends in the garden of Madhuban, and my Madan Gopal leads the dance."
+    }
+  ],
+  "sources": [
+    {
+      "name": "BhaktiBharat",
+      "url": "https://www.bhaktibharat.com/bhajan/choti-choti-gaiyan-chote-chote-gwal"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/441/title/choti-choti-gaiya-choto-choto-gwaal-choto-so-mero-madan-gopal"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Braj folk song, author unknown. Differences from Bhajan Ganga (ours / theirs): छोटे / छोले."
+}

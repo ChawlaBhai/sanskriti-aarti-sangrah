@@ -1,0 +1,66 @@
+{
+  "id": "is-tan-dhan-ki-kaun-badai",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [],
+  "title": "इस तन धन की कौन बड़ाई",
+  "title_en": "Is Tan Dhan Ki Kaun Badai",
+  "alt": [
+    "is tan dhan ki kaun badai",
+    "इस तन धन की कौन बड़ाई देखत नैनों में माटी मिलाई"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 2,
+  "about": "इस शरीर और धन पर क्या घमंड? देखते-देखते सब मिट्टी में मिल जाता है।",
+  "about_en": "Why be proud of body and wealth? Before our eyes all of it turns to dust.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "इस तन धन की कौन बड़ाई ।",
+        "देखत नैनन माटी मिलाई ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अपने खातिर महल बनाया ।",
+        "आपहि जाकर जंगल सोया ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हाड़ जलै जैसी लकड़ी की मोली ।",
+        "बाल जलै जैसी घास की पोली ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कहत कबीरा सुन मेरे गुनिया ।",
+        "आप मुए पीछे डूब गई दुनिया ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "परमार्थ सोपान, Hindi Wikisource",
+      "url": "https://hi.wikisource.org/wiki/परमार्थ_सोपान"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies. Other readings in the printed books (ours / theirs): देखत नैनन माटी / देखत नैनों में माटी."
+}

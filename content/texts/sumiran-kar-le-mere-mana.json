@@ -1,0 +1,72 @@
+{
+  "id": "sumiran-kar-le-mere-mana",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [
+    "guru"
+  ],
+  "title": "सुमिरन कर ले मेरे मना",
+  "title_en": "Sumiran Kar Le Mere Mana",
+  "alt": [
+    "sumiran karle mere mana teri biti umar",
+    "सुमिरन करले मेरे मना तेरी बीती उमर हरि नाम बिना"
+  ],
+  "lang": "hi",
+  "author": "पारंपरिक, नानक नाम की छाप",
+  "rank": 2,
+  "about": "मेरे मन, हरि का सुमिरन कर ले, उमर बीती जा रही है। जैसे कुआँ पानी बिना, वैसे मनुष्य हरि नाम बिना।",
+  "about_en": "My mind, remember Hari; life is slipping by. A person without the Name is like a well without water.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "सुमिरन कर ले मेरे मना ।",
+        "तेरी बीती उमर हरि नाम बिना ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पंछी पंख बिना, हस्ती दन्त बिना, नारी पुरुष बिना ।",
+        "जैसे पुत्र पिता बिना हीना, तैसे पुरुष हरि नाम बिना ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कूप नीर बिना, धेनु खीर बिना, धरती मेह बिना ।",
+        "जैसे तरुवर फल बिना हीना, तैसे पुरुष हरि नाम बिना ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "देह नैन बिना, रैन चन्द्र बिना, मंदिर दीप बिना ।",
+        "जैसे पंडित वेद विहीना, तैसे पुरुष हरि नाम बिना ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "काम क्रोध मद लोभ निवारो, छोड़ विरोध तू संत जना ।",
+        "कहे नानक तू सुन भगवंता, इस जग में नहीं कोई अपना ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/317/title/sumiran-kar-le-mere-mana-teri-beeti-umar-hari-naam-bina"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Sung with the signature नानक and printed in the Ashram Bhajanavali (1947). It is a folk satsang bhajan; we could not find it in the Guru Granth Sahib, so the authorship is by tradition only. The Ashram book omits the verse पंछी पंख बिना."
+}

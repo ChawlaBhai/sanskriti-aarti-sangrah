@@ -1,0 +1,68 @@
+{
+  "id": "ram-binu-tan-ko-taap-na-jai",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [
+    "guru"
+  ],
+  "title": "राम बिनु तन को ताप न जाई",
+  "title_en": "Ram Binu Tan Ko Taap Na Jai",
+  "alt": [
+    "ram bin tan ko taap na jayi",
+    "राम बिन तन को ताप न जाई"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 2,
+  "about": "राम के बिना तन-मन की तपन नहीं जाती। आप सागर हैं और मैं उसकी मछली।",
+  "about_en": "Without Ram the burning within does not cool. You are the ocean and I am a fish in it.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "राम बिनु तन को ताप न जाई ।",
+        "जल में अगन रही अधिकाई ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुम जलनिधि मैं जलकर मीना ।",
+        "जल में रहहि जलहि बिनु जीना ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुम पिंजरा मैं सुवना तोरा ।",
+        "दरसन देहु भाग बड़ मोरा ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुम सतगुरु मैं प्रीतम चेला ।",
+        "कहै कबीर राम रमूँ अकेला ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/राम_बिनु_तन_को_ताप_न_जाई_-कबीर"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/2242/title/ram-binu-tan-ko-taap-na-jayee-jal-me-angan-rahi-adkai-ram-bin-tan-ko-taap-na-jai"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies."
+}

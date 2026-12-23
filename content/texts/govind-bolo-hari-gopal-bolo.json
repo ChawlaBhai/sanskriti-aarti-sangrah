@@ -1,0 +1,42 @@
+{
+  "id": "govind-bolo-hari-gopal-bolo",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [
+    "radha"
+  ],
+  "title": "गोविंद बोलो हरि गोपाल बोलो",
+  "title_en": "Govind Bolo Hari Gopal Bolo",
+  "alt": [
+    "govind bolo hari gopal bolo radha raman hari govind bolo",
+    "गोविन्द बोलो हरि गोपाल बोलो"
+  ],
+  "lang": "hi",
+  "author": "पारंपरिक",
+  "rank": 2,
+  "about": "दो पंक्तियों की मीठी धुन, जिसे छोटे-बड़े सब मिलकर बार-बार गाते हैं।",
+  "about_en": "A sweet two-line dhun that young and old sing together again and again.",
+  "when": "कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [
+    "janmashtami"
+  ],
+  "mood": "dhun",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "गोविंद बोलो हरि गोपाल बोलो ।",
+        "राधा रमण हरि गोविंद बोलो ॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/3484/title/govind-bolo-hari-gopal-bolo-radha-raman-hari-govind-bolo"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Traditional kirtan dhun, author unknown. The whole dhun is these two lines, repeated."
+}

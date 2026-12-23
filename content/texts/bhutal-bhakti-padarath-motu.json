@@ -1,0 +1,85 @@
+{
+  "id": "bhutal-bhakti-padarath-motu",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "भूतळ भक्ति पदारथ मोटुं",
+  "title_en": "Bhutal Bhakti Padarath Motu",
+  "alt": [
+    "bhutal bhakti padarath motu brahmalok ma nahi re",
+    "भूतल भक्ति पदारथ मोटु"
+  ],
+  "lang": "gu",
+  "author": "नरसिंह मेहता",
+  "rank": 2,
+  "about": "इस धरती पर भक्ति सबसे बड़ी दौलत है, जो ब्रह्मलोक में भी नहीं मिलती।",
+  "about_en": "On this earth devotion is the greatest wealth, not to be found even in Brahma's heaven.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "भूतळ भक्ति पदारथ मोटुं,",
+        "ब्रह्मलोकमां नाहीं रे ।",
+        "पुण्य करी अमरापुरी पाम्या,",
+        "अंते चोराशी मांही रे ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हरिना जन तो मुक्ति न मागे,",
+        "मागे जनमोजनम अवतार रे ।",
+        "नित्य सेवा नित्य किर्तन ओच्छव,",
+        "निरखवा नंदकुमार रे ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भरत खंड भूतळमां जनमी,",
+        "जेणे गोविंदना गुण गाया रे ।",
+        "धन धन रे एना मात पिताने,",
+        "सफल करी एणे काया रे ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "धन वृंदावन धन ए लीला,",
+        "धन ए व्रजना वासी रे ।",
+        "अष्ट महासिद्धि आंगणिये ऊभी,",
+        "मुक्ति छे एमनी दासी रे ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ए रसनो स्वाद शंकर जाणे,",
+        "के जाणे शुक जोगी रे ।",
+        "कंई एक जाणे पेली व्रजनी रे गोपी,",
+        "भणे नरसैंयो भोगी रे ॥"
+      ],
+      "n": 5
+    }
+  ],
+  "sources": [
+    {
+      "name": "Gujarati Wikisource",
+      "url": "https://gu.wikisource.org/wiki/ભુતળ_ભક્તિ_પદારથ"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Narsinh Mehta (15th century). Gujarati text written in Devanagari letters. The page ends नरसैंयो जोगी; the Ashram Bhajanavali has भोगी, which is followed."
+}

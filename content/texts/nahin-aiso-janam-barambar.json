@@ -1,0 +1,75 @@
+{
+  "id": "nahin-aiso-janam-barambar",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [
+    "ram"
+  ],
+  "title": "नहिं ऐसो जनम बारंबार",
+  "title_en": "Nahin Aiso Janam Barambar",
+  "alt": [
+    "nahi aiso janam barambar",
+    "नहिं ऐसो जन्म बारम्बार"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "मनुष्य जन्म बार-बार नहीं मिलता। पेड़ से टूटा पत्ता फिर डाल पर नहीं लगता।",
+  "about_en": "Human birth does not come again and again. A leaf that falls does not go back to the branch.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "नहिं ऐसो जनम बारंबार ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "का जानूँ कछु पुन्य प्रगटे मानुसा-अवतार ।",
+        "बढ़त छिन-छिन घटत पल-पल, जात न लागे बार ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बिरछ के ज्यूँ पात टूटे, लगें नहीं पुनि डार ।",
+        "भौसागर अति जोर कहिये, अनंत ऊँड़ी धार ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "रामनाम का बाँध बेड़ा, उतर परले पार ।",
+        "ज्ञान चोसर मंडा चोहटे, सुरत पासा सार ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "साधु संत महंत ग्यानी करत चलत पुकार ।",
+        "दासि मीरा लाल गिरधर जीवणा दिन च्यार ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/नहिं_एसो_जनम_बारंबार_-मीरां"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies."
+}

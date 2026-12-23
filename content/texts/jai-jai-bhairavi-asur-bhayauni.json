@@ -1,0 +1,82 @@
+{
+  "id": "jai-jai-bhairavi-asur-bhayauni",
+  "kind": "bhajan",
+  "god": "kali",
+  "also": [
+    "durga",
+    "parvati"
+  ],
+  "title": "जय जय भैरवि असुर भयाउनि",
+  "title_en": "Jai Jai Bhairavi Asur Bhayauni",
+  "alt": [
+    "jai jai bhairavi asur bhayawani",
+    "gosauni geet",
+    "गोसाउनि गीत",
+    "जय जय भैरवि असुर भयाउनि पशुपति भामिनि माया",
+    "maithili"
+  ],
+  "lang": "hi",
+  "author": "महाकवि विद्यापति",
+  "rank": 2,
+  "about": "मिथिला की कुलदेवी वंदना। वहाँ हर शुभ काम विद्यापति के इसी गोसाउनि गीत से शुरू होता है।",
+  "about_en": "The goddess prayer of Mithila. Every good occasion there opens with this Gosauni song by Vidyapati.",
+  "when": "हर शुभ काम की शुरुआत में और नवरात्रि में",
+  "days": [],
+  "festivals": [
+    "navratri"
+  ],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जय जय भैरवि असुर-भयाउनि,",
+        "पसुपति-भामिनि माया ।",
+        "सहज सुमति बर दिअहे गोसाउनि,",
+        "अनुगति गति तुअ पाया ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बासर-रैनि सबासन सोभित,",
+        "चरन चंद्रमनि चूड़ा ।",
+        "कतओक दैत्य मारि मुँह मेलल,",
+        "कतओ उगिलि कएल कूड़ा ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सामर बरन, नयन अनुरंजित,",
+        "जलद-जोग फुल कोका ।",
+        "कट-कट बिकट ओठ-पुट पाँड़रि,",
+        "लिधुर-फेन उठ फोका ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "घन-घन-घनन धुधुर कत बाजए,",
+        "हन-हन कर तुअ काता ।",
+        "विद्यापति कवि तुअ पद सेवक,",
+        "पुत्र बिसरु जनि माता ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hindwi",
+      "url": "https://www.hindwi.org/pad/jay-jay-bhairav-asur-bhayaauni-vidyapati-pad"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/18712/title/jai-jai-bhairavi"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Vidyapati (14th-15th century). In Maithili; filed under Hindi. The first page prints भैरव, but its own prose says भैरवी and the second source has भैरवि. कतओ उगिलि कएल कूड़ा follows the second source. Differences from Bhajan Ganga (ours / theirs): दिअहे / दियउ; मुँह / मुख; घनन धुधुर / घनय घुंघरू; बाजए / बाजय."
+}

@@ -1,0 +1,64 @@
+{
+  "id": "chalo-man-ganga-jamuna-teer",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [
+    "ganga",
+    "yamuna"
+  ],
+  "title": "चालो मन गंगा जमुना तीर",
+  "title_en": "Chalo Man Ganga Jamuna Teer",
+  "alt": [
+    "chalo man ganga yamuna teer",
+    "चलो मन गंगा यमुना तीर"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "चलो मन, गंगा-यमुना के किनारे चलें, जहाँ जल निर्मल है और कान्हा बंसी बजाते हैं।",
+  "about_en": "Come, my mind, to the banks of the Ganga and Yamuna, where the water is pure and Kanha plays his flute.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "चालो मन गंगा जमुना तीर ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "गंगा जमुना निरमल पाणी, सीतल होत सरीर ।",
+        "बंसी बजावत गावत कान्हो, संग लियो बलबीर ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मोर मुगट पीताम्बर सोहे, कुंडल झलकत हीर ।",
+        "मीरा के प्रभु गिरधर नागर, चरण-कँवल पर सीर ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/चालो_मन_गंगा_जमुना_तीर_-मीरां"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "BhaktiBharat",
+      "url": "https://www.bhaktibharat.com/bhajan/chalo-man-ganga-yamuna-teer"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies. Differences from BhaktiBharat (ours / theirs): गावत कान्हो / नाचत कान्हा; लियो / लिये; मुगट / मुकुट; कँवल / कमल."
+}

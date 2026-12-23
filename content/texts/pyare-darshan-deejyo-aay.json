@@ -1,0 +1,66 @@
+{
+  "id": "pyare-darshan-deejyo-aay",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "प्यारे दरसन दीज्यो आय",
+  "title_en": "Pyare Darshan Deejyo Aay",
+  "alt": [
+    "pyare darshan dijo aay tum bin rahyo na jaay",
+    "प्यारे दर्शन दीजो आय तुम बिन रह्यो न जाय"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "प्यारे, आकर दर्शन दीजिए, आपके बिना रहा नहीं जाता, जैसे जल के बिना कमल।",
+  "about_en": "Beloved, come and let me see you. I cannot live without you, like a lotus without water.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "प्यारे दरसन दीज्यो आय, तुम बिन रह्यो न जाय ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जल बिन कमल, चंद बिन रजनी ।",
+        "ऐसे तुम देख्याँ बिन सजनी ।",
+        "आकुल व्याकुल फिरूँ रैन दिन, बिरह कलेजो खाय ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दिवस न भूख, नींद नहिं रैना, मुख सूँ कथत न आवै बैना ।",
+        "कहा कहूँ कछु कहत न आवै, मिलकर तपत बुझाय ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "क्यूँ तरसावो अंतरजामी, आय मिलो किरपा कर स्वामी ।",
+        "मीराँ दासी जनम जनम की, पड़ी तुम्हारे पाय ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/प्यारे_दरसन_दीज्यो_आय,_तुम_बिन_रह्यो_न_जाय_-मीरां"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies."
+}

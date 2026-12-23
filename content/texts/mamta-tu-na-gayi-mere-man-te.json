@@ -1,0 +1,73 @@
+{
+  "id": "mamta-tu-na-gayi-mere-man-te",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [],
+  "title": "ममता तू न गई मेरे मन तें",
+  "title_en": "Mamta Tu Na Gayi Mere Man Te",
+  "alt": [
+    "mamta tu na gai mere man te",
+    "ममता तू न गयी मोरे मन ते"
+  ],
+  "lang": "awa",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 2,
+  "about": "बुढ़ापा आ गया, शरीर थक गया, फिर भी मन का मोह नहीं गया। मन को सच्ची राह दिखाने वाला पद।",
+  "about_en": "Old age has come and the body is tired, yet the mind has not let go. A song that gently shows the truth.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "ममता तू न गई मेरे मन तें ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पाके केस जनम के साथी, लाज गई लोकन तें ।",
+        "तन थाके कर कंपन लागे, ज्योति गई नैनन तें ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सरवन बचन न सुनत काहु के बल गये सब इंद्रिन तें ।",
+        "टूटे दसन बचन नहिं आवत सोभा गई मुखन तें ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कफ पित बात कंठ पर बैठे सुतहिं बुलावत कर तें ।",
+        "भाइ-बंधु सब परम पियारे नारि निकारत घर तें ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जैसे ससि-मंडल बिच स्याही छुटै न कोटि जतन तें ।",
+        "तुलसीदास बलि जाउँ चरन ते लोभ पराये धन तें ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/ममता_तू_न_गई_मेरे_मन_तें_-तुलसीदास"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Tulsidas (died 1623). The words are printed as Tulsidas's in the Gita Press collection."
+}

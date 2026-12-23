@@ -1,0 +1,79 @@
+{
+  "id": "vrikshavalli-amha-soyari-vanachare",
+  "kind": "bhajan",
+  "god": "vitthal",
+  "also": [],
+  "title": "वृक्षवल्ली आम्हां सोयरीं वनचरें",
+  "title_en": "Vrikshavalli Amha Soyari Vanachare",
+  "alt": [
+    "vruksha valli amha soyari vanchare",
+    "वृक्षवल्ली आम्हा सोयरी वनचरे"
+  ],
+  "lang": "mr",
+  "author": "संत तुकाराम",
+  "rank": 2,
+  "about": "पेड़, बेलें और वन के पशु-पंछी हमारे रिश्तेदार हैं। तुकाराम जी का प्रकृति और एकांत का अभंग।",
+  "about_en": "Trees, vines and the creatures of the forest are our kin. Tukaram's abhang on nature and solitude.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "वृक्षवल्ली आम्हां सोयरीं वनचरें ।",
+        "पक्षी ही सुस्वरें आळविती ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "येणें सुखें रुचे एकांताचा वास ।",
+        "नाहीं गुण दोष अंगा येत ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "आकाश मंडप पृथिवी आसन ।",
+        "रमे तेथें मन क्रीडा करी ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कंथा कमंडलु देहउपचारा ।",
+        "जाणवितो वारा अवसरु ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हरिकथा भोजन परवडी विस्तार ।",
+        "करोनि प्रकार सेवूं रुची ॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुका म्हणे होय मनासी संवाद ।",
+        "आपुलाचि वाद आपणांसी ॥"
+      ],
+      "n": 6
+    }
+  ],
+  "sources": [
+    {
+      "name": "तुकाराम गाथा, Marathi Wikisource",
+      "url": "https://mr.wikisource.org/wiki/तुकाराम_गाथा"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Sant Tukaram (17th century). The page has अवश्वरु and कंथाकुमंडलु, typing slips; corrected to अवसरु and कंथा कमंडलु."
+}

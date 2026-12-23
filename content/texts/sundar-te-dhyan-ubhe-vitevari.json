@@ -1,0 +1,82 @@
+{
+  "id": "sundar-te-dhyan-ubhe-vitevari",
+  "kind": "bhajan",
+  "god": "vitthal",
+  "also": [
+    "krishna"
+  ],
+  "title": "सुंदर तें ध्यान उभे विटेवरी",
+  "title_en": "Sundar Te Dhyan Ubhe Vitevari",
+  "alt": [
+    "sundar te dhyan ubhe vitewari",
+    "vitthal abhang",
+    "सुंदर ते ध्यान उभे विटेवरी"
+  ],
+  "lang": "mr",
+  "author": "संत तुकाराम",
+  "rank": 1,
+  "about": "पंढरपुर के विठ्ठल का सबसे प्यारा अभंग। ईंट पर खड़े, कमर पर हाथ रखे विठोबा का रूप।",
+  "about_en": "The best loved abhang of Vitthal of Pandharpur, standing on the brick with hands on his waist.",
+  "when": "एकादशी, आषाढ़ी वारी और रोज़ के भजन में",
+  "days": [],
+  "festivals": [
+    "ashadhi-ekadashi",
+    "kartiki-ekadashi",
+    "ekadashi"
+  ],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "सुंदर तें ध्यान उभे विटेवरी ।",
+        "कर कटावरी ठेवूनियां ॥"
+      ],
+      "n": 1,
+      "meaning": "विठ्ठल का वह रूप कितना सुंदर है! वे ईंट पर खड़े हैं और दोनों हाथ कमर पर रखे हैं।",
+      "meaning_en": "How beautiful is that form, standing on the brick with both hands resting on his waist!"
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुळसीचे हार गळां कासे पीतांबर ।",
+        "आवडे निरंतर तेंचि रूप ॥"
+      ],
+      "n": 2,
+      "meaning": "गले में तुलसी की माला है और कमर में पीला वस्त्र। मुझे सदा वही रूप अच्छा लगता है।",
+      "meaning_en": "A garland of tulsi is round his neck and a yellow robe round his waist. That is the form I always love."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मकरकुंडलें तळपती श्रवणीं ।",
+        "कंठीं कौस्तुभमणि विराजित ॥"
+      ],
+      "n": 3,
+      "meaning": "कानों में मछली के आकार के कुंडल चमक रहे हैं और गले में कौस्तुभ मणि शोभा दे रही है।",
+      "meaning_en": "Fish-shaped earrings shine in his ears and the Kaustubh gem glows at his throat."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुका म्हणे माझें हेंचि सर्व सुख ।",
+        "पाहीन श्रीमुख आवडीनें ॥"
+      ],
+      "n": 4,
+      "meaning": "तुकाराम कहते हैं, मेरा सारा सुख यही है कि मैं इस सुंदर मुख को प्रेम से देखता रहूँ।",
+      "meaning_en": "Tukaram says: all my happiness is this, to gaze with love at that lovely face."
+    }
+  ],
+  "sources": [
+    {
+      "name": "तुकाराम गाथा, Marathi Wikisource",
+      "url": "https://mr.wikisource.org/wiki/तुकाराम_गाथा"
+    },
+    {
+      "name": "वारकरी भजनसंग्रह, Dandekar (archive.org scan)",
+      "url": "https://archive.org/details/sfMk_varkari-bhajan-sangrah-by-dandekar-dandekar-dharmik-vangmay-prakashan-mandal-puna"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Sant Tukaram (17th century). The Varkari collection has तुळसीहार गळां and हेंचि ध्यान for हेंचि रूप in the second verse."
+}

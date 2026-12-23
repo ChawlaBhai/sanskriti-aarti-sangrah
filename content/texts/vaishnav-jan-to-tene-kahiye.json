@@ -1,0 +1,103 @@
+{
+  "id": "vaishnav-jan-to-tene-kahiye",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "वैष्णव जन तो तेने कहीये",
+  "title_en": "Vaishnav Jan To Tene Kahiye",
+  "alt": [
+    "vaishnav jan to tene kahiye je peed parai jane re",
+    "vaishnava janato",
+    "वैष्णव जन तो तेने कहिये जे पीड पराई जाणे रे",
+    "gandhi bhajan"
+  ],
+  "lang": "gu",
+  "author": "नरसिंह मेहता",
+  "rank": 1,
+  "about": "सच्चा भक्त वही है जो दूसरे का दुख समझे। गांधी जी का सबसे प्रिय भजन।",
+  "about_en": "A true devotee is one who feels another's pain. This was Gandhi ji's favourite bhajan.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "वैष्णव जन तो तेने कहीये,",
+        "जे पीड पराई जाणे रे ।",
+        "परदुःखे उपकार करे तोये,",
+        "मन अभिमान न आणे रे ॥"
+      ],
+      "n": 1,
+      "meaning": "वैष्णव उसी को कहिए जो दूसरे का दर्द समझे। वह दुखी की मदद करे, पर मन में घमंड न लाए।",
+      "meaning_en": "Call that person a Vaishnav who feels the pain of others, who helps those in sorrow yet lets no pride enter the mind."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सकळ लोकमां सहुने वंदे,",
+        "निंदा न करे केनी रे ।",
+        "वाच काछ मन निश्चल राखे,",
+        "धन धन जननी तेनी रे ॥"
+      ],
+      "n": 2,
+      "meaning": "वह संसार में सबका आदर करे और किसी की बुराई न करे। अपनी बोली, चाल-चलन और मन को अडिग रखे। धन्य है उसकी माँ।",
+      "meaning_en": "He respects everyone in the world and speaks ill of no one. He keeps his words, deeds and mind steady. Blessed is his mother."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "समदृष्टि ने तृष्णा त्यागी,",
+        "परस्त्री जेने मात रे ।",
+        "जिह्वा थकी असत्य न बोले,",
+        "परधन नव झाले हाथ रे ॥"
+      ],
+      "n": 3,
+      "meaning": "वह सबको एक नज़र से देखे, लालच छोड़ दे और पराई स्त्री को माँ माने। उसकी जीभ कभी झूठ न बोले और हाथ पराए धन को न छुए।",
+      "meaning_en": "He sees all as equal, has given up greed and looks on another's wife as his mother. His tongue never lies and his hand never touches another's wealth."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मोह माया व्यापे नहि जेने,",
+        "दृढ वैराग्य जेना मनमां रे ।",
+        "राम नाम शुं ताळी रे लागी,",
+        "सकळ तीरथ तेना तनमां रे ॥"
+      ],
+      "n": 4,
+      "meaning": "मोह-माया उसे न बाँधे, मन में पक्का वैराग्य हो और राम नाम में लौ लगी हो। सारे तीर्थ तो उसके शरीर में ही बसते हैं।",
+      "meaning_en": "Illusion does not hold him, his mind is firmly free, and he is absorbed in Ram's name. All holy places live within him."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "वणलोभी ने कपट रहित छे,",
+        "काम क्रोध निवार्या रे ।",
+        "भणे नरसैयो तेनुं दरसन करतां,",
+        "कुळ एकोतेर तार्या रे ॥"
+      ],
+      "n": 5,
+      "meaning": "उसमें न लोभ है, न कपट, उसने काम और क्रोध को जीत लिया है। नरसिंह कहते हैं, ऐसे मनुष्य के दर्शन से इकहत्तर पीढ़ियाँ तर जाती हैं।",
+      "meaning_en": "He has no greed or deceit and has overcome desire and anger. Narsinh says: just to see such a person saves seventy-one generations."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Gujarati Wikisource",
+      "url": "https://gu.wikisource.org/wiki/વૈષ્ણવ_જન"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    },
+    {
+      "name": "BhaktiBharat",
+      "url": "https://www.bhaktibharat.com/bhajan/vaishnav-jan-to-tene-kahiye-je"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Narsinh Mehta (15th century). Gujarati text written in Devanagari letters. Wikisource has वागी; the Ashram Bhajanavali and the web copy have लागी, which is the sung form. Differences from BhaktiBharat (ours / theirs): नरसैयो / नरसैयॊ."
+}

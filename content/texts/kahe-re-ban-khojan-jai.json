@@ -1,0 +1,71 @@
+{
+  "id": "kahe-re-ban-khojan-jai",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [
+    "ram"
+  ],
+  "title": "काहे रे बन खोजन जाई",
+  "title_en": "Kahe Re Ban Khojan Jai",
+  "alt": [
+    "kahe re ban khojan jayi",
+    "काहे रे वन खोजन जाई",
+    "gurbani bhajan"
+  ],
+  "lang": "hi",
+  "author": "गुरु तेग बहादुर",
+  "rank": 1,
+  "about": "प्रभु को ढूँढ़ने वन क्यों जाते हो? जैसे फूल में खुशबू रहती है, वैसे वे तुम्हारे भीतर ही हैं।",
+  "about_en": "Why go to the forest to look for God? As scent lives in a flower, he lives within you.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "काहे रे बन खोजन जाई ।",
+        "सरब निवासी सदा अलेपा, तोही संग समाई ॥"
+      ],
+      "meaning": "प्रभु को खोजने वन में क्यों जाते हो? वे सब में रहते हैं, सबसे अलग भी हैं और तुम्हारे साथ ही समाए हुए हैं।",
+      "meaning_en": "Why go to the forest to search for God? He lives in all, is untouched by all, and is always with you."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पुष्प मध्य ज्यों बास बसत है, मुकर माहि जस छाई ।",
+        "तैसे ही हरि बसै निरंतर, घट ही खोजो भाई ॥"
+      ],
+      "n": 1,
+      "meaning": "जैसे फूल में खुशबू और आईने में परछाईं रहती है, वैसे ही हरि सदा भीतर रहते हैं। भाई, उन्हें अपने ही घट में खोजो।",
+      "meaning_en": "As scent is in the flower and the image in the mirror, so Hari always lives within. Search for him in your own heart, brother."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बाहर भीतर एकै जानो, यह गुरु ग्यान बताई ।",
+        "जन नानक बिन आपा चीन्हे, मिटै न भ्रम की काई ॥"
+      ],
+      "n": 2,
+      "meaning": "बाहर और भीतर एक ही प्रभु को जानो, गुरु ने यही ज्ञान दिया है। नानक कहते हैं, अपने आप को पहचाने बिना मन के भ्रम की काई नहीं मिटती।",
+      "meaning_en": "Know that outside and inside there is but one; this is the wisdom the guru gave. Says Nanak: until you know yourself the moss of doubt does not go."
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    },
+    {
+      "name": "परमार्थ सोपान, Hindi Wikisource",
+      "url": "https://hi.wikisource.org/wiki/परमार्थ_सोपान"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Guru Tegh Bahadur died in 1675. Composed by Guru Tegh Bahadur (raag Dhanasari); like all the Gurus he signs as Nanak, so songbooks often print Guru Nanak's name. This is the Hindi satsang wording, not the exact Gurbani spelling. For the exact words use a Guru Granth Sahib edition. Differences from परमार्थ सोपान, Hindi Wikisource (ours / theirs): अलेपा तोही / अलोपा तोहे; ज्यों / जिमि; मुकर माहि जस / मुकुर मँह जैसे; एकै / एकहि; ग्यान / ज्ञान; जन / कह."
+}

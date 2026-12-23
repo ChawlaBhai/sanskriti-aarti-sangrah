@@ -1,0 +1,59 @@
+{
+  "id": "daras-bin-dukhan-lage-nain",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "दरस बिनु दूखण लागे नैन",
+  "title_en": "Daras Bin Dukhan Lage Nain",
+  "alt": [
+    "daras bin dookhan lage nain",
+    "darash bina dukhan laage nain",
+    "दरस बिन दूखण लागे नैण"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "आपके दर्शन बिना मेरी आँखें दुखने लगी हैं। विरह का बहुत कोमल पद।",
+  "about_en": "My eyes ache without a sight of you. A very tender song of separation.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "दरस बिनु दूखण लागे नैन ।",
+        "जब से तुम बिछुड़े प्रभु मोरे, कबहुँ न पायो चैन ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सबद सुणत मेरी छतियाँ काँपे, मीठे लागे बैन ।",
+        "बिरह कथा काँसूँ कहूँ सजनी, बह गई करवत ऐन ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कल न परत पल हरि मग जोवत, भई छमासी रैन ।",
+        "मीरा के प्रभु कब रे मिलोगे, दुख-मेटण सुख-दैन ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/दरस_बिनु_दूखण_लागे_नैन_-मीरां"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies."
+}

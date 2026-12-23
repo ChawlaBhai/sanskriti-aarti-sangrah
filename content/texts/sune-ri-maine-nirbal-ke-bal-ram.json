@@ -1,0 +1,69 @@
+{
+  "id": "sune-ri-maine-nirbal-ke-bal-ram",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [
+    "krishna"
+  ],
+  "title": "सुने री मैंने निरबल के बल राम",
+  "title_en": "Sune Ri Maine Nirbal Ke Bal Ram",
+  "alt": [
+    "suneri maine nirbal ke bal ram",
+    "sune ri maine nirbal ke bal ram",
+    "सुने री मैंने निर्बल के बल राम"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 2,
+  "about": "मैंने सुना है कि कमज़ोर का बल राम हैं। गजराज और द्रौपदी ने जब अपना बल छोड़कर पुकारा, तब प्रभु दौड़े आए।",
+  "about_en": "I have heard that Ram is the strength of the weak. When the elephant and Draupadi gave up their own strength and called, the Lord came running.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "सुने री मैंने निरबल के बल राम ।",
+        "पिछली साख भरूँ संतन की, अड़े सँवारे काम ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जब लगि गज बल अपनो बरत्यो, नेक सर्‍यो नहिं काम ।",
+        "निरबल ह्वै बल राम पुकार्‍यो, आये आधे नाम ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "द्रुपद सुता निरबल भइ ता दिन, तजि आये निज धाम ।",
+        "दुस्सासन की भुजा थकित भई, बसन रूप भये स्याम ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अप-बल, तप-बल और बाहु-बल, चौथो है बल दाम ।",
+        "सूर किसोर-कृपा तें सब बल हारे को हरिनाम ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/15346/title/sune-ri-maine-nirbal-ke-bal-ram"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century). The web copy ends the second verse with भये राम where the printed books have स्याम. Differences from Bhajan Ganga (ours / theirs): चौथो / चौथा; दाम / राम; तें / से."
+}

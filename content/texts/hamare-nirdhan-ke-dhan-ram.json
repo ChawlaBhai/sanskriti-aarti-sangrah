@@ -1,0 +1,46 @@
+{
+  "id": "hamare-nirdhan-ke-dhan-ram",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [],
+  "title": "हमारे निर्धन के धन राम",
+  "title_en": "Hamare Nirdhan Ke Dhan Ram",
+  "alt": [
+    "hamare nirdhan ke dhan ram",
+    "हमारे निरधन के धन राम"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 2,
+  "about": "गरीब का धन राम का नाम है। इसे न चोर ले सकता है, न आग जला सकती है, और मुसीबत में यही काम आता है।",
+  "about_en": "Ram's name is the poor man's wealth. No thief can take it, no fire can burn it, and it helps in hard times.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "हमारे निर्धन के धन राम ।",
+        "चोर न लेत, घटत नहिं कबहूँ, आवत गाढ़ैं काम ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जल नहिं बूड़त, अगिनि न दाहत, है ऐसो हरि-नाम ।",
+        "बैकुंठनाथ सकल सुख दाता, सूरदास सुख-धाम ॥"
+      ],
+      "n": 1
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hindwi",
+      "url": "https://www.hindwi.org/pad/hamare-nirdhan-ke-dhan-ram-surdas-pad"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Surdas (16th century)."
+}

@@ -1,0 +1,83 @@
+{
+  "id": "gaiye-ganpati-jagvandan",
+  "kind": "bhajan",
+  "god": "ganesh",
+  "also": [
+    "ram"
+  ],
+  "title": "गाइये गणपति जगवंदन",
+  "title_en": "Gaiye Ganpati Jagvandan",
+  "alt": [
+    "ganpati vandana",
+    "ganesh vandana",
+    "gaiye ganapati jagavandana",
+    "गणेश वंदना",
+    "शंकर सुवन भवानी नंदन"
+  ],
+  "lang": "awa",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 1,
+  "about": "किसी भी शुभ काम या भजन से पहले गाई जाने वाली गणेश वंदना। तुलसीदास जी गणेश जी से भी यही माँगते हैं कि राम-सीता मन में बसें।",
+  "about_en": "The Ganesh prayer sung before any good work or bhajan session. Even from Ganesh, Tulsidas asks only that Ram and Sita live in his heart.",
+  "when": "किसी भी पूजा, भजन या शुभ काम की शुरुआत में",
+  "days": [
+    3
+  ],
+  "festivals": [
+    "ganesh-chaturthi"
+  ],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "गाइये गनपति जगबंदन ।",
+        "संकर-सुवन भवानी-नंदन ॥"
+      ],
+      "meaning": "सारा संसार जिनकी वंदना करता है, उन गणपति के गुण गाइए। वे शंकर जी के पुत्र और माता भवानी के लाड़ले हैं।",
+      "meaning_en": "Sing of Ganpati, whom the whole world bows to, son of Shankar and joy of Mother Bhavani."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सिद्धि-सदन, गजबदन, बिनायक ।",
+        "कृपासिंधु सुन्दर सब लायक ॥"
+      ],
+      "n": 1,
+      "meaning": "वे सब सिद्धियों के घर हैं, उनका मुख हाथी का है और वे विघ्नों के स्वामी हैं। वे दया के सागर हैं, सुंदर हैं और हर तरह से योग्य हैं।",
+      "meaning_en": "He is the home of all success, elephant-faced, the lord of obstacles. He is an ocean of kindness, beautiful, and able in every way."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मोदक-प्रिय, मुद-मंगल-दाता ।",
+        "बिद्या-बारिधि बुद्धि-बिधाता ॥"
+      ],
+      "n": 2,
+      "meaning": "उन्हें लड्डू प्यारे हैं। वे आनंद और मंगल देते हैं। वे विद्या के सागर हैं और बुद्धि देने वाले हैं।",
+      "meaning_en": "He loves modaks and gives joy and good fortune. He is an ocean of learning and the giver of wisdom."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "माँगत तुलसिदास कर जोरे ।",
+        "बसहिं राम सिय मानस मोरे ॥"
+      ],
+      "n": 3,
+      "meaning": "तुलसीदास हाथ जोड़कर यही माँगते हैं कि राम और सीता मेरे मन में बसें।",
+      "meaning_en": "With folded hands Tulsidas asks for one thing: may Ram and Sita live in my heart."
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "BhaktiBharat",
+      "url": "https://www.bhaktibharat.com/bhajan/gaiye-ganpati-jagvandan"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Tulsidas (died 1623). This is the first pada of the Vinay Patrika."
+}

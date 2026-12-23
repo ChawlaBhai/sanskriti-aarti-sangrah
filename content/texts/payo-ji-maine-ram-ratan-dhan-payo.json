@@ -1,0 +1,88 @@
+{
+  "id": "payo-ji-maine-ram-ratan-dhan-payo",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [
+    "krishna"
+  ],
+  "title": "पायो जी मैंने राम रतन धन पायो",
+  "title_en": "Payo Ji Maine Ram Ratan Dhan Payo",
+  "alt": [
+    "payoji maine ram ratan dhan payo",
+    "payo ji mhe to ram ratan dhan payo",
+    "पायो जी म्हें तो राम रतन धन पायो"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 1,
+  "about": "मीरा कहती हैं, मुझे राम नाम का अनमोल धन मिल गया। इसे चोर नहीं चुरा सकता और यह रोज़ बढ़ता ही जाता है।",
+  "about_en": "Meera says: I have found the priceless wealth of Ram's name. No thief can steal it, and it grows every day.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "पायो जी मैंने राम रतन धन पायो ॥"
+      ],
+      "meaning": "मैंने राम नाम का रत्न जैसा धन पा लिया।",
+      "meaning_en": "I have found the jewel-like wealth of Ram's name."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "वस्तु अमोलक दी मेरे सतगुरु ।",
+        "किरपा कर अपनायो ॥"
+      ],
+      "n": 1,
+      "meaning": "मेरे सच्चे गुरु ने मुझे यह अनमोल चीज़ दी और कृपा करके अपना बना लिया।",
+      "meaning_en": "My true guru gave me this priceless thing, and in his kindness made me his own."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जनम-जनम की पूँजी पाई ।",
+        "जग में सभी खोवायो ।",
+        "खरच ना खूटे, चोर ना लूटे ।",
+        "दिन दिन बढ़त सवायो ॥"
+      ],
+      "n": 2,
+      "meaning": "मुझे जनम-जनम की पूँजी मिल गई, चाहे इसके लिए संसार का सब कुछ खो दिया। यह खर्च करने से घटती नहीं, इसे चोर लूट नहीं सकता, यह रोज़ सवाई होती जाती है।",
+      "meaning_en": "I have the savings of many births, though I lost all the world holds. It does not run out by spending, no thief can rob it, and day by day it grows."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सत की नाव खेवटिया सतगुरु ।",
+        "भवसागर तर आयो ।",
+        "मीरा के प्रभु गिरिधर नागर ।",
+        "हरख-हरख जस गायो ॥"
+      ],
+      "n": 3,
+      "meaning": "सच की नाव है और सच्चे गुरु उसके खेवैया हैं, इसलिए मैं संसार सागर पार कर आई। मीरा के प्रभु गिरिधर नागर हैं, मीरा खुश होकर उनका यश गाती है।",
+      "meaning_en": "Truth is the boat and the true guru rows it, so I have crossed the ocean of life. Meera's Lord is Giridhar Nagar, and she joyfully sings his praise."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/15/title/payo-ji-maine-raam-ratan-dhan-payo"
+    },
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/पायो_जी_म्हें_तो_राम_रतन_धन_पायो_-मीरां"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies. The printed Rajasthani form begins पायो जी म्हें तो; the form most families sing is kept. Misspelt words on the web copy were corrected from the other sources. Other readings in the printed books (ours / theirs): मैंने / म्हे तो; खरच ना खूटे / खरचे नहिं कोइ; चोर ना लूटे / चोर न लेवै. Differences from Bharat Discovery (ours / theirs): मैंने / म्हें तो; मेरे / म्हारे; ना / न; ना / न; गायो / पायो."
+}

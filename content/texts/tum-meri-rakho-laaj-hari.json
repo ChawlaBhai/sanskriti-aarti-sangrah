@@ -1,0 +1,59 @@
+{
+  "id": "tum-meri-rakho-laaj-hari",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "तुम मेरी राखो लाज हरी",
+  "title_en": "Tum Meri Rakho Laaj Hari",
+  "alt": [
+    "tum meri rakho laj hari",
+    "tum mori rakho laaj hari",
+    "तुम मेरी राखो लाज हरि"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 2,
+  "about": "हे हरि, मेरी लाज रख लीजिए। आप मन की सब जानते हैं, मैंने तो कोई अच्छा काम नहीं किया।",
+  "about_en": "Hari, save my honour. You know every heart, and I have done nothing good.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "तुम मेरी राखो लाज हरी ।",
+        "तुम जानत सब अंतरजामी, करनी कछु न करी ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "औगुन मोते बिसरत नाहीं, पल छिन घरी घरी ।",
+        "सब प्रपंच की पोट बाँधि के, अपने सीस धरी ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दारा-सुत-धन मोह लिये हैं, सुधि-बुधि सब बिसरी ।",
+        "सूर पतित को बेग उधारो, अब मेरी नाव भरी ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Surdas (16th century)."
+}

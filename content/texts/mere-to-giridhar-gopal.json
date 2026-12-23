@@ -1,0 +1,104 @@
+{
+  "id": "mere-to-giridhar-gopal",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "मेरे तो गिरधर गोपाल",
+  "title_en": "Mere To Giridhar Gopal",
+  "alt": [
+    "mere to giridhar gopal dusro na koi",
+    "mere to girdhar gopal dusra na koi",
+    "मेरे तो गिरिधर गोपाल दूसरो न कोई"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 1,
+  "about": "मीरा का सबसे मशहूर भजन। मेरे तो बस गिरधर गोपाल हैं, और कोई मेरा नहीं।",
+  "about_en": "Meera's most famous bhajan. Giridhar Gopal alone is mine, and no one else.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "मेरे तो गिरधर गोपाल दूसरो न कोई ॥"
+      ],
+      "meaning": "मेरे तो बस गिरधर गोपाल हैं, दूसरा कोई नहीं।",
+      "meaning_en": "Giridhar Gopal alone is mine; there is no one else."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जाके सिर मोर मुकुट मेरो पति सोई ।",
+        "तात मात भ्रात बंधु आपनो न कोई ॥"
+      ],
+      "n": 1,
+      "meaning": "जिनके सिर पर मोर मुकुट है वही मेरे पति हैं। पिता, माता, भाई, रिश्तेदार, कोई मेरा अपना नहीं।",
+      "meaning_en": "The one who wears the peacock crown is my husband. Father, mother, brother, relatives: none is truly my own."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "छाँड़ि दई कुल की कानि कहा करिहै कोई ।",
+        "संतन ढिग बैठि बैठि लोक-लाज खोई ॥"
+      ],
+      "n": 2,
+      "meaning": "मैंने कुल की मर्यादा छोड़ दी, अब कोई मेरा क्या कर लेगा? संतों के पास बैठ-बैठकर मैंने लोगों की लाज भी छोड़ दी।",
+      "meaning_en": "I gave up family pride; what can anyone do to me? Sitting with the saints I lost the fear of what people say."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "चुनरी के किये टूक ओढ़ लीन्ही लोई ।",
+        "मोती मूँगे उतार बनमाला पोई ॥"
+      ],
+      "n": 3,
+      "meaning": "मैंने चुनरी के टुकड़े कर दिए और कंबल ओढ़ लिया। मोती-मूँगे उतारकर वनमाला पहन ली।",
+      "meaning_en": "I tore my fine scarf and put on a rough blanket. I took off pearls and coral and strung a garland of forest flowers."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अँसुवन जल सींचि सींचि प्रेम बेलि बोई ।",
+        "अब तो बेल फैल गई आणंद फल होई ॥"
+      ],
+      "n": 4,
+      "meaning": "आँसुओं के जल से सींच-सींचकर मैंने प्रेम की बेल बोई। अब वह बेल फैल गई है और उसमें आनंद का फल लगेगा।",
+      "meaning_en": "I watered the vine of love with my tears. Now it has spread, and its fruit will be joy."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दूध की मथनियाँ बड़े प्रेम से बिलोई ।",
+        "माखन जब काढ़ि लियो छाछ पिये कोई ॥"
+      ],
+      "n": 5,
+      "meaning": "मैंने दूध की मथानी बड़े प्रेम से चलाई। मक्खन मैंने निकाल लिया, छाछ जो चाहे पी ले।",
+      "meaning_en": "I churned the milk with great love. I have taken out the butter; whoever likes may drink the buttermilk."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भगति देखि राजी हुई जगत देखि रोई ।",
+        "दासी मीरा लाल गिरधर तारो अब मोही ॥"
+      ],
+      "n": 6,
+      "meaning": "भक्ति देखकर मैं खुश हुई और संसार देखकर रोई। दासी मीरा कहती है, हे गिरधर लाल, अब मुझे तार दो।",
+      "meaning_en": "I was glad to see devotion and wept to see the world. Servant Meera says: Giridhar, now take me across."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/दूसरो_न_कोई_-मीरां"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies."
+}

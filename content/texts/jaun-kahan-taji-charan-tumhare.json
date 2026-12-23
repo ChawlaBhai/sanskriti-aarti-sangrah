@@ -1,0 +1,63 @@
+{
+  "id": "jaun-kahan-taji-charan-tumhare",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [],
+  "title": "जाऊँ कहाँ तजि चरन तुम्हारे",
+  "title_en": "Jaun Kahan Taji Charan Tumhare",
+  "alt": [
+    "jau kaha taji charan tumhare",
+    "jaaoon kahan taji charan",
+    "जाउँ कहाँ तजि चरन तुम्हारे"
+  ],
+  "lang": "awa",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 2,
+  "about": "आपके चरण छोड़कर मैं कहाँ जाऊँ? दीनों को इतना प्यार करने वाला और कौन है?",
+  "about_en": "Where can I go, leaving your feet? Who else loves the poor as you do?",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जाउँ कहाँ तजि चरन तुम्हारे ।",
+        "काको नाम पतित-पावन जग, केहि अति दीन पियारे ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कौने देव बराइ बिरद-हित, हठि-हठि अधम उधारे ।",
+        "खग, मृग, ब्याध, पषान, बिटप जड़, जबन कवन सुर तारे ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "देव, दनुज, मुनि, नाग, मनुज सब माया-बिबस बिचारे ।",
+        "तिनके हाथ दास तुलसी प्रभु, कहा अपनपौ हारे ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/9383/title/jaun-kahan-taji-charan-tumhare"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Tulsidas (died 1623). Vinay Patrika, pada 101."
+}

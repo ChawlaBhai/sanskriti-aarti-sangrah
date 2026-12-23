@@ -1,0 +1,81 @@
+{
+  "id": "sadho-ye-murdon-ka-gaon",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [],
+  "title": "साधो ये मुरदों का गाँव",
+  "title_en": "Sadho Ye Murdon Ka Gaon",
+  "alt": [
+    "sadho ye murdo ka gaon",
+    "साधो यह मुर्दों का गाँव"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 2,
+  "about": "कबीर याद दिलाते हैं कि राजा हो या प्रजा, चाँद हो या सूरज, सबको जाना है। केवल नाम सदा रहता है।",
+  "about_en": "Kabir reminds us that king and subject, moon and sun, all must go. Only the Name remains for ever.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "साधो ये मुरदों का गाँव ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पीर मरे पैगम्बर मरिहैं ।",
+        "मरिहैं जिंदा जोगी ।",
+        "राजा मरिहैं परजा मरिहैं ।",
+        "मरिहैं बैद और रोगी ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "चंदा मरिहैं सूरज मरिहैं ।",
+        "मरिहैं धरणि आकासा ।",
+        "चौदह भुवन के चौधरी मरिहैं ।",
+        "इनहूँ की का आसा ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "नौहूँ मरिहैं दसहूँ मरिहैं ।",
+        "मरिहैं सहज अठासी ।",
+        "तैंतीस कोट देवता मरिहैं ।",
+        "पड़ी काल की फाँसी ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "नाम अनाम अनंत रहत है ।",
+        "दूजा तत्त्व न होइ ।",
+        "कहत कबीर सुनो भाई साधो ।",
+        "भटक मरो ना कोई ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/साधो_ये_मुरदों_का_गांव_-कबीर"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/34945/title/sadho-ye-murdon-ka-ghaven"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies. For the line on the gods the first page has बड़ी काल की बाजी and the second पड़ी काल की फाँसी; the second fits the rhyme with अठासी. Differences from Bhajan Ganga (ours / theirs): की / को; कहत / कहें हीं; ना / मत."
+}

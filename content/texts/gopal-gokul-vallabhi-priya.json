@@ -1,0 +1,66 @@
+{
+  "id": "gopal-gokul-vallabhi-priya",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "गोपाल गोकुल वल्लभी प्रिय",
+  "title_en": "Gopal Gokul Vallabhi Priya",
+  "alt": [
+    "gopal gokul vallabhe priya",
+    "krishna stuti tulsidas",
+    "गोपाल गोकुल वल्लभे"
+  ],
+  "lang": "awa",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 2,
+  "about": "तुलसीदास जी की लिखी श्री कृष्ण की स्तुति। संस्कृत जैसी मधुर भाषा में गोपाल के रूप का वर्णन।",
+  "about_en": "Tulsidas's praise of Shri Krishna, describing Gopal's beauty in sweet, Sanskrit-like words.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [
+    "janmashtami"
+  ],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "chhand",
+      "lines": [
+        "गोपाल गोकुल-बल्लभी-प्रिय, गोप गोसुत बल्लभं ।",
+        "चरणारविन्दमहं भजे भजनीय सुर-मुनि-दुर्लभं ॥"
+      ]
+    },
+    {
+      "type": "chhand",
+      "lines": [
+        "घनश्याम काम अनेक छबि लोकाभिराम मनोहरं ।",
+        "किंजल्क-बसन किसोर मूरति भूरि गुन करुणाकरं ॥"
+      ]
+    },
+    {
+      "type": "chhand",
+      "lines": [
+        "सिर केकिपच्छ, बिलोल कुण्डल अरुण बनरुह लोचनं ।",
+        "गुंजावतंस विचित्र सब अंग धातु भव भय-मोचनं ॥"
+      ]
+    },
+    {
+      "type": "chhand",
+      "lines": [
+        "कच कुटिल सुंदर तिलक भ्रू राका मयंक समाननं ।",
+        "अपहरण-तुलसीदास-त्रास, बिहार वृंदा-काननं ॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "BhaktiBharat",
+      "url": "https://www.bhaktibharat.com/bhajan/gopal-gokul-valbhe-priya-gop-gosut-valbham"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Tulsidas (died 1623). The web copy has वल्लभे, कुजव दंस and other slips; the printed reading गोकुल-बल्लभी-प्रिय, गुंजावतंस is used. Differences from BhaktiBharat (ours / theirs): गुंजावतंस / कुजव दंस."
+}

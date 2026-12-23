@@ -1,0 +1,59 @@
+{
+  "id": "mero-man-anat-kahan-sukh-pave",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "मेरो मन अनत कहाँ सुख पावै",
+  "title_en": "Mero Man Anat Kahan Sukh Pave",
+  "alt": [
+    "mero man anat kahan sukh paave",
+    "jaise udi jahaj ko panchhi",
+    "जैसे उड़ि जहाज को पंछी"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 2,
+  "about": "जहाज़ का पंछी उड़कर फिर जहाज़ पर ही लौटता है। वैसे ही मेरा मन कृष्ण को छोड़कर कहीं सुख नहीं पाता।",
+  "about_en": "A bird that flies from a ship must come back to the ship. In the same way my heart finds no joy anywhere but in Krishna.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "मेरो मन अनत कहाँ सुख पावै ।",
+        "जैसे उड़ि जहाज की पंछी, फिरि जहाज पै आवै ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कमल-नैन को छाँड़ि महातम, और देव को ध्यावै ।",
+        "परम गंग को छाँड़ि पियासो, दुरमति कूप खनावै ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जिहिं मधुकर अंबुज-रस चाख्यो, क्यों करील-फल भावै ।",
+        "सूरदास प्रभु कामधेनु तजि, छेरी कौन दुहावै ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/मेरो_मन_अनत_कहाँ_सुख_पावे_-सूरदास"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/833/title/mero-man-anat-kahan-sukh-pave"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century). Differences from Bhajan Ganga (ours / theirs): की / को; फिरि / पुनि; नैन / नयन; क्यों / क्यूँ."
+}

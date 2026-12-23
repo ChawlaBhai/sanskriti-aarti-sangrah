@@ -1,0 +1,84 @@
+{
+  "id": "toone-raat-gawayi-soy-ke",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [
+    "ram"
+  ],
+  "title": "तूने रात गँवायी सोय के",
+  "title_en": "Toone Raat Gawayi Soy Ke",
+  "alt": [
+    "tune raat gavai soi ke",
+    "raat gawai soy ke",
+    "रात गंवाई सोय के",
+    "dukh mein sumiran sab kare"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 2,
+  "about": "रात सोने में गई, दिन खाने में। हीरे जैसा जन्म कौड़ी के भाव चला गया।",
+  "about_en": "Nights went in sleep and days in eating. A life like a diamond was given away for a cowrie shell.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "तूने रात गँवायी सोय के,",
+        "दिवस गँवाया खाय के ।",
+        "हीरा जनम अमोल था,",
+        "कौड़ी बदले जाय ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सुमिरन लगन लगाय के,",
+        "मुख से कछु ना बोल रे ।",
+        "बाहर का पट बंद कर ले, अंतर का पट खोल रे ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "माला फेरत जुग हुआ, गया ना मन का फेर रे ।",
+        "हाथ का मनका छाँड़ि दे,",
+        "मन का मनका फेर ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दुख में सुमिरन सब करें, सुख में करे न कोय रे ।",
+        "जो सुख में सुमिरन करे, तो दुख काहे को होय रे ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सुख में सुमिरन ना किया,",
+        "दुख में करता याद रे ।",
+        "कहे कबीर उस दास की,",
+        "कौन सुने फरियाद ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/तूने_रात_गँवायी_सोय_के_दिवस_गँवाया_खाय_के_-कबीर"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/2245/title/tune-raat-gawai-soi-ke-diwas-gawaya-khaye-ke"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies. A singers' arrangement of Kabir's well-known sakhis; lines repeated only for singing are given once."
+}

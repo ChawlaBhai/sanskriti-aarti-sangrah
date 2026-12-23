@@ -1,0 +1,80 @@
+{
+  "id": "tu-dayalu-deen-haun",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [],
+  "title": "तू दयालु दीन हौं",
+  "title_en": "Tu Dayalu Deen Haun",
+  "alt": [
+    "tu dayal deen haun",
+    "tu dayalu din hu",
+    "तू दयाल दीन हौं",
+    "vinay patrika 79"
+  ],
+  "lang": "awa",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 1,
+  "about": "भक्त और भगवान के रिश्ते का सुंदर पद। तू दयालु है, मैं दीन हूँ; तू दाता है, मैं माँगने वाला हूँ।",
+  "about_en": "A beautiful pada on how devotee and God belong together. You are kind, I am poor; you are the giver, I am the one who asks.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "तू दयालु, दीन हौं, तू दानि, हौं भिखारी ।",
+        "हौं प्रसिद्ध पातकी, तू पाप-पुंज-हारी ॥"
+      ],
+      "meaning": "हे प्रभु, तू दयालु है और मैं दीन हूँ। तू दाता है और मैं भिखारी हूँ। मैं जाना-माना पापी हूँ और तू पापों के ढेर को मिटाने वाला है।",
+      "meaning_en": "Lord, you are kind and I am poor; you are the giver and I am a beggar. I am a known sinner, and you are the one who clears away heaps of sin."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "नाथ तू अनाथ को, अनाथ कौन मोसो ।",
+        "मो समान आरत नहिं, आरत-हर तोसो ॥"
+      ],
+      "n": 1,
+      "meaning": "तू अनाथों का नाथ है, और मेरे जैसा अनाथ कौन है? मेरे जैसा दुखी कोई नहीं, और तेरे जैसा दुख दूर करने वाला कोई नहीं।",
+      "meaning_en": "You are the protector of the helpless, and who is as helpless as I? No one is as troubled as I am, and no one removes trouble as you do."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ब्रह्म तू, हौं जीव, तू ठाकुर, हौं चेरो ।",
+        "तात, मात, गुरु, सखा तू सब बिधि हितु मेरो ॥"
+      ],
+      "n": 2,
+      "meaning": "तू ब्रह्म है और मैं जीव हूँ। तू मालिक है और मैं सेवक हूँ। पिता, माता, गुरु, मित्र, तू हर तरह से मेरा भला करने वाला है।",
+      "meaning_en": "You are the Supreme and I am a small soul; you are the master and I am the servant. Father, mother, guru, friend, in every way you are my well-wisher."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तोहि मोहि नाते अनेक, मानिये जो भावै ।",
+        "ज्यों त्यों तुलसी कृपालु, चरन-सरन पावै ॥"
+      ],
+      "n": 3,
+      "meaning": "तेरे और मेरे बहुत सारे नाते हैं, तुझे जो अच्छा लगे वही मान ले। बस किसी तरह तुलसी को तेरे चरणों की शरण मिल जाए।",
+      "meaning_en": "There are many ties between you and me; accept whichever you like. Only let Tulsi, somehow, find shelter at your feet."
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/260/title/tu-dayal-deen-haun--tu-daani-haun-bhikhaari"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Tulsidas (died 1623). From the Vinay Patrika. The Gita Press scan reads मोसरो and तू है ठाकुर; the Ashram Bhajanavali and the web copy read मोसो and तू ठाकुर, which fit the rhyme and metre. Differences from Bhajan Ganga (ours / theirs): हितु / ही."
+}

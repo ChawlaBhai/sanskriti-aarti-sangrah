@@ -1,0 +1,80 @@
+{
+  "id": "japar-deenanath-dharai",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [
+    "ram"
+  ],
+  "title": "जापर दीनानाथ ढरै",
+  "title_en": "Japar Deenanath Dharai",
+  "alt": [
+    "jaapar deenanath dhare",
+    "जापर दीनानाथ ढरैं"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 3,
+  "about": "जिस पर भगवान दया करें वही बड़ा है, वही सुंदर है, वही ऊँचे कुल का है।",
+  "about_en": "The one on whom God is kind is truly great, truly handsome and of truly high birth.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जा पर दीनानाथ ढरै ।",
+        "सोई कुलीन, बड़ो सुन्दर सोइ, जिहिं पर कृपा करै ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "राजा कौन बड़ो रावन तें, गर्वहिं गर्व गरै ।",
+        "कौन विभीषन रंक निसाचर, हरि हँसि छत्र धरै ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "रंक कौन सुदामाहू तें, आपु समान करै ।",
+        "अधम कौन है अजामील तें, जम तहँ जात डरै ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कौन बिरक्त अधिक नारद तें, निसि दिन भ्रमत फिरै ।",
+        "अधिक कुरूप कौन कुबिजा तें, हरि पति पाइ तरै ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अधिक सुरूप कौन सीता तें, जनम वियोग भरै ।",
+        "जोगी कौन बड़ो संकर तें, ताकों काम छरै ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "यह गति मति जानै नहिं कोऊ, किहिं रस रसिक ढरै ।",
+        "सूरदास, भगवंत भजन बिनु, फिरि-फिरि जठर जरै ॥"
+      ],
+      "n": 5
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/जापर_दीनानाथ_ढरै_-सूरदास"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Surdas (16th century)."
+}

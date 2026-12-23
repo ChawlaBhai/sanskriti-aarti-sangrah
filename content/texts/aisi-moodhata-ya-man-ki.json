@@ -1,0 +1,70 @@
+{
+  "id": "aisi-moodhata-ya-man-ki",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [],
+  "title": "ऐसी मूढ़ता या मन की",
+  "title_en": "Aisi Moodhata Ya Man Ki",
+  "alt": [
+    "aisi mudhta ya man ki",
+    "ऐसी मूढता या मन की"
+  ],
+  "lang": "awa",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 2,
+  "about": "यह मन कितना नासमझ है, राम भक्ति की गंगा छोड़कर ओस की बूँदों से प्यास बुझाना चाहता है।",
+  "about_en": "How foolish this mind is! It leaves the river of devotion to Ram and hopes to quench its thirst with dewdrops.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "ऐसी मूढ़ता या मन की ।",
+        "परिहरि रामभगति-सुरसरिता, आस करत ओस-कन की ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "धूम समूह निरखि चातक ज्यौं, तृषित जानि मति धन की ।",
+        "नहिं तहँ सीतलता न बारि, पुनि हानि होति लोचन की ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ज्यौं गच काँच बिलोकि सेन जड़ छाँह आपने तन की ।",
+        "टूटत अति आतुर अहार बस, छति बिसारि आनन की ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कहँ लौं कहौं कुचाल कृपानिधि, जानत हौ गति जन की ।",
+        "तुलसीदास प्रभु हरहु दुसह दुख, करहु लाज निज पन की ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/ऐसी_मूढता_या_मन_की_-तुलसीदास"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Tulsidas (died 1623). Vinay Patrika, pada 90. The web copy has गज काँच and गति मन की; the printed books have गच काँच (a glassy floor) and गति जन की, which give the right sense."
+}

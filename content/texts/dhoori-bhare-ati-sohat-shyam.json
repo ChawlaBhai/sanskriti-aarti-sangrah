@@ -1,0 +1,53 @@
+{
+  "id": "dhoori-bhare-ati-sohat-shyam",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "धूरि भरे अति सोहत स्याम जू",
+  "title_en": "Dhoori Bhare Ati Sohat Shyam Ju",
+  "alt": [
+    "dhuri bhare ati shobhit shyam ju",
+    "धूरि भरे अति सोभित स्यामजू",
+    "kaag ke bhaag bade sajni",
+    "savaiya"
+  ],
+  "lang": "braj",
+  "author": "रसखान",
+  "rank": 2,
+  "about": "धूल में सने नन्हे कृष्ण खेलते-खाते घूम रहे हैं, और कौआ उनके हाथ से माखन-रोटी ले उड़ा। उस कौए के भाग भी कितने बड़े।",
+  "about_en": "Covered in dust, little Krishna plays and eats in the courtyard, and a crow flies off with his butter and bread. How lucky is that crow!",
+  "when": "भजन-कीर्तन में, कभी भी",
+  "days": [],
+  "festivals": [
+    "janmashtami"
+  ],
+  "mood": "leela",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "धूरि भरे अति सोहत स्याम जू, तैसी बनी सिर सुंदर चोटी ।",
+        "खेलत खात फिरैं अँगना, पग पैंजनी बाजति, पीरी कछोटी ।",
+        "वा छबि को रसखान बिलोकत, वारत काम कला निधि कोटी ।",
+        "काग के भाग बड़े सजनी, हरि हाथ सों लै गयो माखन रोटी ॥"
+      ],
+      "n": 1
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/मानुस_हौं_तो_वही_-रसखान"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Hindwi",
+      "url": "https://www.hindwi.org/savaiya/dhuri-bhare-ati-sobhit-shyamju-raskhan-savaiya"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Raskhan (16th-17th century). One savaiya, complete in four lines. Gita Press reads काग के भाग कहा कहिए. Differences from Hindwi (ours / theirs): गयो / गयौ."
+}

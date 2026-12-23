@@ -1,0 +1,63 @@
+{
+  "id": "aali-mhane-lage-vrindavan-neeko",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "आली म्हाँने लागे वृंदावन नीको",
+  "title_en": "Aali Mhane Lage Vrindavan Neeko",
+  "alt": [
+    "aali ri mohe lage vrindavan niko",
+    "aali mohe lage vrindavan neeko",
+    "आली री मोहे लागे वृन्दावन नीको"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "सखी, मुझे वृंदावन बहुत प्यारा लगता है, जहाँ घर-घर तुलसी और ठाकुर जी की पूजा होती है।",
+  "about_en": "Friend, I love Vrindavan, where Tulsi and Thakur ji are worshipped in every home.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "आली, म्हाँने लागे वृंदावन नीको ।",
+        "घर घर तुलसी ठाकुर पूजा, दरसण गोविन्दजी को ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "निरमल नीर बहत जमुना में, भोजन दूध दही को ।",
+        "रतन सिंघासन आप बिराजैं, मुगट धर्यो तुलसी को ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कुंजन कुंजन फिरति राधिका, सबद सुनन मुरली को ।",
+        "मीरा के प्रभु गिरधर नागर, भजन बिना नर फीको ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/आली,_म्हांने_लागे_वृन्दावन_नीको_-मीरां"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "BhaktiBharat",
+      "url": "https://www.bhaktibharat.com/bhajan/aali-ri-mohe-lage-vrindavan-neeko"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies. Differences from BhaktiBharat (ours / theirs): पूजा / सेवा; बहत / बहे; में / को; मुगट धर्यो / मुकुट धरो; सुनन / सुनत."
+}

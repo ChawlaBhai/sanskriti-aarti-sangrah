@@ -1,0 +1,91 @@
+{
+  "id": "uga-he-suraj-dev-aragh-ke-berva",
+  "kind": "bhajan",
+  "god": "surya",
+  "also": [],
+  "title": "उगा हे सूरज देव",
+  "title_en": "Uga He Suraj Dev Bhel Bhinsarva",
+  "alt": [
+    "uga ho suraj dev bhel bhinsarva aragh ke re berva",
+    "ugi he suruj dev",
+    "उगी हे सुरुज देव",
+    "chhath geet",
+    "छठ गीत"
+  ],
+  "lang": "hi",
+  "author": "लोकगीत",
+  "rank": 2,
+  "about": "छठ की सुबह, ठंडे पानी में खड़े होकर सूरज देव को जगाने का गीत, उगिए, अर्घ्य का समय हो गया।",
+  "about_en": "At dawn on Chhath, standing in cold water, women ask the Sun to rise: it is time for the offering.",
+  "when": "छठ की सुबह, उगते सूर्य को अर्घ्य देते समय",
+  "days": [],
+  "festivals": [
+    "chhath"
+  ],
+  "mood": "utsav",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "उगा हे सूरज देव भेल भिनसरवा ।",
+        "अरघ केरे बेरवा, पूजन केरे बेरवा हो ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बड़की पुकारे देव दुनु कर जोरवा ।",
+        "अरघ केरे बेरवा, पूजन केरे बेरवा हो ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बाझिन पुकारे देव दुनु कर जोरवा ।",
+        "अरघ केरे बेरवा, पूजन केरे बेरवा हो ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अन्हरा पुकारे देव दुनु कर जोरवा ।",
+        "अरघ केरे बेरवा, पूजन केरे बेरवा हो ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "निर्धन पुकारे देव दुनु कर जोरवा ।",
+        "अरघ केरे बेरवा, पूजन केरे बेरवा हो ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कोढ़िया पुकारे देव दुनु कर जोरवा ।",
+        "अरघ केरे बेरवा, पूजन केरे बेरवा हो ॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "लँगड़ा पुकारे देव दुनु कर जोरवा ।",
+        "अरघ केरे बेरवा, पूजन केरे बेरवा हो ॥"
+      ],
+      "n": 6
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/24699/title/uga-hey-suraj-dev-bhel-bhinsarwa"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Folk song of Bihar, author unknown; filed under Hindi. This is the short traditional form. Longer lyrics printed today under a similar title are by a modern writer and are not used."
+}

@@ -1,0 +1,68 @@
+{
+  "id": "bhajo-re-bhaiya-ram-govind-hari",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [
+    "krishna"
+  ],
+  "title": "भजो रे भैया राम गोविंद हरी",
+  "title_en": "Bhajo Re Bhaiya Ram Govind Hari",
+  "alt": [
+    "bhajo re bhaiya ram govind hari",
+    "भजो रे भैया राम गोविन्द हरी"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 2,
+  "about": "राम, गोविंद, हरि का नाम भजो। इसमें न जप-तप का झंझट है, न गाँठ से कुछ खर्च होता है।",
+  "about_en": "Sing the names Ram, Govind, Hari. It needs no hard practice and costs nothing from your purse.",
+  "when": "सुबह-शाम, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "dhun",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "भजो रे भैया राम गोविंद हरी ।",
+        "राम गोविंद हरी भजो रे भैया राम गोविंद हरी ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जप तप साधन नहिं कछु लागत,",
+        "खरचत नहिं गठरी ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "संतत संपत सुख के कारन,",
+        "जासे भूल परी ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कहत कबीर राम नहीं जा मुख,",
+        "ता मुख धूल भरी ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/भजो_रे_भैया_राम_गोविंद_हरी_-कबीर"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies."
+}

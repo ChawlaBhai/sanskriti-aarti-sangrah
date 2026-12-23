@@ -1,0 +1,67 @@
+{
+  "id": "maiya-kabahin-badhegi-choti",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "मैया कबहिं बढ़ैगी चोटी",
+  "title_en": "Maiya Kabahin Badhegi Choti",
+  "alt": [
+    "maiya kabahu badhegi choti",
+    "maiya kab badhegi choti",
+    "मैया कबहुँ बढ़ेगी चोटी"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 1,
+  "about": "कान्हा मैया से पूछते हैं, मेरी चोटी कब बढ़ेगी? दूध पीते-पीते इतने दिन हो गए, यह तो छोटी ही है।",
+  "about_en": "Kanha asks his mother: when will my plait grow? I have been drinking milk for so long and it is still short.",
+  "when": "भजन-कीर्तन में, कभी भी",
+  "days": [],
+  "festivals": [
+    "janmashtami"
+  ],
+  "mood": "leela",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "मैया, कबहिं बढ़ैगी चोटी?",
+        "किती बार मोहि दूध पियत भइ, यह अजहूँ है छोटी ॥"
+      ],
+      "meaning": "मैया, मेरी चोटी कब बढ़ेगी? मुझे दूध पीते कितने दिन हो गए, यह तो अब भी छोटी ही है।",
+      "meaning_en": "Mother, when will my plait grow? I have been drinking milk for so long, and it is still small."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तू जो कहति बल की बेनी ज्यौं, ह्वैहै लाँबी-मोटी ।",
+        "काढ़त-गुहत-न्हवावत जैहै नागिनि-सी भुइँ लोटी ॥"
+      ],
+      "n": 1,
+      "meaning": "तुम तो कहती थीं कि यह बलराम भैया की चोटी जैसी लंबी और मोटी हो जाएगी। काढ़ते, गूँथते और नहाते समय यह नागिन जैसी ज़मीन पर लोटेगी।",
+      "meaning_en": "You said it would become long and thick like brother Balram's. While being combed, braided and washed it would roll on the ground like a snake."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "काँचौ दूध पियावति पचि-पचि, देति न माखन-रोटी ।",
+        "सूरज चिरजीवौ दोउ भैया, हरि-हलधर की जोटी ॥"
+      ],
+      "n": 2,
+      "meaning": "तुम मुझे बार-बार कच्चा दूध पिलाती हो, माखन-रोटी नहीं देतीं। सूरदास कहते हैं, हरि और हलधर दोनों भाइयों की जोड़ी जुग-जुग जिए।",
+      "meaning_en": "You keep giving me plain milk and never butter and bread. Surdas says: may the two brothers, Hari and Haldhar, live long."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hindwi",
+      "url": "https://www.hindwi.org/pad/maiya-kabhin-badhaigii-chotii-surdas-pad"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century). Gita Press reads the third verse as सूर स्याम चिरजिव दोउ भैया; the sense is the same."
+}

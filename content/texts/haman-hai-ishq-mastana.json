@@ -1,0 +1,76 @@
+{
+  "id": "haman-hai-ishq-mastana",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [],
+  "title": "हमन है इश्क मस्ताना",
+  "title_en": "Haman Hai Ishq Mastana",
+  "alt": [
+    "haman hain ishq mastana",
+    "hamana hai ishq mastana",
+    "हमन हैं इश्क़ मस्ताना"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 3,
+  "about": "प्रभु के प्रेम में मस्त फकीर का गीत। जब यार भीतर ही है तो किसका इंतज़ार?",
+  "about_en": "The song of a fakir drunk with love of God. When the friend is within, whom should I wait for?",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "हमन है इश्क मस्ताना, हमन को होशियारी क्या?",
+        "रहें आजाद या जग से, हमन दुनिया से यारी क्या? ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जो बिछुड़े हैं पियारे से, भटकते दर-ब-दर फिरते ।",
+        "हमारा यार है हम में हमन को इंतजारी क्या? ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "खलक सब नाम अपने को, बहुत कर सिर पटकता है ।",
+        "हमन गुरनाम साँचा है, हमन दुनिया से यारी क्या? ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "न पल बिछुड़े पिया हमसे न हम बिछड़े पियारे से ।",
+        "उन्हीं से नेह लागी है, हमन को बेकरारी क्या? ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कबीरा इश्क का माता, दुई को दूर कर दिल से ।",
+        "जो चलना राह नाजुक है, हमन सिर बोझ भारी क्या? ॥"
+      ],
+      "n": 5
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/हमन_है_इश्क_मस्ताना_-कबीर"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies. Printed as Kabir's in the Gita Press collection; its Urdu-like style makes some scholars doubt this. Other readings in the printed books (ours / theirs): गुरनाम साँचा / हरिनाम राँचा."
+}

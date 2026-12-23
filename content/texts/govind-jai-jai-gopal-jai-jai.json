@@ -1,0 +1,84 @@
+{
+  "id": "govind-jai-jai-gopal-jai-jai",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [
+    "radha",
+    "vishnu",
+    "shiv"
+  ],
+  "title": "गोविंद जय जय गोपाल जय जय",
+  "title_en": "Govind Jai Jai Gopal Jai Jai",
+  "alt": [
+    "govind jai jai gopal jai jai radha raman hari",
+    "गोविन्द जय जय गोपाल जय जय राधा रमण हरि गोविन्द जय जय"
+  ],
+  "lang": "hi",
+  "author": "पारंपरिक",
+  "rank": 2,
+  "about": "कीर्तन की सबसे आसान और मीठी धुन। एक गाए और सब दोहराएँ, इसमें सब देवों का जयकारा है।",
+  "about_en": "One of the easiest and sweetest kirtan dhuns. One person leads and all repeat, hailing every god in turn.",
+  "when": "कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [
+    "janmashtami"
+  ],
+  "mood": "dhun",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "गोविंद जय जय गोपाल जय जय ।",
+        "राधा रमण हरि गोविंद जय जय ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ब्रह्मा की जय जय विष्णु की जय जय ।",
+        "उमापति शिव शंकर की जय जय ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "राधा की जय जय रुक्मिणी की जय जय ।",
+        "मोर मुकुट बंसी वाले की जय जय ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "गंगा की जय जय जमुना की जय जय ।",
+        "सरस्वती त्रिवेणी की जय जय ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "राम जी की जय जय श्याम जी की जय जय ।",
+        "दशरथ कुमार चारों भाइयों की जय जय ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "विष्णु की जय जय लक्ष्मी की जय जय ।",
+        "कृष्ण बलदेव दोनों भाइयों की जय जय ॥"
+      ],
+      "n": 5
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/22377/title/govind-jai-jai-gopal-jai-jai"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Traditional kirtan dhun, author unknown. The refrain is the traditional core; singers add names freely."
+}

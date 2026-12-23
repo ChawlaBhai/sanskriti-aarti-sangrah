@@ -1,0 +1,82 @@
+{
+  "id": "kaya-hi-pandhari-aatma-ha-vitthal",
+  "kind": "bhajan",
+  "god": "vitthal",
+  "also": [],
+  "title": "काया ही पंढरी आत्मा हा विठ्ठल",
+  "title_en": "Kaya Hi Pandhari Aatma Ha Vitthal",
+  "alt": [
+    "kaya hi pandhari atma ha vitthal",
+    "काया ही पंढरी आत्मा हा विठ्ठल नांदतो केवळ पांडुरंग"
+  ],
+  "lang": "mr",
+  "author": "संत एकनाथ",
+  "rank": 2,
+  "about": "यह शरीर ही पंढरपुर है और आत्मा ही विठ्ठल हैं। भाव और भक्ति ही भीमा नदी है।",
+  "about_en": "This body is Pandharpur and the soul is Vitthal. Love and devotion are the river Bhima.",
+  "when": "एकादशी और भजन संध्या में",
+  "days": [],
+  "festivals": [
+    "ashadhi-ekadashi",
+    "ekadashi"
+  ],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "काया ही पंढरी आत्मा हा विठ्ठल ।",
+        "नांदतो केवळ पांडुरंग ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भाव भक्ति भीमा उदक तें वाहे ।",
+        "बरवा शोभताहे पांडुरंग ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दया शान्ति क्षमा हेंचि वाळुवंट ।",
+        "मिळालासे थाट वैष्णवांचा ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ज्ञान ध्यान पूजा विवेक आनंद ।",
+        "हाची वेणुनाद शोभतसे ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दश इंद्रियांचा एकमेळा केला ।",
+        "ऐसा गोपालकाला होत असे ॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "देही देखिली पंढरी जनी वनीं ।",
+        "एका जनार्दनीं वारी करी ॥"
+      ],
+      "n": 6
+    }
+  ],
+  "sources": [
+    {
+      "name": "संत एकनाथ गाथा (archive.org scan)",
+      "url": "https://archive.org/details/sant-eknath-gatha"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Sant Eknath (died 1599). From one scanned book; broken letters were restored by sense."
+}

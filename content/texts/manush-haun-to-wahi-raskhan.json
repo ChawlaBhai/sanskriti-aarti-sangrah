@@ -1,0 +1,52 @@
+{
+  "id": "manush-haun-to-wahi-raskhan",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "मानुस हौं तो वही रसखान",
+  "title_en": "Manush Haun To Wahi Raskhan",
+  "alt": [
+    "manush hon to wahi raskhani",
+    "मानुष हौं तो वही रसखानि",
+    "savaiya"
+  ],
+  "lang": "braj",
+  "author": "रसखान",
+  "rank": 1,
+  "about": "अगले जन्म में इंसान बनूँ, पशु, पंछी या पत्थर, हर हाल में मुझे ब्रज ही मिले। रसखान का सबसे प्यारा सवैया।",
+  "about_en": "Whether I am born a man, an animal, a bird or a stone, let it be in Braj. Raskhan's best loved verse.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "मानुस हौं तो वही रसखान, बसौं मिलि गोकुल गाँव के ग्वारन ।",
+        "जो पसु हौं तो कहा बस मेरो, चरौं नित नंद की धेनु मँझारन ।",
+        "पाहन हौं तो वही गिरि को, जो धर्यो कर छत्र पुरंदर कारन ।",
+        "जो खग हौं तो बसेरो करौं मिलि, कालिंदी-कूल कदम्ब की डारन ॥"
+      ],
+      "n": 1,
+      "meaning": "अगर मैं मनुष्य बनूँ तो वही रसखान रहूँ और गोकुल गाँव के ग्वालों में मिलकर बसूँ। अगर पशु बनूँ तो मेरा क्या बस, पर रोज़ नंद बाबा की गायों के बीच चरूँ। अगर पत्थर बनूँ तो उसी गोवर्धन पर्वत का, जिसे कृष्ण ने इंद्र के कोप से बचाने को छाते की तरह हाथ पर उठाया। और अगर पंछी बनूँ तो यमुना किनारे कदंब की डाल पर बसेरा करूँ।",
+      "meaning_en": "If I am born a man, let me be the same Raskhan, living among the cowherds of Gokul. If I am an animal I have no choice, but let me graze each day among Nand's cows. If I am a stone, let me be of the hill that Krishna held up like an umbrella against Indra. And if I am a bird, let me nest on the kadamba branches by the Yamuna."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/मानुस_हौं_तो_वही_-रसखान"
+    },
+    {
+      "name": "Hindwi",
+      "url": "https://www.hindwi.org/savaiya/manush-haun-to-wahi-raskhani-raskhan-savaiya-1"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Raskhan (16th-17th century). One savaiya, complete in four lines. Printed books read बसौं ब्रज गोकुल गाँव. Differences from Hindwi (ours / theirs): मिलि / ब्रज; बस मेरो / बसु मेरा; धर्यो / धर्यौ."
+}

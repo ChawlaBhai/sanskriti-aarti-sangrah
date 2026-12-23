@@ -1,0 +1,62 @@
+{
+  "id": "karam-gati-tare-nahin-tari",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [],
+  "title": "करम गति टारै नाहिं टरी",
+  "title_en": "Karam Gati Tare Nahin Tari",
+  "alt": [
+    "karam gati taare nahi tare",
+    "karam gati tale nahi tali",
+    "करम गति टारे नाहिं टरे"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 2,
+  "about": "कर्म का लिखा टलता नहीं। सीता-राम और पांडवों तक को दुख सहना पड़ा।",
+  "about_en": "What karma brings cannot be turned away. Even Sita and Ram and the Pandavas had to suffer.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "करम गति टारै नाहिं टरी ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मुनि बसिस्ठ से पंडित ज्ञानी, सिधि के लगन धरी ।",
+        "सीता हरन मरन दसरथ को, बन में बिपति परी ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कहँ वह फंद कहाँ वह पारधि, कहँ वह मिरग चरी ।",
+        "कोटि गाय नित पुन्य करत नृग, गिरगिट-जोन परी ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पांडव जिनके आप सारथी, तिन पर बिपति परी ।",
+        "कहत कबीर सुनो भाई साधो, होने होके रही ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/करम_गति_टारै_नाहिं_टरी_-कबीर"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies. The second source prints only three lines of the pada, so the middle verses rest on one source. A Meera version with the same first line also exists."
+}

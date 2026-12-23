@@ -1,0 +1,87 @@
+{
+  "id": "kakhan-harab-dukh-mor",
+  "kind": "bhajan",
+  "god": "shiv",
+  "also": [],
+  "title": "कखन हरब दुख मोर हे भोलानाथ",
+  "title_en": "Kakhan Harab Dukh Mor He Bholanath",
+  "alt": [
+    "kakhan harab dukh mor he bholanath",
+    "nachari",
+    "नचारी",
+    "vidyapati shiv bhajan",
+    "maithili"
+  ],
+  "lang": "hi",
+  "author": "महाकवि विद्यापति",
+  "rank": 1,
+  "about": "हे भोलानाथ, मेरा दुख कब दूर करेंगे? मिथिला के घर-घर में गाई जाने वाली विद्यापति की शिव विनती।",
+  "about_en": "Bholanath, when will you take away my sorrow? Vidyapati's prayer to Shiv, sung in every home in Mithila.",
+  "when": "सोमवार, सावन और महाशिवरात्रि पर",
+  "days": [
+    1
+  ],
+  "festivals": [
+    "mahashivratri",
+    "sawan"
+  ],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "कखन हरब दुख मोर हे भोलानाथ ॥"
+      ],
+      "meaning": "हे भोलानाथ, आप मेरा दुख कब दूर करेंगे?",
+      "meaning_en": "Bholanath, when will you take away my sorrow?"
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दुखहि जनम भेल दुखहि गमाएब,",
+        "सुख सपनहु नहिं भेल, हे भोलानाथ ॥"
+      ],
+      "n": 1,
+      "meaning": "मैं दुख में ही जन्मा, दुख में ही जीवन बीता, सुख तो सपने में भी नहीं मिला।",
+      "meaning_en": "I was born in sorrow and have spent my life in sorrow; I have not known joy even in a dream."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "आछत चानन अवर गंगाजल,",
+        "बेलपात तोहि देब, हे भोलानाथ ॥"
+      ],
+      "n": 2,
+      "meaning": "मैं आपको अक्षत, चंदन, गंगाजल और बेलपत्र चढ़ाऊँगा।",
+      "meaning_en": "I will offer you rice, sandalwood, Ganga water and bel leaves."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "यहि भवसागर थाह कतहु नहिं,",
+        "भैरव धरु कर पाए, हे भोलानाथ ॥"
+      ],
+      "n": 3,
+      "meaning": "इस संसार सागर की कहीं थाह नहीं मिलती। हे भैरव, आकर मेरा हाथ पकड़ लीजिए।",
+      "meaning_en": "This ocean of life has no bottom that I can find. Bhairav, come and hold my hand."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भन विद्यापति मोर भोलानाथ गति,",
+        "देहु अभय बर मोहिं, हे भोलानाथ ॥"
+      ],
+      "n": 4,
+      "meaning": "विद्यापति कहते हैं, भोलानाथ ही मेरा सहारा हैं, मुझे निडर रहने का वरदान दीजिए।",
+      "meaning_en": "Vidyapati says: Bholanath is my only refuge; give me the gift of fearlessness."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hindwi",
+      "url": "https://www.hindwi.org/pad/kakhan-harab-dukh-mor-he-bholanath-vidyapati-pad"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Vidyapati (14th-15th century). In Maithili; filed under Hindi. भव विद्यापति on the page is an evident slip for भन (says). The sung refrain, shortened on the page to हे भोला..., is written out."
+}

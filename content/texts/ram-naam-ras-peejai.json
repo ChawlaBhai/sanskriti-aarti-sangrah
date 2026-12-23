@@ -1,0 +1,73 @@
+{
+  "id": "ram-naam-ras-peejai",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [
+    "krishna"
+  ],
+  "title": "राम नाम रस पीजै",
+  "title_en": "Ram Naam Ras Peejai",
+  "alt": [
+    "ram naam ras pije manva",
+    "राम नाम रस पीजे मनवा",
+    "manua ram naam ras pije"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "हे मन, राम नाम का रस पी। बुरी संगत छोड़, रोज़ सत्संग में बैठकर हरि की चर्चा सुन।",
+  "about_en": "My mind, drink the nectar of Ram's name. Leave bad company and sit each day where Hari is spoken of.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "राम नाम रस पीजै ।",
+        "मनवा! राम नाम रस पीजै ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तजि कुसंग सतसंग बैठि नित,",
+        "हरि-चर्चा सुणि लीजै ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "काम क्रोध मद मोह लोभ कूँ,",
+        "चित से बहाय दीजै ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मीरा के प्रभु गिरधर नागर,",
+        "ता के रंग में भीजै ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/राम-नाम-रस_पीजै_-मीरां"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies."
+}

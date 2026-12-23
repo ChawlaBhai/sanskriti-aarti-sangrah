@@ -1,0 +1,59 @@
+{
+  "id": "abigat-gati-kachhu-kahat-na-aave",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "अबिगत गति कछु कहत न आवै",
+  "title_en": "Abigat Gati Kachhu Kahat Na Aave",
+  "alt": [
+    "avigat gati kachhu kahat na aave",
+    "अविगत गति कछु कहत न आवै",
+    "sursagar"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 3,
+  "about": "निराकार भगवान की बात कही नहीं जा सकती, जैसे गूँगा मीठे फल का स्वाद नहीं बता सकता। इसलिए सूर सगुण लीला गाते हैं।",
+  "about_en": "The formless cannot be described, just as a mute person cannot tell the taste of a sweet fruit. So Surdas sings of Krishna's play.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "अबिगत गति कछु कहत न आवै ।",
+        "ज्यों गूँगे मीठे फल को रस अंतरगत ही भावै ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "परम स्वादु सबहीं जु निरन्तर अमित तोष उपजावै ।",
+        "मन बानी को अगम अगोचर सो जाने जो पावै ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "रूप रेख गुन जाति जुगति बिनु निरालंब मन चकृत धावै ।",
+        "सब बिधि अगम बिचारहिं, ताते सूर सगुन लीला पद गावै ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/अबिगत_गति_कछु_कहति_न_आवै_-सूरदास"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century)."
+}

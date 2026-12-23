@@ -1,0 +1,74 @@
+{
+  "id": "jago-bansiware-lalna",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "जागो बंसीवारे ललना",
+  "title_en": "Jago Bansiware Lalna",
+  "alt": [
+    "jago bansiware lalna jago more pyare",
+    "jago vanshi vare",
+    "जागो वंशीवारे ललना",
+    "prabhati",
+    "प्रभाती"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "कान्हा को जगाने की प्यारी प्रभाती। घर-घर के किवाड़ खुल गए, गोपियाँ दही मथ रही हैं, उठो लाल।",
+  "about_en": "A sweet dawn song to wake Kanha. Doors are open in every house and the gopis are churning curd; wake up, darling.",
+  "when": "सुबह-सुबह, भगवान को जगाते समय",
+  "days": [],
+  "festivals": [
+    "janmashtami"
+  ],
+  "mood": "prabhati",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जागो बंसीवारे ललना, जागो मोरे प्यारे ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "रजनी बीती भोर भयो है, घर घर खुले किवारे ।",
+        "गोपी दही मथत सुनियत है, कँगना के झनकारे ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "उठो लालजी, भोर भयो है, सुर नर ठाढ़े द्वारे ।",
+        "ग्वालबाल सब करत कुलाहल, जय जय सबद उचारे ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "माखन रोटी हाथ में लीनी, गउवन के रखवारे ।",
+        "मीरा के प्रभु गिरधर नागर, सरण आयाँ कूँ तारे ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "BhaktiBharat",
+      "url": "https://www.bhaktibharat.com/bhajan/jago-bansivare-lalna-jago-more-pyare"
+    },
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/जागो_बंसी_वारे_जागो_मोरे_ललन_-मीरां"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies. A few letters unreadable in the Gita Press scan (गउवन, सरण आयाँ कूँ) were settled from the two web copies. Differences from BhaktiBharat (ours / theirs): लीनी गउवन / लीजे गौवन; कूँ / को. Differences from Bharat Discovery (ours / theirs): बंसीवारे ललना / बंसी वारे; प्यारे / ललन."
+}

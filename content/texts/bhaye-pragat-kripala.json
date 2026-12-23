@@ -1,0 +1,91 @@
+{
+  "id": "bhaye-pragat-kripala",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [
+    "vishnu"
+  ],
+  "title": "भए प्रगट कृपाला दीनदयाला",
+  "title_en": "Bhaye Pragat Kripala Deendayala",
+  "alt": [
+    "bhay pragat kripala",
+    "ram janam stuti",
+    "ram janm",
+    "kaushalya hitkari",
+    "राम जन्म स्तुति",
+    "कौसल्या हितकारी"
+  ],
+  "lang": "awa",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 1,
+  "about": "राम जन्म की स्तुति। रामनवमी के दिन ठीक दोपहर में, जन्म के समय, इसे गाया जाता है।",
+  "about_en": "The song of Ram's birth. It is sung at noon on Ram Navami, the moment he was born.",
+  "when": "रामनवमी को दोपहर 12 बजे, राम जन्म के समय",
+  "days": [],
+  "festivals": [
+    "ram-navami"
+  ],
+  "mood": "utsav",
+  "sections": [
+    {
+      "type": "chhand",
+      "lines": [
+        "भए प्रगट कृपाला दीनदयाला कौसल्या हितकारी ।",
+        "हरषित महतारी मुनि मन हारी अद्भुत रूप बिचारी ।",
+        "लोचन अभिरामा तनु घनस्यामा निज आयुध भुजचारी ।",
+        "भूषन बनमाला नयन बिसाला सोभासिंधु खरारी ॥"
+      ],
+      "meaning": "दीनों पर दया करने वाले, कौशल्या जी का भला करने वाले कृपालु प्रभु प्रकट हुए। उनका अनोखा रूप देखकर माता आनंद से भर गईं। उनका शरीर बादल जैसा साँवला है, चार भुजाओं में शस्त्र हैं, गले में वनमाला और बड़ी-बड़ी आँखें हैं। वे सुंदरता के सागर हैं।",
+      "meaning_en": "The kind Lord, friend of the poor, has appeared for Kaushalya's good. His mother is filled with joy to see his wonderful form. He is dark as a cloud, holds his weapons in four arms, wears a forest garland and has large eyes. He is an ocean of beauty."
+    },
+    {
+      "type": "chhand",
+      "lines": [
+        "कह दुइ कर जोरी अस्तुति तोरी केहि बिधि करौं अनंता ।",
+        "माया गुन ग्यानातीत अमाना बेद पुरान भनंता ।",
+        "करुना सुख सागर सब गुन आगर जेहि गावहिं श्रुति संता ।",
+        "सो मम हित लागी जन अनुरागी भयउ प्रगट श्रीकंता ॥"
+      ],
+      "meaning": "माता दोनों हाथ जोड़कर कहती हैं, हे अनंत, मैं आपकी स्तुति कैसे करूँ? वेद-पुराण कहते हैं कि आप माया, गुण और ज्ञान से परे हैं। संत जिन्हें दया और सुख का सागर कहते हैं, वही लक्ष्मीपति मेरे भले के लिए प्रकट हुए हैं।",
+      "meaning_en": "With folded hands his mother says: O endless one, how can I praise you? The scriptures say you are beyond illusion, qualities and knowledge. The Lord whom saints call an ocean of kindness and joy has appeared for my good."
+    },
+    {
+      "type": "chhand",
+      "lines": [
+        "ब्रह्मांड निकाया निर्मित माया रोम रोम प्रति बेद कहै ।",
+        "मम उर सो बासी यह उपहासी सुनत धीर मति थिर न रहै ।",
+        "उपजा जब ग्याना प्रभु मुसुकाना चरित बहुत बिधि कीन्ह चहै ।",
+        "कहि कथा सुहाई मातु बुझाई जेहि प्रकार सुत प्रेम लहै ॥"
+      ],
+      "meaning": "वेद कहते हैं कि आपके रोम-रोम में अनगिनत ब्रह्मांड हैं। वही आप मेरे गर्भ में रहे, यह सुनकर बड़े-बड़े ज्ञानी भी चकरा जाते हैं। माता को ज्ञान हुआ तो प्रभु मुस्कुराए। उन्होंने पिछले जन्म की कथा सुनाकर समझाया, ताकि माता उन्हें बेटे की तरह प्यार करें।",
+      "meaning_en": "The Vedas say countless worlds rest in every pore of your body. That you lived in my womb makes even the wise wonder. When she understood, the Lord smiled. He told her the story of her past birth so that she would love him as a son."
+    },
+    {
+      "type": "chhand",
+      "lines": [
+        "माता पुनि बोली सो मति डोली तजहु तात यह रूपा ।",
+        "कीजै सिसुलीला अति प्रियसीला यह सुख परम अनूपा ।",
+        "सुनि बचन सुजाना रोदन ठाना होइ बालक सुरभूपा ।",
+        "यह चरित जे गावहिं हरिपद पावहिं ते न परहिं भवकूपा ॥"
+      ],
+      "meaning": "तब माता का मन बदला और वे बोलीं, बेटा, यह रूप छोड़ो और प्यारी बाल लीला करो, यही सबसे बड़ा सुख है। यह सुनकर देवताओं के स्वामी बालक बनकर रोने लगे। जो यह कथा गाते हैं वे हरि के चरण पाते हैं और संसार के कुएँ में नहीं गिरते।",
+      "meaning_en": "Then her heart changed and she said: son, leave this form and play as a child, that is the greatest joy. Hearing this, the king of gods became a baby and began to cry. Those who sing this story reach Hari's feet and do not fall into the well of worldly life."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/भए_प्रगट_कृपाला_दीनदयाला"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/2165/title/bhaye-pragat-kripala-deen-dayala-kosalya-hitkari"
+    },
+    {
+      "name": "BhaktiBharat",
+      "url": "https://www.bhaktibharat.com/bhajan/bhaye-pragat-kripala-dindayala"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Tulsidas (died 1623). Four chhands from the Ramcharitmanas, Balkand, just before doha 192. Differences from Bhajan Ganga (ours / theirs): करौं / करूँ. Differences from BhaktiBharat (ours / theirs): करौं / करूँ."
+}

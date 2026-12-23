@@ -1,0 +1,40 @@
+{
+  "id": "narayan-narayan-jai-govind-hare",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "नारायण नारायण जय गोविंद हरे",
+  "title_en": "Narayan Narayan Jai Govind Hare",
+  "alt": [
+    "narayan narayan jai govind hare",
+    "नारायण नारायण जय गोपाल हरे"
+  ],
+  "lang": "hi",
+  "author": "पारंपरिक",
+  "rank": 2,
+  "about": "नारायण, गोविंद और गोपाल के नाम की सरल धुन, जो आश्रम की प्रार्थनाओं में गाई जाती थी।",
+  "about_en": "A simple dhun of the names Narayan, Govind and Gopal, once sung in Gandhi ji's ashram prayers.",
+  "when": "सुबह-शाम की प्रार्थना में",
+  "days": [],
+  "festivals": [],
+  "mood": "dhun",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "नारायण नारायण जय गोविंद हरे ।",
+        "नारायण नारायण जय गोपाल हरे ॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Traditional kirtan dhun, author unknown. The whole dhun is these two lines, repeated. From the 1947 Ashram Bhajanavali."
+}

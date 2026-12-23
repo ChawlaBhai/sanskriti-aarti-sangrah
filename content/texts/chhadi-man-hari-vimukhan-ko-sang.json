@@ -1,0 +1,71 @@
+{
+  "id": "chhadi-man-hari-vimukhan-ko-sang",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "छाँड़ि मन हरि बिमुखन को संग",
+  "title_en": "Chhadi Man Hari Vimukhan Ko Sang",
+  "alt": [
+    "chhad man hari vimukhan ko sang",
+    "छाँड़ि मन हरि विमुखन को संग",
+    "tajo man hari bimukhan ko sang"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 2,
+  "about": "जो भगवान से मुँह मोड़ते हैं उनका साथ छोड़ दो। काले कंबल पर दूसरा रंग नहीं चढ़ता।",
+  "about_en": "Leave the company of those who turn from God. No other colour will take on a black blanket.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "छाँड़ि मन हरि बिमुखन को संग ।",
+        "जिनके संग कुबुधि उपजति है, परत भजन में भंग ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कहा होत पय पान कराये, बिष नहिं तजत भुजंग ।",
+        "कागहि कहा कपूर चुगाये स्वान नहवाये गंग ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "खर को कहा अरगजा-लेपन, मरकट भूषन अंग ।",
+        "गज को कहा नहवाये सरिता बहुरि धरे खहि छंग ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पाहन पतित बान नहिं बेधत, रीतो करत निषंग ।",
+        "सूरदास खल कारी कामरि, चढ़त न दूजो रंग ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    },
+    {
+      "name": "परमार्थ सोपान, Hindi Wikisource",
+      "url": "https://hi.wikisource.org/wiki/परमार्थ_सोपान"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century). The Gita Press scan has बाँस; both Ashram editions have बान (arrow), which the sense needs. The word छंग (खहि छंग, dust on the body) appears as अंग in Paramarth Sopan. Differences from परमार्थ सोपान, Hindi Wikisource (ours / theirs): बिष / विप; भूषन / भूपन; खहि छंग / अंग; निषंग / निपंग."
+}

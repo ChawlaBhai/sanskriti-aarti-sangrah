@@ -1,0 +1,59 @@
+{
+  "id": "udho-man-na-bhaye-das-bees",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "ऊधो मन न भए दस बीस",
+  "title_en": "Udho Man Na Bhaye Das Bees",
+  "alt": [
+    "udho man na bhaye dus bees",
+    "oodho man nahin das bees",
+    "ऊधो मन नाहीं दस बीस"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 2,
+  "about": "गोपियाँ कहती हैं, ऊधो, मन दस-बीस नहीं होते। एक ही था, वह श्याम के साथ चला गया।",
+  "about_en": "The gopis say: Udho, we do not have ten or twenty hearts. There was only one, and it went away with Shyam.",
+  "when": "भजन-कीर्तन में, कभी भी",
+  "days": [],
+  "festivals": [],
+  "mood": "leela",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "ऊधो, मन न भए दस बीस ।",
+        "एक हुतो सो गयौ स्याम संग, को अवराधै ईस ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सिथिल भईं सबहीं माधौ बिनु जथा देह बिनु सीस ।",
+        "स्वासा अटकि रही आसा लगि, जीवहिं कोटि बरीस ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुम तौ सखा स्यामसुन्दर के, सकल जोग के ईस ।",
+        "सूरदास, रसिकन की बतियाँ पुरवौ मन जगदीस ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/27817/title/udho-man-na-bhaye-dus-bees"
+    },
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/उधो,_मन_नाहीं_दस_बीस_-सूरदास"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century). Gita Press ends सूरदास वा रस की महिमा जो पूँछें जगदीस."
+}

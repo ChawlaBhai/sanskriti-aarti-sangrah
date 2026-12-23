@@ -1,0 +1,54 @@
+{
+  "id": "shri-krishna-govind-hare-murari",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "श्री कृष्ण गोविंद हरे मुरारी",
+  "title_en": "Shri Krishna Govind Hare Murari",
+  "alt": [
+    "shri krishna govind hare murari he nath narayan vasudeva",
+    "श्री कृष्ण गोविन्द हरे मुरारी हे नाथ नारायण वासुदेवा"
+  ],
+  "lang": "hi",
+  "author": "पारंपरिक",
+  "rank": 1,
+  "about": "कृष्ण के नामों की बहुत प्यारी धुन। हर मंदिर और हर घर में गाई जाती है।",
+  "about_en": "A much loved dhun of Krishna's names, sung in every temple and home.",
+  "when": "सुबह-शाम, सत्संग और कीर्तन में",
+  "days": [],
+  "festivals": [
+    "janmashtami"
+  ],
+  "mood": "dhun",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "श्री कृष्ण गोविंद हरे मुरारी ।",
+        "हे नाथ नारायण वासुदेवा ॥"
+      ],
+      "meaning": "हे श्री कृष्ण, हे गोविंद, हे मुरारी, हे नाथ, हे नारायण, हे वासुदेव, हम आपको पुकारते हैं।",
+      "meaning_en": "Shri Krishna, Govind, Hari, Murari; O Lord, Narayan, Vasudev, we call to you."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पितु मात स्वामी सखा हमारे ।",
+        "हे नाथ नारायण वासुदेवा ॥"
+      ],
+      "n": 1,
+      "meaning": "आप ही हमारे पिता, माता, मालिक और मित्र हैं। हे नाथ, हे नारायण, हे वासुदेव।",
+      "meaning_en": "You are our father, mother, master and friend, O Lord, Narayan, Vasudev."
+    }
+  ],
+  "sources": [
+    {
+      "name": "BhaktiBharat",
+      "url": "https://www.bhaktibharat.com/bhajan/shri-krishna-govind-hare-murari"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Traditional kirtan dhun, author unknown. Only the traditional dhun is given. The long verses that go with it today (बंदी गृह के तुम अवतारी and others) are a modern lyric and are left out for copyright. The refrain is also in the 1947 Ashram Bhajanavali; the second couplet rests on one source."
+}

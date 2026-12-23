@@ -1,0 +1,127 @@
+{
+  "id": "moko-kahan-dhunde-re-bande",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [
+    "guru"
+  ],
+  "title": "मोको कहाँ ढूँढ़े रे बंदे",
+  "title_en": "Moko Kahan Dhunde Re Bande",
+  "alt": [
+    "moko kaha dhundhe re bande",
+    "mo ko kahan dhunde bande main to tere paas mein",
+    "मोको कहाँ ढूंढे रे बन्दे मैं तो तेरे पास में"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 1,
+  "about": "भगवान कहते हैं, मुझे कहाँ ढूँढ़ता है? मैं तेरे पास ही हूँ, तेरी साँसों में, तेरे विश्वास में।",
+  "about_en": "God says: where do you search for me? I am right beside you, in your breath and in your faith.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "मोको कहाँ ढूँढ़े रे बंदे ।",
+        "मैं तो तेरे पास में ॥"
+      ],
+      "meaning": "अरे बंदे, मुझे कहाँ ढूँढ़ता है? मैं तो तेरे पास ही हूँ।",
+      "meaning_en": "Where do you look for me, my friend? I am right beside you."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ना तीरथ में ना मूरत में ।",
+        "ना एकांत निवास में ॥"
+      ],
+      "n": 1,
+      "meaning": "मैं न तीर्थ में हूँ, न मूर्ति में, न एकांत जगह में।",
+      "meaning_en": "I am not in pilgrimage or in images, nor in lonely places."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ना मंदिर में ना मस्जिद में ।",
+        "ना काबे कैलास में ॥"
+      ],
+      "n": 2,
+      "meaning": "न मंदिर में, न मस्जिद में, न काबे में, न कैलाश में।",
+      "meaning_en": "Not in temple or mosque, not in Kaaba or Kailash."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ना मैं जप में ना मैं तप में ।",
+        "ना मैं बरत उपास में ॥"
+      ],
+      "n": 3,
+      "meaning": "न मैं जप में हूँ, न तप में, न व्रत-उपवास में।",
+      "meaning_en": "I am not in chanting or penance, nor in fasts and vows."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ना मैं किरिया करम में रहता ।",
+        "नहिं जोग संन्यास में ॥"
+      ],
+      "n": 4,
+      "meaning": "न मैं कर्मकांड में रहता हूँ, न योग और संन्यास में।",
+      "meaning_en": "I do not live in rituals, nor in yoga and renunciation."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "नहिं प्राण में नहिं पिंड में ।",
+        "ना ब्रह्मांड आकाश में ॥"
+      ],
+      "n": 5,
+      "meaning": "न मैं प्राण में हूँ, न शरीर में, न ब्रह्मांड और आकाश में।",
+      "meaning_en": "I am not in the breath of life or in the body, nor in the universe and sky."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ना मैं त्रिकुटी भँवर गुफा में ।",
+        "सब स्वाँसों की स्वाँस में ॥"
+      ],
+      "n": 6,
+      "meaning": "न मैं भौंहों के बीच की ध्यान-गुफा में हूँ। मैं तो सब साँसों की साँस में हूँ।",
+      "meaning_en": "I am not in the inner cave of meditation. I am the breath of every breath."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "खोजि होए तुरत मिल जाऊँ ।",
+        "इक पल की तालास में ॥"
+      ],
+      "n": 7,
+      "meaning": "जो सच्चे मन से खोजे उसे मैं तुरंत, एक पल की तलाश में मिल जाता हूँ।",
+      "meaning_en": "One who truly seeks will find me at once, in a moment's search."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कहत कबीर सुनो भई साधो ।",
+        "मैं तो हूँ विश्वास में ॥"
+      ],
+      "n": 8,
+      "meaning": "कबीर कहते हैं, सुनो भाई साधो, मैं तो विश्वास में हूँ।",
+      "meaning_en": "Kabir says: listen, good brother, I am in faith."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/मोको_कहां_ढूँढे_रे_बन्दे_-कबीर"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/348/title/moko-kahan-dhoonde-bande-main-to-tere-paas-me"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies. The first page prints प्रकुति प्रवार गुफा, which has no meaning; the second has त्रिकुटी भवर. The line is given as त्रिकुटी भँवर गुफा, the usual yogic term. In the same verse नहिं स्वाँसों की is corrected to सब स्वाँसों की from the second source. Differences from Bhajan Ganga (ours / theirs): नहिं जोग / ना ही योग; की / के; इक / एक; तालास / ही तलाश; कहत / कहे."
+}

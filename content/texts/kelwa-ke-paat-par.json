@@ -1,0 +1,111 @@
+{
+  "id": "kelwa-ke-paat-par",
+  "kind": "bhajan",
+  "god": "surya",
+  "also": [],
+  "title": "केलवा के पात पर",
+  "title_en": "Kelwa Ke Paat Par",
+  "alt": [
+    "kelwa ke paat par ugelan suruj mal jhanke jhunke",
+    "chhath geet",
+    "केलवा के पात पर उगेलन सुरुजमल",
+    "छठ गीत"
+  ],
+  "lang": "hi",
+  "author": "लोकगीत",
+  "rank": 1,
+  "about": "केले के पत्ते की ओट से सूरज देव झाँकते हैं और पूछते हैं, व्रती, यह छठ किसके लिए कर रही हो? अपने बेटे, पति और बेटी के लिए।",
+  "about_en": "The Sun peeps from behind a banana leaf and asks: for whom do you keep the Chhath fast? For my son, my husband and my daughter.",
+  "when": "छठ पूजा में, सूर्य को अर्घ्य देते समय",
+  "days": [],
+  "festivals": [
+    "chhath"
+  ],
+  "mood": "utsav",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "केलवा के पात पर उगेलन सुरुज मल झाँके झुके ।",
+        "के करेलू छठ बरतिया से झाँके झुके ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हम तोहसे पूछी बरतिया ए बरतिया से केकरा लागी ।",
+        "के करेलू छठ बरतिया से केकरा लागी ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हमरो जे बेटवा तोहन अइसन बेटवा से उनके लागी ।",
+        "से करेली छठ बरतिया से उनके लागी ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अमरुदिया के पात पर उगेलन सुरुज मल झाँके झुके ।",
+        "के करेलू छठ बरतिया से झाँके झुके ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हम तोहसे पूछी बरतिया ए बरतिया से केकरा लागी ।",
+        "के करेलू छठ बरतिया से केकरा लागी ॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हमरो जे स्वामी तोहन अइसन स्वामी से उनके लागी ।",
+        "से करेली छठ बरतिया से उनके लागी ॥"
+      ],
+      "n": 6
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "नारियर के पात पर उगेलन सुरुज मल झाँके झुके ।",
+        "के करेली छठ बरतिया से झाँके झुके ॥"
+      ],
+      "n": 7
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हम तोहसे पूछी बरतिया ए बरतिया से केकरा लागी ।",
+        "के करेलू छठ बरतिया से केकरा लागी ॥"
+      ],
+      "n": 8
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हमरो जे बेटी तोहन अइसन बेटिया से उनके लागी ।",
+        "से करेली छठ बरतिया से उनके लागी ॥"
+      ],
+      "n": 9
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/19161/title/kelwa-ke-paat-par"
+    },
+    {
+      "name": "BhaktiBharat",
+      "url": "https://www.bhaktibharat.com/bhajan/kelwa-ke-paat-par"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Bhojpuri folk song, author unknown; filed under Hindi. The second source says पवन ऐसन बेटवा for तोहन अइसन बेटवा. Differences from BhaktiBharat (ours / theirs): झुके / ऊंके केलवा; झुके / ऊंके; के / हे; तोहन अइसन / पवन ऐसन; के / हे; तोहन अइसन / पवन एसन."
+}

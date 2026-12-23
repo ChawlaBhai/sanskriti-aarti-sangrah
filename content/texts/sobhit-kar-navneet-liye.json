@@ -1,0 +1,61 @@
+{
+  "id": "sobhit-kar-navneet-liye",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "सोभित कर नवनीत लिए",
+  "title_en": "Sobhit Kar Navneet Liye",
+  "alt": [
+    "shobhit kar navneet liye",
+    "शोभित कर नवनीत लिये",
+    "bal krishna"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 2,
+  "about": "हाथ में माखन लिए, घुटनों के बल चलते बाल कृष्ण की सुंदर झाँकी।",
+  "about_en": "A lovely picture of baby Krishna crawling on his knees with butter in his hand.",
+  "when": "भजन-कीर्तन में, कभी भी",
+  "days": [],
+  "festivals": [
+    "janmashtami"
+  ],
+  "mood": "leela",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "सोभित कर नवनीत लिए ।",
+        "घुटुरुनि चलत रेनु तन मंडित मुख दधि लेप किए ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "चारु कपोल लोल लोचन गोरोचन तिलक दिए ।",
+        "लट लटकनि मनु मत्त मधुप गन मादक मधुहिं पिए ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कठुला कंठ वज्र केहरि नख राजत रुचिर हिए ।",
+        "धन्य सूर एकौ पल इहिं सुख का, सत कल्प जिए ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/सोभित_कर_नवनीत_लिए_-सूरदास"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/168/title/sobhit-kar-navneet-liye"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century). Differences from Bhajan Ganga (ours / theirs): वज्र / ब्रज."
+}

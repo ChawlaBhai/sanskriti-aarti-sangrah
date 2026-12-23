@@ -1,0 +1,63 @@
+{
+  "id": "raghuvar-tumko-meri-laaj",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [],
+  "title": "रघुबर तुमको मेरी लाज",
+  "title_en": "Raghuvar Tumko Meri Laaj",
+  "alt": [
+    "raghubar tumko meri laaj",
+    "raghuvar tumko meri laj",
+    "रघुवर तुमको मेरी लाज"
+  ],
+  "lang": "awa",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 2,
+  "about": "मेरी लाज अब आपके हाथ है, रघुबर। शरण में आए भक्त की सीधी-सच्ची पुकार।",
+  "about_en": "My honour is in your hands now, Raghuvar. The simple cry of one who has come for shelter.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "रघुबर तुमको मेरी लाज ।",
+        "सदा सदा मैं सरन तिहारी तुमहि गरीबनिवाज ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पतित उधारन बिरद तुम्हारो, स्रवनन सुनी अवाज ।",
+        "हौं तो पतित पुरातन कहिये, पार उतारो जहाज ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अघ-खंडन दुःख-भंजन जन के यही तिहारो काज ।",
+        "तुलसिदास पर किरपा कीजै, भगति-दान देहु आज ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/380/title/raghuvar-tumko-meri-laaj-raam-bhajan-by-saint-tulsidaas"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Tulsidas (died 1623). Other readings in the printed books (ours / theirs): तुमहि गरीबनिवाज / तुम बड़े गरीबनिवाज; किरपा कीजै / किरपा करिये. Differences from Bhajan Ganga (ours / theirs): तुम्हारो स्रवनन / तिहारो शरावानन; अवाज हौं / आवाज हूँ; भगति / भक्ति."
+}

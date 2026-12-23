@@ -1,0 +1,75 @@
+{
+  "id": "man-re-parasi-hari-ke-charan",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "मन रे परसि हरि के चरण",
+  "title_en": "Man Re Parasi Hari Ke Charan",
+  "alt": [
+    "man re paras hari ke charan",
+    "मन रे परस हरि के चरण"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "हे मन, हरि के चरण छू ले। इन्हीं चरणों ने ध्रुव, प्रह्लाद और अहल्या को तारा।",
+  "about_en": "My mind, touch Hari's feet. These feet saved Dhruv, Prahlad and Ahalya.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "मन रे परसि हरि के चरण ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सुभग सीतल कँवल-कोमल, त्रिविध ज्वाला हरण ।",
+        "जिण चरण प्रह्लाद परसे, इंद्र पदवी धरण ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जिण चरण ध्रुव अटल कीन्हें, राख अपनी सरण ।",
+        "जिण चरण ब्रह्मांड भेट्यो, नखसिखाँ सिरी धरण ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जिण चरण प्रभु परसि लीने, तरी गोतम-घरण ।",
+        "जिण चरण कालीनाग नाथ्यो, गोप लीला-करण ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जिण चरण गोबरधन धार्यो, गर्ब-मघवा हरण ।",
+        "दासि मीरा लाल गिरधर, अगम तारण तरण ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/मन_रे_पासि_हरि_के_चरन_-मीरां"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies. The web copy is badly typed in places and lacks the line on कालीनाग; the printed book is followed. Differences from Bharat Discovery (ours / theirs): परसि / पासि; कँवल / कमल; जिण / जो; धरण / हान; परसि लीने / परस लनिहों; घरण / धरनि."
+}

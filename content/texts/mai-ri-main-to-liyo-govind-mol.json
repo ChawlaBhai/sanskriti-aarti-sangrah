@@ -1,0 +1,57 @@
+{
+  "id": "mai-ri-main-to-liyo-govind-mol",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [
+    "radha"
+  ],
+  "title": "माई री मैं तो लियो गोविंदो मोल",
+  "title_en": "Mai Ri Main To Liyo Govindo Mol",
+  "alt": [
+    "mai ri maine govind lino mol",
+    "mai ri maine liyo govind mol",
+    "माई री मैंने गोविंद लीनो मोल"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "मीरा कहती हैं, मैंने तो गोविंद को मोल ले लिया, ढोल बजाकर, प्रेम का दाम देकर।",
+  "about_en": "Meera says: I have bought Govind, with drums beating, and the price I paid was love.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "माई री मैं तो लियो गोबिंदो मोल ।",
+        "कोई कहे छाने, कोई कहे छुपके, लियो री बजंता ढोल ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कोई कहे मुँहघो, कोई कहै सुहँघो, लियो री तराजू तोल ।",
+        "कोई कहे कालो, कोई कहै गोरो, लियो री अमोलक मोल ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कोई कहे घर में, कोई कहे बन में, राधा के संग किलोल ।",
+        "मीरा के प्रभु गिरधर नागर, आवत प्रेम के मोल ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies. The short form widely sung today begins माई री मैंने गोविंद लीनो मोल."
+}

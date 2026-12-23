@@ -1,0 +1,98 @@
+{
+  "id": "man-phoola-phoola-phire",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [],
+  "title": "मन फूला फूला फिरे",
+  "title_en": "Man Phoola Phoola Phire",
+  "alt": [
+    "man fula fula fire jagat me kaisa nata re",
+    "मन फूला फूला फिरे जगत में कैसा नाता रे"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 2,
+  "about": "मन बेकार ही फूला फिरता है। अंत समय में कोई नाता साथ नहीं जाता। निर्गुण सत्संग में बहुत गाया जाता है।",
+  "about_en": "The mind struts about for nothing. At the end no relation goes with us. Much sung in nirgun satsang.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "मन फूला फूला फिरे ।",
+        "जगत में कैसा नाता रे ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "माता कहे यह पुत्र हमारा ।",
+        "बहन कहे बीर मेरा ।",
+        "भाई कहे यह भुजा हमारी ।",
+        "नारी कहे नर मेरा ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पेट पकड़ के माता रोवे ।",
+        "बाँह पकड़ के भाई ।",
+        "लपट झपट के तिरिया रोवे ।",
+        "हंस अकेला जाए ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जब तक जीवे माता रोवे ।",
+        "बहन रोवे दस मासा ।",
+        "तेरह दिन तक तिरिया रोवे ।",
+        "फेर करे घर वासा ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "चार जना मिल गजी बनाई ।",
+        "चढ़ा काठ की घोड़ी ।",
+        "चार कोने आग लगाई ।",
+        "फूँक दियो जस होरी ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हाड़ जले जस लाकड़ी रे ।",
+        "केश जले जस घास ।",
+        "सोना जैसी काया जल गई ।",
+        "कोई न आयो पास ॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "घर की तिरिया ढूँढ़न लागी ।",
+        "ढूँढ़ी फिरी चहुँ देशा ।",
+        "कहत कबीर सुनो भाई साधो ।",
+        "छोड़ो जगत की आशा ॥"
+      ],
+      "n": 6
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/20148/title/man-phula-phula-phire"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies. Sung with Kabir's signature; wording varies from singer to singer."
+}

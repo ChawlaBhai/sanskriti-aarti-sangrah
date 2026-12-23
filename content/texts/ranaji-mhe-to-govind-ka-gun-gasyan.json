@@ -1,0 +1,54 @@
+{
+  "id": "ranaji-mhe-to-govind-ka-gun-gasyan",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "राणाजी म्हे तो गोविंद का गुण गास्याँ",
+  "title_en": "Ranaji Mhe To Govind Ka Gun Gasyan",
+  "alt": [
+    "rana ji main to govind ka gun gasyu",
+    "राणा जी मैं तो गोविंद का गुण गाऊँ"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "मीरा राणा जी से निडर होकर कहती हैं, हम तो गोविंद के ही गुण गाएँगे।",
+  "about_en": "Fearless, Meera tells the Rana: I will sing only of Govind.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "राणाजी म्हे तो गोविंद का गुण गास्याँ ।",
+        "चरणामृत को नेम हमारे, नित उठ दरसण जास्याँ ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हरिमंदिर में निरत करास्याँ, घूघरिया धमकास्याँ ।",
+        "राम-नाम का झाझ चलास्याँ, भवसागर तर जास्याँ ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "यह संसार बाड़ का काँटा, ज्याँ संगत नहिं जास्याँ ।",
+        "मीरा कहे प्रभु गिरधर नागर, निरख परख गुण गास्याँ ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies. झाझ here means a boat (jahaj), carrying one across life's ocean."
+}

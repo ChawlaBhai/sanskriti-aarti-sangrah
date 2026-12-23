@@ -1,0 +1,71 @@
+{
+  "id": "jagiye-raghunath-kunwar",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [],
+  "title": "जागिये रघुनाथ कुँवर",
+  "title_en": "Jagiye Raghunath Kunwar",
+  "alt": [
+    "jagiye raghunath kunwar panchhi ban bole",
+    "prabhati",
+    "प्रभाती",
+    "जागिये रघुनाथ कुंवर पंछी बन बोले"
+  ],
+  "lang": "awa",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 2,
+  "about": "राम लला को जगाने की प्रभाती। पंछी बोल रहे हैं, कमल खिल गए हैं, उठिए रघुनाथ कुँवर।",
+  "about_en": "A dawn song to wake little Ram. The birds are calling and the lotuses have opened; wake up, prince Raghunath.",
+  "when": "सुबह-सुबह, भगवान को जगाते समय",
+  "days": [],
+  "festivals": [],
+  "mood": "prabhati",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जागिये रघुनाथ कुँवर पंछी बन बोले ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "चंद किरन सीतल भई चकई पिय मिलन गई ।",
+        "त्रिबिध मंद चलत पवन पल्लव द्रुम डोले ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "प्रात भानु प्रगट भयो रजनी को तिमिर गयो ।",
+        "भंग करत गुंज गान कमलन दल खोले ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ब्रह्मादिक धरत ध्यान सुर-नर-मुनि करत गान ।",
+        "जागन की बेर भई नयन-पलक खोले ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुलसिदास अति अनन्द निरखि के मुखारबिंद ।",
+        "दीनन को देत दान भूषन बहु मोले ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Tulsidas (died 1623). The scanned page reads कंद किरन; the sense (the moon's rays have grown cool) needs चंद किरन."
+}

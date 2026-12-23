@@ -1,0 +1,66 @@
+{
+  "id": "baso-more-nainan-mein-nandlal",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "बसो मोरे नैनन में नंदलाल",
+  "title_en": "Baso More Nainan Mein Nandlal",
+  "alt": [
+    "baso mere nainan me nandlal",
+    "basau more nainan",
+    "बसो मेरे नैनन में नंदलाल"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 1,
+  "about": "हे नंदलाल, मेरी आँखों में बस जाइए। कृष्ण के मोहक रूप का छोटा और बहुत प्यारा भजन।",
+  "about_en": "Nandlal, come and live in my eyes. A short and much loved song on Krishna's charming form.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [
+    "janmashtami"
+  ],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "बसो मोरे नैनन में नंदलाल ॥"
+      ],
+      "meaning": "हे नंदलाल, मेरी आँखों में बस जाइए।",
+      "meaning_en": "Nandlal, come and live in my eyes."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मोहनि मूरति साँवरि सूरति, नैणा बने बिसाल ।",
+        "अधर सुधारस मुरली राजत, उर बैजंती-माल ॥"
+      ],
+      "n": 1,
+      "meaning": "आपकी मूरत मोहने वाली है, सूरत साँवली है और आँखें बड़ी-बड़ी हैं। होंठों पर अमृत जैसी मुरली है और गले में वैजयंती माला।",
+      "meaning_en": "Your form is charming, your face dark, your eyes wide. The flute of nectar rests on your lips and the Vaijayanti garland on your chest."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "छुद्र घंटिका कटि तट सोभित, नूपुर सबद रसाल ।",
+        "मीरा प्रभु संतन सुखदाई, भगत बछल गोपाल ॥"
+      ],
+      "n": 2,
+      "meaning": "कमर में छोटी-छोटी घंटियाँ शोभा दे रही हैं और पायल की मीठी आवाज़ आ रही है। मीरा के प्रभु गोपाल संतों को सुख देते हैं और भक्तों को बहुत प्यार करते हैं।",
+      "meaning_en": "Little bells adorn your waist and your anklets ring sweetly. Meera's Lord Gopal gives joy to saints and loves his devotees."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/बसो_मोरे_नैनन_में_-मीरां"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies."
+}

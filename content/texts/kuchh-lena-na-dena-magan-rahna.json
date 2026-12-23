@@ -1,0 +1,69 @@
+{
+  "id": "kuchh-lena-na-dena-magan-rahna",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [],
+  "title": "कुछ लेना ना देना मगन रहना",
+  "title_en": "Kuchh Lena Na Dena Magan Rahna",
+  "alt": [
+    "kuch lena na dena magan rehna",
+    "कुछ लेना न देना मगन रहना"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 2,
+  "about": "न कुछ लेना, न कुछ देना, बस प्रभु में मगन रहो। छोटा और बहुत लोकप्रिय निर्गुण भजन।",
+  "about_en": "Nothing to take, nothing to give; just stay happy in God. A short and very popular nirgun song.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "कुछ लेना ना देना मगन रहना ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पाँच तत्व का बना है पिंजरा ।",
+        "भीतर बोल रही मैना ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तेरा पिया तेरे घट में बसत है ।",
+        "देखो री सखी खोल नैना ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "गहरी नदिया नाव पुरानी ।",
+        "केवटिया से मिल रहना ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कहत कबीर सुनो भाई साधो ।",
+        "प्रभु के चरण लिपट रहना ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/32/title/kuch-lena-na-dena-magan-rehna"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies. Sung with Kabir's signature."
+}

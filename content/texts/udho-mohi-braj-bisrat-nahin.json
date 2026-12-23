@@ -1,0 +1,57 @@
+{
+  "id": "udho-mohi-braj-bisrat-nahin",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "ऊधो मोहिं ब्रज बिसरत नाहीं",
+  "title_en": "Udho Mohi Braj Bisrat Nahin",
+  "alt": [
+    "udho mohi braj bisrat nahi",
+    "oodho mohi braj bisrat nahin",
+    "ऊधौ मोहिं ब्रज बिसरत नाहीं"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 2,
+  "about": "मथुरा के राजा होकर भी कृष्ण ऊधो से कहते हैं, मुझसे ब्रज भुलाया नहीं जाता।",
+  "about_en": "Even as lord of Mathura, Krishna tells Udho: I cannot forget Braj.",
+  "when": "भजन-कीर्तन में, कभी भी",
+  "days": [],
+  "festivals": [
+    "janmashtami"
+  ],
+  "mood": "leela",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "ऊधो, मोहिं ब्रज बिसरत नाहीं ।",
+        "बृंदावन गोकुल तन आवत सघन तृनन की छाहीं ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "प्रात समय माता जसुमति अरु नंद देखि सुख पावत ।",
+        "माखन रोटी दह्यो सजायौ अति हित साथ खवावत ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "गोपी ग्वाल बाल संग खेलत सब दिन हँसत सिरात ।",
+        "सूरदास, धनि धनि ब्रजबासी जिनसों हँसत ब्रजनाथ ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/ऊधो,_मोहिं_ब्रज_बिसरत_नाहीं_-सूरदास"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Surdas (16th century). A longer pada with the same first line (second line beginning हंससुता की सुंदर) is also printed as Surdas's; it is a different text."
+}

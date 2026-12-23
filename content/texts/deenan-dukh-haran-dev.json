@@ -1,0 +1,84 @@
+{
+  "id": "deenan-dukh-haran-dev",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [
+    "ram",
+    "vishnu"
+  ],
+  "title": "दीनन दुखहरन देव",
+  "title_en": "Deenan Dukh Haran Dev",
+  "alt": [
+    "dinan dukh haran dev santan hitkari",
+    "दीनन दुख हरण देव संतन हितकारी"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 2,
+  "about": "अजामिल, गज, ध्रुव, प्रह्लाद और द्रौपदी, जिसने भी पुकारा उसकी प्रभु ने सुनी। द्वार पर अब सूरदास खड़े हैं।",
+  "about_en": "Ajamil, the elephant, Dhruv, Prahlad, Draupadi: whoever called, the Lord heard. Now blind Surdas stands at his door.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "दीनन दुखहरन देव, संतन सुखकारी ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अजामील गीध ब्याध, इनमें कहो कौन साध,",
+        "पंछी हू पद पढ़ात गनिका-सी तारी ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ध्रुव के सिर छत्र देत, प्रह्लाद कहँ उबार लेत,",
+        "भगत हेत बाँध्यो सेत, लंकापुरी जारी ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तंदुल देत रीझ जात, साग-पात सों अघात,",
+        "गिनत नहिं जूठे फल खारे-मीठे-खारी ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "गज को जब ग्राह ग्रस्यो, दुस्सासन चीर खस्यो,",
+        "सभा बीच कृष्ण कृष्ण, द्रौपदी पुकारी ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "इतने में हरि आइ गये, बसनन आरूढ़ भये,",
+        "सूरदास द्वारे ठाढ़ो, आँधरो भिखारी ॥"
+      ],
+      "n": 5
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Surdas (16th century). Ashram Bhajanavali has संतन हितकारी for संतन सुखकारी and खाटे मीठे खारी for खारे-मीठे-खारी."
+}

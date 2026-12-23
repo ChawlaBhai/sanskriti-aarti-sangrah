@@ -1,0 +1,62 @@
+{
+  "id": "jagiye-brajraj-kunwar",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "जागिए ब्रजराज कुँवर",
+  "title_en": "Jagiye Brajraj Kunwar",
+  "alt": [
+    "jagiye brajraj kunwar kamal kusum phoole",
+    "prabhati",
+    "जागिये ब्रजराज कुंवर",
+    "प्रभाती"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 2,
+  "about": "कान्हा को जगाने की प्रभाती। कमल खिल गए हैं, पंछी बोल रहे हैं, गायें रँभा रही हैं, उठो गोपाल।",
+  "about_en": "A dawn song to wake Kanha. The lotuses have opened, birds are calling and cows are lowing; wake up, Gopal.",
+  "when": "सुबह-सुबह, भगवान को जगाते समय",
+  "days": [],
+  "festivals": [
+    "janmashtami"
+  ],
+  "mood": "prabhati",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जागिए ब्रजराज कुँवर कमल-कुसुम फूले ।",
+        "कुमुद-बृंद संकुचित भए भृंग लता भूले ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तमचुर खग करत रोर बोलत बनराई ।",
+        "राँभति गो खरिकनि मैं बछरा हित धाई ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "विधु मलीन रवि प्रकास गावत नर नारी ।",
+        "सूर श्रीगोपाल उठौ परम मंगलकारी ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/जागिए_ब्रजराज_कुंवर_-सूरदास"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century). Gita Press has लता फूले for लता भूले, and ends सूर स्याम प्रात उठौ अंबुज-कर-धारी."
+}

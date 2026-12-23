@@ -1,0 +1,59 @@
+{
+  "id": "ab-laun-nasani-ab-na-nasaihon",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [],
+  "title": "अब लौं नसानी अब न नसैहौं",
+  "title_en": "Ab Laun Nasani Ab Na Nasaihon",
+  "alt": [
+    "ab lo nasani",
+    "अब लौं नसानी",
+    "vinay patrika 105"
+  ],
+  "lang": "awa",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 2,
+  "about": "अब तक का जीवन बिगड़ गया, पर अब नहीं बिगड़ने दूँगा। नए सिरे से जीवन सुधारने का पद।",
+  "about_en": "My life was wasted till now, but I will not waste it any more. A song for making a fresh start.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "अब लौं नसानी, अब न नसैहौं ।",
+        "रामकृपा भव-निसा सिरानी जागे फिर न डसैहौं ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पायो नाम चारु चिंतामनि उर कर तें न खसैहौं ।",
+        "स्याम रूप सुचि रुचिर कसौटी चित कंचनहिं कसैहौं ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "परबस जानि हँस्यो इन इंद्रिन निज बस ह्वै न हँसैहौं ।",
+        "मन मधुपहिं प्रन करि, तुलसी रघुपति पद-कमल बसैहौं ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/अब_लौं_नसानी,_अब_न_नसैहों_-तुलसीदास"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Tulsidas (died 1623). Vinay Patrika, pada 105."
+}

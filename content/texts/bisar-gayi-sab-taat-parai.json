@@ -1,0 +1,66 @@
+{
+  "id": "bisar-gayi-sab-taat-parai",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [],
+  "title": "बिसर गई सब तात पराई",
+  "title_en": "Bisar Gayi Sab Taat Parai",
+  "alt": [
+    "bisar gayi sab taat parayi jab te sadh sangat mohe payi",
+    "बिसर गई सब तात पराई जब ते साध संगत मोहि पाई"
+  ],
+  "lang": "hi",
+  "author": "गुरु अर्जन देव",
+  "rank": 2,
+  "about": "जब से अच्छी संगत मिली, दूसरों से जलन भूल गई। अब न कोई बैरी है, न पराया।",
+  "about_en": "Since I found good company I have forgotten all envy. Now no one is an enemy and no one a stranger.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "बिसर गई सब तात पराई ।",
+        "जब ते साध संगत मोहे पाई ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ना कोई बैरी नहीं बेगाना ।",
+        "सगल संग हमको बन आई ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जो प्रभु कीन्हो सो भल मान्यो ।",
+        "एह सुमत साधू ते पाई ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सब में रव रहिया प्रभु एको ।",
+        "पेख पेख नानक बिगसाई ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "BhaktiBharat",
+      "url": "https://www.bhaktibharat.com/bhajan/bisar-gai-sab-taat-paraai"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Guru Arjan Dev died in 1606. Composed by Guru Arjan Dev (raag Kanara), who signs as Nanak. Satsang wording, not the exact Gurbani spelling."
+}

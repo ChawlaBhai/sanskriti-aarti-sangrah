@@ -1,0 +1,107 @@
+{
+  "id": "bhaj-man-ram-charan-sukhdai",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [],
+  "title": "भज मन राम चरन सुखदाई",
+  "title_en": "Bhaj Man Ram Charan Sukhdai",
+  "alt": [
+    "bhaj man ram charan sukhdayi",
+    "भज मन राम चरण सुखदाई"
+  ],
+  "lang": "awa",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 1,
+  "about": "राम जी के चरणों की महिमा। इन्हीं चरणों से गंगा निकलीं, इन्हीं को केवट ने धोया और इन्हीं से अहल्या तरीं।",
+  "about_en": "In praise of Ram's feet, from which the Ganga flowed, which Kevat washed, and whose touch freed Ahalya.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "भज मन राम चरन सुखदाई ॥"
+      ],
+      "meaning": "हे मन, सुख देने वाले राम के चरणों का भजन कर।",
+      "meaning_en": "O mind, worship Ram's feet, which give joy."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जिहि चरनन से निकसी सुरसरि संकर जटा समाई ।",
+        "जटासंकरी नाम परयो है, त्रिभुवन तारन आई ॥"
+      ],
+      "n": 1,
+      "meaning": "इन्हीं चरणों से गंगा निकलीं और शंकर जी की जटा में समाईं। इसीलिए उनका नाम जटाशंकरी पड़ा और वे तीनों लोकों को तारने आईं।",
+      "meaning_en": "From these feet the Ganga flowed and was held in Shankar's hair. So she is called Jatashankari, and she came to save the three worlds."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जिन चरनन की चरनपादुका भरत रह्यो लव लाई ।",
+        "सोइ चरन केवट धोइ लीन्हे तब हरि नाव चलाई ॥"
+      ],
+      "n": 2,
+      "meaning": "इन्हीं चरणों की पादुका में भरत जी ने अपनी लौ लगाए रखी। इन्हीं चरणों को केवट ने धोया, तब नाव चलाई।",
+      "meaning_en": "Bharat fixed all his love on the sandals of these feet. These are the feet Kevat washed before he rowed the boat."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सोइ चरन संतन जन सेवत सदा रहत सुखदाई ।",
+        "सोइ चरन गौतमऋषि-नारी परसि परमपद पाई ॥"
+      ],
+      "n": 3,
+      "meaning": "इन्हीं चरणों की सेवा संत लोग सदा करते हैं और सुख पाते हैं। इन्हीं को छूकर गौतम ऋषि की पत्नी अहल्या ने परम पद पाया।",
+      "meaning_en": "Saints always serve these feet and stay happy. By their touch Ahalya, wife of the sage Gautam, reached the highest state."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दंडकबन प्रभु पावन कीन्हो ऋषियन त्रास मिटाई ।",
+        "सोई प्रभु त्रिलोक के स्वामी कनक मृगा सँग धाई ॥"
+      ],
+      "n": 4,
+      "meaning": "इन्हीं चरणों से प्रभु ने दंडक वन को पवित्र किया और ऋषियों का डर मिटाया। वही तीनों लोकों के स्वामी सोने के हिरन के पीछे दौड़े।",
+      "meaning_en": "With these feet the Lord made the Dandak forest holy and ended the sages' fear. The same lord of three worlds ran after the golden deer."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कपि सुग्रीव बंधु भय-ब्याकुल तिन जय छत्र फिराई ।",
+        "रिपु को अनुज बिभीषन निसिचर परसत लंका पाई ॥"
+      ],
+      "n": 5,
+      "meaning": "भाई के डर से घबराए सुग्रीव को उन्होंने राजा बनाया। बैरी के भाई विभीषण ने इन चरणों को छूते ही लंका पा ली।",
+      "meaning_en": "He made Sugriv, afraid of his brother, a king. Vibhishan, his enemy's brother, received Lanka as soon as he touched these feet."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सिव सनकादिक अरु ब्रह्मादिक सेष सहस मुख गाई ।",
+        "तुलसीदास मारुत-सुत की प्रभु निज मुख करत बड़ाई ॥"
+      ],
+      "n": 6,
+      "meaning": "शिव, सनक आदि ऋषि, ब्रह्मा और हज़ार मुख वाले शेष इनके गुण गाते हैं। तुलसीदास कहते हैं, स्वयं प्रभु अपने मुख से हनुमान जी की बड़ाई करते हैं।",
+      "meaning_en": "Shiv, the sage Sanak and his brothers, Brahma and thousand-headed Shesh sing of them. Tulsidas says: the Lord himself praises Hanuman with his own lips."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/भज_मन_रामचरन_सुखदाई_-तुलसीदास"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Tulsidas (died 1623). Where the web copy has संत जन the printed books have संतन जन, which the metre needs. Other readings in the printed books (ours / theirs): धोइ लीन्हे / धोय लीने."
+}

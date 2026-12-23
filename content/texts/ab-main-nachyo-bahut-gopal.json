@@ -1,0 +1,70 @@
+{
+  "id": "ab-main-nachyo-bahut-gopal",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "अब मैं नाच्यौ बहुत गुपाल",
+  "title_en": "Ab Main Nachyo Bahut Gopal",
+  "alt": [
+    "ab mai nachyo bahut gopal",
+    "अब मैं नाच्यो बहुत गोपाल"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 2,
+  "about": "संसार की माया में मैं बहुत नाच चुका, गोपाल। अब मेरा अज्ञान दूर कर दीजिए।",
+  "about_en": "I have danced enough to the tune of the world, Gopal. Now take away my ignorance.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "अब मैं नाच्यौ बहुत गुपाल ।",
+        "काम-क्रोध कौ पहिरि चोलना, कंठ बिषय की माल ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "महामोह के नूपुर बाजत, निंदा सबद रसाल ।",
+        "भ्रम-भोयौ मन भयौ पखावज, चलत असंगत चाल ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तृष्ना नाद करति घट भीतर, नाना विधि दै ताल ।",
+        "माया कौ कटि फेंटा बाँध्यौ, लोभ-तिलक दियौ भाल ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कोटिक कला काछि दिखराई जल-थल सुधि नहिं काल ।",
+        "सूरदास की सबै अबिद्या दूरि करौ नँदलाल ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/अब_मैं_नाच्यौ_बहुत_गुपाल_-सूरदास"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century). Other readings in the printed books (ours / theirs): भ्रम-भोयौ / भरम भर्यो; असंगत चाल / कुसंगत चाल."
+}

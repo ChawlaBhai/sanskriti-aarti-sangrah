@@ -1,0 +1,97 @@
+{
+  "id": "prabhuji-tum-chandan-hum-pani",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [
+    "krishna"
+  ],
+  "title": "प्रभु जी तुम चंदन हम पानी",
+  "title_en": "Prabhuji Tum Chandan Hum Pani",
+  "alt": [
+    "prabhu ji tum chandan ham pani",
+    "प्रभुजी तुम चन्दन हम पानी",
+    "ravidas bhajan"
+  ],
+  "lang": "hi",
+  "author": "संत रैदास",
+  "rank": 1,
+  "about": "भक्त और भगवान ऐसे घुले-मिले हैं जैसे चंदन और पानी, दीया और बाती। संत रैदास जी का मशहूर पद।",
+  "about_en": "Devotee and God are joined like sandalwood and water, lamp and wick. Sant Raidas's famous song.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [
+    "ravidas-jayanti"
+  ],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "प्रभु जी तुम चंदन हम पानी ।",
+        "जाकी अंग-अंग बास समानी ॥"
+      ],
+      "meaning": "प्रभु जी, आप चंदन हैं और हम पानी, जिसकी खुशबू हमारे अंग-अंग में समा गई है।",
+      "meaning_en": "Lord, you are sandalwood and we are water; your fragrance has filled every part of us."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "प्रभु जी तुम घन बन हम मोरा ।",
+        "जैसे चितवत चंद चकोरा ॥"
+      ],
+      "n": 1,
+      "meaning": "प्रभु जी, आप घने बादल और वन हैं, हम उसमें नाचने वाले मोर हैं। हम आपको ऐसे निहारते हैं जैसे चकोर चंद्रमा को।",
+      "meaning_en": "Lord, you are the dark cloud and forest and we are the peacock; we gaze at you as the chakor gazes at the moon."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "प्रभु जी तुम दीपक हम बाती ।",
+        "जाकी जोति बरै दिन राती ॥"
+      ],
+      "n": 2,
+      "meaning": "प्रभु जी, आप दीया हैं और हम उसकी बाती, जिसकी ज्योति दिन-रात जलती है।",
+      "meaning_en": "Lord, you are the lamp and we are the wick, whose light burns day and night."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "प्रभु जी तुम मोती हम धागा ।",
+        "जैसे सोनहिं मिलत सोहागा ॥"
+      ],
+      "n": 3,
+      "meaning": "प्रभु जी, आप मोती हैं और हम धागा। यह मेल सोने में सुहागे जैसा है।",
+      "meaning_en": "Lord, you are the pearl and we are the thread; it is like borax meeting gold and making it shine."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "प्रभु जी तुम स्वामी हम दासा ।",
+        "ऐसी भक्ति करै रैदासा ॥"
+      ],
+      "n": 4,
+      "meaning": "प्रभु जी, आप मालिक हैं और हम सेवक। रैदास ऐसी ही भक्ति करता है।",
+      "meaning_en": "Lord, you are the master and we are servants. Such is the devotion of Raidas."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/प्रभु_जी_तुम_चंदन_हम_पानी_-रैदास"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/2167/title/prabhu-ji-tum-chandan-hum-pani"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Sant Raidas, also called Ravidas (15th-16th century). Differences from Bhajan Ganga (ours / theirs): बास / बॉस; जोति बरै दिन / ज्योति जले दीनी; मोती / चंदन."
+}

@@ -1,0 +1,64 @@
+{
+  "id": "ram-sumir-ram-sumir-ehi-tero-kaaj",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [
+    "guru"
+  ],
+  "title": "राम सुमिर राम सुमिर",
+  "title_en": "Ram Sumir Ram Sumir",
+  "alt": [
+    "ram simar ram simar",
+    "ram sumir yahi tero kaj",
+    "राम सिमर राम सिमर एही तेरो काज है"
+  ],
+  "lang": "hi",
+  "author": "गुरु तेग बहादुर",
+  "rank": 2,
+  "about": "राम को याद कर, यही तेरा असली काम है। संसार का राज रेत की दीवार जैसा है।",
+  "about_en": "Remember Ram; that is your real work. Worldly rule is like a wall of sand.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "राम सुमिर, राम सुमिर, एही तेरो काज है ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "माया कौ संग त्याग, हरि जू की सरन लाग ।",
+        "जगत सुख मान मिथ्या, झूठी सब साज है ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सुपने ज्यों धन पिछान, काहे पर करत मान ।",
+        "बारू की भीत तैसें, बसुधा कौ राज है ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "नानक जन कहत बात, बिनसि जैहै तेरो गात ।",
+        "छिन छिन करि गयौ काल्ह तैसे जात आज है ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Guru Tegh Bahadur died in 1675. Composed by Guru Tegh Bahadur (raag Jaijavanti), who signs as Nanak. Satsang wording, not the exact Gurbani spelling."
+}

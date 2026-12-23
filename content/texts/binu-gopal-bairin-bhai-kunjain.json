@@ -1,0 +1,58 @@
+{
+  "id": "binu-gopal-bairin-bhai-kunjain",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "बिनु गोपाल बैरिन भईं कुंजैं",
+  "title_en": "Binu Gopal Bairin Bhai Kunjain",
+  "alt": [
+    "bin gopal bairan bhai kunjen",
+    "बिन गोपाल बैरन भई कुंजें"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 2,
+  "about": "कृष्ण के बिना वही कुंज अब बैरी लगते हैं। जो बेलें ठंडक देती थीं वे अब आग की लपट जैसी हैं।",
+  "about_en": "Without Krishna the same groves feel like enemies. The vines that were cool now burn like flames.",
+  "when": "भजन-कीर्तन में, कभी भी",
+  "days": [],
+  "festivals": [],
+  "mood": "leela",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "बिनु गोपाल बैरिन भई कुंजैं ।",
+        "तब ये लता लगति अति सीतल, अब भई विषम ज्वाल की पुंजैं ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बृथा बहति जमुना, खग बोलत, बृथा कमल फूलैं अलि गुंजैं ।",
+        "पवन, पानी, घनसार, संजीवनि दधिसुत किरन भानु भई भुंजैं ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ये ऊधो कहियो माधव सों, बिरह करद करि मारत लुंजैं ।",
+        "सूरदास प्रभु को मग जोवत, अँखियाँ भई बरन ज्यौं गुंजैं ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/बिनु_गोपाल_बैरिन_भई_कुंजैं_-सूरदास"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century)."
+}

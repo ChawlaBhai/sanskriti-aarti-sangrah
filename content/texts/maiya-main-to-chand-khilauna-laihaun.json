@@ -1,0 +1,65 @@
+{
+  "id": "maiya-main-to-chand-khilauna-laihaun",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "मैया मैं तो चंद-खिलौना लैहौं",
+  "title_en": "Maiya Main To Chand Khilauna Laihaun",
+  "alt": [
+    "chand khilona",
+    "main to chandra khilona lehon",
+    "मैया मैं तो चंद्र खिलौना लैहों"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 2,
+  "about": "बाल कृष्ण की ज़िद, मुझे तो चाँद ही खिलौना चाहिए। मैया हँसकर नई दुल्हनिया का लालच देती हैं।",
+  "about_en": "Little Krishna insists that he wants the moon as his toy. His mother laughs and promises him a new bride instead.",
+  "when": "भजन-कीर्तन में, कभी भी",
+  "days": [],
+  "festivals": [
+    "janmashtami"
+  ],
+  "mood": "leela",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "मैया, मैं तो चंद-खिलौना लैहौं ।",
+        "जैहौं लोटि धरनि पर अबहीं, तेरी गोद न ऐहौं ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सुरभी कौ पय पान न करिहौं, बेनी सिर न गुहैहौं ।",
+        "ह्वैहौं पूत नंद बाबा कौ, तेरौ सुत न कहैहौं ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "आगैं आउ, बात सुनि मेरी, बलदेवहि न जनैहौं ।",
+        "हँसि समुझावति, कहति जसोमति, नई दुलहिया दैहौं ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तेरी सौं, मेरी सुनि मैया, अबहिं बियाहन जैहौं ।",
+        "सूरदास ह्वै कुटिल बराती, गीत सुमंगल गैहौं ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hindwi",
+      "url": "https://www.hindwi.org/pad/maiya-main-to-chand-khilauna-laihaun-surdas-pad"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Surdas (16th century). The page prints सुरी कौ पय; its own prose explains it as cow's milk, so it is corrected to सुरभी कौ पय."
+}

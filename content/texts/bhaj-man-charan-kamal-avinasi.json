@@ -1,0 +1,73 @@
+{
+  "id": "bhaj-man-charan-kamal-avinasi",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "भज मन चरण कँवल अविनासी",
+  "title_en": "Bhaj Man Charan Kanwal Avinasi",
+  "alt": [
+    "bhaj man charan kamal avinashi",
+    "भज मन चरण कमल अविनाशी"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "हे मन, अविनाशी प्रभु के चरण भज। धरती-आसमान के बीच जो कुछ दिखता है, सब चला जाएगा।",
+  "about_en": "My mind, worship the immortal Lord's feet. All that you see between earth and sky will pass away.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "भजु मन चरन कँवल अविनासी ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जेताइ दीसे धरण-गगन-बिच, तेताई सब उठि जासी ।",
+        "कहा भयो तीरथ व्रत कीन्हे, कहा लिये करवत कासी ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "इस देही का गरब न करना, माटी में मिल जासी ।",
+        "यो संसार चहर की बाजी, साँझ पड्याँ उठ जासी ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कहा भयो है भगवा पहर्याँ, घर तज भए संन्यासी ।",
+        "जोगी होय जुगति नहिं जाणी, उलटि जनम फिर जासी ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अरज करूँ अबला कर जोरें, स्याम तुम्हारी दासी ।",
+        "मीरा के प्रभु गिरिधर नागर, काटो जम की फाँसी ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/भजु_मन_चरन_कँवल_अविनासी_-मीरां"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies."
+}

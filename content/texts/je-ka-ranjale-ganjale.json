@@ -1,0 +1,101 @@
+{
+  "id": "je-ka-ranjale-ganjale",
+  "kind": "bhajan",
+  "god": "vitthal",
+  "also": [
+    "guru"
+  ],
+  "title": "जे कां रंजले गांजले",
+  "title_en": "Je Ka Ranjale Ganjale",
+  "alt": [
+    "je ka ranjale ganjale tyasi mhane jo apule",
+    "जे का रंजले गांजले"
+  ],
+  "lang": "mr",
+  "author": "संत तुकाराम",
+  "rank": 1,
+  "about": "जो दुखी और सताए हुए लोगों को अपना कहे वही सच्चा साधु है। भगवान वहीं रहते हैं।",
+  "about_en": "One who calls the sad and the beaten-down his own is the true saint. Know that God lives there.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "जे कां रंजले गांजले ।",
+        "त्यांसि म्हणे जो आपुले ॥"
+      ],
+      "n": 1,
+      "meaning": "जो दुखी और सताए हुए हैं, उन्हें जो अपना कहे,",
+      "meaning_en": "One who says to the sad and the suffering, you are mine,"
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तोचि साधु ओळखावा ।",
+        "देव तेथेंचि जाणावा ॥"
+      ],
+      "n": 2,
+      "meaning": "उसी को साधु समझो, भगवान को वहीं मानो।",
+      "meaning_en": "know him to be a saint, and know that God is there."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मृदु सबाह्य नवनीत ।",
+        "तैसें सज्जनाचें चित्त ॥"
+      ],
+      "n": 3,
+      "meaning": "जैसे मक्खन भीतर-बाहर नरम होता है, वैसा ही सज्जन का मन होता है।",
+      "meaning_en": "As butter is soft inside and out, so is the heart of a good person."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ज्यासि आपंगिता नाहीं ।",
+        "त्यासि धरी जो हृदयीं ॥"
+      ],
+      "n": 4,
+      "meaning": "जिसका कोई सहारा नहीं, उसे वह अपने हृदय से लगा लेता है।",
+      "meaning_en": "One who has nobody, he holds to his own heart."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दया करणें जें पुत्रासी ।",
+        "तेचि दासा आणि दासी ॥"
+      ],
+      "n": 5,
+      "meaning": "जो दया वह अपने बेटे पर करता है, वही दया अपने सेवक और सेविका पर भी करता है।",
+      "meaning_en": "The kindness he shows his son he also shows to his servants."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुका म्हणे सांगूं किती ।",
+        "तोचि भगवंताची मूर्ती ॥"
+      ],
+      "n": 6,
+      "meaning": "तुकाराम कहते हैं, और कितना कहूँ, वह तो स्वयं भगवान की मूरत है।",
+      "meaning_en": "Tukaram says: how much more shall I tell? He is the very image of God."
+    }
+  ],
+  "sources": [
+    {
+      "name": "तुकाराम गाथा, Marathi Wikisource",
+      "url": "https://mr.wikisource.org/wiki/तुकाराम_गाथा"
+    },
+    {
+      "name": "वारकरी भजनसंग्रह, Dandekar (archive.org scan)",
+      "url": "https://archive.org/details/sfMk_varkari-bhajan-sangrah-by-dandekar-dandekar-dharmik-vangmay-prakashan-mandal-puna"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Sant Tukaram (17th century)."
+}

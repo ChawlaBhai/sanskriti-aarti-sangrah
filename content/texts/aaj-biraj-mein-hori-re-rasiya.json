@@ -1,0 +1,161 @@
+{
+  "id": "aaj-biraj-mein-hori-re-rasiya",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [
+    "radha"
+  ],
+  "title": "आज बिरज में होरी रे रसिया",
+  "title_en": "Aaj Biraj Mein Hori Re Rasiya",
+  "alt": [
+    "aaj braj me holi re rasiya",
+    "aaj biraj mein hori re rasiya",
+    "आज ब्रज में होली रे रसिया",
+    "holi geet",
+    "rasiya"
+  ],
+  "lang": "braj",
+  "author": "लोकगीत, चंद्रसखी की छाप",
+  "rank": 1,
+  "about": "ब्रज की होली का सबसे मशहूर रसिया। नंदगाँव के कन्हैया और बरसाने की राधा की होली।",
+  "about_en": "Braj's most famous Holi rasiya: Kanhaiya of Nandgaon and Radha of Barsana play with colour.",
+  "when": "फागुन और होली में",
+  "days": [],
+  "festivals": [
+    "holi"
+  ],
+  "mood": "utsav",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "आज बिरज में होरी रे रसिया ।",
+        "होरी रे होरी रे बरजोरी रे रसिया ॥"
+      ],
+      "meaning": "आज ब्रज में होली है, रसिया, ज़ोर-ज़बरदस्ती वाली होली।",
+      "meaning_en": "Today it is Holi in Braj, dear one, a bold and playful Holi."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अपने अपने घर से निकसी ।",
+        "कोई श्यामल कोई गोरी रे रसिया ॥"
+      ],
+      "n": 1,
+      "meaning": "सब अपने-अपने घर से निकलीं, कोई साँवली है, कोई गोरी।",
+      "meaning_en": "All the girls came out of their homes, some dark, some fair."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कौन गाँव के कुँवर कन्हैया ।",
+        "कौन गाँव राधा गोरी रे रसिया ॥"
+      ],
+      "n": 2,
+      "meaning": "कुँवर कन्हैया किस गाँव के हैं, और गोरी राधा किस गाँव की?",
+      "meaning_en": "Which village is young Kanhaiya from, and which village is fair Radha from?"
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "नन्द गाँव के कुँवर कन्हैया ।",
+        "बरसाने की राधा गोरी रे रसिया ॥"
+      ],
+      "n": 3,
+      "meaning": "कन्हैया नंदगाँव के हैं और राधा बरसाने की।",
+      "meaning_en": "Kanhaiya is from Nandgaon, and Radha from Barsana."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कौन बरन के कुँवर कन्हैया ।",
+        "कौन बरन राधा गोरी रे रसिया ॥"
+      ],
+      "n": 4,
+      "meaning": "कन्हैया का रंग कैसा है और राधा का रंग कैसा?",
+      "meaning_en": "What colour is Kanhaiya, and what colour is Radha?"
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "श्याम बरन के कुँवर कन्हैया ।",
+        "गौर बरन राधा गोरी रे रसिया ॥"
+      ],
+      "n": 5,
+      "meaning": "कन्हैया साँवले हैं और राधा गोरी।",
+      "meaning_en": "Kanhaiya is dark and Radha is fair."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "इत ते आए कुँवर कन्हैया ।",
+        "उत ते राधा गोरी रे रसिया ॥"
+      ],
+      "n": 6,
+      "meaning": "इधर से कुँवर कन्हैया आए और उधर से गोरी राधा।",
+      "meaning_en": "From this side came young Kanhaiya, from that side fair Radha."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कौन के हाथ कनक पिचकारी ।",
+        "कौन के हाथ कमोरी रे रसिया ॥"
+      ],
+      "n": 7,
+      "meaning": "सोने की पिचकारी किसके हाथ में है और रंग की मटकी किसके हाथ में?",
+      "meaning_en": "Who holds the golden spray, and who holds the pot of colour?"
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कृष्ण के हाथ कनक पिचकारी ।",
+        "राधा के हाथ कमोरी रे रसिया ॥"
+      ],
+      "n": 8,
+      "meaning": "सोने की पिचकारी कृष्ण के हाथ में है और रंग की मटकी राधा के हाथ में।",
+      "meaning_en": "Krishna holds the golden spray, and Radha holds the pot of colour."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "उड़त गुलाल लाल भए बादल ।",
+        "मारत भर भर झोरी रे रसिया ॥"
+      ],
+      "n": 9,
+      "meaning": "गुलाल उड़ने से बादल लाल हो गए, सब झोली भर-भरकर रंग मार रहे हैं।",
+      "meaning_en": "Flying gulal has turned the clouds red as they throw colour by the lapful."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अबीर गुलाल के बादल छाए ।",
+        "धूम मचाई रे सब मिल सखिया ॥"
+      ],
+      "n": 10,
+      "meaning": "अबीर-गुलाल के बादल छा गए और सखियों ने मिलकर धूम मचा दी।",
+      "meaning_en": "Clouds of colour fill the sky, and all the friends together make merry."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "चन्द्र सखी भज बाल कृष्ण छवि ।",
+        "चिर जीवो यह जोड़ी रे रसिया ॥"
+      ],
+      "n": 11,
+      "meaning": "चंद्रसखी बाल कृष्ण की सुंदरता को भजती हैं, यह जोड़ी जुग-जुग जिए।",
+      "meaning_en": "Chandrasakhi worships the beauty of young Krishna: may this pair live for ever."
+    }
+  ],
+  "sources": [
+    {
+      "name": "BhaktiBharat",
+      "url": "https://www.bhaktibharat.com/bhajan/aaj-biraj-mein-hori-re-rasiya"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/25708/title/aaj-braj-me-hori-re-rasiya"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Chandrasakhi was an old Braj poet whose exact dates are not known. Folk rasiya sung with Chandrasakhi's signature. The number and order of verses change from singer to singer. Differences from Bhajan Ganga (ours / theirs): कुँवर / कुमर; कुँवर / कुमर; कृष्ण / श्याम; मारत / मारो; चिर जीवो / जुग जुग जियो."
+}

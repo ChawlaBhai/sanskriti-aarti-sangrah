@@ -1,0 +1,68 @@
+{
+  "id": "keshav-kahi-na-jai",
+  "kind": "bhajan",
+  "god": "vishnu",
+  "also": [
+    "ram"
+  ],
+  "title": "केशव कहि न जाइ का कहिये",
+  "title_en": "Keshav Kahi Na Jai Ka Kahiye",
+  "alt": [
+    "keshav kahi na jaye ka kahiye",
+    "केसव कहि न जाइ"
+  ],
+  "lang": "awa",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 3,
+  "about": "भगवान की बनाई यह दुनिया इतनी अनोखी है कि कही नहीं जा सकती, बस मन में समझकर रह जाना पड़ता है।",
+  "about_en": "The world God has made is so strange that it cannot be told; one can only understand it silently in the heart.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "केशव, कहि न जाइ, का कहिये ।",
+        "देखत तव रचना विचित्र अति, समुझि मनहि मन रहिये ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "शून्य भीति पर चित्र, रंग नहि तनु बिनु लिखा चितेरे ।",
+        "धोये मिटे न मरै भीति, दुख पाइय एहि तनु हेरे ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "रविकर नीर बसै अति दारुन, मकर रूप तेहि माहीं ।",
+        "बदन हीन सो ग्रसै चराचर, पान करन जे जाहीं ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कोउ कह सत्य, झूठ कहे कोउ जुगल प्रबल कोउ मानै ।",
+        "तुलसीदास परिहरै तीनि भ्रम, सो आपुन पहिचानै ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/केशव,कहि_न_जाइ_-तुलसीदास"
+    },
+    {
+      "name": "परमार्थ सोपान, Hindi Wikisource",
+      "url": "https://hi.wikisource.org/wiki/परमार्थ_सोपान"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Tulsidas (died 1623). Vinay Patrika, pada 111. Philosophical in meaning, but well loved in satsang. Differences from परमार्थ सोपान, Hindi Wikisource (ours / theirs): जाइ / जाय; तनु / कर; मिटे / मिटर; मरै / मरड़; एहि / यहि; ग्रसै / ग्रसड़."
+}

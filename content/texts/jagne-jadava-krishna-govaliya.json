@@ -1,0 +1,65 @@
+{
+  "id": "jagne-jadava-krishna-govaliya",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "जागने जादवा कृष्ण गोवाळिया",
+  "title_en": "Jagne Jadava Krishna Govaliya",
+  "alt": [
+    "jagne jadva krishna govaliya",
+    "prabhatiya",
+    "जागने जादवा",
+    "tuj vina dhenma kon jashe"
+  ],
+  "lang": "gu",
+  "author": "नरसिंह मेहता",
+  "rank": 2,
+  "about": "नरसिंह मेहता का मशहूर प्रभातिया। उठो कृष्ण, तुम्हारे बिना गायें चराने कौन जाएगा?",
+  "about_en": "Narsinh Mehta's famous dawn song. Wake up, Krishna; without you who will take the cows out?",
+  "when": "सुबह-सुबह, ठाकुर जी को जगाते समय",
+  "days": [],
+  "festivals": [
+    "janmashtami"
+  ],
+  "mood": "prabhati",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "जागने जादवा कृष्ण गोवाळिया,",
+        "तुज विना धेनमां कुण जाशे?",
+        "त्रणसें ने साठ गोवाळ टोळे मळ्या,",
+        "वडो रे गोवाळियो कोण थाशे? ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दहीं तणां दहींथरां, घी तणां घेवरां,",
+        "कढियल दूध ते कुण पीशे?",
+        "हरि तार्यो हाथियो, काळीनाग नाथियो,",
+        "भूमिनो भार ते कुण लेशे? ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जमुनाजीना तीरे गौधण चरावतां,",
+        "मधुरीसी मोरली कुण वाशे?",
+        "भणे महेतो नरसैंयो, तारा गुण गाइ रीझिये,",
+        "बूडतां बांहेडी कोण सहाशे? ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "Gujarati Wikisource",
+      "url": "https://gu.wikisource.org/wiki/જાગને_જાદવા"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Narsinh Mehta (15th century). Gujarati text written in Devanagari letters. The Wikisource page prints two versions; the first is followed and two misspelt words (दहींथरां, जागने) are taken from the second."
+}

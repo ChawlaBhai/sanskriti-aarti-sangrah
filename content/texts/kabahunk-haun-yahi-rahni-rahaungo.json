@@ -1,0 +1,67 @@
+{
+  "id": "kabahunk-haun-yahi-rahni-rahaungo",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [],
+  "title": "कबहुँक हौं यहि रहनि रहौंगो",
+  "title_en": "Kabahunk Haun Yahi Rahni Rahaungo",
+  "alt": [
+    "kabahuk haun yahi rahni rahaungo",
+    "sant swabhav",
+    "vinay patrika 172"
+  ],
+  "lang": "awa",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 3,
+  "about": "मैं कब संतों जैसा जीवन जी पाऊँगा? जो मिले उसमें संतोष, सबका भला और कड़वी बात सुनकर भी शांत मन।",
+  "about_en": "When will I live like a saint? Content with what comes, doing good to all, and calm even when people speak harshly.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "कबहुँक हौं यहि रहनि रहौंगो ।",
+        "श्री रघुनाथ-कृपालु-कृपा तैं, संत सुभाव गहौंगो ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जथा लाभ संतोष सदा, काहू सों कछु न चहौंगो ।",
+        "परहित निरत निरंतर, मन क्रम बचन नेम निबहौंगो ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "परुष बचन अति दुसह स्रवन, सुनि तेहि पावक न दहौंगो ।",
+        "बिगत मान सम सीतल मन, पर-गुन नहिं दोष कहौंगो ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "परिहरि देहजनित चिंता दुख-सुख समबुद्धि सहौंगो ।",
+        "तुलसीदास प्रभु यहि पथ रहि अबिचल हरिभक्ति लहौंगो ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/कबहुंक_हौं_यहि_रहनि_रहौंगो_-तुलसीदास"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Tulsidas (died 1623). Vinay Patrika, pada 172."
+}

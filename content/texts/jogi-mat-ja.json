@@ -1,0 +1,71 @@
+{
+  "id": "jogi-mat-ja",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "जोगी मत जा",
+  "title_en": "Jogi Mat Ja",
+  "alt": [
+    "jogi mat ja mat ja",
+    "jogi mat jaa paanv padu mein tori",
+    "जोगी मत जा मत जा"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "मीरा अपने जोगी, यानी अपने प्रभु को रोकती हैं, मत जाओ, मुझे भी प्रेम की राह दिखाते जाओ।",
+  "about_en": "Meera begs her yogi, her Lord, not to leave, and to show her the path of love.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जोगी मत जा, मत जा, मत जा,",
+        "पाँइ परूँ मैं तेरी ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "प्रेम भक्ति को पैंडो न्यारो,",
+        "हम को गैल लगा जा ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अगर चन्दन की चिता रचाऊँ,",
+        "अपणे हाथ जला जा ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जल बल भई भस्म की ढेरी,",
+        "अपणे अंग लगा जा ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मीरा के प्रभु गिरधर नागर,",
+        "ज्योत में ज्योत मिला जा ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "परमार्थ सोपान, Hindi Wikisource",
+      "url": "https://hi.wikisource.org/wiki/परमार्थ_सोपान"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies."
+}

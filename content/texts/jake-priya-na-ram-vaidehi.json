@@ -1,0 +1,78 @@
+{
+  "id": "jake-priya-na-ram-vaidehi",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [
+    "sita"
+  ],
+  "title": "जाके प्रिय न राम बैदेही",
+  "title_en": "Jake Priya Na Ram Vaidehi",
+  "alt": [
+    "jaake priya na ram vaidehi",
+    "jake priya na ram baidehi",
+    "जाके प्रिय न राम वैदेही",
+    "tulsidas meera letter"
+  ],
+  "lang": "awa",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 2,
+  "about": "जिसे राम-सीता प्यारे न हों, उसका साथ छोड़ देना चाहिए, चाहे वह कितना ही अपना हो। कहते हैं तुलसीदास जी ने यह पद मीराबाई को लिखा था।",
+  "about_en": "If someone does not love Ram and Sita, leave their company, however dear they are. Tradition says Tulsidas wrote it in answer to Meerabai.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जाके प्रिय न राम बैदेही ।",
+        "सो छाँडिये कोटि बैरी सम, जद्यपि परम सनेही ॥"
+      ],
+      "meaning": "जिसे राम और सीता प्यारे न हों, उसे करोड़ों बैरियों जैसा मानकर छोड़ देना चाहिए, चाहे वह कितना ही प्यारा क्यों न हो।",
+      "meaning_en": "One who does not love Ram and Sita should be left like ten million enemies, even if deeply dear to us."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तज्यो पिता प्रहलाद, बिभीषन बंधु, भरत महतारी ।",
+        "बलि गुरु तज्यो, कंत ब्रज बनितनि भये मुद-मंगलकारी ॥"
+      ],
+      "n": 1,
+      "meaning": "प्रह्लाद ने पिता को छोड़ा, विभीषण ने भाई को, भरत ने माता को, बलि ने गुरु को और ब्रज की गोपियों ने पतियों को। इससे सबका भला और मंगल ही हुआ।",
+      "meaning_en": "Prahlad left his father, Vibhishan his brother, Bharat his mother, Bali his guru, and the women of Braj their husbands. It brought all of them only joy and good."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "नाते नेह राम के मनियत सुहृद सुसेव्य जहाँ लौं ।",
+        "अंजन कहा आँखि जेहि फूटे बहुतक कहाँ कहाँ लौं ॥"
+      ],
+      "n": 2,
+      "meaning": "जितने भी अपने और आदर के लायक लोग हैं, उनसे नाता राम के प्रेम के कारण ही माना जाता है। वह काजल किस काम का जिससे आँख ही फूट जाए? और ज़्यादा क्या कहूँ।",
+      "meaning_en": "All who are close to us and worthy of respect are so because of love for Ram. What use is a kajal that blinds the eye? What more can I say."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुलसी सो सब भाँति परमहित पूज्य प्रान तें प्यारो ।",
+        "जासों होय सनेह रामपद एतो मतो हमारो ॥"
+      ],
+      "n": 3,
+      "meaning": "तुलसीदास कहते हैं, वही सबसे बड़ा हितैषी, पूजनीय और प्राणों से प्यारा है जिसके साथ से राम के चरणों में प्रेम हो। यही हमारा मत है।",
+      "meaning_en": "Tulsidas says: whoever brings us to love Ram's feet is our truest friend, worthy of worship and dearer than life. This is what I believe."
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Tulsidas (died 1623). From the Vinay Patrika. The story that it answered a letter from Meerabai is a tradition, not an established fact."
+}

@@ -1,0 +1,68 @@
+{
+  "id": "janaki-jivan-ki-bali-jaihaun",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [
+    "sita"
+  ],
+  "title": "जानकी जीवन की बलि जैहौं",
+  "title_en": "Janaki Jivan Ki Bali Jaihaun",
+  "alt": [
+    "janki jeevan ki bali jaihon",
+    "जानकी जीवन की बलि जैहों"
+  ],
+  "lang": "awa",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 3,
+  "about": "कान, आँख, जीभ और सिर, सब अब राम के ही काम आएँगे। पूरे समर्पण का पद।",
+  "about_en": "Ears, eyes, tongue and head will now serve only Ram. A song of complete surrender.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जानकी जीवन की बलि जैहौं ।",
+        "चित कहै, राम सीय पद परिहरि अब न कहूँ चलि जैहौं ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "उपजी उर प्रतीति सपनेहुँ सुख, प्रभु-पद-बिमुख न पैहौं ।",
+        "मन समेत या तनु के बासिन्ह, इहै सिखावन दैहौं ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "स्रवननि और कथा नहिं सुनिहौं, रसना और न गैहौं ।",
+        "रोकिहौं नैन बिलोकत औरहिं सीस ईसही नैहौं ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "नातो नेह नाथ सों करि सब नातो नेह बहैहौं ।",
+        "यह छर भार ताहि तुलसी जग जाको दास कहैहौं ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/जानकी_जीवन_की_बलि_जैहों_-तुलसीदास"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Tulsidas (died 1623). Vinay Patrika, pada 104."
+}

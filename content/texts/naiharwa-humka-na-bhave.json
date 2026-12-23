@@ -1,0 +1,67 @@
+{
+  "id": "naiharwa-humka-na-bhave",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [
+    "ram"
+  ],
+  "title": "नैहरवा हमकाँ न भावै",
+  "title_en": "Naiharwa Humka Na Bhave",
+  "alt": [
+    "naiharwa hamka na bhave",
+    "naiharva",
+    "नैहरवा हम का न भावे"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 2,
+  "about": "यह संसार मायका है और प्रभु का घर ससुराल। कबीर कहते हैं, अब मुझे यह मायका अच्छा नहीं लगता।",
+  "about_en": "This world is the bride's parents' home and God's house is her true home. Kabir says: I no longer like it here.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "नैहरवा हमकाँ न भावै ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "साईं की नगरी परम अति सुंदर, जहँ कोई जाय न आवै ।",
+        "चाँद सूरज जहँ पवन न पानी, को सँदेस पहुँचावै ।",
+        "दरद यह साईं को सुनावै ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "आगे चलौं पंथ नहिं सूझै, पीछे दोष लगावै ।",
+        "केहि बिधि ससुरे जाउँ मोरी सजनी, बिरहा जोर जनावै ।",
+        "बिषै-रस नाच नचावै ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बिन सतगुरु अपनी नहिं कोई, जो यह राह बतावै ।",
+        "कहत कबीर सुनो भाई साधो, सुपने न पीतम पावै ।",
+        "तपन यह जिय की बुझावै ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies. From one scanned book only; a few broken letters were restored by sense (नैहरवा, जाउँ, बिषै-रस)."
+}

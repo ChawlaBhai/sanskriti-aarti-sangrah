@@ -1,0 +1,66 @@
+{
+  "id": "man-pachhitaihai-avsar-beete",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [],
+  "title": "मन पछितैहै अवसर बीते",
+  "title_en": "Man Pachhitaihai Avsar Beete",
+  "alt": [
+    "man pachitaihe avsar bite",
+    "मन पछितैहैं अवसर बीते"
+  ],
+  "lang": "awa",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 2,
+  "about": "समय निकल गया तो मन पछताएगा। यह अनमोल शरीर मिला है, अभी भगवान को याद कर ले।",
+  "about_en": "The mind will be sorry once the chance is gone. You have this rare human life; remember God now.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "मन पछितैहै अवसर बीते ।",
+        "दुर्लभ देह पाइ हरिपद भजु, करम, बचन अरु हीते ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सहसबाहु, दसबदन आदि नृप बचे न काल बलीते ।",
+        "हम हम करि धन-धाम सँवारे, अंत चले उठि रीते ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सुत-बनितादि जानि स्वारथरत न करु नेह सबही ते ।",
+        "अंतहु तोहिं तजेंगे पामर! तू न तजै अबही ते ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अब नाथहिं अनुरागु जागु जड़, त्यागु दुरासा जीते ।",
+        "बुझै न काम-अगिनि तुलसी कहुँ, बिषयभोग बहु घी ते ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/मन_पछितैहै_अवसर_बीते_-तुलसीदास"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Tulsidas (died 1623). Vinay Patrika, pada 198."
+}

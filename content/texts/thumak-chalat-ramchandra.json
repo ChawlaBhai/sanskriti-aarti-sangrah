@@ -1,0 +1,87 @@
+{
+  "id": "thumak-chalat-ramchandra",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [],
+  "title": "ठुमक चलत रामचंद्र",
+  "title_en": "Thumak Chalat Ramchandra",
+  "alt": [
+    "thumak chalat ram chandra",
+    "baajat paijaniya",
+    "ठुमक चलत रामचन्द्र बाजत पैंजनिया",
+    "ram bal leela"
+  ],
+  "lang": "awa",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 1,
+  "about": "नन्हे राम ठुमक-ठुमक कर चलते हैं और पैंजनियाँ बजती हैं। घर-घर में बच्चों को सुनाया जाने वाला प्यारा भजन।",
+  "about_en": "Little Ram toddles along and his anklets ring. A tender song sung to children in many homes.",
+  "when": "भजन-कीर्तन में, कभी भी",
+  "days": [],
+  "festivals": [
+    "ram-navami"
+  ],
+  "mood": "leela",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "ठुमक चलत रामचंद्र, बाजत पैंजनियाँ ॥"
+      ],
+      "meaning": "रामचंद्र जी ठुमक-ठुमक कर चल रहे हैं और उनकी पैंजनियाँ बज रही हैं।",
+      "meaning_en": "Little Ramchandra toddles along, and his anklets ring with each step."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "किलकि किलकि उठत धाय, गिरत भूमि लटपटाय ।",
+        "धाय मात गोद लेत, दशरथ की रनियाँ ॥"
+      ],
+      "n": 1,
+      "meaning": "वे किलकारी मारकर दौड़ते हैं और लड़खड़ाकर ज़मीन पर गिर जाते हैं। तब दशरथ जी की रानियाँ दौड़कर उन्हें गोद में उठा लेती हैं।",
+      "meaning_en": "He squeals and runs, stumbles and falls. Dasharath's queens rush up and gather him into their laps."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अंचल रज अंग झारि, विविध भाँति सो दुलारि ।",
+        "तन मन धन वारि वारि, कहत मृदु बचनियाँ ॥"
+      ],
+      "n": 2,
+      "meaning": "वे आँचल से उनके शरीर की धूल झाड़ती हैं और तरह-तरह से दुलार करती हैं। तन, मन, धन सब वार कर मीठे-मीठे बोल बोलती हैं।",
+      "meaning_en": "They wipe the dust from him with their saris and pet him in many ways. Offering him body, mind and wealth, they speak sweet words."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "विद्रुम से अरुण अधर, बोलत मुख मधुर मधुर ।",
+        "सुभग नासिका में चारु, लटकत लटकनियाँ ॥"
+      ],
+      "n": 3,
+      "meaning": "मूँगे जैसे लाल होंठों से वे मीठा-मीठा बोलते हैं। उनकी सुंदर नाक में नथनी का मोती झूल रहा है।",
+      "meaning_en": "With lips red as coral he prattles sweetly. A little ornament swings from his pretty nose."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुलसीदास अति आनंद, देख के मुखारविंद ।",
+        "रघुवर छबि के समान, रघुवर छबि बनियाँ ॥"
+      ],
+      "n": 4,
+      "meaning": "तुलसीदास जी उनका कमल जैसा मुख देखकर बहुत आनंद में हैं। राम की सुंदरता की बराबरी बस राम की ही सुंदरता कर सकती है।",
+      "meaning_en": "Tulsidas is filled with joy to see that lotus face. Only Ram's own beauty can be compared with Ram's beauty."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/10/title/thumak-chalat-raam-chandra"
+    },
+    {
+      "name": "BhaktiBharat",
+      "url": "https://www.bhaktibharat.com/bhajan/thumak-chalat-ramchandra"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Tulsidas (died 1623). The wording has passed through singers, and small changes such as रनियां / रनियाँ are common."
+}

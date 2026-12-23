@@ -1,0 +1,90 @@
+{
+  "id": "kaanch-hi-baans-ke-bahangiya",
+  "kind": "bhajan",
+  "god": "surya",
+  "also": [],
+  "title": "काँच ही बाँस के बहँगिया",
+  "title_en": "Kaanch Hi Baans Ke Bahangiya",
+  "alt": [
+    "kanch hi bans ke bahangiya bahangi lachakat jaye",
+    "chhath geet",
+    "छठ गीत",
+    "कांच ही बांस के बहंगिया"
+  ],
+  "lang": "hi",
+  "author": "लोकगीत",
+  "rank": 1,
+  "about": "छठ पूजा का सबसे प्यारा गीत। अर्घ्य का सामान बहँगी में सजाकर घाट की ओर ले जाते समय गाया जाता है।",
+  "about_en": "The best loved Chhath song, sung while offerings are carried to the river bank on a bamboo pole.",
+  "when": "छठ पूजा में, घाट जाते समय",
+  "days": [],
+  "festivals": [
+    "chhath"
+  ],
+  "mood": "utsav",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "काँच ही बाँस के बहँगिया ।",
+        "बहँगी लचकत जाय ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "होई ना बलम जी कहरिया ।",
+        "बहँगी घाटे पहुँचाय ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बाट जे पूछेला बटोहिया ।",
+        "बहँगी केकरा के जाय ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तू तो आन्हर होवे रे बटोहिया ।",
+        "बहँगी छठ मैया के जाय ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ऊँहवे जे बारी छठि मैया ।",
+        "बहँगी उनका के जाय ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "होई ना देवर जी कहरिया ।",
+        "बहँगी घाटे पहुँचाय ॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ऊँहवे जे बारी छठि मैया ।",
+        "बहँगी उनका के जाय ॥"
+      ],
+      "n": 6
+    }
+  ],
+  "sources": [
+    {
+      "name": "BhaktiBharat",
+      "url": "https://www.bhaktibharat.com/bhajan/chhath-kanch-hi-bans-ke-bahangiya"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Bhojpuri folk song, author unknown; filed under Hindi. Women add the names of husband, brother-in-law and sons in turn. The page has ओहरे and ऊंहवे for the same word; the second is used."
+}

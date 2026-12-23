@@ -1,0 +1,55 @@
+{
+  "id": "main-to-sanware-ke-rang-rachi",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "मैं तो साँवरे के रंग राची",
+  "title_en": "Main To Sanware Ke Rang Rachi",
+  "alt": [
+    "main to sanware ke rang ranchi",
+    "mein to sanwre ke rang rachi",
+    "मैं तो सांवरे के रंग रांची"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "मैं तो साँवरे के रंग में रंग गई। मीरा ने लोक-लाज छोड़कर घुँघरू बाँधे और नाचीं।",
+  "about_en": "I am dyed in the colour of the dark one. Leaving shame aside, Meera tied on her bells and danced.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "मैं तो साँवरे के रंग राची ।",
+        "साजि सिंगार बाँधि पग घुँघरू, लोक-लाज तजि नाची ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "गई कुमति, लई साधु की संगति, भगत-रूप भइ साँची ।",
+        "गाय गाय हरि के गुण निस दिन, काल-ब्याल सूँ बाँची ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "उण बिन सब जग खारो लागत, और बात सब काँची ।",
+        "मीरा श्रीगिरधरन लाल सूँ, भगति रसीली जाँची ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies."
+}

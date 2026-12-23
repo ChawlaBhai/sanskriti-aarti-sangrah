@@ -1,0 +1,94 @@
+{
+  "id": "barse-badariya-sawan-ki",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "बरसै बदरिया सावन की",
+  "title_en": "Barse Badariya Sawan Ki",
+  "alt": [
+    "barse badariya saavan ki",
+    "barsai badariya sawan ki",
+    "बरसे बदरिया सावन की",
+    "sawan bhajan"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 1,
+  "about": "सावन की बदली बरस रही है और मीरा को हरि के आने की आहट मिल गई है। सावन और झूलों का प्यारा भजन।",
+  "about_en": "The clouds of Sawan are raining, and Meera has heard that Hari is coming. A lovely song for the monsoon.",
+  "when": "सावन के महीने में",
+  "days": [],
+  "festivals": [
+    "sawan",
+    "hariyali-teej",
+    "janmashtami"
+  ],
+  "mood": "leela",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "बरसै बदरिया सावन की ।",
+        "सावन की मनभावन की ॥"
+      ],
+      "meaning": "सावन की बदली बरस रही है, मन को भाने वाले सावन की।",
+      "meaning_en": "The clouds of Sawan are raining, the Sawan that delights the heart."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सावन में उमग्यो मेरो मनवा ।",
+        "भनक सुनी हरि आवन की ॥"
+      ],
+      "n": 1,
+      "meaning": "सावन में मेरा मन उमंग से भर गया, क्योंकि मैंने हरि के आने की आहट सुनी।",
+      "meaning_en": "In Sawan my heart leapt up, for I heard a whisper that Hari is coming."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "उमड़ घुमड़ चहुँ दिस से आयो ।",
+        "दामण दमके झर लावन की ॥"
+      ],
+      "n": 2,
+      "meaning": "बादल चारों ओर से उमड़-घुमड़ कर आए। बिजली चमक रही है और झड़ी लग गई है।",
+      "meaning_en": "The clouds came swelling from every side. Lightning flashes and the rain pours down."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "नान्हीं नान्हीं बूँदन मेहा बरसै ।",
+        "सीतल पवन सुहावन की ॥"
+      ],
+      "n": 3,
+      "meaning": "नन्ही-नन्ही बूँदों से मेह बरस रहा है और ठंडी, सुहानी हवा चल रही है।",
+      "meaning_en": "Rain falls in tiny drops, and a cool, pleasant breeze blows."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मीरा के प्रभु गिरधर नागर ।",
+        "आनन्द मंगल गावन की ॥"
+      ],
+      "n": 4,
+      "meaning": "मीरा के प्रभु गिरधर नागर आ रहे हैं, यह आनंद और मंगल गाने का समय है।",
+      "meaning_en": "Meera's Lord Giridhar Nagar is coming; it is time to sing songs of joy."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/बरसै_बदरिया_सावन_की_-मीरां"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/169/title/barse-badariya-sawan-ki-meera-bhajan"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies. Differences from Bhajan Ganga (ours / theirs): भनक / झनक; दिस / देस; दामण दमके / दामिनी धमके; नान्हीं नान्हीं / नन्हे नन्हे; मेहा / मेघा."
+}

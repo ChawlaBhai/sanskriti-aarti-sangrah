@@ -1,0 +1,59 @@
+{
+  "id": "udho-karman-ki-gati-nyari",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "ऊधौ कर्मन की गति न्यारी",
+  "title_en": "Udho Karman Ki Gati Nyari",
+  "alt": [
+    "udho karman ki gati nyari",
+    "karam ki gati nyari",
+    "ऊधो करमन की गति न्यारी"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 2,
+  "about": "कर्मों की चाल अनोखी है। नदियाँ मीठी हैं पर सागर खारा, बगुला सफ़ेद है पर कोयल काली।",
+  "about_en": "The way of karma is strange. The rivers are sweet but the sea is salty; the heron is white but the koel is black.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "ऊधौ, कर्मन की गति न्यारी ।",
+        "सब नदियाँ जल भरि-भरि रहियाँ, सागर केहि बिध खारी ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "उज्ज्वल पंख दिये बगुला को, कोयल केहि गुन कारी ।",
+        "सुन्दर नयन मृगा को दीन्हे, बन-बन फिरत उजारी ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मूरख-मूरख राजे कीन्हे, पंडित फिरत भिखारी ।",
+        "सूर श्याम मिलने की आसा, छिन-छिन बीतत भारी ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/ऊधौ,_कर्मन_की_गति_न्यारी_-सूरदास"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century). Also sung with Meera's signature in a longer folk form; this is the Surdas version."
+}

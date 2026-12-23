@@ -1,0 +1,83 @@
+{
+  "id": "boojhat-shyam-kaun-tu-gori",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [
+    "radha"
+  ],
+  "title": "बूझत श्याम कौन तू गोरी",
+  "title_en": "Boojhat Shyam Kaun Tu Gori",
+  "alt": [
+    "bujhat shyam kaun tu gori",
+    "radha krishna first meeting",
+    "बूझत स्याम कौन तू गोरी"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 2,
+  "about": "राधा और कृष्ण की पहली मुलाकात। श्याम पूछते हैं, गोरी तुम कौन हो? और बातों-बातों में मन मोह लेते हैं।",
+  "about_en": "Radha and Krishna's first meeting. Shyam asks: who are you, fair one? And with his talk he wins her heart.",
+  "when": "भजन-कीर्तन में, कभी भी",
+  "days": [],
+  "festivals": [
+    "radha-ashtami",
+    "janmashtami"
+  ],
+  "mood": "leela",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "बूझत श्याम कौन तू गोरी ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कहाँ रहति काकी है बेटी ।",
+        "देखी नहीं कहूँ ब्रज खोरी ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "काहे कौं हम ब्रजतन आवति ।",
+        "खेलति रहति आपनी पौरी ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सुनत रहति स्रवननि नंद ढोटा ।",
+        "करत फिरत माखन दधि चोरी ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुम्हरो कहा चोरि हम लैहैं ।",
+        "खेलन चलौ संग मिलि जोरी ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सूरदास प्रभु रसिक सिरोमनि ।",
+        "बातनि भुरइ राधिका भोरी ॥"
+      ],
+      "n": 5
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/34184/title/bujhat-sham-kon-tun-gori"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Surdas (16th century)."
+}

@@ -1,0 +1,76 @@
+{
+  "id": "beet-gaye-din-bhajan-bina-re",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [
+    "guru"
+  ],
+  "title": "बीत गये दिन भजन बिना रे",
+  "title_en": "Beet Gaye Din Bhajan Bina Re",
+  "alt": [
+    "beet gaye din bhajan bina re",
+    "बीत गए दिन भजन बिना रे"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 2,
+  "about": "बचपन खेल में गया, जवानी घमंड में। भजन के बिना ही दिन बीत गए।",
+  "about_en": "Childhood went in play and youth in pride. The days have passed without singing to God.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "बीत गये दिन भजन बिना रे ।",
+        "भजन बिना रे, भजन बिना रे ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बाल अवस्था खेल गँवायो ।",
+        "जब यौवन तब मान घना रे ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "लाहे कारण मूल गँवायो ।",
+        "अजहुँ न गयी मन की तृष्णा रे ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कहत कबीर सुनो भई साधो ।",
+        "पार उतर गये संत जना रे ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/बीत_गये_दिन_भजन_बिना_रे_-कबीर"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/55/title/beet-gaye-din-bhajan-bina-re"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies. Other readings in the printed books (ours / theirs): जब यौवन / जब जवानि."
+}

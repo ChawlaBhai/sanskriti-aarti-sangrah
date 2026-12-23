@@ -1,0 +1,129 @@
+{
+  "id": "nand-ke-anand-bhayo",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "नंद के आनंद भयो जय कन्हैया लाल की",
+  "title_en": "Nand Ke Anand Bhayo Jai Kanhaiya Lal Ki",
+  "alt": [
+    "nand ke anand bhayo jai kanhaiya lal ki",
+    "hathi ghoda palki",
+    "नन्द के आनंद भयो",
+    "हाथी घोड़ा पालकी",
+    "janmashtami dhun"
+  ],
+  "lang": "braj",
+  "author": "ब्रज का लोकगीत",
+  "rank": 1,
+  "about": "जन्माष्टमी की आधी रात को हर मंदिर और घर में गूँजने वाली बधाई, हाथी घोड़ा पालकी, जय कन्हैया लाल की।",
+  "about_en": "The cry of joy that fills every temple and home at midnight on Janmashtami.",
+  "when": "जन्माष्टमी की आधी रात को, कृष्ण जन्म के समय",
+  "days": [],
+  "festivals": [
+    "janmashtami"
+  ],
+  "mood": "utsav",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "आनंद उमंग भयो, जय हो नंद लाल की ।",
+        "नंद के आनंद भयो, जय कन्हैया लाल की ॥"
+      ],
+      "meaning": "चारों ओर आनंद और उमंग है, नंद लाल की जय हो। नंद बाबा के घर आनंद हुआ है, कन्हैया लाल की जय।",
+      "meaning_en": "Joy and excitement are everywhere; hail Nand's darling. There is joy in Nand's house; hail Kanhaiya."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ब्रज में आनंद भयो, जय यशोदा लाल की ।",
+        "हाथी घोड़ा पालकी, जय कन्हैया लाल की ॥"
+      ],
+      "n": 1,
+      "meaning": "ब्रज में आनंद छाया है, यशोदा के लाल की जय। हाथी, घोड़े और पालकी सजे हैं, कन्हैया लाल की जय।",
+      "meaning_en": "There is joy in Braj; hail Yashoda's son. Elephants, horses and palanquins are ready; hail Kanhaiya."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जय हो नंदलाल की, जय यशोदा लाल की ।",
+        "गोकुल में आनंद भयो, जय कन्हैया लाल की ॥"
+      ],
+      "n": 2,
+      "meaning": "नंदलाल की जय, यशोदा के लाल की जय। गोकुल में आनंद हुआ है, कन्हैया लाल की जय।",
+      "meaning_en": "Hail Nand's son, hail Yashoda's son. There is joy in Gokul; hail Kanhaiya."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कोटि ब्रह्माण्ड के अधिपति लाल की ।",
+        "हाथी घोड़ा पालकी, जय कन्हैया लाल की ॥"
+      ],
+      "n": 3,
+      "meaning": "करोड़ों ब्रह्मांडों के स्वामी इस लाल की जय। हाथी, घोड़े और पालकी सजे हैं, कन्हैया लाल की जय।",
+      "meaning_en": "Hail this child who is lord of countless worlds. Elephants, horses and palanquins are ready; hail Kanhaiya."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "गौ चराने आये, जय हो पशुपाल की ।",
+        "गोकुल में आनंद भयो, जय कन्हैया लाल की ॥"
+      ],
+      "n": 4,
+      "meaning": "वे गायें चराने आए हैं, पशुओं के पालनहार की जय हो। गोकुल में आनंद हुआ है, कन्हैया लाल की जय।",
+      "meaning_en": "He has come to graze the cows; hail the keeper of the herds. There is joy in Gokul; hail Kanhaiya."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पूनम के चाँद जैसी शोभा है बाल की ।",
+        "हाथी घोड़ा पालकी, जय कन्हैया लाल की ॥"
+      ],
+      "n": 5,
+      "meaning": "इस बालक की शोभा पूनम के चाँद जैसी है। हाथी, घोड़े और पालकी सजे हैं, कन्हैया लाल की जय।",
+      "meaning_en": "The child's beauty is like the full moon. Elephants, horses and palanquins are ready; hail Kanhaiya."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भक्तों के आनंदकंद, जय यशोदा लाल की ।",
+        "हाथी घोड़ा पालकी, जय कन्हैया लाल की ॥"
+      ],
+      "n": 6,
+      "meaning": "भक्तों को आनंद देने वाले यशोदा के लाल की जय। हाथी, घोड़े और पालकी सजे हैं, कन्हैया लाल की जय।",
+      "meaning_en": "Hail Yashoda's son, the joy of his devotees. Elephants, horses and palanquins are ready; hail Kanhaiya."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जय हो यशोदा लाल की, जय हो गोपाल की ।",
+        "गोकुल में आनंद भयो, जय कन्हैया लाल की ॥"
+      ],
+      "n": 7,
+      "meaning": "यशोदा के लाल की जय, गोपाल की जय। गोकुल में आनंद हुआ है, कन्हैया लाल की जय।",
+      "meaning_en": "Hail Yashoda's son, hail Gopal. There is joy in Gokul; hail Kanhaiya."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "आनंद से बोलो सब जय हो ब्रज लाल की ।",
+        "हाथी घोड़ा पालकी, जय कन्हैया लाल की ॥"
+      ],
+      "n": 8,
+      "meaning": "सब आनंद से बोलो, ब्रज के लाल की जय। हाथी, घोड़े और पालकी सजे हैं, कन्हैया लाल की जय।",
+      "meaning_en": "Say it with joy, everyone: hail the darling of Braj. Elephants, horses and palanquins are ready; hail Kanhaiya."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/466/title/nand-ke-aanand-bhayo-jai-kanhayiaa-laal-ki-janamashtmi-bhajan"
+    },
+    {
+      "name": "BhaktiBharat",
+      "url": "https://www.bhaktibharat.com/bhajan/nand-ke-anand-bhayo"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Braj folk song, author unknown. The source repeats the same couplets many times in changing order; each couplet is given once."
+}

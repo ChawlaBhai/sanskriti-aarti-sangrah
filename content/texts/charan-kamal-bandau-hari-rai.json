@@ -1,0 +1,57 @@
+{
+  "id": "charan-kamal-bandau-hari-rai",
+  "kind": "bhajan",
+  "god": "vishnu",
+  "also": [
+    "krishna"
+  ],
+  "title": "चरन कमल बंदौ हरि राई",
+  "title_en": "Charan Kamal Bandau Hari Rai",
+  "alt": [
+    "charan kamal bando hari rai",
+    "चरण कमल बंदौ हरि राई",
+    "sursagar"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 1,
+  "about": "सूरसागर का पहला पद। भगवान की कृपा से लँगड़ा पर्वत लाँघ जाता है और अंधे को सब दिखने लगता है।",
+  "about_en": "The opening song of the Sursagar. By God's grace the lame cross mountains and the blind see everything.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "चरन कमल बंदौ हरि राई ।",
+        "जाकी कृपा पंगु गिरि लंघै, आँधर कों सब कछु दरसाई ॥"
+      ],
+      "meaning": "मैं हरि के कमल जैसे चरणों की वंदना करता हूँ। उनकी कृपा से लँगड़ा पहाड़ लाँघ जाता है और अंधे को सब कुछ दिखने लगता है।",
+      "meaning_en": "I bow to the lotus feet of Lord Hari. By his grace the lame cross mountains and the blind see everything."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बहिरो सुनै, मूक पुनि बोलै, रंक चले सिर छत्र धराई ।",
+        "सूरदास स्वामी करुनामय, बार-बार बंदौं तेहि पाई ॥"
+      ],
+      "n": 1,
+      "meaning": "बहरा सुनने लगता है, गूँगा फिर बोलने लगता है और गरीब सिर पर छत्र धरकर चलता है। सूरदास कहते हैं, मेरे स्वामी करुणा से भरे हैं, मैं बार-बार उनके चरणों की वंदना करता हूँ।",
+      "meaning_en": "The deaf hear, the mute speak again, and the poor walk under a royal umbrella. Surdas says: my master is full of mercy, and I bow to those feet again and again."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/चरन_कमल_बंदौ_हरि_राई_-सूरदास"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century). Surdas's opening verse of the Sursagar; short by nature."
+}

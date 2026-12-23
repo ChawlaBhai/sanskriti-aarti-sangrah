@@ -1,0 +1,71 @@
+{
+  "id": "deenbandhu-deenanath-meri-tan-heriye",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [
+    "krishna"
+  ],
+  "title": "दीनबंधु दीनानाथ",
+  "title_en": "Deenbandhu Deenanath",
+  "alt": [
+    "deen bandhu dinanath meri tan heriye",
+    "दीनबन्धु दीनानाथ मलूकदास"
+  ],
+  "lang": "hi",
+  "author": "संत मलूकदास",
+  "rank": 2,
+  "about": "हे दीनों के नाथ, मेरी ओर देखिए। न भाई-बंधु है, न पैसा, अब तो राम ही मेरे मालिक हैं।",
+  "about_en": "Lord of the poor, look towards me. I have no kin and no money; Ram alone is my master now.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "दीनबंधु दीनानाथ, मेरी तन हेरिये ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भाई नाहिं, बंधु नाहिं, कुटुम-परिवार नाहिं ।",
+        "ऐसा कोई मित्र नाहिं, जाके ढिग जाइये ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सोने की सलैया नाहिं, रूपे का रुपैया नाहिं,",
+        "कौड़ी-पैसा गाँठ नाहिं, जासे कछु लीजिये ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "खेती नाहिं, बारी नाहिं, बनिज-ब्योपार नाहिं,",
+        "ऐसा कोई साहु नाहिं, जासों कछु माँगिये ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कहत मलूकदास छोड़ि दे पराई आस,",
+        "राम धनी पाइ के अब काकी सरन जाइये ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Sant Malukdas (17th century)."
+}

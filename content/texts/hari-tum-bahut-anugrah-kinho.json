@@ -1,0 +1,76 @@
+{
+  "id": "hari-tum-bahut-anugrah-kinho",
+  "kind": "bhajan",
+  "god": "vishnu",
+  "also": [
+    "ram"
+  ],
+  "title": "हरि तुम बहुत अनुग्रह कीन्हों",
+  "title_en": "Hari Tum Bahut Anugrah Kinho",
+  "alt": [
+    "hari tum bahut anugrah kinhon",
+    "हरि तुम बहुत अनुग्रह कीन्हो"
+  ],
+  "lang": "awa",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 2,
+  "about": "हे हरि, आपने यह दुर्लभ मनुष्य शरीर देकर बहुत बड़ी कृपा की है। आभार और विनती का पद।",
+  "about_en": "Hari, you have been so kind in giving me this rare human body. A song of thanks and of asking.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "हरि! तुम बहुत अनुग्रह कीन्हों ।",
+        "साधन-धाम बिबुध दुरलभ तनु, मोहि कृपा करि दीन्हों ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कोटिहुँ मुख कहि जात न प्रभु के, एक एक उपकार ।",
+        "तदपि नाथ कछु और माँगिहौं, दीजै परम उदार ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बिषय-बारि मन-मीन भिन्न नहिं होत कबहुँ पल एक ।",
+        "ताते सहौं बिपति अति दारुन, जनमत जोनि अनेक ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कृपा डोरि बनसी पद अंकुस, परम प्रेम-मृदु चारो ।",
+        "एहि बिधि बेगि हरहु मेरो दुख, कौतुक राम तिहारो ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हैं श्रुति बिदित उपाय सकल सुर, केहि केहि दीन निहोरै ।",
+        "तुलसीदास यहि जीव मोह रजु, जोइ बाँध्यो सोइ छोरै ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/हरि!_तुम_बहुत_अनुग्रह_किन्हों_-तुलसीदास"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/17133/title/hari-tum-bahut-anugrah-kinhaun"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Tulsidas (died 1623). Vinay Patrika, pada 102. Differences from Bhajan Ganga (ours / theirs): मृदु / मृत्यु; बेगि / बेधि; राम / नाम; जोइ बाँध्यो / जेहि बाँध्यौ."
+}

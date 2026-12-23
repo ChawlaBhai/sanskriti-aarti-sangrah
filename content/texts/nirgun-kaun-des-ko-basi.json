@@ -1,0 +1,60 @@
+{
+  "id": "nirgun-kaun-des-ko-basi",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "निरगुन कौन देस कौ बासी",
+  "title_en": "Nirgun Kaun Des Ko Basi",
+  "alt": [
+    "nirgun kaun desh ko vasi",
+    "bhramar geet",
+    "निर्गुण कौन देश को वासी",
+    "भ्रमरगीत"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 2,
+  "about": "गोपियाँ ऊधो से भोलेपन में पूछती हैं, तुम्हारा निर्गुण किस देश का रहने वाला है? उसके माँ-बाप कौन हैं?",
+  "about_en": "The gopis innocently ask Udho: which country does your formless God live in? Who are his mother and father?",
+  "when": "भजन-कीर्तन में, कभी भी",
+  "days": [],
+  "festivals": [],
+  "mood": "leela",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "निरगुन कौन देस कौ बासी ।",
+        "मधुकर, कहि समुझाइ, सौंह दै बूझति साँच न हाँसी ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "को है जनक, जननि को कहियत, कौन नारि को दासी ।",
+        "कैसो बरन, भेष है कैसो, केहि रस में अभिलाषी ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पावैगो पुनि कियो आपुनो जो रे कहैगो गाँसी ।",
+        "सुनत मौन ह्वै रह्यौ ठगो-सौ सूर सबै मति नासी ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/निरगुन_कौन_देश_कौ_बासी_-सूरदास"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century)."
+}

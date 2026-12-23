@@ -1,0 +1,78 @@
+{
+  "id": "chalna-hai-door-musafir",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [],
+  "title": "चलना है दूर मुसाफिर",
+  "title_en": "Chalna Hai Door Musafir",
+  "alt": [
+    "chalna hai dur musafir kahe sove re",
+    "चलना है दूर मुसाफिर काहे सोवे रे"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 2,
+  "about": "मुसाफिर, दूर जाना है, क्यों सो रहा है? रास्ता कठिन है और अकेले चलना है।",
+  "about_en": "Traveller, the road is long; why are you sleeping? The way is hard and you must walk it alone.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "चलना है दूर मुसाफिर, काहे सोवे रे ।",
+        "काहे सोवे रे, मुसाफिर, काहे सोवे रे ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "चेत-अचेत नर सोच बावरे ।",
+        "बहुत नींद मत सोवे रे ।",
+        "काम-क्रोध-मद-लोभ में फँसकर ।",
+        "उमरिया काहे खोवे रे ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सिर पर माया मोह की गठरी ।",
+        "संग दूत तेरे होवे रे ।",
+        "सो गठरी तोरी बीच में छिन गई ।",
+        "मूँड पकड़ कहाँ रोवे रे ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "रस्ता तो दूर कठिन है ।",
+        "चल अब अकेला होवे रे ।",
+        "संग साथ तेरे कोई ना चलेगा ।",
+        "काके डगरिया जोवे रे ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "नदिया गहरी, नाव पुरानी ।",
+        "केही विधि पार तू होवे रे ।",
+        "कहे कबीर सुनो भाई साधो ।",
+        "ब्याज धो के मूल मत खोवे रे ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/1204/title/chalna-hai-door-musafir-kahe-sowe-re-Kabir-Das-bhajan-with-hindi-lyrics-by-Hari-Om-Sharan"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies. Sung with Kabir's signature."
+}

@@ -1,0 +1,72 @@
+{
+  "id": "hari-tum-haro-jan-ki-peer",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [
+    "narasimha",
+    "vishnu"
+  ],
+  "title": "हरि तुम हरो जन की भीर",
+  "title_en": "Hari Tum Haro Jan Ki Peer",
+  "alt": [
+    "hari tum haro jan ki bhir",
+    "hari tum haro jan ki pir",
+    "हरि तुम हरो जन की भीर"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 1,
+  "about": "हे हरि, अपने भक्तों का कष्ट दूर कीजिए। द्रौपदी, प्रह्लाद और गजराज की तरह हमारी भी सुनिए।",
+  "about_en": "Hari, take away your people's troubles. Hear us as you heard Draupadi, Prahlad and the elephant king.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "हरि तुम हरो जन की भीर ।",
+        "द्रोपदी की लाज राखी, तुम बढ़ायो चीर ॥"
+      ],
+      "meaning": "हे हरि, अपने भक्तों का संकट दूर कीजिए। आपने द्रौपदी की लाज रखी और उसका चीर बढ़ाया।",
+      "meaning_en": "Hari, take away the troubles of your people. You saved Draupadi's honour and made her cloth endless."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भक्त कारण रूप नरहरि, धरयो आप शरीर ।",
+        "हिरणकश्यप मार दीन्हों, धरयो नाहिंन धीर ॥"
+      ],
+      "n": 1,
+      "meaning": "भक्त प्रह्लाद के लिए आपने नरसिंह का रूप धरा। हिरण्यकशिपु को मारने में आपने ज़रा भी देर नहीं की।",
+      "meaning_en": "For your devotee you took the form of Narasimha. You slew Hiranyakashipu without a moment's wait."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बूड़ते गजराज राखे, कियो बाहर नीर ।",
+        "दासि मीरा लाल गिरिधर, दुःख जहाँ तहँ पीर ॥"
+      ],
+      "n": 2,
+      "meaning": "डूबते हुए गजराज को आपने पानी से बाहर निकाला। दासी मीरा कहती है, हे गिरिधर लाल, जहाँ-जहाँ दुख है वहाँ पीड़ा दूर कीजिए।",
+      "meaning_en": "You pulled the drowning elephant out of the water. Servant Meera says: Giridhar, wherever there is sorrow, there is pain for you to remove."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/हरि_तुम_हरो_जन_की_भीर_-मीरां"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies. Printed books read जन की भीर in the first line; many singers say जन की पीर. Other readings in the printed books (ours / theirs): तुम बढ़ायो / तुरत बढ़ायो; हिरणकश्यप मार दीन्हों / हिरणाकुस मारि लीन्हों."
+}

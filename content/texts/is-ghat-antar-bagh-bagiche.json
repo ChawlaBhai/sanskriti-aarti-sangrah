@@ -1,0 +1,72 @@
+{
+  "id": "is-ghat-antar-bagh-bagiche",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [],
+  "title": "इस घट अंतर बाग-बगीचे",
+  "title_en": "Is Ghat Antar Bagh Bagiche",
+  "alt": [
+    "is ghat antar baag bagiche",
+    "या घट भीतर बाग बगीचे",
+    "ya ghat bheetar"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 3,
+  "about": "बाग-बगीचे, सागर, तारे और स्वयं मालिक, सब इसी शरीर के भीतर हैं।",
+  "about_en": "Gardens, seas, stars and the Lord himself are all within this body.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "इस घट अंतर बाग-बगीचे,",
+        "इसी में सिरजनहारा ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "इस घट अंतर सात समुंदर,",
+        "इसी में नौ लख तारा ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "इस घट अंतर पारस मोती,",
+        "इसी में परखनहारा ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "इस घट अंतर अनहद गरजै,",
+        "इसी में उठत फुहारा ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कहत कबीर सुनो भाई साधो,",
+        "इसी में साँईं हमारा ॥"
+      ],
+      "n": 5
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hindwi",
+      "url": "https://www.hindwi.org/pad/is-ghat-antar-bagh-baghiche-kabir-pad"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies."
+}

@@ -1,0 +1,88 @@
+{
+  "id": "aaj-ram-ji-se-khelab-hori-sakhi",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [
+    "sita"
+  ],
+  "title": "आज राम जी से खेलब होरी सखी",
+  "title_en": "Aaj Ram Ji Se Khelab Hori Sakhi",
+  "alt": [
+    "aaj ram ji se khelab hori",
+    "avadh holi",
+    "अवध की होली",
+    "bhojpuri holi",
+    "mahendar misir"
+  ],
+  "lang": "hi",
+  "author": "महेंदर मिसिर",
+  "rank": 3,
+  "about": "अयोध्या में सखियाँ राम जी के संग होली खेलने की तैयारी कर रही हैं। भोजपुरी की मीठी होली।",
+  "about_en": "Friends in Ayodhya get ready to play Holi with Ram. A sweet Bhojpuri Holi song.",
+  "when": "फागुन और होली में",
+  "days": [],
+  "festivals": [
+    "holi"
+  ],
+  "mood": "utsav",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "आज राम जी से खेलब होरी सखी ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "लाल गुलाल कुमकुमा केसर,",
+        "अबिर लिए भर झोरी ।",
+        "राम लखन पर अबिर लगइहों,",
+        "पीतांबर रंग बोरी ।",
+        "फँसाइब प्रेम के डोरी ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ढोल ताल करताल बजावत,",
+        "होरी खेलत बरजोरी ।",
+        "गाई बजाई रिझावत उनके ।",
+        "गाल गुलाल मलो री ।",
+        "कहत चलऽ होरी होरी ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बड़े भाग सखी फागुन आईल,",
+        "सभ मिली आज चलोरी ।",
+        "कंचन थार सँवार सखी री,",
+        "छिप के चलो खोरी-खोरी ।",
+        "रंग केसर की चोरी ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सरजुग तीर अयोध्या नगरी,",
+        "वन प्रमोद निरखोरी ।",
+        "पिचकारिन की धूम मची है,",
+        "द्विज महेन्द्र घनघोरी ।",
+        "होरी चहुँ ओर मचो री ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "Wikisource",
+      "url": "https://wikisource.org/wiki/आज_राम_जी_से_खेलब_होरी_सखी"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Mahendra Misir (1886-1946). Bhojpuri; filed under Hindi."
+}

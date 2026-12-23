@@ -1,0 +1,78 @@
+{
+  "id": "koi-kahiyo-re-prabhu-aavan-ki",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "कोई कहियौ रे प्रभु आवन की",
+  "title_en": "Koi Kahiyo Re Prabhu Aavan Ki",
+  "alt": [
+    "koi kahiyo re prabhu aawan ki",
+    "कोई कहियो रे प्रभु आवन की"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "कोई तो आकर कह दे कि प्रभु आ रहे हैं। पंख होते तो मीरा उड़कर पहुँच जातीं।",
+  "about_en": "If only someone would say that the Lord is coming! Had she wings, Meera would fly to him.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "कोई कहियौ रे प्रभु आवन की ।",
+        "आवन की मनभावन की ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "आप न आवै लिख नहिं भेजै ।",
+        "बाण पड़ी ललचावन की ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ए दोउ नैण कह्यो नहिं मानै ।",
+        "नदियाँ बहै जैसे सावन की ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कहा करूँ कछु नहिं बस मेरो ।",
+        "पाँख नहीं उड़ जावन की ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मीरा कहै प्रभु कब रे मिलोगे ।",
+        "चेरी भइ हूँ तेरे दाँवन की ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/कोई_कहियौ_रे_-मीरां"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/17710/title/koi-kahiyo-re-prabhu-aawan-ki"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies. Differences from Bhajan Ganga (ours / theirs): कहियौ / कहियो; भेजै / बेजे; दोउ नैण कह्यो / दो नैना कहो; दाँवन / दामन."
+}

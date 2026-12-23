@@ -1,0 +1,51 @@
+{
+  "id": "sesh-ganesh-mahesh-dinesh",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "सेस गनेस महेस दिनेस",
+  "title_en": "Sesh Ganesh Mahesh Dinesh",
+  "alt": [
+    "sesh mahesh ganesh dinesh",
+    "शेष गणेश महेश दिनेश",
+    "chhachhiya bhari chhachh pe naach nachave",
+    "savaiya"
+  ],
+  "lang": "braj",
+  "author": "रसखान",
+  "rank": 1,
+  "about": "जिनका पार शेष, गणेश और वेद भी नहीं पाते, उन्हीं कृष्ण को गोपियाँ ज़रा सी छाछ के लिए नचाती हैं।",
+  "about_en": "Even Shesh, Ganesh and the Vedas cannot fathom Krishna, yet the cowherd girls make him dance for a little buttermilk.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [
+    "janmashtami"
+  ],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "सेस गनेस महेस दिनेस, सुरेसहु जाहि निरंतर गावैं ।",
+        "जाहि अनादि अनंत अखण्ड, अछेद अभेद सुबेद बतावैं ।",
+        "नारद से सुक व्यास रटें, पचिहारे तऊ पुनि पार न पावैं ।",
+        "ताहि अहीर की छोहरियाँ, छछिया भरि छाछ पै नाच नचावैं ॥"
+      ],
+      "n": 1,
+      "meaning": "शेषनाग, गणेश, शिव, सूर्य और इंद्र जिनके गुण सदा गाते हैं, जिन्हें वेद अनादि, अनंत, अखंड और अभेद बताते हैं, नारद, शुक और व्यास जिनका नाम रटते-रटते थक गए पर पार न पा सके, उन्हीं को अहीरों की लड़कियाँ कटोरी भर छाछ के लिए नाच नचाती हैं।",
+      "meaning_en": "Shesh, Ganesh, Shiv, the Sun and Indra sing of him without end. The Vedas call him without beginning or end, whole and beyond division. Narad, Shuk and Vyas repeated his name until they tired, yet never reached the far shore. And the cowherd girls make him dance for a small bowl of buttermilk."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/मानुस_हौं_तो_वही_-रसखान"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Raskhan (16th-17th century). One savaiya, complete in four lines. The printed reading रटें and तऊ replaces रहे and तू of the web page."
+}

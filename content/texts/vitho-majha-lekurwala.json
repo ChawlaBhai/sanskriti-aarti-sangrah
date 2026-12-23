@@ -1,0 +1,87 @@
+{
+  "id": "vitho-majha-lekurwala",
+  "kind": "bhajan",
+  "god": "vitthal",
+  "also": [],
+  "title": "विठो माझा लेकुरवाळा",
+  "title_en": "Vitho Majha Lekurwala",
+  "alt": [
+    "vitho maza lekurvala",
+    "vithu majha lekurwala",
+    "विठू माझा लेकुरवाळा"
+  ],
+  "lang": "mr",
+  "author": "संत जनाबाई",
+  "rank": 2,
+  "about": "विठोबा को संत जनाबाई बाल-बच्चों वाला पिता कहती हैं, जिनके कंधे, गोद और हाथों में सारे संत खेल रहे हैं।",
+  "about_en": "Sant Janabai sees Vithoba as a father of many children, with all the saints on his shoulders, lap and hands.",
+  "when": "भजन-कीर्तन में, कभी भी",
+  "days": [],
+  "festivals": [
+    "ashadhi-ekadashi",
+    "ekadashi"
+  ],
+  "mood": "leela",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "विठो माझा लेकुरवाळा ।",
+        "संगे लेकुरांचा मेळा ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "निवृत्ति हा खांद्यावरी ।",
+        "सोपानाचा हात धरी ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पुढें चाले ज्ञानेश्वर ।",
+        "मागें मुक्ताई सुंदर ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "गोरा कुंभार मांडीवरी,",
+        "चोखा जीवा बरोबरी ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "वंका कडियेवरी ।",
+        "नामा करांगुळी धरी ॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जनी म्हणे गोपाळा ।",
+        "करी भक्तांचा सोहळा ॥"
+      ],
+      "n": 6
+    }
+  ],
+  "sources": [
+    {
+      "name": "वारकरी भजनसंग्रह, Dandekar (archive.org scan)",
+      "url": "https://archive.org/details/sfMk_varkari-bhajan-sangrah-by-dandekar-dandekar-dharmik-vangmay-prakashan-mandal-puna"
+    },
+    {
+      "name": "संत नामदेव गाथा (archive.org scan)",
+      "url": "https://archive.org/details/sant-namdev-gatha"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Sant Janabai (14th century). The Namdev Gatha print reads एकनाथ खांद्यावरी, कबिराचा हात धरी in the second verse. That cannot be Janabai's own wording, as both lived after her, so the Varkari reading (निवृत्ति, सोपान) is kept. Both books are on archive.org, so this counts as one source."
+}

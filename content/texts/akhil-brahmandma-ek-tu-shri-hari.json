@@ -1,0 +1,79 @@
+{
+  "id": "akhil-brahmandma-ek-tu-shri-hari",
+  "kind": "bhajan",
+  "god": "vishnu",
+  "also": [
+    "krishna"
+  ],
+  "title": "अखिल ब्रह्मांडमां एक तुं श्रीहरि",
+  "title_en": "Akhil Brahmandma Ek Tu Shri Hari",
+  "alt": [
+    "akhil brahmand ma ek tu shri hari",
+    "prabhatiya",
+    "प्रभातिया",
+    "narsinh mehta"
+  ],
+  "lang": "gu",
+  "author": "नरसिंह मेहता",
+  "rank": 2,
+  "about": "सारे संसार में एक आप ही हैं, हरि, बस रूप अलग-अलग दिखते हैं। सुबह गाया जाने वाला गुजराती प्रभातिया।",
+  "about_en": "In the whole universe there is only you, Hari, seen in countless forms. A Gujarati prabhatiyu sung at dawn.",
+  "when": "सुबह-सुबह",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "अखिल ब्रह्मांडमां एक तुं श्रीहरि,",
+        "जूजवे रूपे अनंत भासे ।",
+        "देहमां देव तुं, तेजमां तत्त्व तुं,",
+        "शून्यमां शब्द थई वेद वासे ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पवन तुं, पाणी तुं, भूमि तुं भूधरा,",
+        "वृक्ष थई फूली रह्यो आकाशे ।",
+        "विविध रचना करी अनेक रस लेवाने,",
+        "शिव थकी जीव थयो ए ज आशे ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "वेद तो एम वदे, श्रुति-स्मृति शाख दे,",
+        "कनक कुंडल विषे भेद न्होये ।",
+        "घाट घडिया पछी नामरूप जूजवां,",
+        "अंते तो हेमनुं हेम होये ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "वृक्षमां बीज तुं, बीजमां वृक्ष तुं,",
+        "जोउं पटंतरो ए ज पासे ।",
+        "भणे नरसैंयो ए मन तणी शोधना,",
+        "प्रीत करुं प्रेमथी प्रगट थाशे ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "Gujarati Wikisource",
+      "url": "https://gu.wikisource.org/wiki/અખિલ_બ્રહ્માંડમાં_એક_તું_શ્રી_હરિ"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Narsinh Mehta (15th century). Gujarati text written in Devanagari letters. A second version on the same page has one more verse (ग्रंथे गडबड करी); the Ashram Bhajanavali does not have it, so it is left out."
+}

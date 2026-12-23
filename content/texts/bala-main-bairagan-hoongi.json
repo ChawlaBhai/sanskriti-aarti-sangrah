@@ -1,0 +1,66 @@
+{
+  "id": "bala-main-bairagan-hoongi",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "बाला मैं बैरागण हूँगी",
+  "title_en": "Bala Main Bairagan Hoongi",
+  "alt": [
+    "bala mein bairagan hungi",
+    "बाला मैं बैरागन हूँगी"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "मेरे साहिब जिस भेष से रीझें, मैं वही भेष धरूँगी। मीरा के वैराग्य का पद।",
+  "about_en": "I will wear whatever pleases my Lord. Meera's song of renunciation.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "बाला मैं बैरागण हूँगी ।",
+        "जिन भेषाँ म्हारो साहिब रीझे, सोही भेष धरूँगी ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सील संतोष धरूँ घट भीतर, समता पकड़ रहूँगी ।",
+        "जाको नाम निरंजन कहिये, ताको ध्यान धरूँगी ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "गुरु के ग्यान रँगू तन कपड़ा, मन मुद्रा पैरूँगी ।",
+        "प्रेम पीतसूँ हरि-गुण गाऊँ, चरणन लिपट रहूँगी ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "या तन की मैं करूँ कीगरी, रसना नाम कहूँगी ।",
+        "मीरा के प्रभु गिरधर नागर, साधाँ संग रहूँगी ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/मैं_बैरागण_हूंगी_-मीरां"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies."
+}

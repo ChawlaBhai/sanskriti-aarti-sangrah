@@ -1,0 +1,110 @@
+{
+  "id": "jhini-jhini-bini-chadariya",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [
+    "guru"
+  ],
+  "title": "झीनी झीनी बीनी चदरिया",
+  "title_en": "Jhini Jhini Bini Chadariya",
+  "alt": [
+    "jheeni jheeni beeni chadariya",
+    "chadariya jhini re jhini",
+    "झीनी रे झीनी चदरिया"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 1,
+  "about": "यह शरीर भगवान की बुनी हुई बारीक चादर है। कबीर ने इसे इतने जतन से ओढ़ा कि ज्यों की त्यों लौटा दी।",
+  "about_en": "The body is a fine cloth woven by God. Kabir wore it so carefully that he gave it back just as it was.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "झीनी झीनी बीनी चदरिया ॥"
+      ],
+      "meaning": "यह शरीर रूपी चादर बहुत ही बारीक बुनी गई है।",
+      "meaning_en": "This cloth, the body, has been woven very, very fine."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "काहे कै ताना काहे कै भरनी ।",
+        "कौन तार से बीनी चदरिया ॥"
+      ],
+      "n": 1,
+      "meaning": "इसका ताना किससे बना और बाना किससे? किस तार से यह चादर बुनी गई?",
+      "meaning_en": "What is its warp and what its weft? With what thread was this cloth woven?"
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "इडा पिंगला ताना भरनी ।",
+        "सुखमन तार से बीनी चदरिया ॥"
+      ],
+      "n": 2,
+      "meaning": "इड़ा और पिंगला नाड़ियाँ इसका ताना-बाना हैं और सुषुम्ना के तार से यह बुनी गई है।",
+      "meaning_en": "The channels Ida and Pingala are its warp and weft, and it is woven with the thread of Sushumna."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "आठ कँवल दल चरखा डोलै ।",
+        "पाँच तत्त्व गुन तीनी चदरिया ॥"
+      ],
+      "n": 3,
+      "meaning": "आठ कमलों वाला चरखा घूमता रहा और पाँच तत्त्वों और तीन गुणों से यह चादर बनी।",
+      "meaning_en": "The spinning wheel of eight lotuses turned, and of five elements and three qualities the cloth was made."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "साँईं को सियत मास दस लागे ।",
+        "ठोंक ठोंक कै बीनी चदरिया ॥"
+      ],
+      "n": 4,
+      "meaning": "मालिक को इसे सीने में दस महीने लगे। उन्होंने ठोक-ठोक कर इसे बुना।",
+      "meaning_en": "The Lord took ten months to sew it, beating it close and firm."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सो चादर सुर नर मुनि ओढ़ी ।",
+        "ओढ़ि कै मैली कीनी चदरिया ॥"
+      ],
+      "n": 5,
+      "meaning": "देवता, मनुष्य और मुनि सबने यह चादर ओढ़ी, पर ओढ़कर मैली कर दी।",
+      "meaning_en": "Gods, people and sages all wore this cloth, and by wearing it they soiled it."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दास कबीर जतन करि ओढ़ी ।",
+        "ज्यों की त्यों धर दीनी चदरिया ॥"
+      ],
+      "n": 6,
+      "meaning": "दास कबीर ने इसे बड़े जतन से ओढ़ा और जैसी मिली थी वैसी ही लौटा दी।",
+      "meaning_en": "Kabir the servant wore it with great care and gave it back just as he had received it."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/झीनी_झीनी_बीनी_चदरिया_-कबीर"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/2241/title/jhini-jhini-bini-chadariya-kahe-ka-tana-kahe-ki-barni"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies. Other readings in the printed books (ours / theirs): जतन करि ओढ़ी / जतन से ओढ़ी. Differences from Bhajan Ganga (ours / theirs): कै / का; कै / की; सुखमन / सुषुम्ना."
+}

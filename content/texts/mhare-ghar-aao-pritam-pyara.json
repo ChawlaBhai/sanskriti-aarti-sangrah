@@ -1,0 +1,70 @@
+{
+  "id": "mhare-ghar-aao-pritam-pyara",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "म्हारे घर आओ प्रीतम प्यारा",
+  "title_en": "Mhare Ghar Aao Pritam Pyara",
+  "alt": [
+    "mhare ghar aao preetam pyara",
+    "mhara ghar aavo ji pritam pyara",
+    "म्हारा घर आवो जी प्रीतम प्यारा"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "प्रियतम प्रभु, मेरे घर पधारिए। तन, मन, धन सब आपकी भेंट कर दूँगी।",
+  "about_en": "Beloved Lord, come to my home. I will offer you body, mind and all I have.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "म्हारे घर आओ प्रीतम प्यारा ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तन मन धन सब भेंट धरूँगी,",
+        "भजन करूँगी तुम्हारा ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुम गुणवंत सुसाहिब कहिये,",
+        "मो में औगुण सारा ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मैं निगुणी कछु गुण नहिं जानूँ,",
+        "तुम छो बगसणहारा ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मीरा कहै प्रभु कब रे मिलोगे,",
+        "तुम बिन नैण दुखारा ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies."
+}

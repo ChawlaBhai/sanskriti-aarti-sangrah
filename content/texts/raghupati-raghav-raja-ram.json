@@ -1,0 +1,76 @@
+{
+  "id": "raghupati-raghav-raja-ram",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [
+    "sita"
+  ],
+  "title": "रघुपति राघव राजा राम",
+  "title_en": "Raghupati Raghav Raja Ram",
+  "alt": [
+    "raghupati raghav raja ram patit pavan sita ram",
+    "ram dhun",
+    "राम धुन",
+    "रघुपति राघव राजाराम पतित पावन सीताराम"
+  ],
+  "lang": "hi",
+  "author": "पारंपरिक",
+  "rank": 1,
+  "about": "भारत की सबसे जानी-पहचानी राम धुन। गांधी जी की दांडी यात्रा और प्रार्थना सभाओं में यही गूँजती थी।",
+  "about_en": "India's best known Ram dhun. It rang through Gandhi ji's Dandi march and prayer meetings.",
+  "when": "सुबह-शाम, सत्संग और प्रभात फेरी में",
+  "days": [],
+  "festivals": [
+    "ram-navami"
+  ],
+  "mood": "dhun",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "रघुपति राघव राजा राम ।",
+        "पतित पावन सीताराम ॥"
+      ],
+      "meaning": "रघुकुल के स्वामी, राजा राम, सीता-राम, आप गिरे हुओं को भी पवित्र कर देते हैं।",
+      "meaning_en": "Ram the king, lord of Raghu's line; Sita-Ram, who make even the fallen pure."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सुंदर विग्रह मेघश्याम ।",
+        "गंगा तुलसी शालग्राम ॥"
+      ],
+      "n": 1,
+      "meaning": "आपका सुंदर रूप बादल जैसा साँवला है। गंगा, तुलसी और शालिग्राम, सब आपका ही रूप हैं।",
+      "meaning_en": "Your lovely form is dark as a cloud. The Ganga, the tulsi and the shaligram are all you."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भद्रगिरीश्वर सीताराम ।",
+        "भगत जन-प्रिय सीताराम ॥"
+      ],
+      "n": 2,
+      "meaning": "भद्राचल पर्वत के स्वामी सीता-राम, आप भक्तों के प्यारे हैं।",
+      "meaning_en": "Sita-Ram, lord of the Bhadra hill, beloved of your devotees."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जानकीरमणा सीताराम ।",
+        "जय जय राघव सीताराम ॥"
+      ],
+      "n": 3,
+      "meaning": "जानकी जी के मन को सुख देने वाले सीता-राम, हे राघव, आपकी जय हो।",
+      "meaning_en": "Sita-Ram, joy of Janaki, victory to you, Raghav."
+    }
+  ],
+  "sources": [
+    {
+      "name": "BhaktiBharat",
+      "url": "https://www.bhaktibharat.com/bhajan/raghupati-raghav-raja-ram"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Traditional; author not known for certain. The older traditional verses are given. The line ईश्वर अल्लाह तेरे नाम, सबको सन्मति दे भगवान is a later addition used in Gandhi ji's prayer meetings (it is in the 1947 Ashram Bhajanavali), so it is mentioned here and not mixed in. The refrain was compared in two sources; the verses are from one, so the text is marked one-source. The credit to Lakshmanacharya is the site's; his dates are not established."
+}

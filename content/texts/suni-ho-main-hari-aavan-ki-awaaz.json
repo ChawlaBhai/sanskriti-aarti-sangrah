@@ -1,0 +1,56 @@
+{
+  "id": "suni-ho-main-hari-aavan-ki-awaaz",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "सुनी हो मैं हरि आवन की अवाज",
+  "title_en": "Suni Ho Main Hari Aavan Ki Awaaz",
+  "alt": [
+    "suni ho main hari aawan ki awaz",
+    "सुनी हो मैं हरि आवन की आवाज"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "मीरा ने हरि के आने की आवाज़ सुन ली। महल पर चढ़कर राह देख रही हैं, मोर-पपीहे बोल रहे हैं।",
+  "about_en": "Meera has heard that Hari is coming. She climbs the palace to look for him while peacocks and cuckoos call.",
+  "when": "सावन के महीने में",
+  "days": [],
+  "festivals": [
+    "sawan"
+  ],
+  "mood": "leela",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "सुनी हो मैं हरि आवन की अवाज ।",
+        "महल चढ़-चढ़ जोऊँ मेरी सजनी,  कब आवै महाराज ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दादुर मोर पपइया बोले, कोयल मधुरे साज ।",
+        "उमँग्यो इंद्र चहूँ दिसि बरसे दामणि छोडी लाज ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "धरती रूप नवा नवा धरिया, इंद्र मिलण के काज ।",
+        "मीरा के प्रभु हरि अबिनासी बेग मिलो सिरराज ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies."
+}

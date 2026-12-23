@@ -1,0 +1,91 @@
+{
+  "id": "he-govind-he-gopal-rakho-sharan",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "हे गोविंद हे गोपाल राखो शरण",
+  "title_en": "He Govind He Gopal Rakho Sharan",
+  "alt": [
+    "he govind he gopal ab to jeevan hare",
+    "hey govind rakho sharan",
+    "हे गोविन्द राखो शरन",
+    "गज और ग्राह",
+    "gajendra moksha bhajan"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 1,
+  "about": "गजराज की पुकार। मगर ने पाँव पकड़ लिया तो हाथी ने कृष्ण को पुकारा, और वे गरुड़ पर दौड़े चले आए।",
+  "about_en": "The elephant king's cry. A crocodile caught his foot, he called to Krishna, and the Lord came at once on Garuda.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "हे गोविंद, हे गोपाल, हे गोविंद राखो शरण ।",
+        "अब तो जीवन हारे ॥"
+      ],
+      "meaning": "हे गोविंद, हे गोपाल, मुझे अपनी शरण में रखिए। अब तो मैं जीवन से हार गया हूँ।",
+      "meaning_en": "O Govind, O Gopal, keep me in your shelter. I have lost all hope of life."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "नीर पीवन हेतु गयो, सिंधु के किनारे,",
+        "सिंधु बीच बसत ग्राह चरन धरि पछारे ॥"
+      ],
+      "n": 1,
+      "meaning": "गजराज पानी पीने सरोवर के किनारे गया। पानी में रहने वाले मगर ने उसका पाँव पकड़कर उसे गिरा दिया।",
+      "meaning_en": "The elephant went to the water's edge to drink. A crocodile living in the water caught his foot and pulled him down."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "चार प्रहर जुद्ध भयो, ले गयो मँझधारे,",
+        "नाक-कान डूबन लागे, कृष्ण को पुकारे ॥"
+      ],
+      "n": 2,
+      "meaning": "चार पहर तक लड़ाई चली और मगर उसे बीच धार में खींच ले गया। नाक-कान डूबने लगे तब उसने कृष्ण को पुकारा।",
+      "meaning_en": "They fought all day long and the crocodile dragged him to the deep. When his nose and ears began to sink he called out to Krishna."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "द्वारका में शब्द गयो, शोर भयो भारे,",
+        "शंख-चक्र-गदा-पद्म, गरुड लै सिधारे ॥"
+      ],
+      "n": 3,
+      "meaning": "उसकी पुकार द्वारका पहुँची और वहाँ बड़ा शोर मच गया। प्रभु शंख, चक्र, गदा और पद्म लेकर गरुड़ पर चल पड़े।",
+      "meaning_en": "His cry reached Dwarka and there was a great stir. The Lord set out on Garuda with his conch, disc, mace and lotus."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सूर कहे श्याम सुनो, शरण हूँ तिहारे,",
+        "अबकी बार पार करो, नंद के दुलारे ॥"
+      ],
+      "n": 4,
+      "meaning": "सूरदास कहते हैं, हे श्याम, सुनिए, मैं भी आपकी शरण में हूँ। हे नंद के दुलारे, इस बार मुझे पार लगा दीजिए।",
+      "meaning_en": "Surdas says: listen, Shyam, I too am in your shelter. Darling of Nand, take me across this time."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/5919/title/He-Govind-He-Gopal-Ab-To-Jeevan-Hare"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/27523/title/hey-govind-rakho-sharan"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century). Attributed to Surdas by the signature सूर कहे. One word at the end, unreadable in the 1947 scan, was read as दुलारे from the web copy. Differences from Bhajan Ganga (ours / theirs): भारे / भारी; गरुड / गरुङ; हूँ / हैं; बार / बेर. Differences from Bhajan Ganga (ours / theirs): गयो / गायाओ; चक्र गदा पद्म / चकरा गाड़ा पद्मा; लै / लयाई; श्याम / श्याअं."
+}

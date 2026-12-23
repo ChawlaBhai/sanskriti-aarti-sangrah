@@ -1,0 +1,58 @@
+{
+  "id": "re-man-moorakh-janam-ganwayo",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "रे मन मूरख जनम गँवायौ",
+  "title_en": "Re Man Moorakh Janam Ganwayo",
+  "alt": [
+    "re man murakh janam gavayo",
+    "रे मन मूरख जनम गंवायो"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 2,
+  "about": "अरे नासमझ मन, तूने घमंड में जन्म गँवा दिया। तोता सेमल के फूल पर रीझा और हाथ में बस रुई आई।",
+  "about_en": "Foolish mind, you wasted this life in pride. The parrot fell for the silk-cotton flower and got only fluff.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "रे मन मूरख, जनम गँवायौ ।",
+        "करि अभिमान विषय-रस गीध्यौ, स्याम सरन नहिं आयौ ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "यह संसार सुवा-सेमर ज्यौं, सुन्दर देखि लुभायौ ।",
+        "चाखन लाग्यौ रुई गई उड़ि, हाथ कछू नहिं आयौ ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कहा होत अब के पछिताएँ, पहिलैं पाप कमायौ ।",
+        "कहत सूर भगवंत भजन बिनु, सिर धुनि-धुनि पछितायौ ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/रे_मन_मूरख,_जनम_गँवायौ_-सूरदास"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century). Other readings in the printed books (ours / theirs): गीध्यौ / राच्यो; सुवा-सेमर ज्यौं / फूल सेमर को; पाप कमायौ / नाहिं कमायो."
+}

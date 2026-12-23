@@ -1,0 +1,55 @@
+{
+  "id": "samb-sadashiv-samb-shiva",
+  "kind": "bhajan",
+  "god": "shiv",
+  "also": [
+    "parvati"
+  ],
+  "title": "सांब सदाशिव सांब शिवा",
+  "title_en": "Samb Sadashiv Samb Shiva",
+  "alt": [
+    "samb sadashiv samb sadashiv samb shiva",
+    "sambh sada shiv",
+    "साम्ब सदाशिव",
+    "shiv dhun"
+  ],
+  "lang": "hi",
+  "author": "पारंपरिक",
+  "rank": 2,
+  "about": "माता पार्वती के साथ शिव जी के नाम की धुन। सोमवार और शिवरात्रि के कीर्तन में गाई जाती है।",
+  "about_en": "A dhun of Shiv together with Mother Parvati, sung on Mondays and at Shivratri kirtan.",
+  "when": "सोमवार और महाशिवरात्रि के कीर्तन में",
+  "days": [
+    1
+  ],
+  "festivals": [
+    "mahashivratri",
+    "sawan"
+  ],
+  "mood": "dhun",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "सांब सदाशिव सांब सदाशिव,",
+        "सांब सदाशिव सांब शिवा ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हर हर हर हर सांब सदाशिव,",
+        "सांब सदाशिव सांब शिवा ॥"
+      ],
+      "n": 1
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Traditional kirtan dhun, author unknown. From the 1947 Ashram Bhajanavali. सांब means \"with Amba\"."
+}

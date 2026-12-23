@@ -1,0 +1,70 @@
+{
+  "id": "roop-pahata-lochani",
+  "kind": "bhajan",
+  "god": "vitthal",
+  "also": [
+    "krishna"
+  ],
+  "title": "रूप पाहतां लोचनीं",
+  "title_en": "Roop Pahata Lochani",
+  "alt": [
+    "roop pahata lochani sukh jhale vo sajani",
+    "रूप पाहता लोचनी सुख झाले वो साजणी",
+    "haripath"
+  ],
+  "lang": "mr",
+  "author": "संत ज्ञानेश्वर",
+  "rank": 1,
+  "about": "विठ्ठल का रूप आँखों से देखते ही मन सुख से भर गया। हर वारकरी भजन इसी अभंग से शुरू होता है।",
+  "about_en": "Seeing Vitthal's form with my own eyes filled me with joy. Varkari bhajans open with this abhang.",
+  "when": "भजन और हरिपाठ की शुरुआत में",
+  "days": [],
+  "festivals": [
+    "ashadhi-ekadashi",
+    "kartiki-ekadashi",
+    "ekadashi"
+  ],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "रूप पाहतां लोचनीं ।",
+        "सुख झालें वो साजणी ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तो हा विठ्ठल बरवा ।",
+        "तो हा माधव बरवा ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बहुता सुकृताची जोडी ।",
+        "म्हणोनि विठ्ठलीं आवडी ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सर्व सुखाचें आगर ।",
+        "बाप रखुमादेवीवर ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "वारकरी भजनसंग्रह, Dandekar (archive.org scan)",
+      "url": "https://archive.org/details/sfMk_varkari-bhajan-sangrah-by-dandekar-dandekar-dharmik-vangmay-prakashan-mandal-puna"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Sant Dnyaneshwar (13th century)."
+}

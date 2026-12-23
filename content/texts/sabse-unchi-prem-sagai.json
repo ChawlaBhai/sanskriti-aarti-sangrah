@@ -1,0 +1,83 @@
+{
+  "id": "sabse-unchi-prem-sagai",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "सबसे ऊँची प्रेम सगाई",
+  "title_en": "Sabse Unchi Prem Sagai",
+  "alt": [
+    "sabse oonchi prem sagai",
+    "sabse unchi prem sagayi",
+    "सबसे ऊंची प्रेम सगाई"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 1,
+  "about": "प्रेम का नाता सबसे बड़ा है। कृष्ण ने दुर्योधन के मेवे छोड़कर विदुर के घर साग खाया।",
+  "about_en": "The bond of love is the highest of all. Krishna left Duryodhan's feast and ate simple greens at Vidur's house.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "सबसे ऊँची प्रेम सगाई ।",
+        "दुर्योधन की मेवा त्यागी, साग विदुर घर पाई ॥"
+      ],
+      "meaning": "प्रेम का नाता सबसे ऊँचा है। कृष्ण ने दुर्योधन के मेवे छोड़ दिए और विदुर के घर साग खाया।",
+      "meaning_en": "The bond of love is the highest. Krishna refused Duryodhan's rich food and ate greens at Vidur's home."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जूठे फल सबरी के खाये बहुबिधि प्रेम लगाई ।",
+        "प्रेम के बस नृप सेवा कीनी आप बने हरि नाई ॥"
+      ],
+      "n": 1,
+      "meaning": "प्रेम के कारण ही राम ने शबरी के जूठे फल बड़े चाव से खाए। प्रेम के वश होकर हरि ने राजा की सेवा की और स्वयं नाई बन गए।",
+      "meaning_en": "Out of love Ram gladly ate the fruits Shabri had tasted. Out of love Hari served a king, himself becoming a barber in his devotee's place."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "राजसुयज्ञ युधिष्ठिर कीनो तामैं जूठ उठाई ।",
+        "प्रेम के बस अर्जुन-रथ हाँक्यो भूल गए ठकुराई ॥"
+      ],
+      "n": 2,
+      "meaning": "युधिष्ठिर के राजसूय यज्ञ में उन्होंने जूठी पत्तलें उठाईं। प्रेम के वश अर्जुन का रथ हाँका और अपनी बड़ाई भूल गए।",
+      "meaning_en": "At Yudhishthir's great sacrifice he picked up the used leaf plates. For love he drove Arjun's chariot and forgot his own greatness."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ऐसी प्रीत बढ़ी बृन्दाबन गोपिन नाच नचाई ।",
+        "सूर क्रूर इस लायक नाहीं कहँ लगि करौं बड़ाई ॥"
+      ],
+      "n": 3,
+      "meaning": "वृंदावन में ऐसा प्रेम बढ़ा कि गोपियों ने उन्हें नाच नचाया। सूरदास कहते हैं, मैं तो कठोर हूँ, इस लायक नहीं, उनकी बड़ाई कहाँ तक करूँ।",
+      "meaning_en": "In Vrindavan love grew so great that the gopis made him dance. Surdas says: I am hard-hearted and not worthy; how far can I praise him?"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/सबसे_ऊँची_प्रेम_सगाई_-सूरदास"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/14/title/sabse-unchi-prem-sagai"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century). Other readings in the printed books (ours / theirs): अर्जुन-रथ / पारथ-रथ; सूर क्रूर इस / सूर कूर इहि; पाई / खाई. Differences from Bhajan Ganga (ours / theirs): की / के; पाई / खाई; कीनो / कीन्हा; अर्जुन / पारथ; इस / एहि; कहँ लगि करौं / केहि लगो करहुं."
+}

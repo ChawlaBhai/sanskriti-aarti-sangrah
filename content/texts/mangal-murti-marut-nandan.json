@@ -1,0 +1,83 @@
+{
+  "id": "mangal-murti-marut-nandan",
+  "kind": "bhajan",
+  "god": "hanuman",
+  "also": [
+    "ram"
+  ],
+  "title": "मंगल मूरति मारुत नंदन",
+  "title_en": "Mangal Murti Marut Nandan",
+  "alt": [
+    "mangal murti maruti nandan",
+    "hanuman stuti",
+    "मंगल मूर्ति मारुति नंदन",
+    "sakal amangal mool nikandan"
+  ],
+  "lang": "awa",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 1,
+  "about": "हनुमान जी मंगल की मूरत हैं और हर अमंगल को जड़ से मिटाते हैं। मंगलवार और शनिवार को गाई जाने वाली स्तुति।",
+  "about_en": "Hanuman is the very image of good fortune and pulls out every trouble by the root. Sung on Tuesdays and Saturdays.",
+  "when": "मंगलवार और शनिवार, हनुमान जी की पूजा में",
+  "days": [
+    2,
+    6
+  ],
+  "festivals": [
+    "hanuman-jayanti"
+  ],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "मंगल मूरति मारुत नंदन ।",
+        "सकल अमंगल मूल निकंदन ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पवन तनय संतन हितकारी ।",
+        "हृदय बिराजत अवध बिहारी ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मात पिता गुरु गनपति सारद ।",
+        "सिवा समेत संभु सुक नारद ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "चरन बंदि बिनवौ सब काहू ।",
+        "देहु राम पद नेह निबाहू ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बन्दहुँ राम लखन बैदेही ।",
+        "जे तुलसी के परम सनेही ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/771/title/mangal-murati-maruti-nandan-sakal-amangal-mool-nikandan-shree-hanumat-stuti"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/1317/title/mangal-murati-maaruti-nanadan-bhaktvibhushan-jai-hanumaan"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Tulsidas (died 1623). From the Vinay Patrika (pada 36). Both copies compared are on the same website, so this counts as one source."
+}

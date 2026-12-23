@@ -1,0 +1,114 @@
+{
+  "id": "man-lago-mero-yaar-fakiri-mein",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [
+    "guru"
+  ],
+  "title": "मन लागो मेरो यार फकीरी में",
+  "title_en": "Man Lago Mero Yaar Fakiri Mein",
+  "alt": [
+    "man lago mero yaar fakiri mein",
+    "man lagyo mero yaar fakiri me",
+    "मन लाग्यो मेरो यार फकीरी में"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 1,
+  "about": "मेरा मन तो फकीरी में लग गया है। जो सुख नाम भजन में है, वह अमीरी में कहाँ?",
+  "about_en": "My heart is happy in simple, unattached living. The joy of singing God's name is not found in wealth.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "मन लागो मेरो यार फकीरी में ॥"
+      ],
+      "meaning": "दोस्त, मेरा मन फकीरी में लग गया है।",
+      "meaning_en": "Friend, my heart has settled in a fakir's simple life."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जो सुख पावौं नाम-भजन में,",
+        "सो सुख नाहिं अमीरी में ॥"
+      ],
+      "n": 1,
+      "meaning": "जो सुख मुझे नाम के भजन में मिलता है, वह सुख अमीरी में नहीं है।",
+      "meaning_en": "The joy I find in singing the Name is not found in riches."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भला-बुरा सबको सुनि लीजे,",
+        "करि गुजरान गरीबी में ॥"
+      ],
+      "n": 2,
+      "meaning": "भला-बुरा जो कोई कहे, सबकी सुन लो और थोड़े में ही गुज़ारा कर लो।",
+      "meaning_en": "Listen quietly to everyone's good and bad words, and live contentedly with little."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "प्रेमनगर में रहनि हमारी,",
+        "भलि बनि आई सबूरी में ॥"
+      ],
+      "n": 3,
+      "meaning": "हम प्रेम के नगर में रहते हैं और संतोष में ही हमारी बात बन गई है।",
+      "meaning_en": "We live in the city of love, and contentment has made all well for us."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हाथ में कूँड़ी बगल में सोंटा,",
+        "चारों दिसा जगीरी में ॥"
+      ],
+      "n": 4,
+      "meaning": "हाथ में कूँड़ी है और बगल में सोंटा, चारों दिशाएँ ही हमारी जागीर हैं।",
+      "meaning_en": "With a bowl in hand and a staff under the arm, all four directions are my estate."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "आखिर यह तन खाक मिलैगा,",
+        "कहा फिरत मगरूरी में ॥"
+      ],
+      "n": 5,
+      "meaning": "आखिर यह शरीर मिट्टी में मिल जाएगा, फिर घमंड में क्यों घूमते हो?",
+      "meaning_en": "In the end this body will turn to dust, so why go about in pride?"
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कहत कबीर सुनो भाई साधो,",
+        "साहिब मिलै सबूरी में ॥"
+      ],
+      "n": 6,
+      "meaning": "कबीर कहते हैं, सुनो भाई साधो, मालिक तो सब्र और संतोष में मिलते हैं।",
+      "meaning_en": "Kabir says: listen, good brother, the Lord is found in patience and contentment."
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    },
+    {
+      "name": "परमार्थ सोपान, Hindi Wikisource",
+      "url": "https://hi.wikisource.org/wiki/परमार्थ_सोपान"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/318/title/man-laago-mero-yaar-fakiri-me"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies. Gita Press has नाम-भजन; the web copy has राम भजन, which many singers use. Differences from परमार्थ सोपान, Hindi Wikisource (ours / theirs): नाम / राम; भला / मला. Differences from Bhajan Ganga (ours / theirs): नाम / राम; कूँड़ी / खूंडी."
+}

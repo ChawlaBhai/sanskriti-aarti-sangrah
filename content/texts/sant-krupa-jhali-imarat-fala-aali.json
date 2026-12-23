@@ -1,0 +1,74 @@
+{
+  "id": "sant-krupa-jhali-imarat-fala-aali",
+  "kind": "bhajan",
+  "god": "vitthal",
+  "also": [
+    "guru"
+  ],
+  "title": "संतकृपा झाली इमारत फळा आली",
+  "title_en": "Sant Krupa Jhali Imarat Fala Aali",
+  "alt": [
+    "sant krupa zali imarat fala ali",
+    "dnyandev rachila paya",
+    "ज्ञानदेवे रचिला पाया तुका झालासे कळस"
+  ],
+  "lang": "mr",
+  "author": "संत बहिणाबाई",
+  "rank": 2,
+  "about": "संतों की कृपा से भक्ति का मंदिर बना। ज्ञानेश्वर ने नींव रखी और तुकाराम उसका कलश बने।",
+  "about_en": "By the grace of saints the temple of devotion was built. Dnyaneshwar laid the foundation and Tukaram became its spire.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "संतकृपा झाली ।",
+        "इमारत फळा आली ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ज्ञानदेवें रचिला पाया ।",
+        "रचियेलें देवालया ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "नामा तयाचा किंकर ।",
+        "तेणें केला हा विस्तार ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जनार्दन एकनाथ ।",
+        "ध्वज उभारिला भागवत ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भजन करा सावकाश,",
+        "तुका झालासें कळस ॥"
+      ],
+      "n": 5
+    }
+  ],
+  "sources": [
+    {
+      "name": "वारकरी भजनसंग्रह, Dandekar (archive.org scan)",
+      "url": "https://archive.org/details/sfMk_varkari-bhajan-sangrah-by-dandekar-dandekar-dharmik-vangmay-prakashan-mandal-puna"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Sant Bahinabai (17th century). From one scanned book; four broken letters were restored by sense (ज्ञानदेवें, किंकर, जनार्दन, भजन)."
+}

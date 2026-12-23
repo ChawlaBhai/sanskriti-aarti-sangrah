@@ -1,0 +1,78 @@
+{
+  "id": "ae-ri-main-to-prem-diwani",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "हे री मैं तो प्रेम-दिवानी",
+  "title_en": "Ae Ri Main To Prem Diwani",
+  "alt": [
+    "ae ri main to prem diwani",
+    "hey ri main to prem deewani",
+    "ऐ री मैं तो प्रेम दीवानी मेरो दरद न जाने कोय"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 1,
+  "about": "मैं तो प्रेम में दीवानी हूँ, मेरा दर्द कोई नहीं जानता। यह पीड़ा तभी मिटेगी जब साँवरिया मिलेंगे।",
+  "about_en": "I am mad with love, and no one knows my pain. It will end only when my dark Lord comes as the healer.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "हे री मैं तो प्रेम-दिवानी, मेरो दरद न जाणै कोय ॥"
+      ],
+      "meaning": "अरी सखी, मैं तो प्रेम में दीवानी हो गई हूँ, मेरा दर्द कोई नहीं जानता।",
+      "meaning_en": "Friend, I have gone mad with love, and no one knows my pain."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "घायल की गति घायल जाणै, जो कोई घायल होय ।",
+        "जौहरि की गति जौहरी जाणै, की जिन जौहर होय ॥"
+      ],
+      "n": 1,
+      "meaning": "घायल का हाल वही जानता है जो खुद घायल हुआ हो। रत्न की परख जौहरी ही जानता है।",
+      "meaning_en": "Only the wounded know what a wound is. Only a jeweller knows the worth of a jewel."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सूली ऊपर सेज हमारी, सोवण किस बिध होय ।",
+        "गगन मंडल पर सेज पिया की किस बिध मिलणा होय ॥"
+      ],
+      "n": 2,
+      "meaning": "मेरी सेज तो सूली के ऊपर है, नींद कैसे आए? और मेरे प्रभु की सेज आसमान में है, उनसे मिलना कैसे हो?",
+      "meaning_en": "My bed is on the point of a spear; how can I sleep? My Lord's bed is high in the sky; how can we meet?"
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दरद की मारी बन-बन डोलूँ बैद मिल्या नहिं कोय ।",
+        "मीरा की प्रभु पीर मिटेगी, जद बैद साँवरिया होय ॥"
+      ],
+      "n": 3,
+      "meaning": "दर्द की मारी मैं वन-वन घूमती हूँ, पर कोई वैद्य नहीं मिला। हे प्रभु, मीरा की पीड़ा तभी मिटेगी जब साँवरिया खुद वैद्य बनकर आएँगे।",
+      "meaning_en": "Driven by pain I wander from forest to forest and find no healer. Meera's pain will end only when the dark one himself comes as her physician."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/मेरो_दरद_न_जाणै_कोय_-मीरां"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "BhaktiBharat",
+      "url": "https://www.bhaktibharat.com/bhajan/ae-ri-main-to-prem-diwani-mero-darad-na-jane-koi"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies. The Gita Press text begins हेरी मैं तो दरद दिवानी. The verses ना मैं जानूँ आरती वंदन, heard in some recordings, are a modern addition and are left out."
+}

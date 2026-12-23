@@ -1,0 +1,58 @@
+{
+  "id": "sakhi-ri-laaj-bairan-bhai",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "सखी री लाज बैरण भई",
+  "title_en": "Sakhi Ri Laaj Bairan Bhai",
+  "alt": [
+    "sakhi ri laaj bairan bhayi",
+    "सखी री लाज बैरन भई"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "सखी, यह लाज ही मेरी बैरन हो गई। अक्रूर कृष्ण को रथ पर ले गए और मैं हाथ मलती रह गई।",
+  "about_en": "Friend, my shyness became my enemy. Akrur took Krishna away in the chariot and I was left wringing my hands.",
+  "when": "भजन-कीर्तन में, कभी भी",
+  "days": [],
+  "festivals": [],
+  "mood": "leela",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "सखी री लाज बैरण भई ।",
+        "श्रीलाल गोपाल के संग, काहे नाहिं गई ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कठिन क्रूर अक्रूर आयो, साज रथ कहँ नई ।",
+        "रथ चढ़ाय गोपाल ले गयो, हाथ मींजत रही ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कठिन छाती स्याम बिछड़त, बिरह तें तन तई ।",
+        "दासि मीरा लाल गिरधर, बिखर क्यूँ ना गई ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/सखी_री_लाज_बैरण_भई_-मीरां"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies."
+}

@@ -1,0 +1,59 @@
+{
+  "id": "mohe-lagi-lagan-guru-charanan-ki",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [],
+  "title": "मोहि लागी लगन गुरु चरणन की",
+  "title_en": "Mohe Lagi Lagan Guru Charanan Ki",
+  "alt": [
+    "mohe laagi lagan guru charnan ki",
+    "मोहे लागी लगन गुरु चरणन की",
+    "guru bhajan"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "मुझे गुरु के चरणों से लगन लग गई है। अब संसार सागर पार करने की भी चिंता नहीं रही।",
+  "about_en": "I am in love with my guru's feet. I no longer worry even about crossing the ocean of life.",
+  "when": "गुरु पूर्णिमा और सत्संग में",
+  "days": [
+    4
+  ],
+  "festivals": [
+    "guru-purnima"
+  ],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "मोहि लागी लगन गुरु चरणन की ।",
+        "चरण बिना कछुवै नाहिं भावै, जग माया सब सपनन की ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भौसागर सब सूख गयो है, फिकर नाहिं मोहि तरनन की ।",
+        "मीरा के प्रभु गिरधर नागर, आस वही गुरु सरनन की ॥"
+      ],
+      "n": 1
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/मोहि_लागी_लगन_गुरुचरणन_की_-मीरां"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "BhaktiBharat",
+      "url": "https://www.bhaktibharat.com/bhajan/mohe-lagi-lagan-guru-charanan-ki"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies. Differences from BhaktiBharat (ours / theirs): गयो / गए; मोहि / मोहे; वही / बंधी; सरनन / चरणन."
+}

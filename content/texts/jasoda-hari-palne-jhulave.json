@@ -1,0 +1,78 @@
+{
+  "id": "jasoda-hari-palne-jhulave",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "जसोदा हरि पालनैं झुलावै",
+  "title_en": "Jasoda Hari Palne Jhulave",
+  "alt": [
+    "yashoda hari palne jhulave",
+    "jasoda hari palane jhulavai",
+    "यशोदा हरि पालने झुलावे",
+    "lori"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 1,
+  "about": "यशोदा मैया कान्हा को पालने में झुलाकर लोरी गा रही हैं। बच्चों को सुलाते समय गाने लायक पद।",
+  "about_en": "Mother Yashoda rocks Kanha in his cradle and sings a lullaby. Lovely to sing while putting a child to sleep.",
+  "when": "बच्चों को सुलाते समय, जन्माष्टमी पर",
+  "days": [],
+  "festivals": [
+    "janmashtami"
+  ],
+  "mood": "leela",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जसोदा हरि पालनैं झुलावै ।",
+        "हलरावै, दुलराइ मल्हावै, जोइ-जोइ कछु गावै ॥"
+      ],
+      "meaning": "यशोदा जी हरि को पालने में झुला रही हैं। कभी हिलाती हैं, कभी दुलारती-पुचकारती हैं और जो मन में आए वह गाती हैं।",
+      "meaning_en": "Yashoda rocks Hari in the cradle. She sways him, fondles him, and sings whatever comes to her."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मेरे लाल कौं आउ निंदरिया, काहैं न आनि सुवावै ।",
+        "तू काहैं नहिं बेगहिं आवै, तोकौं कान्ह बुलावै ॥"
+      ],
+      "n": 1,
+      "meaning": "वे कहती हैं, अरी निंदिया, मेरे लाल के पास आ, आकर इसे सुलाती क्यों नहीं? जल्दी क्यों नहीं आती, तुझे कान्हा बुला रहे हैं।",
+      "meaning_en": "She says: sleep, come to my darling; why do you not make him sleep? Why do you not come quickly? Kanha is calling you."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कबहुँ पलक हरि मूँदि लेत हैं, कबहुँ अधर फरकावै ।",
+        "सोवत जानि मौन ह्वै कै रहि, करि-करि सैन बतावै ॥"
+      ],
+      "n": 2,
+      "meaning": "कभी हरि पलकें मूँद लेते हैं, कभी होंठ फड़काते हैं। उन्हें सोया जानकर मैया चुप हो जाती हैं और सबसे इशारों में बात करती हैं।",
+      "meaning_en": "Sometimes Hari closes his eyes, sometimes his lips quiver. Thinking he is asleep she falls silent and talks to others only by signs."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "इहिं अंतर अकुलाइ उठे हरि, जसुमति मधुरैं गावै ।",
+        "जो सुख सूर अमर-मुनि दुरलभ, सो नँद-भामिनि पावै ॥"
+      ],
+      "n": 3,
+      "meaning": "इतने में हरि घबराकर जाग जाते हैं और यशोदा फिर मीठे सुर में गाने लगती हैं। सूरदास कहते हैं, जो सुख देवताओं और मुनियों को भी नहीं मिलता, वह नंद जी की पत्नी पा रही हैं।",
+      "meaning_en": "Just then Hari wakes up restless and Yashoda sings sweetly again. Surdas says: the joy that gods and sages cannot get, Nand's wife enjoys."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/जसोदा_हरि_पालनैं_झुलावै_-सूरदास"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century)."
+}

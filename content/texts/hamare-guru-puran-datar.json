@@ -1,0 +1,76 @@
+{
+  "id": "hamare-guru-puran-datar",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [],
+  "title": "हमारे गुरु पूरन दातार",
+  "title_en": "Hamare Guru Puran Datar",
+  "alt": [
+    "sahjo bai guru bhajan",
+    "guru mahima",
+    "सहजोबाई",
+    "हमारे गुरु पूरण दातार"
+  ],
+  "lang": "hi",
+  "author": "संत सहजोबाई",
+  "rank": 3,
+  "about": "संत सहजोबाई अपने गुरु चरणदास जी के गुण गाती हैं, जो गरीब को भी राजा बना देते हैं।",
+  "about_en": "Sant Sahjo Bai praises her guru Charandas, who turns even a beggar into a king.",
+  "when": "गुरु पूर्णिमा और सत्संग में",
+  "days": [
+    4
+  ],
+  "festivals": [
+    "guru-purnima"
+  ],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "हमारे गुरु पूरन दातार ।",
+        "अभय दान दीनन को दीन्हें, कीन्हें भव जल पार ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जन्म-जन्म के बंधन काटे, यम को बंध निवार ।",
+        "रंकहु ते सो राजा कीन्हें, हरि-धन दियो अपार ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "देवैं ज्ञान भक्ति पुनि देवैं, योग बतावनहार ।",
+        "तन मन बचन सकल सुखदाई, हिरदे बुधि उजियार ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सब दुख गंजन पातक भंजन, रंजन ध्यान बिचार ।",
+        "साजन दुर्जन जो चलि आवै, एकहि दृष्टि निहार ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "आनंदरूप स्वरूपमई है, लिप्त नहीं संसार ।",
+        "चरनदास गुरु सहजो केरे, नमो-नमो बारंबार ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Sahjo Bai (18th century), disciple of Charandas."
+}

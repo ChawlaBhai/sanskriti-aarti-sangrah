@@ -1,0 +1,89 @@
+{
+  "id": "yashoda-jayo-lalna",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "यशोदा जायो ललना",
+  "title_en": "Yashoda Jayo Lalna",
+  "alt": [
+    "yashoda jayo lalna mai vedan me sun aayi",
+    "यशोदा जायो ललना मैं वेदन में सुन आई",
+    "badhai"
+  ],
+  "lang": "braj",
+  "author": "लोकगीत, चंद्रसखी की छाप",
+  "rank": 2,
+  "about": "यशोदा के लाल हुआ है, यह तो वेद-पुराण में भी सुना था। ब्रज की पुरानी जन्म बधाई।",
+  "about_en": "Yashoda has a son; even the Vedas and Puranas told of it. An old birth song from Braj.",
+  "when": "जन्माष्टमी और घर में बच्चे के जन्म पर",
+  "days": [],
+  "festivals": [
+    "janmashtami"
+  ],
+  "mood": "utsav",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "यशोदा जायो ललना, मैं बेदन में सुन आई ।",
+        "मैं बेदन में सुन आई, पुरानन में सुन आई ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मथुरा में कान्हा जन्म लिया है ।",
+        "गोकुल में बजे नगाड़े री, मैं बेदन में सुन आई ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ले वसुदेव चले गोकुल को ।",
+        "यमुना ने चरण पखारे री, मैं बेदन में सुन आई ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "श्याम बदन पर पीली झँगुलिया ।",
+        "याके नैना भरे कजरारे री, मैं बेदन में सुन आई ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कर सिंगार पूतना आई ।",
+        "वाके छन में प्राण निकाले री, मैं बेदन में सुन आई ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "चंदन के पलना में कान्हा जी विराजे ।",
+        "वाकी यशोदा नजर उतारे री, मैं बेदन में सुन आई ॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "चंद्र सखी बाल कृष्ण छवि ।",
+        "सब गाँव में गीत बधाई री, मैं बेदन में सुन आई ॥"
+      ],
+      "n": 6
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/27513/title/yashoda-jayo-lalana-main-vedan-me-sun-aayi"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Chandrasakhi was an old Braj poet whose exact dates are not known. Folk badhai with Chandrasakhi's signature, from one web page with typing slips. Three words were restored by sense: झँगुलिया for रंगोलियां, वाके छन for वाक्य क्षण, चले for चली."
+}

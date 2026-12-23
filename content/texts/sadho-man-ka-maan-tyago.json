@@ -1,0 +1,60 @@
+{
+  "id": "sadho-man-ka-maan-tyago",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [
+    "ram"
+  ],
+  "title": "साधो मन का मान त्यागो",
+  "title_en": "Sadho Man Ka Maan Tyago",
+  "alt": [
+    "sadho man ka man tyago",
+    "साधो मन का मान त्यागो"
+  ],
+  "lang": "hi",
+  "author": "गुरु तेग बहादुर",
+  "rank": 2,
+  "about": "मन का घमंड छोड़ो। जो सुख-दुख, मान-अपमान में एक सा रहे, वही सच को पहचानता है।",
+  "about_en": "Give up the mind's pride. One who stays the same in joy and sorrow, praise and insult, knows the truth.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "साधो मन का मान त्यागो ।",
+        "काम क्रोध संगत दुर्जन की, ताते अहनिस भागो ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सुख दुख दोनों सम करि जाने, और मान अपमाना ।",
+        "हर्ष शोक ते रहै अतीता, तिन जग तत्त्व पिछाना ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अस्तुति निन्दा दोऊ त्यागे, खोजे पद निरवाना ।",
+        "जन नानक यह खेल कठिन है, कोऊ गुरु-मुख जाना ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    },
+    {
+      "name": "Ashram Bhajanavali, second copy (archive.org scan)",
+      "url": "https://archive.org/details/ashram-bhajanavali-edited-by-ramchandra-mathuri-khare"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Guru Tegh Bahadur died in 1675. Composed by Guru Tegh Bahadur (raag Gauri), who signs as Nanak. Satsang wording, not the exact Gurbani spelling. Both books are editions of the Ashram Bhajanavali, so this counts as one source."
+}

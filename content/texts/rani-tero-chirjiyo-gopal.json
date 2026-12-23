@@ -1,0 +1,58 @@
+{
+  "id": "rani-tero-chirjiyo-gopal",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "रानी तेरो चिरजीयो गोपाल",
+  "title_en": "Rani Tero Chirjiyo Gopal",
+  "alt": [
+    "rani tero chir jiyo gopal",
+    "badhai",
+    "बधाई",
+    "रानी तेरो चिरजीवो गोपाल"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 3,
+  "about": "यशोदा जी को बधाई और आशीष, रानी, तेरा गोपाल जुग-जुग जिए। जन्म के मौके पर गाने लायक।",
+  "about_en": "Blessings for Yashoda: queen, may your Gopal live long. Good to sing at a birth.",
+  "when": "त्योहार और खुशी के मौके पर",
+  "days": [],
+  "festivals": [
+    "janmashtami"
+  ],
+  "mood": "utsav",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "रानी तेरो चिरजीयो गोपाल ।",
+        "बेगि बड़ो बढ़ि होय विरध लट, महरि मनोहर बाल ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "उपजि पर्यो यह कूँखि भाग्य बल, समुद्र सीप जैसे लाल ।",
+        "सब गोकुल के प्राण जीवन धन, बैरिन के उर साल ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सूर कितो जिय सुख पावत हैं, निरखत श्याम तमाल ।",
+        "रज आरज लागो मेरी अँखियन, रोग दोष जंजाल ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/रानी_तेरो_चिरजीयो_गोपाल_-सूरदास"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Surdas (16th century)."
+}

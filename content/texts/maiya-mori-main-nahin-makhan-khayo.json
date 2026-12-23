@@ -1,0 +1,90 @@
+{
+  "id": "maiya-mori-main-nahin-makhan-khayo",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "मैया मोरी मैं नहिं माखन खायो",
+  "title_en": "Maiya Mori Main Nahin Makhan Khayo",
+  "alt": [
+    "maiya mori mai nahi makhan khayo",
+    "मैया मोरी मैं नहीं माखन खायो",
+    "makhan chor"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 1,
+  "about": "नन्हे कान्हा मुँह पर माखन लगाए कह रहे हैं, मैया, मैंने माखन नहीं खाया। सबसे प्यारा बाल लीला पद।",
+  "about_en": "With butter all over his face, little Kanha says: mother, I did not eat the butter. The best loved song of his childhood.",
+  "when": "भजन-कीर्तन में, कभी भी",
+  "days": [],
+  "festivals": [
+    "janmashtami"
+  ],
+  "mood": "leela",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "मैया मोरी मैं नहिं माखन खायो ॥"
+      ],
+      "meaning": "मैया, मैंने माखन नहीं खाया।",
+      "meaning_en": "Mother, I did not eat the butter."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भोर भयो गैयन के पाछे, मधुवन मोहिं पठायो ।",
+        "चार पहर बंसीबट भटक्यो, साँझ परे घर आयो ॥"
+      ],
+      "n": 1,
+      "meaning": "सुबह होते ही तुमने मुझे गायों के पीछे मधुबन भेज दिया। मैं दिन भर बंसीवट के पास भटकता रहा और साँझ होने पर घर आया।",
+      "meaning_en": "At dawn you sent me to Madhuban behind the cows. I wandered near Bansivat all day and came home at dusk."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मैं बालक बहियन को छोटो, छींको किहि बिधि पायो ।",
+        "ग्वाल बाल सब बैर परे हैं, बरबस मुख लपटायो ॥"
+      ],
+      "n": 2,
+      "meaning": "मैं तो छोटी-छोटी बाँहों वाला बालक हूँ, ऊँचे छींके तक कैसे पहुँचूँगा? ये सब ग्वाल-बाल मेरे बैरी बन गए हैं। इन्होंने ज़बरदस्ती मेरे मुँह पर माखन लगा दिया।",
+      "meaning_en": "I am a small child with little arms; how could I reach the hanging pot? The cowherd boys have turned against me and smeared the butter on my face by force."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तू जननी मन की अति भोरी, इनके कहे पतिआयो ।",
+        "जिय तेरे कछु भेद उपजिहै, जानि परायो जायो ॥"
+      ],
+      "n": 3,
+      "meaning": "मैया, तुम मन की बहुत भोली हो जो इनकी बातों में आ गईं। तुम्हारे मन में ज़रूर कोई भेद है, मुझे पराया बेटा समझ लिया है।",
+      "meaning_en": "Mother, you are so simple to believe them. There must be some doubt in your heart, that you think me someone else's son."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "यह लै अपनी लकुटि कमरिया, बहुतहिं नाच नचायो ।",
+        "सूरदास तब बिहँसि जसोदा, लै उर कंठ लगायो ॥"
+      ],
+      "n": 4,
+      "meaning": "यह लो अपनी लाठी और कंबल, इसने मुझे बहुत नचाया है। सूरदास कहते हैं, तब यशोदा जी हँस पड़ीं और उन्हें गले से लगा लिया।",
+      "meaning_en": "Here, take back your stick and blanket; they have made me dance enough. Surdas says: then Yashoda laughed and held him to her heart."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/13/title/maiya-mori-mai-nahi-makhan-khayo"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Hindwi",
+      "url": "https://www.hindwi.org/pad/maiya-main-nahin-makhan-khayo-surdas-pad"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century). Differences from Hindwi (ours / theirs): किहि / केहि; जननी / माता; पतिआयो / पतियायो; यह / ये."
+}

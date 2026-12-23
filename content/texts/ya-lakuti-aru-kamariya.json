@@ -1,0 +1,50 @@
+{
+  "id": "ya-lakuti-aru-kamariya",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "या लकुटी अरु कामरिया",
+  "title_en": "Ya Lakuti Aru Kamariya",
+  "alt": [
+    "ya lakuti aru kamariya par",
+    "या लकुटी अरु कामरिया पर राज तिहूँ पुर को तजि डारौं",
+    "savaiya"
+  ],
+  "lang": "braj",
+  "author": "रसखान",
+  "rank": 2,
+  "about": "कृष्ण की लाठी और कंबल पर रसखान तीनों लोकों का राज भी वार देते हैं।",
+  "about_en": "For Krishna's stick and blanket Raskhan would give up the rule of the three worlds.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "या लकुटी अरु कामरिया पर, राज तिहूँ पुर को तजि डारौं ।",
+        "आठहुँ सिद्धि, नवों निधि को सुख, नंद की धेनु चराय बिसारौं ।",
+        "रसखान कबौं इन आँखिन सों, ब्रज के बन बाग तड़ाग निहारौं ।",
+        "कोटिक हू कलधौत के धाम, करील के कुंजन ऊपर वारौं ॥"
+      ],
+      "n": 1
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/मानुस_हौं_तो_वही_-रसखान"
+    },
+    {
+      "name": "Hindwi",
+      "url": "https://www.hindwi.org/savaiya/ya-lakuti-aru-kamariya-par-raskhan-savaiya"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Raskhan (16th-17th century). One savaiya, complete in four lines. Differences from Hindwi (ours / theirs): धेनु चराय / गाइ चराइ; हू / रौ."
+}

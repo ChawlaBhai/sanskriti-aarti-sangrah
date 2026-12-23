@@ -1,0 +1,69 @@
+{
+  "id": "ankhiyan-hari-darshan-ki-pyasi",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "अँखियाँ हरि दरसन की प्यासी",
+  "title_en": "Ankhiyan Hari Darshan Ki Pyasi",
+  "alt": [
+    "akhiyan hari darshan ki pyasi",
+    "ankhiya hari darshan ki pyasi",
+    "अखियाँ हरि दर्शन की प्यासी"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 1,
+  "about": "गोपियों की आँखें कृष्ण के दर्शन को तरस रही हैं। बिछोह में डूबा सूरदास जी का मशहूर पद।",
+  "about_en": "The gopis' eyes thirst to see Krishna. Surdas's famous song of longing.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "अँखियाँ हरि दरसन की प्यासी ।",
+        "देख्यौ चाहति कमलनैन कौ, निसि-दिन रहति उदासी ॥"
+      ],
+      "meaning": "हमारी आँखें हरि के दर्शन की प्यासी हैं। वे कमल जैसी आँखों वाले कृष्ण को देखना चाहती हैं और दिन-रात उदास रहती हैं।",
+      "meaning_en": "Our eyes are thirsty for a sight of Hari. They long to see the lotus-eyed one, and are sad day and night."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "आए ऊधौ फिरि गए आँगन, डारि गए गर फाँसी ।",
+        "केसरि तिलक मोतिन की माला, वृंदावन के बासी ॥"
+      ],
+      "n": 1,
+      "meaning": "ऊधो आए, आँगन से ही लौट गए और हमारे गले में दुख की फाँसी डाल गए। हमें तो केसर का तिलक और मोतियों की माला वाले वृंदावन के वासी चाहिए।",
+      "meaning_en": "Udho came to our courtyard, went back, and left a noose of sorrow round our necks. We want the one with the saffron tilak and pearl necklace, who lives in Vrindavan."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "काहू के मन को कोउ न जानत, लोगन के मन हाँसी ।",
+        "सूरदास प्रभु तुम्हरे दरस कौ, करवत लैहौं कासी ॥"
+      ],
+      "n": 2,
+      "meaning": "किसी के मन की पीड़ा कोई नहीं जानता, लोगों को तो हँसी सूझती है। सूरदास कहते हैं, प्रभु, आपके दर्शन के लिए मैं काशी जाकर प्राण भी दे दूँगा।",
+      "meaning_en": "No one knows what is in another's heart; people only laugh. Surdas says: Lord, for a sight of you I would even give up my life at Kashi."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/अंखियां_हरि–दरसन_की_प्यासी_-सूरदास"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century). The film song दर्शन दो घनश्याम uses a similar line but is a modern text and is not this pada. Other readings in the printed books (ours / theirs): आए ऊधौ फिरि गए आँगन / नेह लगाय त्यागि गये तृन सम; तुम्हरे दरस कौ / तुम्हरे दरस बिन."
+}

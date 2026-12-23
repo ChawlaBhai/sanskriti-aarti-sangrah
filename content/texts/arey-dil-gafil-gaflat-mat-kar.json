@@ -1,0 +1,78 @@
+{
+  "id": "arey-dil-gafil-gaflat-mat-kar",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [],
+  "title": "अरे दिल गाफिल गफलत मत कर",
+  "title_en": "Arey Dil Gafil Gaflat Mat Kar",
+  "alt": [
+    "are dil gafil gaflat mat kar ek din jam tere aavega",
+    "अरे दिल ग़ाफ़िल गफलत मत कर"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 2,
+  "about": "अरे नासमझ दिल, लापरवाही मत कर, एक दिन यमराज आएँगे। जागते रहने की सीख देने वाला भजन।",
+  "about_en": "Careless heart, do not be negligent; one day death will come. A song that tells us to stay awake.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "अरे दिल गाफिल गफलत मत कर ।",
+        "इक दिन जम तेरे आवेगा ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सौदा कारन को या जग आया ।",
+        "पूँजी लाया, मूल गँवाया ।",
+        "प्रेम नगर का अंत ना पाया ।",
+        "ज्यों आया त्यों जावैगा ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सुन मेरे साजन सुन मेरे मीता ।",
+        "या जीवन में क्या-क्या बीता ।",
+        "सर पाहन का बोझा लीता ।",
+        "आगे कौन छुड़ावैगा ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "परले पार मेरा मीता खड़्या ।",
+        "उस मिलने का ध्यान ना धरया ।",
+        "टूटी नाव ऊपर जा बैठा ।",
+        "गाफिल गोता खावेगा ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दास कबीर कहे समझाई ।",
+        "अंत काल तेरो कौन सहाई ।",
+        "चला अकेला, संग ना काई ।",
+        "किया आपना पावेगा ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/1174/title/arey-dil-gafil-gaflat-mat-kar-Kabir-Das-bhajan-with-lyrics-by-Hari-Om-Sharan"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies. Sung with Kabir's signature."
+}

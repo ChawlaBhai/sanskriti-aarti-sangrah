@@ -1,0 +1,93 @@
+{
+  "id": "omkar-swaroopa-sadguru-samartha",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [],
+  "title": "ॐकार स्वरूपा सद्गुरु समर्था",
+  "title_en": "Omkar Swaroopa Sadguru Samartha",
+  "alt": [
+    "omkar swarupa sadguru samartha",
+    "ओंकार स्वरूपा सद्गुरु समर्था",
+    "guru vandana marathi"
+  ],
+  "lang": "mr",
+  "author": "संत एकनाथ",
+  "rank": 1,
+  "about": "सद्गुरु की वंदना। आप ॐ का रूप हैं, हम अनाथों के नाथ हैं, हमारे मन के मोह के बंधन तोड़ दीजिए।",
+  "about_en": "A salute to the true guru. You are the form of Om, protector of the helpless; break the ties of illusion in us.",
+  "when": "गुरु पूर्णिमा, गुरुवार और भजन की शुरुआत में",
+  "days": [
+    4
+  ],
+  "festivals": [
+    "guru-purnima",
+    "datta-jayanti"
+  ],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐकार स्वरूपा, सद्गुरु समर्था ।",
+        "अनाथाच्या नाथा, तुज नमो, तुज नमो ।",
+        "तुज नमो, तुज नमो, तुज नमो ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "नमो मायबापा, गुरुकृपाघना ।",
+        "तोडी या बंधना मायामोहा ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मोहजाळ माझे कोण निरसील ।",
+        "तुजविण दयाळा सद्गुरुराया ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सद्गुरुराया माझा आनंदसागर ।",
+        "त्रैलोक्या आधार गुरुराव ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "गुरुराव स्वामी असे स्वयंप्रकाश ।",
+        "ज्या पुढे उदास चंद्र, रवी ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "रवी, शशी, अग्नि, नेणती ज्या रूपा ।",
+        "स्वप्रकाशरूपा नेणें वेद ॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "एका जनार्दनी गुरुपरब्रह्म ।",
+        "तयाचे पै नाम सदा मुखी ॥"
+      ],
+      "n": 6
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/27930/title/omkar-swarupa"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Sant Eknath (died 1599)."
+}

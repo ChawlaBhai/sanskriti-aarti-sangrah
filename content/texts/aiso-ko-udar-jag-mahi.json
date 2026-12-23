@@ -1,0 +1,75 @@
+{
+  "id": "aiso-ko-udar-jag-mahi",
+  "kind": "bhajan",
+  "god": "ram",
+  "also": [],
+  "title": "ऐसो को उदार जग माहीं",
+  "title_en": "Aiso Ko Udar Jag Mahi",
+  "alt": [
+    "aiso ko udaar jag mahin",
+    "vinay patrika",
+    "राम सरिस कोउ नाहीं"
+  ],
+  "lang": "awa",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 2,
+  "about": "राम जैसा दानी संसार में कोई नहीं। वे बिना सेवा कराए ही दीनों पर दया कर देते हैं।",
+  "about_en": "No one in the world is as generous as Ram. He is kind to the poor without asking for any service first.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "ऐसो को उदार जग माहीं ।",
+        "बिनु सेवा जो द्रवै दीन पर, राम सरिस कोउ नाहीं ॥"
+      ],
+      "meaning": "संसार में ऐसा दानी कौन है, जो बिना सेवा कराए ही दीन पर दया कर दे? राम जैसा कोई नहीं।",
+      "meaning_en": "Who else in the world is so generous that he melts for the poor without any service? There is no one like Ram."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जो गति जोग बिराग जतन करि, नहिं पावत मुनि ग्यानी ।",
+        "सो गति देत गीध सबरी कहँ, प्रभु न बहुत जिय जानी ॥"
+      ],
+      "n": 1,
+      "meaning": "जो गति बड़े-बड़े ज्ञानी मुनि योग और वैराग्य की मेहनत से भी नहीं पाते, वही गति प्रभु ने जटायु गिद्ध और शबरी को दे दी, और इसे कोई बड़ी बात भी नहीं माना।",
+      "meaning_en": "The state that wise sages cannot reach even with yoga and great effort, he gave to the vulture Jatayu and to Shabri, and did not think it a great favour."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जो संपति दस सीस अरपि करि, रावन सिव पहँ लीन्हीं ।",
+        "सो संपदा बिभीषन कहँ अति सकुच-सहित हरि दीन्हीं ॥"
+      ],
+      "n": 2,
+      "meaning": "जो संपत्ति रावण ने अपने दस सिर चढ़ाकर शिव जी से पाई थी, वही हरि ने विभीषण को बड़े संकोच से दी, मानो कुछ दिया ही न हो।",
+      "meaning_en": "The wealth Ravan won from Shiv by offering his ten heads, Hari gave to Vibhishan shyly, as if it were too little."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुलसिदास सब भाँति सकल सुख जो चाहसि मन मेरो ।",
+        "तौ भजु राम, काम सब पूरन करहिं कृपानिधि तेरो ॥"
+      ],
+      "n": 3,
+      "meaning": "तुलसीदास कहते हैं, हे मेरे मन, अगर तू हर तरह का सुख चाहता है तो राम का भजन कर। दया के सागर तेरे सब काम पूरे करेंगे।",
+      "meaning_en": "Tulsidas says: my mind, if you want every kind of happiness, worship Ram. The ocean of kindness will fulfil all your needs."
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Tulsidas (died 1623). From the Vinay Patrika."
+}

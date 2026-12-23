@@ -1,0 +1,79 @@
+{
+  "id": "guru-bin-kaun-batave-baat",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [],
+  "title": "गुरु बिन कौन बतावे बाट",
+  "title_en": "Guru Bin Kaun Batave Baat",
+  "alt": [
+    "guru bin kaun batawe baat",
+    "गुरु बिन कौन बतावे वाट",
+    "guru bhajan"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 2,
+  "about": "गुरु के बिना रास्ता कौन दिखाए? बीच में भ्रम के पहाड़ और लोभ के चोर हैं।",
+  "about_en": "Who can show the way without a guru? On the road stand hills of doubt and the thieves of greed.",
+  "when": "गुरु पूर्णिमा और सत्संग में",
+  "days": [
+    4
+  ],
+  "festivals": [
+    "guru-purnima"
+  ],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "गुरु बिन कौन बतावे बाट ।",
+        "बड़ा विकट यमघाट ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भ्रांति की पहाड़ी, नदिया बीच में ।",
+        "अहंकार की लाट ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "काम क्रोध दो पर्वत ठाड़े ।",
+        "लोभ चोर संघात ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मद मत्सर का मेहा बरसत ।",
+        "माया पवन बहे दाट ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कहत कबीर सुनो भाई साधो ।",
+        "क्यों तरना यह घाट ॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/1041/title/guru-bin-kaun-batave-baat-bada-vikit-yam-ghaat"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies. The web copy ends the verse with पवन बह जाए; both older books have बहे दाट, which rhymes."
+}

@@ -1,0 +1,100 @@
+{
+  "id": "maya-maha-thagni-hum-jani",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [
+    "ram"
+  ],
+  "title": "माया महा ठगनी हम जानी",
+  "title_en": "Maya Maha Thagni Hum Jani",
+  "alt": [
+    "maya maha thagini hum jani",
+    "माया महाठगिनी हम जानी",
+    "maya mahathagini"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 2,
+  "about": "माया बहुत बड़ी ठगनी है। हर घर में नया रूप धरकर बैठी है और मीठा बोलकर सबको बाँध लेती है।",
+  "about_en": "Maya is a great cheat. She sits in every house in a new form and ties everyone with sweet words.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "माया महा ठगनी हम जानी ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तिरगुन फाँस लिए कर डोले ।",
+        "बोले मधुरे बानी ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "केसव के कमला वे बैठी ।",
+        "सिव के भवन भवानी ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पंडा के मूरत वे बैठीं ।",
+        "तीरथ में भई पानी ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "योगी के योगन वे बैठी ।",
+        "राजा के घर रानी ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "काहू के हीरा वे बैठी ।",
+        "काहू के कौड़ी कानी ॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भगतन की भगतिन वे बैठी ।",
+        "ब्रह्मा के ब्रह्माणी ॥"
+      ],
+      "n": 6
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कहे कबीर सुनो भई साधो ।",
+        "यह सब अकथ कहानी ॥"
+      ],
+      "n": 7
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/माया_महा_ठगनी_हम_जानी_-कबीर"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies. Other readings in the printed books (ours / theirs): कहे कबीर सुनो भई साधो / कहत कबीर सुनो हो संतो."
+}

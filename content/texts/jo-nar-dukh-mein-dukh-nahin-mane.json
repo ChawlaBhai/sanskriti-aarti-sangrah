@@ -1,0 +1,65 @@
+{
+  "id": "jo-nar-dukh-mein-dukh-nahin-mane",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [
+    "ram"
+  ],
+  "title": "जो नर दुख में दुख नहिं मानै",
+  "title_en": "Jo Nar Dukh Mein Dukh Nahin Mane",
+  "alt": [
+    "jo nar dukh me dukh nahi mane",
+    "जो नर दुख में दुख नहीं माने",
+    "gurbani"
+  ],
+  "lang": "hi",
+  "author": "गुरु तेग बहादुर",
+  "rank": 2,
+  "about": "जो दुख में दुखी नहीं होता, जिसे न लालच है न डर, उसी के भीतर ब्रह्म का वास है।",
+  "about_en": "One who is not shaken by sorrow, who has neither greed nor fear, has God living within.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जो नर दुख में दुख नहिं मानै ।",
+        "सुख सनेह अरु भय नहिं जाके, कंचन माटी जानै ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "नहिं निंदा, नहिं अस्तुति जाके, लोभ-मोह-अभिमाना ।",
+        "हरष सोक तें रहै नियारो, नाहिं मान-अपमाना ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "आसा-मनसा सकल त्यागि कै, जग तें रहै निरासा ।",
+        "काम-क्रोध जेहि परसै नाहिन, तेहि घट ब्रह्म निवासा ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "गुरु किरपा जेहि नर पै कीन्ही, तिन यह जुगति पिछानी ।",
+        "नानक लीन भयो गोबिंद सों, ज्यों पानी सँग पानी ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Guru Tegh Bahadur died in 1675. Composed by Guru Tegh Bahadur (raag Sorath), who signs as Nanak. Satsang wording, not the exact Gurbani spelling."
+}

@@ -1,0 +1,64 @@
+{
+  "id": "pag-ghunghroo-bandh-meera-nachi",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "पग घुँघरू बाँध मीरा नाची रे",
+  "title_en": "Pag Ghunghroo Bandh Meera Nachi",
+  "alt": [
+    "pag ghungroo bandh meera nachi re",
+    "pag ghunghru",
+    "पग घुंघरू बांध मीरा नाची रे"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 1,
+  "about": "पैरों में घुँघरू बाँधकर मीरा कृष्ण के प्रेम में नाच उठीं। लोग कुछ भी कहें, उन्हें अविनाशी प्रभु मिल गए।",
+  "about_en": "With bells on her feet Meera danced in love for Krishna. Let people say what they like; she found the immortal Lord.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "पग घुँघरू बाँध मीरा नाची रे ॥"
+      ],
+      "meaning": "पैरों में घुँघरू बाँधकर मीरा नाच उठी।",
+      "meaning_en": "Meera tied bells on her feet and danced."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मैं तो मेरे नारायण की आपहि हो गई दासी रे ।",
+        "लोग कहै मीरा भई बावरी न्यात कहै कुलनासी रे ॥"
+      ],
+      "n": 1,
+      "meaning": "मैं तो अपने नारायण की खुद ही दासी हो गई। लोग कहते हैं मीरा बावरी हो गई, बिरादरी वाले कहते हैं इसने कुल डुबो दिया।",
+      "meaning_en": "I have become the servant of my Narayan by my own wish. People say Meera has gone mad; her kin say she has ruined the family."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "विष का प्याला राणाजी भेज्या पीवत मीरा हाँसी रे ।",
+        "मीरा के प्रभु गिरिधर नागर सहज मिले अविनासी रे ॥"
+      ],
+      "n": 2,
+      "meaning": "राणा जी ने ज़हर का प्याला भेजा और मीरा उसे पीकर हँस दी। मीरा के प्रभु गिरिधर नागर हैं, वे अविनाशी उसे सहज ही मिल गए।",
+      "meaning_en": "The Rana sent a cup of poison and Meera laughed as she drank it. Her Lord is Giridhar Nagar; she found the immortal one with ease."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/पग_घूँघरू_बाँध_मीरा_नाची_रे_-मीरां"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies."
+}

@@ -1,0 +1,86 @@
+{
+  "id": "kaun-thagwa-nagariya-lootal-ho",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [],
+  "title": "कौन ठगवा नगरिया लूटल हो",
+  "title_en": "Kaun Thagwa Nagariya Lootal Ho",
+  "alt": [
+    "kaun thagwa nagariya lutal ho",
+    "कौन ठगवा नगरिया लूटल हो",
+    "nirgun"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 2,
+  "about": "मौत को दुल्हन की विदाई की तरह गाने वाला निर्गुण भजन। भोजपुरी मिठास में बहुत गहरा।",
+  "about_en": "A nirgun song that sees death as a bride's farewell. Deep words in sweet Bhojpuri.",
+  "when": "सत्संग में और शाम के शांत समय",
+  "days": [],
+  "festivals": [],
+  "mood": "vairagya",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "कौन ठगवा नगरिया लूटल हो ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "चंदन काठ के बनल खटोला ।",
+        "ता पर दुलहिन सूतल हो ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "उठो सखी री माँग सँवारो ।",
+        "दुलहा मो से रूठल हो ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "आये जम राजा पलंग चढ़ि बैठा ।",
+        "नैनन अँसुवा टूटल हो ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "चार जने मिल खाट उठाइन ।",
+        "चहुँ दिसि धू धू उठल हो ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कहत कबीर सुनो भाई साधो ।",
+        "जग से नाता छूटल हो ॥"
+      ],
+      "n": 5
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/कौन_ठगवा_नगरिया_लूटल_हो_-कबीर"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/1196/title/kaun-thagwa-nagariya-lutal-ho-by-kabir-das"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies. Words are close to Bhojpuri; filed under Hindi. Other readings in the printed books (ours / theirs): उठो सखी री / उठो सखी मोरी. Differences from Bhajan Ganga (ours / theirs): दिसि धू धू / दिस भम भम."
+}

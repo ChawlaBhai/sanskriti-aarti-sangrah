@@ -1,0 +1,46 @@
+{
+  "id": "kanan-dai-anguri-rahihaun",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "कानन दै अँगुरी रहिहौं",
+  "title_en": "Kanan Dai Anguri Rahihaun",
+  "alt": [
+    "kanan de anguri rahibo",
+    "कानन दै अँगुरी रहिबो",
+    "savaiya"
+  ],
+  "lang": "braj",
+  "author": "रसखान",
+  "rank": 3,
+  "about": "मुरली सुनकर कहीं मन न खो जाए, इसलिए गोपी कानों में उँगली देने की सोचती है, पर कृष्ण की मुस्कान का क्या करे?",
+  "about_en": "Afraid of losing her heart to the flute, a gopi plans to stop her ears; but what will she do about his smile?",
+  "when": "भजन-कीर्तन में, कभी भी",
+  "days": [],
+  "festivals": [],
+  "mood": "leela",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "कानन दै अँगुरी रहिहौं, जबही मुरली धुनि मंद बजैहै ।",
+        "मोहिनि तानन सों रसखान, अटा चढ़ि गोधन गैहै तौ गैहै ।",
+        "टेरी कहाँ सिगरे ब्रजलोगनि, काल्हि कोई कितनो समझैहै ।",
+        "माई री वा मुख की मुसकान, सम्हारि न जैहै, न जैहै, न जैहै ॥"
+      ],
+      "n": 1
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/मानुस_हौं_तो_वही_-रसखान"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Raskhan (16th-17th century). One savaiya, complete in four lines."
+}

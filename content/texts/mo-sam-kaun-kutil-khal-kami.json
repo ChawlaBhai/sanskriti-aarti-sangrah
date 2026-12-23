@@ -1,0 +1,58 @@
+{
+  "id": "mo-sam-kaun-kutil-khal-kami",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "मो सम कौन कुटिल खल कामी",
+  "title_en": "Mo Sam Kaun Kutil Khal Kami",
+  "alt": [
+    "mo sam kaun kutil khal kaami",
+    "मो सम कौन कुटिल खलकामी"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 2,
+  "about": "सूरदास जी अपने को सबसे बड़ा पापी मानकर कहते हैं, आपके बिना इस पतित को ठिकाना कहाँ?",
+  "about_en": "Surdas calls himself the worst of sinners and asks: without you, Lord, where can this fallen one go?",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "मो सम कौन कुटिल खल कामी ।",
+        "जिन तनु दियो ताहि बिसरायो, ऐसो नमकहरामी ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भरि-भरि उदर बिषय को धायो, जैसे सूकर-ग्रामी ।",
+        "हरिजन छाँड़ि हरी बिमुखन की निसि दिन करत गुलामी ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पापी कौन बड़ो जग मोते सब पतितन में नामी ।",
+        "सूर पतित को ठौर कहाँ है, तुम बिनु श्रीपति स्वामी ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Surdas (16th century). The last line ends तुम बिनु श्रीपति स्वामी in Gita Press and सुनिये श्रीपति स्वामी in the Ashram Bhajanavali."
+}

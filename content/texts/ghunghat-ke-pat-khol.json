@@ -1,0 +1,66 @@
+{
+  "id": "ghunghat-ke-pat-khol",
+  "kind": "bhajan",
+  "god": "guru",
+  "also": [
+    "ram"
+  ],
+  "title": "घूँघट का पट खोल",
+  "title_en": "Ghunghat Ke Pat Khol",
+  "alt": [
+    "ghunghat ke pat khol re tohe piya milenge",
+    "घूंघट के पट खोल रे तोहे पिया मिलेंगे"
+  ],
+  "lang": "hi",
+  "author": "संत कबीरदास",
+  "rank": 1,
+  "about": "मन पर पड़ा अज्ञान का परदा हटा, प्रभु मिल जाएँगे। हर शरीर में वही रहते हैं, इसलिए किसी से कड़वा मत बोल।",
+  "about_en": "Lift the veil of ignorance and you will meet the Lord. He lives in every heart, so speak no bitter word.",
+  "when": "भजन, कीर्तन और सत्संग में",
+  "days": [],
+  "festivals": [],
+  "mood": "mahima",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "घूँघट का पट खोल रे, तोको पीव मिलेंगे ।",
+        "घट-घट में वह साँईं रमता, कटुक वचन मत बोल रे ॥"
+      ],
+      "meaning": "घूँघट का परदा खोल, तुझे तेरे प्रियतम प्रभु मिलेंगे। हर शरीर में वही मालिक रहता है, इसलिए किसी से कड़वी बात मत बोल।",
+      "meaning_en": "Open the veil and you will meet your beloved Lord. The same Lord lives in every body, so do not speak a bitter word."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "धन जोबन का गरब न कीजै, झूठा पचरंग चोल रे ।",
+        "सुन्न महल में दियना बारिले, आसन सों मत डोल रे ॥"
+      ],
+      "n": 1,
+      "meaning": "धन और जवानी का घमंड मत कर, पाँच रंगों का यह चोला झूठा है। मन के शांत महल में दीया जला ले और अपने आसन से मत हिल।",
+      "meaning_en": "Do not be proud of wealth and youth; this five-coloured dress is false. Light a lamp in the quiet palace within and do not leave your seat."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जोग जुगुत सों रंगमहल में, पिय पायो अनमोल रे ।",
+        "कह कबीर आनंद भयो है, बाजत अनहद ढोल रे ॥"
+      ],
+      "n": 2,
+      "meaning": "योग की युक्ति से, भीतर के रंगमहल में मैंने अनमोल प्रियतम को पा लिया। कबीर कहते हैं, अब आनंद ही आनंद है, भीतर अनहद ढोल बज रहा है।",
+      "meaning_en": "With the skill of yoga I found the priceless beloved in the inner palace. Kabir says: now there is joy, and the unstruck drum sounds within."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/घूँघट_के_पट_-कबीर"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Kabir (15th-16th century), by the signature in the text; his songs travelled by mouth, so wording varies. The page has जागू जुगुत; जोग जुगुत is the printed reading."
+}

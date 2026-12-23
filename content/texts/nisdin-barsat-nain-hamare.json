@@ -1,0 +1,59 @@
+{
+  "id": "nisdin-barsat-nain-hamare",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "निसिदिन बरसत नैन हमारे",
+  "title_en": "Nisdin Barsat Nain Hamare",
+  "alt": [
+    "nishdin barsat nain hamare",
+    "nis din barsat nain hamare",
+    "निस दिन बरसत नैन हमारे"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 2,
+  "about": "जब से श्याम गए हैं, गोपियों की आँखें दिन-रात बरसती हैं, मानो सदा सावन हो।",
+  "about_en": "Since Shyam left, the gopis' eyes rain day and night, as if it were always the monsoon.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "निसिदिन बरसत नैन हमारे ।",
+        "सदा रहत पावस ऋतु हम पर, जब ते स्याम सिधारे ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अंजन थिर न रहत अँखियन में, कर कपोल भये कारे ।",
+        "कंचुकि-पट सूखत नहिं कबहुँ, उर बिच बहत पनारे ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "आँसू सलिल भये पग थाके, बहे जात सित तारे ।",
+        "सूरदास अब डूबत है ब्रज, काहे न लेत उबारे ॥"
+      ],
+      "n": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/निसिदिन_बरसत_नैन_हमारे_-सूरदास"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century)."
+}

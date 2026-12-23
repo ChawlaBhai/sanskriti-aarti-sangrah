@@ -1,0 +1,70 @@
+{
+  "id": "phagun-ke-din-char",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [
+    "guru"
+  ],
+  "title": "फागुन के दिन चार होली खेल मना रे",
+  "title_en": "Phagun Ke Din Char Holi Khel Mana Re",
+  "alt": [
+    "fagun ke din char holi khel mana re",
+    "फागुन के दिन चार रे होली खेल मना रे",
+    "meera holi"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "होली के दिन थोड़े हैं, मन, प्रभु के साथ होली खेल ले। प्रेम की पिचकारी और संतोष का रंग।",
+  "about_en": "The days of Phagun are few; play Holi with God, my mind. Love is the spray and contentment the colour.",
+  "when": "फागुन और होली में",
+  "days": [],
+  "festivals": [
+    "holi"
+  ],
+  "mood": "utsav",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "फागुन के दिन चार, होली खेल मना रे ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बिन करताल पखावज बाजै, अणहद की झणकार रे ।",
+        "बिन सुर राग छतीसूँ गावै, रोम रोम रणकार रे ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सील संतोख की केसर घोली, प्रेम प्रीत पिचकार रे ।",
+        "उड़त गुलाल लाल भयो अंबर, बरसत रंग अपार रे ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "घट के सब पट खोल दिये हैं, लोक-लाज सब डार रे ।",
+        "मीरा के प्रभु गिरधर नागर, चरण-कँवल बलिहार रे ॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/फागुन_के_दिन_चार_होली_खेल_मना_रे_-मीरां"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies."
+}

@@ -1,0 +1,53 @@
+{
+  "id": "jai-radha-madhav-kunj-bihari",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [
+    "radha"
+  ],
+  "title": "जय राधा माधव कुंज बिहारी",
+  "title_en": "Jai Radha Madhav Kunj Bihari",
+  "alt": [
+    "jaya radha madhava",
+    "jai radha madhav kunj bihari",
+    "जय राधा माधव कुञ्ज बिहारी",
+    "iskcon bhajan"
+  ],
+  "lang": "hi",
+  "author": "भक्तिविनोद ठाकुर",
+  "rank": 2,
+  "about": "राधा-माधव के नामों का मधुर भजन। इस्कॉन और गौड़ीय मंदिरों में रोज़ गाया जाता है।",
+  "about_en": "A sweet bhajan of Radha and Madhav's names, sung daily in ISKCON and Gaudiya temples.",
+  "when": "सुबह-शाम, कीर्तन की शुरुआत में",
+  "days": [],
+  "festivals": [
+    "janmashtami",
+    "radha-ashtami"
+  ],
+  "mood": "dhun",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जय राधा माधव कुंज बिहारी ।",
+        "जय गोपी-जन-वल्लभ गिरिवरधारी ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "यशोदा नंदन ब्रज जन रंजन,",
+        "यमुना तीर बनचारी ॥"
+      ],
+      "n": 1
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/11195/title/jai-radha-madhav-kunj-bihaari"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Written in Bengali by Bhaktivinoda Thakur (1838-1914). The web copy is badly typed; बहलभ, रंझन and बलचारी were corrected to वल्लभ, रंजन and बनचारी, which should be checked against a printed Gitavali."
+}

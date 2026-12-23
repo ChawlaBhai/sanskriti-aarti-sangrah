@@ -1,0 +1,76 @@
+{
+  "id": "prabhu-mere-avgun-chit-na-dharo",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "प्रभु मेरे अवगुन चित न धरो",
+  "title_en": "Prabhu Mere Avgun Chit Na Dharo",
+  "alt": [
+    "prabhuji mere avgun chit na dharo",
+    "prabhu mere avgun chit na dharo",
+    "प्रभु जी मोरे अवगुण चित ना धरो",
+    "samdarshi hai naam tiharo"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 1,
+  "about": "हे प्रभु, मेरी बुराइयाँ मन में मत रखिए। आप सबको एक नज़र से देखते हैं। यह विनती हर घर में गाई जाती है।",
+  "about_en": "Lord, do not hold my faults in your heart; you see everyone as equal. A prayer sung in every home.",
+  "when": "सुबह-शाम की पूजा में और जब मन भारी हो",
+  "days": [],
+  "festivals": [],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "प्रभु मेरे अवगुन चित न धरो ।",
+        "समदरसी प्रभु नाम तिहारो अपने पनहि करो ॥"
+      ],
+      "meaning": "हे प्रभु, मेरी बुराइयों को मन में मत रखिए। आपका नाम समदर्शी है, आप सबको एक जैसा देखते हैं। अपने उसी प्रण को निभाइए।",
+      "meaning_en": "Lord, do not keep my faults in your heart. You are called the one who sees all as equal; be true to that promise."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "इक लोहा पूजा में राखत इक घर बधिक परो ।",
+        "यह दुबिधा पारस नहिं जानत कंचन करत खरो ॥"
+      ],
+      "n": 1,
+      "meaning": "एक लोहा पूजा में रखा जाता है और एक कसाई के घर पड़ा रहता है। पर पारस पत्थर यह भेद नहीं करता, वह दोनों को खरा सोना बना देता है।",
+      "meaning_en": "One piece of iron is kept for worship, another lies in a butcher's house. The touchstone knows no such difference; it turns both into pure gold."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "एक नदिया एक नार कहावत मैलो नीर भरो ।",
+        "जब मिलिके दोउ एक बरन भए सुरसरि नाम परो ॥"
+      ],
+      "n": 2,
+      "meaning": "एक नदी कहलाती है और एक गंदे पानी का नाला। जब दोनों मिलकर एक हो जाते हैं तो उनका नाम गंगा पड़ जाता है।",
+      "meaning_en": "One is called a river and one is a drain full of dirty water. When they join and become one, both are named Ganga."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "एक जीव इक ब्रह्म कहावत सूर स्याम झगरो ।",
+        "अबकी बेर मोहि पार उतारो नहिं पन जात टरो ॥"
+      ],
+      "n": 3,
+      "meaning": "एक जीव कहलाता है और एक ब्रह्म, सूरदास कहते हैं यही झगड़ा है। इस बार मुझे पार उतार दीजिए, नहीं तो आपका प्रण टूट जाएगा।",
+      "meaning_en": "One is called the soul and one the Supreme; that, says Surdas, is the whole dispute. Take me across this time, or your promise will be broken."
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Bhajan Ganga",
+      "url": "https://bhajanganga.com/bhajan/lyrics/id/1/title/prabhu-ji-mere-avgun-chit-na-dharo"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century). Singers often use अवगुण, and चाहो तो पार करो or सोई पार करो in place of अपने पनहि करो. The Gita Press reading is kept. Another printed version has इक जीव इक ब्रह्म where the web copy has एक माया एक ब्रह्म. Differences from Bhajan Ganga (ours / theirs): न / ना; अपने पनहि / चाहो तो पार; इक / एक; इक / एक; यह / सो; जानत / देखत."
+}

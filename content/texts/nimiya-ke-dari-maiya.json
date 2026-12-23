@@ -1,0 +1,93 @@
+{
+  "id": "nimiya-ke-dari-maiya",
+  "kind": "bhajan",
+  "god": "sheetla",
+  "also": [
+    "durga"
+  ],
+  "title": "निमिया के डारी मैया",
+  "title_en": "Nimiya Ke Dari Maiya",
+  "alt": [
+    "nimiya ke dadh maiya",
+    "nimiya ke daari",
+    "निमिया के डाढ़ मइया",
+    "sheetla mata geet",
+    "pachra"
+  ],
+  "lang": "hi",
+  "author": "लोकगीत",
+  "rank": 2,
+  "about": "नीम की डाल पर रहने वाली शीतला मैया से विनती, अपनी लहर समेट लीजिए और बच्चे पर दया कीजिए।",
+  "about_en": "A plea to Mother Sheetla, who lives on the neem branch: draw back your waves and be kind to the child.",
+  "when": "शीतला अष्टमी, नवरात्रि और बच्चे की तबीयत खराब होने पर",
+  "days": [],
+  "festivals": [
+    "sheetla-ashtami",
+    "navratri"
+  ],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "निमिया के डारी मैया ।",
+        "फुलवा बरसाइये हे ।",
+        "मैया अक्षतवा बरसे हे ।",
+        "मैया हे अपन लहरिया अबे समेटो ।",
+        "बलकवा पर मैया दया करो हे ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "निमिया के डारी मैया ।",
+        "फुलवा बरसे हे ।",
+        "मैया अड़हुलवा बरसे हे ।",
+        "मैया हे अपनो हे लहरिया अबे समेटो ।",
+        "बलकवा पर मैया दया करो हे ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "निमिया के डारी मैया ।",
+        "मैया फुलवा बरसे हे ।",
+        "मैया हे पतवा बरसे हे ।",
+        "मैया अपना हे लहरिया अबे समेटो ।",
+        "बलकवा पर मैया दया करो हे ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "निमिया के डारी मैया ।",
+        "मैया अक्षतवा बरसे हे ।",
+        "मैया अपन लहरबा अबे समेटो ।",
+        "मैया बलकवा पर मैया दया करो ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "निमिया के डार मैया ।",
+        "फुलवा बरसे हे ।",
+        "मैया अड़हुलवा बरसे हे ।",
+        "मैया हे अपना लहरवा अबे समेटो ।",
+        "बलकवा पर मैया अबे दया करो ॥"
+      ],
+      "n": 5
+    }
+  ],
+  "sources": [
+    {
+      "name": "Wikisource",
+      "url": "https://wikisource.org/wiki/निमिया_के_डारी"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Angika folk song sung by women of Banka, Bihar, about smallpox, written down from a 2021 field recording on Wikisource; author unknown. It is not the better known Bhojpuri Nimiya ke daadh."
+}

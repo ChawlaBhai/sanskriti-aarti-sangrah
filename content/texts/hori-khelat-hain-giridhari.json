@@ -1,0 +1,102 @@
+{
+  "id": "hori-khelat-hain-giridhari",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [
+    "radha"
+  ],
+  "title": "होरी खेलत हैं गिरधारी",
+  "title_en": "Hori Khelat Hain Giridhari",
+  "alt": [
+    "holi khelat hai girdhari",
+    "hori khelat hain girdhari",
+    "होली खेलत हैं गिरधारी"
+  ],
+  "lang": "raj",
+  "author": "मीराबाई",
+  "rank": 2,
+  "about": "गिरधारी होली खेल रहे हैं। मुरली, चंग और डफ बज रहे हैं, गुलाल उड़ रहा है।",
+  "about_en": "Giridhari is playing Holi. Flute, chang and daf are playing and gulal fills the air.",
+  "when": "होली और फागुन में",
+  "days": [],
+  "festivals": [
+    "holi"
+  ],
+  "mood": "utsav",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "होरी खेलत हैं गिरधारी ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मुरली चंग बजत डफ न्यारो,",
+        "सँग जुबती ब्रजनारी ॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "चंदन केसर छिड़कत मोहन,",
+        "अपने हाथ बिहारी ॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भरि भरि मूठ गुलाल लाल चहूँ,",
+        "देत सबन पै डारी ॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "छैल छबीले नवल कान्ह सँग,",
+        "स्यामा प्राण पियारी ॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "गावत चार धमार राग तहाँ,",
+        "दै दै कल करतारी ॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "फाग जु खेलत रसिक साँवरो,",
+        "बाढ्यो रस ब्रज भारी ॥"
+      ],
+      "n": 6
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मीरा कूँ प्रभु गिरधर मिलिया,",
+        "मोहनलाल बिहारी ॥"
+      ],
+      "n": 7
+    }
+  ],
+  "sources": [
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    },
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/होरी_खेलत_हैं_गिरधारी_-मीरां"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Meerabai (16th century); her padas travelled by mouth, so wording varies. The web copy joins two verses into one and drops a line (देत सबन पै डारी); the printed book is followed. Differences from Bharat Discovery (ours / theirs): बाढ्यो / बाढ्यौ."
+}

@@ -1,0 +1,52 @@
+{
+  "id": "dridh-in-charanan-kero-bharoso",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [
+    "guru"
+  ],
+  "title": "दृढ़ इन चरणन केरो भरोसो",
+  "title_en": "Dridh In Charanan Kero Bharoso",
+  "alt": [
+    "dradh in charanan kero bharoso",
+    "पुष्टिमार्ग",
+    "vallabhacharya",
+    "dhrid in charanan"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 3,
+  "about": "सूरदास जी का अपने गुरु श्री वल्लभाचार्य के चरणों पर पक्का भरोसा। पुष्टिमार्ग के घरों में बहुत गाया जाता है।",
+  "about_en": "Surdas's firm trust in the feet of his guru, Shri Vallabhacharya. Much sung in Pushtimarg homes.",
+  "when": "गुरु पूर्णिमा और रोज़ की सेवा में",
+  "days": [],
+  "festivals": [
+    "guru-purnima"
+  ],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "दृढ़ इन चरणन केरो भरोसो, दृढ़ इन चरणन केरो ।",
+        "श्री वल्लभ नख चंद्र छटा बिन, सब जग माहीं अँधेरो ॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "साधन और नहीं या कलि में, जासों होत निवेरो ।",
+        "सूर कहा कहे, द्विविध आँधरो, बिना मोल को चेरो ॥"
+      ],
+      "n": 1
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bharat Discovery",
+      "url": "https://bharatdiscovery.org/india/दृढ_इन_चरण_कैरो_भरोसो_-सूरदास"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "By Surdas (16th century). Traditionally called Surdas's last pada. The page has विविध; the Pushtimarg reading is द्विविध (blind in two ways: eyes and knowledge). It should be checked against a printed Pushtimarg book."
+}

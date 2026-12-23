@@ -1,0 +1,87 @@
+{
+  "id": "maiya-mohi-dau-bahut-khijayo",
+  "kind": "bhajan",
+  "god": "krishna",
+  "also": [],
+  "title": "मैया मोहि दाऊ बहुत खिझायो",
+  "title_en": "Maiya Mohi Dau Bahut Khijayo",
+  "alt": [
+    "maiya mohe dau bahut khijayo",
+    "maiya mohi dau bahut khijhayo",
+    "मैया मोहिं दाऊ बहुत खिझायो"
+  ],
+  "lang": "braj",
+  "author": "संत सूरदास",
+  "rank": 1,
+  "about": "कान्हा शिकायत करते हैं कि दाऊ उन्हें चिढ़ाते हैं, कहते हैं तू तो मोल का लिया हुआ है। मैया हँसकर मना लेती हैं।",
+  "about_en": "Kanha complains that his big brother teases him and says he was bought, not born here. Mother smiles and wins him over.",
+  "when": "भजन-कीर्तन में, कभी भी",
+  "days": [],
+  "festivals": [
+    "janmashtami"
+  ],
+  "mood": "leela",
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "मैया मोहि दाऊ बहुत खिझायौ ।",
+        "मोसौं कहत मोल कौ लीन्हौ, तू जसुमति कब जायौ? ॥"
+      ],
+      "meaning": "मैया, दाऊ ने मुझे बहुत चिढ़ाया है। कहते हैं, तुझे तो मोल लिया गया है, यशोदा ने तुझे कब जन्म दिया?",
+      "meaning_en": "Mother, brother Balram has teased me so much. He says I was bought for a price, and asks when Yashoda ever gave birth to me."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कहा करौं इहि रिस के मारैं खेलन हौं नहिं जात ।",
+        "पुनि-पुनि कहत कौन है माता को है तेरौ तात ॥"
+      ],
+      "n": 1,
+      "meaning": "क्या करूँ, इसी गुस्से के मारे मैं खेलने नहीं जाता। वे बार-बार पूछते हैं, तेरी माँ कौन है और तेरे पिता कौन हैं?",
+      "meaning_en": "What can I do? I am so angry that I do not go out to play. Again and again he asks who my mother is and who my father is."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "गोरे नंद जसोदा गोरी, तू कत स्यामल गात ।",
+        "चुटुकी दै-दै ग्वाल नचावत, हँसत सबै मुसुकात ॥"
+      ],
+      "n": 2,
+      "meaning": "कहते हैं, नंद बाबा गोरे हैं, यशोदा भी गोरी हैं, फिर तू साँवला कैसे है? सब ग्वाले चुटकी बजाकर मुझे नचाते हैं, हँसते हैं और मुस्कुराते हैं।",
+      "meaning_en": "He says: Nand is fair and Yashoda is fair, so how are you dark? The cowherd boys snap their fingers, make me dance, and laugh and smile."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तू मोही कौं मारन सीखी, दाउहि कबहुँ न खीझै ।",
+        "मोहन-मुख रिस की ये बातैं, जसुमति सुनि-सुनि रीझै ॥"
+      ],
+      "n": 3,
+      "meaning": "तुम तो बस मुझे ही मारना सीखी हो, दाऊ पर कभी गुस्सा नहीं करतीं। मोहन के मुँह से ये रूठी हुई बातें सुनकर यशोदा जी मन ही मन रीझ रही हैं।",
+      "meaning_en": "You have only learnt to punish me and are never cross with Dau. Hearing these sulky words from Mohan, Yashoda is delighted within."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सुनहु कान्ह, बलभद्र चबाई, जनमत ही कौ धूत ।",
+        "सूर स्याम मोहि गोधन की सौं, हौं माता तू पूत ॥"
+      ],
+      "n": 4,
+      "meaning": "वे कहती हैं, सुनो कान्हा, बलराम तो चुगलखोर है, जन्म से ही शरारती है। मुझे गायों की कसम, मैं तुम्हारी माँ हूँ और तुम मेरे बेटे हो।",
+      "meaning_en": "She says: listen, Kanha, Balram tells tales and has been naughty since birth. I swear by our cows, I am your mother and you are my son."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hindwi",
+      "url": "https://www.hindwi.org/pad/maiya-mohi-dau-bahut-khijhayau-surdas-pad"
+    },
+    {
+      "name": "भजन-संग्रह, Gita Press (archive.org scan)",
+      "url": "https://archive.org/details/HindiBookBhajanSangrahCompletebyGitaPress"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Surdas (16th century). The first verse ends तू जसुमति कब जायौ here and तोहि जसुमति कब जायो in Gita Press. The web page prints नवावत; its own prose says नचाते, so it is corrected to नचावत. Other readings in the printed books (ours / theirs): स्यामल गात / स्याम सरीर; रिस की ये बातैं / रिस समेत लखि."
+}

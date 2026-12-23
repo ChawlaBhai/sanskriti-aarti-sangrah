@@ -1,0 +1,83 @@
+{
+  "id": "hechi-daan-dega-deva",
+  "kind": "bhajan",
+  "god": "vitthal",
+  "also": [],
+  "title": "हेंचि दान देगा देवा",
+  "title_en": "Hechi Daan Dega Deva",
+  "alt": [
+    "hechi dan dega deva tujha visar na vhava",
+    "हेचि दान देगा देवा तुझा विसर न व्हावा",
+    "pasaydan bhajan end"
+  ],
+  "lang": "mr",
+  "author": "संत तुकाराम",
+  "rank": 1,
+  "about": "हे भगवान, बस यही दान दीजिए कि आप कभी भूलें नहीं। भजन और कीर्तन के अंत में गाया जाता है।",
+  "about_en": "Lord, give me just this gift, that I may never forget you. Sung at the end of bhajan and kirtan.",
+  "when": "भजन, कीर्तन या पूजा के अंत में",
+  "days": [],
+  "festivals": [
+    "ashadhi-ekadashi",
+    "ekadashi"
+  ],
+  "mood": "vinay",
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "हेंचि दान देगा देवा ।",
+        "तुझा विसर न व्हावा ॥"
+      ],
+      "n": 1,
+      "meaning": "हे भगवान, बस यही दान दीजिए कि मैं आपको कभी न भूलूँ।",
+      "meaning_en": "Lord, give me only this gift, that I may never forget you."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "गुण गाईन आवडी ।",
+        "हेचि माझी सर्व जोडी ॥"
+      ],
+      "n": 2,
+      "meaning": "मैं प्रेम से आपके गुण गाऊँगा, यही मेरी सारी कमाई है।",
+      "meaning_en": "I will sing of you with love; that is all my earning."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "न लगे मुक्ति आणि संपदा ।",
+        "संतसंग देईं सदा ॥"
+      ],
+      "n": 3,
+      "meaning": "मुझे मुक्ति और धन-दौलत नहीं चाहिए, बस सदा संतों का साथ दीजिए।",
+      "meaning_en": "I do not want liberation or wealth; give me always the company of saints."
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुका म्हणे गर्भवासीं ।",
+        "सुखें घालावें आम्हांसी ॥"
+      ],
+      "n": 4,
+      "meaning": "तुकाराम कहते हैं, फिर चाहे मुझे बार-बार जन्म दीजिए, मैं खुशी से आऊँगा।",
+      "meaning_en": "Tukaram says: then you may gladly send me to be born again."
+    }
+  ],
+  "sources": [
+    {
+      "name": "तुकाराम गाथा, Marathi Wikisource",
+      "url": "https://mr.wikisource.org/wiki/तुकाराम_गाथा"
+    },
+    {
+      "name": "Ashram Bhajanavali (archive.org scan)",
+      "url": "https://archive.org/details/uiac-ashram-bhajanavali-by-narayan-moreshwar-khare-hind"
+    },
+    {
+      "name": "वारकरी भजनसंग्रह, Dandekar (archive.org scan)",
+      "url": "https://archive.org/details/sfMk_varkari-bhajan-sangrah-by-dandekar-dandekar-dharmik-vangmay-prakashan-mandal-puna"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Sant Tukaram (17th century). The Wikisource page has broken letters in three words (गाईन, मुक्ति, देईं); they were settled from the two printed books. The Ashram book reads मुक्ति धन संपदा."
+}
