@@ -16,13 +16,13 @@ So I made her this one. Every choice has one test: can Dadi do it alone?
 
 ## What is inside
 
-**789 texts**, all on the phone.
+**788 texts**, all on the phone.
 
 | | |
 |---|---|
 | आरती | 72 |
 | चालीसा | 38 |
-| स्तोत्र | 179, with Lingashtakam, Shiv Tandav, Vishnu Sahasranama and the full Durga Saptashati |
+| स्तोत्र | 178, with Lingashtakam, Shiv Tandav, Vishnu Sahasranama and the full Durga Saptashati |
 | मंत्र, श्लोक | 253 |
 | भजन | 154, by Meera, Surdas, Kabir, Tulsidas, Tukaram and others |
 | पूजा विधि | 28, step by step |
@@ -58,7 +58,7 @@ Found a wrong word? Please [open an issue](https://github.com/ChawlaBhai/sanskri
 
 ## Build
 
-Kotlin, Jetpack Compose and Glance. JDK 17, Android SDK 35, Python 3. Keep the project in a folder without `:` in its path.
+Kotlin, Jetpack Compose and Glance. JDK 17, Android SDK 35, Python 3. 
 
 ```bash
 ./gradlew :app:testDebugUnitTest
