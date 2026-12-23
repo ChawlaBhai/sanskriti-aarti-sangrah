@@ -1,0 +1,2924 @@
+[
+ {
+  "id": "makar-sankranti",
+  "name": "मकर संक्रांति",
+  "name_en": "Makar Sankranti",
+  "alt": [
+   "मकर संक्रांति",
+   "पोंगल",
+   "लोहड़ी",
+   "उत्तरायण",
+   "खिचड़ी"
+  ],
+  "rule": {
+   "type": "solar",
+   "sankranti": "makar"
+  },
+  "dates": {
+   "2027": "2027-01-15",
+   "2028": "2028-01-15"
+  },
+  "gods": [
+   "surya"
+  ],
+  "about": "इस दिन सूर्य मकर राशि में आते हैं और दिन बड़े होने लगते हैं। लोग नहाकर सूर्य को जल चढ़ाते हैं और तिल, गुड़ और खिचड़ी का दान करते हैं।",
+  "about_en": "The Sun enters Capricorn and the days grow longer. People bathe, offer water to the Sun, and give sesame, jaggery and khichdi.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad"
+  ],
+  "note": "पूजा के लिए \"सूर्य को अर्घ्य\" खोलें। कई जगह यह १४ जनवरी को भी मनाई जाती है।"
+ },
+ {
+  "id": "sakat-chauth",
+  "name": "सकट चौथ",
+  "name_en": "Sakat Chauth",
+  "alt": [
+   "तिल चौथ",
+   "तिलकुट चौथ",
+   "माघी चौथ"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "माघ",
+   "month_amant": "पौष",
+   "paksha": "krishna",
+   "tithi": 4,
+   "n": 19,
+   "at": "moonrise"
+  },
+  "dates": {
+   "2027": "2027-01-25",
+   "2028": "2028-01-15"
+  },
+  "gods": [
+   "ganesh"
+  ],
+  "about": "माताएँ बच्चों के सुख के लिए व्रत रखती हैं। शाम को गणेशजी को तिलकुट चढ़ाकर चाँद को अर्घ्य देती हैं।",
+  "about_en": "Mothers fast for their children, offer sesame sweets to Ganesh, and give water to the moon.",
+  "puja": null,
+  "katha": "sankashti-chaturthi-vrat-katha",
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "mauni-amavasya",
+  "name": "मौनी अमावस्या",
+  "name_en": "Mauni Amavasya",
+  "alt": [
+   "माघी अमावस्या"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "माघ",
+   "month_amant": "पौष",
+   "paksha": "krishna",
+   "tithi": 15,
+   "n": 30,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-02-06",
+   "2028": "2028-01-26"
+  },
+  "gods": [
+   "vishnu",
+   "ganga"
+  ],
+  "about": "इस दिन लोग मौन रहकर गंगा या किसी नदी में नहाते हैं और दान करते हैं। घर पर नहाने के जल में थोड़ा गंगाजल भी मिला सकते हैं।",
+  "about_en": "People keep silence, bathe in the Ganga or another river, and give in charity.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "vasant-panchami",
+  "name": "वसंत पंचमी",
+  "name_en": "Vasant Panchami",
+  "alt": [
+   "basant-panchami",
+   "बसंत पंचमी",
+   "वसंत पंचमी",
+   "सरस्वती पूजा",
+   "श्री पंचमी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "माघ",
+   "month_amant": "माघ",
+   "paksha": "shukla",
+   "tithi": 5,
+   "n": 5,
+   "at": "forenoon"
+  },
+  "dates": {
+   "2027": "2027-02-11",
+   "2028": "2028-01-31"
+  },
+  "gods": [
+   "saraswati"
+  ],
+  "about": "यह माँ सरस्वती का दिन है। लोग पीले कपड़े पहनते हैं, किताबों और वाद्यों की पूजा करते हैं और बच्चों को पहला अक्षर लिखवाते हैं।",
+  "about_en": "The day of Mother Saraswati. People wear yellow, honour books and instruments, and children write their first letters.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "rath-saptami",
+  "name": "रथ सप्तमी",
+  "name_en": "Rath Saptami",
+  "alt": [
+   "ratha-saptami",
+   "रथ सप्तमी",
+   "सूर्य जयंती",
+   "अचला सप्तमी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "माघ",
+   "month_amant": "माघ",
+   "paksha": "shukla",
+   "tithi": 7,
+   "n": 7,
+   "at": "dawn"
+  },
+  "dates": {
+   "2027": "2027-02-13",
+   "2028": "2028-02-03"
+  },
+  "gods": [
+   "surya"
+  ],
+  "about": "इसे सूर्य भगवान का जन्मदिन मानते हैं। सुबह जल्दी नहाकर उन्हें अर्घ्य देते हैं और आदित्य हृदय पढ़ते हैं।",
+  "about_en": "Kept as the birthday of the Sun. People bathe at dawn and offer him water.",
+  "puja": "surya-arghya",
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "narmada-jayanti",
+  "name": "नर्मदा जयंती",
+  "name_en": "Narmada Jayanti",
+  "alt": [
+   "नर्मदा जयंती"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "माघ",
+   "month_amant": "माघ",
+   "paksha": "shukla",
+   "tithi": 7,
+   "n": 7,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-02-13",
+   "2028": "2028-02-03"
+  },
+  "gods": [
+   "narmada"
+  ],
+  "about": "माना जाता है कि इस दिन माँ नर्मदा धरती पर आईं। अमरकंटक, होशंगाबाद और दूसरे घाटों पर दीपदान और आरती होती है।",
+  "about_en": "Believed to be the day Mother Narmada came to earth. Lamps and aarti fill her ghats.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "own"
+  ],
+  "note": "यह तारीख किसी सूची से नहीं, तिथि की अपनी गणना से है।"
+ },
+ {
+  "id": "ravidas-jayanti",
+  "name": "संत रविदास जयंती",
+  "name_en": "Sant Ravidas Jayanti",
+  "alt": [
+   "रविदास जयंती",
+   "माघी पूर्णिमा",
+   "माघ पूर्णिमा"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "माघ",
+   "month_amant": "माघ",
+   "paksha": "shukla",
+   "tithi": 15,
+   "n": 15,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-02-20",
+   "2028": "2028-02-10"
+  },
+  "gods": [
+   "guru"
+  ],
+  "about": "यह संत रविदासजी का जन्मदिन है। उन्होंने सिखाया कि मन साफ़ हो तो अपना काम ही पूजा है। इसी दिन माघ पूर्णिमा का स्नान भी होता है।",
+  "about_en": "The birthday of Sant Ravidas, who taught that a pure heart makes honest work a prayer. It is also the Magha full-moon bath.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "own"
+  ],
+  "note": "यह तारीख किसी सूची से नहीं, तिथि की अपनी गणना से है।"
+ },
+ {
+  "id": "mahashivratri",
+  "name": "महाशिवरात्रि",
+  "name_en": "Mahashivratri",
+  "alt": [
+   "महाशिवरात्रि",
+   "शिवरात्रि"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "फाल्गुन",
+   "month_amant": "माघ",
+   "paksha": "krishna",
+   "tithi": 14,
+   "n": 29,
+   "at": "midnight"
+  },
+  "dates": {
+   "2027": "2027-03-06",
+   "2028": "2028-02-23"
+  },
+  "gods": [
+   "shiv",
+   "parvati"
+  ],
+  "about": "यह शिवजी की सबसे बड़ी रात है। लोग व्रत रखते हैं, शिवलिंग पर जल और बेलपत्र चढ़ाते हैं और रात भर जागकर भजन गाते हैं।",
+  "about_en": "The great night of Shiva. People fast, offer water and bel leaves, and stay awake singing.",
+  "puja": "shivratri-puja",
+  "katha": "mahashivratri-vrat-katha",
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "phalgun-mela",
+  "name": "खाटू श्याम फाल्गुन मेला",
+  "name_en": "Khatu Shyam Phalgun Mela",
+  "alt": [
+   "फाल्गुन मेला",
+   "आमलकी एकादशी",
+   "रंगभरी एकादशी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "फाल्गुन",
+   "month_amant": "फाल्गुन",
+   "paksha": "shukla",
+   "tithi": 11,
+   "n": 11,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-03-18",
+   "2028": "2028-03-07"
+  },
+  "gods": [
+   "khatu-shyam",
+   "krishna"
+  ],
+  "about": "राजस्थान के खाटू में श्याम बाबा का बड़ा मेला लगता है। भक्त निशान लेकर पैदल जाते हैं। मुख्य दिन फाल्गुन शुक्ल एकादशी है।",
+  "about_en": "The big fair of Shyam Baba at Khatu, Rajasthan, where devotees walk carrying flags. The main day is Phalguna Shukla Ekadashi.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ],
+  "note": "मेला कई दिन चलता है। यहाँ मुख्य दिन, एकादशी, दिया है।"
+ },
+ {
+  "id": "holika-dahan",
+  "name": "होलिका दहन",
+  "name_en": "Holika Dahan",
+  "alt": [
+   "छोटी होली"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "फाल्गुन",
+   "month_amant": "फाल्गुन",
+   "paksha": "shukla",
+   "tithi": 15,
+   "n": 15,
+   "at": "dusk"
+  },
+  "dates": {
+   "2027": "2027-03-21",
+   "2028": "2028-03-10"
+  },
+  "gods": [
+   "narasimha",
+   "vishnu"
+  ],
+  "about": "होली से एक रात पहले होलिका जलाई जाती है। यह याद दिलाती है कि भगवान ने अपने भक्त प्रह्लाद को आग से बचाया।",
+  "about_en": "The bonfire on the eve of Holi, remembering how God saved his devotee Prahlad from fire.",
+  "puja": "holika-puja",
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "holi",
+  "name": "होली",
+  "name_en": "Holi",
+  "alt": [
+   "होली",
+   "धुलेंडी",
+   "रंगवाली होली"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "फाल्गुन",
+   "month_amant": "फाल्गुन",
+   "paksha": "shukla",
+   "tithi": 15,
+   "n": 15,
+   "at": "dusk",
+   "plus_days": 1
+  },
+  "dates": {
+   "2027": "2027-03-22",
+   "2028": "2028-03-11"
+  },
+  "gods": [
+   "krishna",
+   "radha"
+  ],
+  "about": "यह रंगों का त्योहार है। लोग एक-दूसरे को रंग लगाते हैं, गुझिया खाते हैं और पुराने झगड़े भूलकर गले मिलते हैं।",
+  "about_en": "The festival of colours, when people play with colour, share sweets and forget old quarrels.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "sheetala-ashtami",
+  "name": "शीतला अष्टमी, बसोड़ा",
+  "name_en": "Sheetala Ashtami, Basoda",
+  "alt": [
+   "sheetla-ashtami",
+   "शीतला अष्टमी",
+   "बसोड़ा",
+   "शीतला सप्तमी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "चैत्र",
+   "month_amant": "फाल्गुन",
+   "paksha": "krishna",
+   "tithi": 8,
+   "n": 23,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-03-30",
+   "2028": "2028-03-17"
+  },
+  "gods": [
+   "sheetla"
+  ],
+  "about": "इस दिन घर में चूल्हा नहीं जलता। एक दिन पहले बना ठंडा भोजन शीतला माता को चढ़ाकर खाते हैं और बच्चों के स्वास्थ्य की प्रार्थना करते हैं।",
+  "about_en": "No fire is lit in the kitchen. Food cooked the day before is offered to Sheetala Mata, with prayers for children's health.",
+  "puja": null,
+  "katha": "sheetla-mata-vrat-katha",
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ],
+  "note": "2028: हिंदूपैड पर 18-03-2028 है, यहाँ द्रिक पंचांग की तारीख दी है।"
+ },
+ {
+  "id": "chaitra-navratri",
+  "name": "चैत्र नवरात्रि",
+  "name_en": "Chaitra Navratri",
+  "alt": [
+   "navratri",
+   "नवरात्रि",
+   "वासंतिक नवरात्रि"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "चैत्र",
+   "month_amant": "चैत्र",
+   "paksha": "shukla",
+   "tithi": 1,
+   "n": 1,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-04-07",
+   "2028": "2028-03-27"
+  },
+  "gods": [
+   "durga"
+  ],
+  "about": "नौ दिन माँ दुर्गा के नौ रूपों की पूजा होती है। पहले दिन कलश रखते हैं और नवमी को राम नवमी मनाते हैं।",
+  "about_en": "Nine days of worship of the nine forms of Durga, beginning with the kalash and ending with Ram Navami.",
+  "puja": "navratri-ghatasthapana-puja",
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "hindu-nav-varsh",
+  "name": "हिंदू नव वर्ष, गुड़ी पड़वा, उगादि",
+  "name_en": "Hindu New Year, Gudi Padwa, Ugadi",
+  "alt": [
+   "gudi-padwa",
+   "ugadi",
+   "गुड़ी पड़वा",
+   "उगादि",
+   "नव संवत्सर",
+   "विक्रम संवत"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "चैत्र",
+   "month_amant": "चैत्र",
+   "paksha": "shukla",
+   "tithi": 1,
+   "n": 1,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-04-07",
+   "2028": "2028-03-27"
+  },
+  "gods": [
+   "brahma",
+   "vishnu"
+  ],
+  "about": "यह विक्रम संवत का पहला दिन है। महाराष्ट्र में घर पर गुड़ी लगाते हैं और आंध्र, तेलंगाना और कर्नाटक में उगादि मनाते हैं।",
+  "about_en": "The first day of the Vikram year, kept as Gudi Padwa in Maharashtra and Ugadi in the south.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "gangaur",
+  "name": "गणगौर",
+  "name_en": "Gangaur",
+  "alt": [
+   "गणगौर",
+   "गौरी पूजा"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "चैत्र",
+   "month_amant": "चैत्र",
+   "paksha": "shukla",
+   "tithi": 3,
+   "n": 3,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-04-09",
+   "2028": "2028-03-29"
+  },
+  "gods": [
+   "parvati",
+   "shiv"
+  ],
+  "about": "राजस्थान और मध्य प्रदेश की महिलाएँ ईसर और गौर, यानी शिव-पार्वती, की पूजा करती हैं और गीत गाती हैं।",
+  "about_en": "Women of Rajasthan and Madhya Pradesh worship Isar and Gaur, Shiva and Parvati, with songs.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "yamuna-chhath",
+  "name": "यमुना छठ",
+  "name_en": "Yamuna Chhath",
+  "alt": [
+   "यमुना छठ",
+   "यमुना जयंती"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "चैत्र",
+   "month_amant": "चैत्र",
+   "paksha": "shukla",
+   "tithi": 6,
+   "n": 6,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-04-12",
+   "2028": "2028-04-01"
+  },
+  "gods": [
+   "yamuna"
+  ],
+  "about": "यह यमुना मैया का जन्मदिन माना जाता है। मथुरा और वृंदावन के घाटों पर स्नान, पूजा और आरती होती है।",
+  "about_en": "Kept as the birthday of Mother Yamuna, with bathing and aarti at Mathura and Vrindavan.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "baisakhi",
+  "name": "बैसाखी",
+  "name_en": "Baisakhi",
+  "alt": [
+   "vaisakhi",
+   "मेष संक्रांति",
+   "विशु",
+   "पुथांडु",
+   "बिहू"
+  ],
+  "rule": {
+   "type": "solar",
+   "sankranti": "mesh"
+  },
+  "dates": {
+   "2027": "2027-04-14",
+   "2028": "2028-04-13"
+  },
+  "gods": [
+   "surya",
+   "ganga"
+  ],
+  "about": "यह नई फसल और सौर नए साल का त्योहार है। लोग नदी में नहाते हैं और अन्न का दान करते हैं।",
+  "about_en": "A harvest festival and the solar new year, kept with river baths and gifts of grain.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad"
+  ]
+ },
+ {
+  "id": "ram-navami",
+  "name": "राम नवमी",
+  "name_en": "Ram Navami",
+  "alt": [
+   "ramnavami",
+   "रामनवमी",
+   "राम नवमी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "चैत्र",
+   "month_amant": "चैत्र",
+   "paksha": "shukla",
+   "tithi": 9,
+   "n": 9,
+   "at": "noon"
+  },
+  "dates": {
+   "2027": "2027-04-15",
+   "2028": "2028-04-03"
+  },
+  "gods": [
+   "ram",
+   "sita",
+   "hanuman"
+  ],
+  "about": "यह श्रीराम का जन्मदिन है। दोपहर बारह बजे जन्म की आरती होती है और रामचरितमानस का पाठ होता है।",
+  "about_en": "The birthday of Lord Ram, with the birth aarti at noon and reading of the Ramcharitmanas.",
+  "puja": "ram-navami-puja",
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ],
+  "note": "2028: हिंदूपैड पर 4-04-2028 है, यहाँ द्रिक पंचांग की तारीख दी है।"
+ },
+ {
+  "id": "hanuman-jayanti",
+  "name": "हनुमान जयंती",
+  "name_en": "Hanuman Jayanti",
+  "alt": [
+   "हनुमान जयंती",
+   "हनुमान जन्मोत्सव",
+   "चैत्र पूर्णिमा"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "चैत्र",
+   "month_amant": "चैत्र",
+   "paksha": "shukla",
+   "tithi": 15,
+   "n": 15,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-04-20",
+   "2028": "2028-04-09"
+  },
+  "gods": [
+   "hanuman",
+   "ram"
+  ],
+  "about": "यह हनुमानजी का जन्मोत्सव है। लोग सुबह मंदिर जाते हैं, सिंदूर चढ़ाते हैं और हनुमान चालीसा और सुंदरकांड पढ़ते हैं।",
+  "about_en": "The birthday of Hanuman. People visit temples, offer sindoor, and read the Chalisa and Sundarkand.",
+  "puja": "hanuman-puja",
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ],
+  "note": "दक्षिण भारत के कुछ राज्यों में यह दूसरे दिन मनाई जाती है।"
+ },
+ {
+  "id": "parshuram-jayanti",
+  "name": "परशुराम जयंती",
+  "name_en": "Parshuram Jayanti",
+  "alt": [
+   "परशुराम जयंती"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "वैशाख",
+   "month_amant": "वैशाख",
+   "paksha": "shukla",
+   "tithi": 3,
+   "n": 3,
+   "at": "dusk"
+  },
+  "dates": {
+   "2027": "2027-05-08",
+   "2028": "2028-04-27"
+  },
+  "gods": [
+   "vishnu"
+  ],
+  "about": "यह विष्णु भगवान के छठे अवतार परशुरामजी का जन्मदिन है। माना जाता है कि वे शाम के समय जन्मे थे।",
+  "about_en": "The birthday of Parshuram, the sixth avatar of Vishnu, believed to be born at dusk.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "akshaya-tritiya",
+  "name": "अक्षय तृतीया",
+  "name_en": "Akshaya Tritiya",
+  "alt": [
+   "आखा तीज",
+   "अक्षय तृतीया"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "वैशाख",
+   "month_amant": "वैशाख",
+   "paksha": "shukla",
+   "tithi": 3,
+   "n": 3,
+   "at": "forenoon"
+  },
+  "dates": {
+   "2027": "2027-05-09",
+   "2028": "2028-04-27"
+  },
+  "gods": [
+   "vishnu",
+   "lakshmi"
+  ],
+  "about": "अक्षय यानी जो कभी कम न हो। इस दिन दान, नया काम और विवाह शुभ माने जाते हैं। बिना कुछ खरीदे भी यह दिन पूरा है।",
+  "about_en": "Akshaya means never lessening. Giving, new beginnings and weddings are thought lucky on this day.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "shankaracharya-jayanti",
+  "name": "आदि शंकराचार्य जयंती",
+  "name_en": "Adi Shankaracharya Jayanti",
+  "alt": [
+   "शंकराचार्य जयंती"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "वैशाख",
+   "month_amant": "वैशाख",
+   "paksha": "shukla",
+   "tithi": 5,
+   "n": 5,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-05-10",
+   "2028": "2028-04-29"
+  },
+  "gods": [
+   "guru",
+   "shiv"
+  ],
+  "about": "यह आदि शंकराचार्य का जन्मदिन है। उन्होंने चार मठ बनाए और बहुत से सुंदर स्तोत्र लिखे।",
+  "about_en": "The birthday of Adi Shankaracharya, who founded four monasteries and wrote many beautiful hymns.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "own"
+  ],
+  "note": "यह तारीख किसी सूची से नहीं, तिथि की अपनी गणना से है।"
+ },
+ {
+  "id": "ganga-saptami",
+  "name": "गंगा सप्तमी",
+  "name_en": "Ganga Saptami",
+  "alt": [
+   "गंगा सप्तमी",
+   "गंगा जयंती"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "वैशाख",
+   "month_amant": "वैशाख",
+   "paksha": "shukla",
+   "tithi": 7,
+   "n": 7,
+   "at": "noon"
+  },
+  "dates": {
+   "2027": "2027-05-12",
+   "2028": "2028-05-01"
+  },
+  "gods": [
+   "ganga"
+  ],
+  "about": "इसे गंगा मैया का जन्मदिन मानते हैं। लोग गंगा में नहाते हैं और दीपदान करते हैं।",
+  "about_en": "Kept as the birthday of Mother Ganga, with bathing and lamps on the river.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "sita-navami",
+  "name": "सीता नवमी",
+  "name_en": "Sita Navami",
+  "alt": [
+   "जानकी नवमी",
+   "सीता नवमी",
+   "जानकी जयंती"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "वैशाख",
+   "month_amant": "वैशाख",
+   "paksha": "shukla",
+   "tithi": 9,
+   "n": 9,
+   "at": "noon"
+  },
+  "dates": {
+   "2027": "2027-05-14",
+   "2028": "2028-05-03"
+  },
+  "gods": [
+   "sita",
+   "ram"
+  ],
+  "about": "यह माता सीता का जन्मदिन है, जो राजा जनक को खेत जोतते समय मिली थीं।",
+  "about_en": "The birthday of Mother Sita, whom King Janak found while ploughing a field.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "narasimha-jayanti",
+  "name": "नृसिंह जयंती",
+  "name_en": "Narasimha Jayanti",
+  "alt": [
+   "नरसिंह जयंती",
+   "नृसिंह चतुर्दशी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "वैशाख",
+   "month_amant": "वैशाख",
+   "paksha": "shukla",
+   "tithi": 14,
+   "n": 14,
+   "at": "dusk"
+  },
+  "dates": {
+   "2027": "2027-05-18",
+   "2028": "2028-05-07"
+  },
+  "gods": [
+   "narasimha",
+   "vishnu"
+  ],
+  "about": "इस शाम विष्णु भगवान आधे सिंह और आधे मनुष्य के रूप में आए और भक्त प्रह्लाद को बचाया।",
+  "about_en": "On this evening Vishnu appeared as the man-lion and saved his devotee Prahlad.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "buddha-purnima",
+  "name": "बुद्ध पूर्णिमा",
+  "name_en": "Buddha Purnima",
+  "alt": [
+   "वैशाख पूर्णिमा",
+   "बुद्ध जयंती"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "वैशाख",
+   "month_amant": "वैशाख",
+   "paksha": "shukla",
+   "tithi": 15,
+   "n": 15,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-05-20",
+   "2028": "2028-05-08"
+  },
+  "gods": [
+   "guru",
+   "vishnu"
+  ],
+  "about": "यह भगवान बुद्ध का जन्मदिन है। इसी दिन उन्हें ज्ञान मिला, ऐसा माना जाता है। लोग दान करते हैं और शांति की प्रार्थना करते हैं।",
+  "about_en": "The birthday of the Buddha, and by tradition the day of his enlightenment.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "vat-savitri",
+  "name": "वट सावित्री व्रत",
+  "name_en": "Vat Savitri Vrat",
+  "alt": [
+   "बड़मावस",
+   "बरगदाही"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "ज्येष्ठ",
+   "month_amant": "वैशाख",
+   "paksha": "krishna",
+   "tithi": 15,
+   "n": 30,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-06-04",
+   "2028": "2028-05-24"
+  },
+  "gods": [
+   "brahma",
+   "vishnu",
+   "shiv"
+  ],
+  "about": "महिलाएँ बरगद की पूजा करके पति की लंबी आयु माँगती हैं और सावित्री-सत्यवान की कथा सुनती हैं।",
+  "about_en": "Women worship the banyan, pray for their husbands' long life, and hear the story of Savitri.",
+  "puja": "vat-savitri-puja",
+  "katha": "vat-savitri-vrat-katha",
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "shani-jayanti",
+  "name": "शनि जयंती",
+  "name_en": "Shani Jayanti",
+  "alt": [
+   "शनि जयंती",
+   "शनि अमावस्या"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "ज्येष्ठ",
+   "month_amant": "वैशाख",
+   "paksha": "krishna",
+   "tithi": 15,
+   "n": 30,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-06-04",
+   "2028": "2028-05-24"
+  },
+  "gods": [
+   "shani"
+  ],
+  "about": "यह शनिदेव का जन्मदिन है। लोग तेल और तिल चढ़ाते हैं और गरीबों को दान करते हैं।",
+  "about_en": "The birthday of Shani Dev, kept with oil, sesame and gifts to the poor.",
+  "puja": "shani-puja",
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "ganga-dussehra",
+  "name": "गंगा दशहरा",
+  "name_en": "Ganga Dussehra",
+  "alt": [
+   "गंगा दशहरा"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "ज्येष्ठ",
+   "month_amant": "ज्येष्ठ",
+   "paksha": "shukla",
+   "tithi": 10,
+   "n": 10,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-06-13",
+   "2028": "2028-06-02"
+  },
+  "gods": [
+   "ganga"
+  ],
+  "about": "माना जाता है कि इस दिन गंगा मैया स्वर्ग से धरती पर आईं। लोग गंगा में नहाते हैं और दस चीज़ों का दान करते हैं।",
+  "about_en": "The day Mother Ganga is believed to have come down from heaven to earth.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "nirjala-ekadashi",
+  "name": "निर्जला एकादशी",
+  "name_en": "Nirjala Ekadashi",
+  "alt": [
+   "भीमसेनी एकादशी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "ज्येष्ठ",
+   "month_amant": "ज्येष्ठ",
+   "paksha": "shukla",
+   "tithi": 11,
+   "n": 11,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-06-14",
+   "2028": "2028-06-03"
+  },
+  "gods": [
+   "vishnu"
+  ],
+  "about": "यह साल की सबसे कठिन एकादशी है, जिसमें कई लोग जल भी नहीं लेते। प्यासे लोगों को पानी और शरबत पिलाना बड़ा पुण्य माना जाता है।",
+  "about_en": "The hardest Ekadashi of the year, kept by many without water. Giving water to the thirsty is a great merit.",
+  "puja": "ekadashi-puja",
+  "katha": "ekadashi-nirjala-katha",
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ],
+  "note": "गर्मी बहुत होती है। बीमार, बुज़ुर्ग और गर्भवती लोग जल ज़रूर लें।"
+ },
+ {
+  "id": "vat-purnima",
+  "name": "वट पूर्णिमा",
+  "name_en": "Vat Purnima",
+  "alt": [],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "ज्येष्ठ",
+   "month_amant": "ज्येष्ठ",
+   "paksha": "shukla",
+   "tithi": 15,
+   "n": 15,
+   "at": "aparahna"
+  },
+  "dates": {
+   "2027": "2027-06-18",
+   "2028": "2028-06-06"
+  },
+  "gods": [
+   "brahma",
+   "vishnu",
+   "shiv"
+  ],
+  "about": "महाराष्ट्र, गुजरात और दक्षिण भारत में वट सावित्री का व्रत इस पूर्णिमा को होता है।",
+  "about_en": "In Maharashtra, Gujarat and the south, the Vat Savitri fast is kept on this full moon.",
+  "puja": "vat-savitri-puja",
+  "katha": "vat-savitri-vrat-katha",
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "rath-yatra",
+  "name": "जगन्नाथ रथ यात्रा",
+  "name_en": "Jagannath Rath Yatra",
+  "alt": [
+   "jagannath-rath-yatra",
+   "रथयात्रा"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "आषाढ़",
+   "month_amant": "आषाढ़",
+   "paksha": "shukla",
+   "tithi": 2,
+   "n": 2,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-07-05",
+   "2028": "2028-06-24"
+  },
+  "gods": [
+   "jagannath",
+   "krishna"
+  ],
+  "about": "पुरी में भगवान जगन्नाथ, बलभद्रजी और सुभद्राजी बड़े रथों पर बैठकर निकलते हैं और भक्त रथ खींचते हैं।",
+  "about_en": "In Puri, Jagannath, Balabhadra and Subhadra ride out on great chariots pulled by devotees.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "devshayani-ekadashi",
+  "name": "देवशयनी एकादशी",
+  "name_en": "Devshayani Ekadashi",
+  "alt": [
+   "ashadhi-ekadashi",
+   "आषाढ़ी एकादशी",
+   "हरिशयनी एकादशी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "आषाढ़",
+   "month_amant": "आषाढ़",
+   "paksha": "shukla",
+   "tithi": 11,
+   "n": 11,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-07-14",
+   "2028": "2028-07-02"
+  },
+  "gods": [
+   "vishnu",
+   "vitthal"
+  ],
+  "about": "इस दिन से विष्णु भगवान चार महीने की योग निद्रा में जाते हैं। महाराष्ट्र में वारकरी भक्त पैदल चलकर पंढरपुर पहुँचते हैं।",
+  "about_en": "Vishnu begins his four months of rest. In Maharashtra the Warkari pilgrims reach Pandharpur on foot.",
+  "puja": "ekadashi-puja",
+  "katha": "ekadashi-devshayani-katha",
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "guru-purnima",
+  "name": "गुरु पूर्णिमा",
+  "name_en": "Guru Purnima",
+  "alt": [
+   "गुरु पूर्णिमा",
+   "व्यास पूर्णिमा"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "आषाढ़",
+   "month_amant": "आषाढ़",
+   "paksha": "shukla",
+   "tithi": 15,
+   "n": 15,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-07-18",
+   "2028": "2028-07-06"
+  },
+  "gods": [
+   "guru",
+   "sai",
+   "dattatreya"
+  ],
+  "about": "यह अपने गुरु, शिक्षक और माता-पिता को धन्यवाद देने का दिन है। इसे महर्षि वेदव्यास का जन्मदिन भी मानते हैं।",
+  "about_en": "A day to thank one's guru, teachers and parents. It is also kept as the birthday of Ved Vyas.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "sawan",
+  "name": "सावन महीना",
+  "name_en": "Month of Sawan",
+  "alt": [
+   "श्रावण मास",
+   "सावन",
+   "श्रावण"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "श्रावण",
+   "month_amant": "आषाढ़",
+   "paksha": "krishna",
+   "tithi": 1,
+   "n": 16,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-07-19",
+   "2028": "2028-07-07"
+  },
+  "gods": [
+   "shiv",
+   "parvati"
+  ],
+  "about": "सावन शिवजी का प्यारा महीना है। भक्त रोज़ या हर सोमवार जल चढ़ाते हैं और काँवड़ में गंगाजल लाते हैं।",
+  "about_en": "Sawan is Shiva's beloved month, with water offerings and the Kanwar pilgrimage.",
+  "puja": "somvar-abhishek-puja",
+  "katha": "somvar-vrat-katha",
+  "checked_with": [
+   "own"
+  ],
+  "note": "यह उत्तर भारत के सावन का पहला दिन है। महाराष्ट्र, गुजरात और दक्षिण में सावन लगभग पंद्रह दिन बाद, अमावस्या के अगले दिन शुरू होता है। यह तारीख किसी सूची से नहीं, तिथि की अपनी गणना से है।"
+ },
+ {
+  "id": "sawan-somvar",
+  "name": "सावन सोमवार",
+  "name_en": "Sawan Somvar",
+  "alt": [
+   "श्रावण सोमवार",
+   "सावन के सोमवार"
+  ],
+  "rule": {
+   "type": "weekday-in-month",
+   "month_purnimant": "श्रावण",
+   "month_amant": "श्रावण",
+   "weekday": 1
+  },
+  "all_dates": {
+   "2027": [
+    "2027-07-19",
+    "2027-07-26",
+    "2027-08-02",
+    "2027-08-09",
+    "2027-08-16"
+   ],
+   "2028": [
+    "2028-07-10",
+    "2028-07-17",
+    "2028-07-24",
+    "2028-07-31"
+   ]
+  },
+  "dates": {
+   "2027": "2027-07-19",
+   "2028": "2028-07-10"
+  },
+  "gods": [
+   "shiv",
+   "parvati"
+  ],
+  "about": "सावन के हर सोमवार को शिवजी का व्रत और अभिषेक होता है। कई लोग इसी महीने से सोलह सोमवार का व्रत शुरू करते हैं।",
+  "about_en": "Every Monday of Sawan is kept with fasting and water for Shiva. Many begin the sixteen-Monday fast now.",
+  "puja": "somvar-abhishek-puja",
+  "katha": "somvar-vrat-katha",
+  "checked_with": [
+   "own"
+  ],
+  "note": "तारीख सावन के पहले सोमवार की है और सब सोमवार all_dates में हैं, उत्तर भारत के महीने के अनुसार। महाराष्ट्र और गुजरात में कुछ सोमवार अलग होंगे। यह तारीख किसी सूची से नहीं, तिथि की अपनी गणना से है।"
+ },
+ {
+  "id": "hariyali-teej",
+  "name": "हरियाली तीज",
+  "name_en": "Hariyali Teej",
+  "alt": [
+   "हरियाली तीज",
+   "सिंधारा तीज",
+   "श्रावणी तीज"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "श्रावण",
+   "month_amant": "श्रावण",
+   "paksha": "shukla",
+   "tithi": 3,
+   "n": 3,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-08-04",
+   "2028": "2028-07-24"
+  },
+  "gods": [
+   "parvati",
+   "shiv"
+  ],
+  "about": "महिलाएँ झूला झूलती हैं, मेहंदी लगाती हैं और शिव-पार्वती की पूजा करती हैं। मायके से सिंधारा आता है।",
+  "about_en": "Women enjoy swings and henna and worship Shiva and Parvati, and gifts come from their parents' home.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "nag-panchami",
+  "name": "नाग पंचमी",
+  "name_en": "Nag Panchami",
+  "alt": [
+   "नाग पंचमी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "श्रावण",
+   "month_amant": "श्रावण",
+   "paksha": "shukla",
+   "tithi": 5,
+   "n": 5,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-08-06",
+   "2028": "2028-07-26"
+  },
+  "gods": [
+   "shiv"
+  ],
+  "about": "नाग देवता के चित्र पर हल्दी, चावल और फूल चढ़ाते हैं। जीते साँप को दूध न पिलाएँ, उससे उन्हें नुकसान होता है।",
+  "about_en": "People honour the serpent deities with turmeric, rice and flowers on a picture. Live snakes should not be fed milk.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "varalakshmi-vrat",
+  "name": "वरलक्ष्मी व्रत",
+  "name_en": "Varalakshmi Vrat",
+  "alt": [
+   "वरलक्ष्मी व्रत"
+  ],
+  "rule": {
+   "type": "friday-before-purnima",
+   "month_purnimant": "श्रावण",
+   "month_amant": "श्रावण",
+   "weekday": 5
+  },
+  "dates": {
+   "2027": "2027-08-13",
+   "2028": "2028-08-04"
+  },
+  "gods": [
+   "lakshmi"
+  ],
+  "about": "दक्षिण भारत और महाराष्ट्र में महिलाएँ वर देने वाली लक्ष्मीजी की पूजा करती हैं और हाथ में पीला धागा बाँधती हैं।",
+  "about_en": "In the south and Maharashtra, women worship Lakshmi the giver of boons and tie a yellow thread.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad"
+  ]
+ },
+ {
+  "id": "raksha-bandhan",
+  "name": "रक्षा बंधन",
+  "name_en": "Raksha Bandhan",
+  "alt": [
+   "राखी",
+   "श्रावणी पूर्णिमा",
+   "नारली पूर्णिमा",
+   "श्रावण पूर्णिमा"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "श्रावण",
+   "month_amant": "श्रावण",
+   "paksha": "shukla",
+   "tithi": 15,
+   "n": 15,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-08-17",
+   "2028": "2028-08-05"
+  },
+  "gods": [
+   "krishna",
+   "all"
+  ],
+  "about": "बहन भाई की कलाई पर राखी बाँधती है और भाई उसका साथ निभाने का वचन देता है।",
+  "about_en": "A sister ties a rakhi on her brother's wrist, and he promises to stand by her.",
+  "puja": "raksha-bandhan-puja",
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ],
+  "note": "राखी भद्रा का समय छोड़कर बाँधते हैं।"
+ },
+ {
+  "id": "gayatri-jayanti",
+  "name": "गायत्री जयंती",
+  "name_en": "Gayatri Jayanti",
+  "alt": [
+   "गायत्री जयंती"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "श्रावण",
+   "month_amant": "श्रावण",
+   "paksha": "shukla",
+   "tithi": 15,
+   "n": 15,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-08-17",
+   "2028": "2028-08-05"
+  },
+  "gods": [
+   "gayatri"
+  ],
+  "about": "यह वेदों की माता गायत्री का दिन है। लोग गायत्री मंत्र का जप करते हैं।",
+  "about_en": "The day of Mother Gayatri, mother of the Vedas, kept by repeating the Gayatri mantra.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "own"
+  ],
+  "note": "कई परिवार और गायत्री परिवार इसे ज्येष्ठ शुक्ल एकादशी या दशमी, यानी गंगा दशहरा के आसपास मनाते हैं।"
+ },
+ {
+  "id": "kajari-teej",
+  "name": "कजरी तीज",
+  "name_en": "Kajari Teej",
+  "alt": [
+   "कजली तीज",
+   "बड़ी तीज",
+   "सातुड़ी तीज"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "भाद्रपद",
+   "month_amant": "श्रावण",
+   "paksha": "krishna",
+   "tithi": 3,
+   "n": 18,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-08-20",
+   "2028": "2028-08-08"
+  },
+  "gods": [
+   "parvati",
+   "shiv"
+  ],
+  "about": "राजस्थान, उत्तर प्रदेश और बिहार में महिलाएँ नीम माता और शिव-पार्वती की पूजा करती हैं और सत्तू का भोग बनाती हैं।",
+  "about_en": "Women in Rajasthan, UP and Bihar worship the neem and Shiva-Parvati, and make sweets of sattu.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "janmashtami",
+  "name": "कृष्ण जन्माष्टमी",
+  "name_en": "Krishna Janmashtami",
+  "alt": [
+   "जन्माष्टमी",
+   "गोकुलाष्टमी",
+   "कृष्ण जन्माष्टमी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "भाद्रपद",
+   "month_amant": "श्रावण",
+   "paksha": "krishna",
+   "tithi": 8,
+   "n": 23,
+   "at": "midnight",
+   "if_two_days": "last"
+  },
+  "dates": {
+   "2027": "2027-08-25",
+   "2028": "2028-08-13"
+  },
+  "gods": [
+   "krishna"
+  ],
+  "about": "आधी रात को मथुरा की जेल में कृष्णजी का जन्म हुआ था। लोग दिन भर व्रत रखकर रात बारह बजे झूला झुलाते हैं।",
+  "about_en": "Krishna was born at midnight in a Mathura prison. People fast all day and rock his cradle at midnight.",
+  "puja": "janmashtami-puja",
+  "katha": "janmashtami-vrat-katha",
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ],
+  "note": "वैष्णव मंदिरों में यह कभी-कभी एक दिन बाद मनाई जाती है।"
+ },
+ {
+  "id": "ramdev-jayanti",
+  "name": "रामदेव जयंती",
+  "name_en": "Ramdev Jayanti",
+  "alt": [
+   "बाबा री बीज",
+   "रामदेवरा मेला",
+   "भादवा बीज"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "भाद्रपद",
+   "month_amant": "भाद्रपद",
+   "paksha": "shukla",
+   "tithi": 2,
+   "n": 2,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-09-02",
+   "2028": "2028-08-22"
+  },
+  "gods": [
+   "ramdev"
+  ],
+  "about": "यह राजस्थान और गुजरात के लोक देवता बाबा रामदेवजी का दिन है। रामदेवरा में बड़ा मेला लगता है।",
+  "about_en": "The day of Baba Ramdevji, the folk deity of Rajasthan and Gujarat, with a great fair at Ramdevra.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "own"
+  ],
+  "note": "यह तारीख किसी सूची से नहीं, तिथि की अपनी गणना से है।"
+ },
+ {
+  "id": "hartalika-teej",
+  "name": "हरतालिका तीज",
+  "name_en": "Hartalika Teej",
+  "alt": [
+   "हरतालिका तीज"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "भाद्रपद",
+   "month_amant": "भाद्रपद",
+   "paksha": "shukla",
+   "tithi": 3,
+   "n": 3,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-09-03",
+   "2028": "2028-08-22"
+  },
+  "gods": [
+   "parvati",
+   "shiv"
+  ],
+  "about": "पार्वतीजी ने शिवजी को पाने के लिए कठिन तप किया था। उसी की याद में महिलाएँ बिना जल का व्रत रखती हैं।",
+  "about_en": "Remembering Parvati's hard penance to win Shiva, women keep a fast without water.",
+  "puja": "hartalika-teej-puja",
+  "katha": "hartalika-teej-vrat-katha",
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "ganesh-chaturthi",
+  "name": "गणेश चतुर्थी",
+  "name_en": "Ganesh Chaturthi",
+  "alt": [
+   "गणेश चतुर्थी",
+   "विनायक चतुर्थी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "भाद्रपद",
+   "month_amant": "भाद्रपद",
+   "paksha": "shukla",
+   "tithi": 4,
+   "n": 4,
+   "at": "noon"
+  },
+  "dates": {
+   "2027": "2027-09-04",
+   "2028": "2028-08-23"
+  },
+  "gods": [
+   "ganesh"
+  ],
+  "about": "यह गणेशजी का जन्मदिन है। लोग मिट्टी के गणपति घर लाते हैं और कुछ दिन सेवा करके प्रेम से विदा करते हैं।",
+  "about_en": "The birthday of Ganesh. Families bring home a clay Ganpati, serve him for some days, and bid him a loving farewell.",
+  "puja": "ganesh-chaturthi-puja",
+  "katha": "ganesh-chaturthi-vrat-katha",
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "rishi-panchami",
+  "name": "ऋषि पंचमी",
+  "name_en": "Rishi Panchami",
+  "alt": [
+   "ऋषि पंचमी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "भाद्रपद",
+   "month_amant": "भाद्रपद",
+   "paksha": "shukla",
+   "tithi": 5,
+   "n": 5,
+   "at": "noon"
+  },
+  "dates": {
+   "2027": "2027-09-04",
+   "2028": "2028-08-24"
+  },
+  "gods": [
+   "guru"
+  ],
+  "about": "इस दिन महिलाएँ सात ऋषियों की पूजा करती हैं और उनका धन्यवाद करती हैं।",
+  "about_en": "Women worship and thank the seven great sages.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "radha-ashtami",
+  "name": "राधा अष्टमी",
+  "name_en": "Radha Ashtami",
+  "alt": [
+   "radhashtami",
+   "राधा अष्टमी",
+   "राधाष्टमी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "भाद्रपद",
+   "month_amant": "भाद्रपद",
+   "paksha": "shukla",
+   "tithi": 8,
+   "n": 8,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-09-08",
+   "2028": "2028-08-27"
+  },
+  "gods": [
+   "radha",
+   "krishna"
+  ],
+  "about": "यह राधारानी का जन्मदिन है। बरसाना और वृंदावन में बड़ा उत्सव होता है।",
+  "about_en": "The birthday of Radha Rani, celebrated grandly in Barsana and Vrindavan.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "anant-chaturdashi",
+  "name": "अनंत चतुर्दशी",
+  "name_en": "Anant Chaturdashi",
+  "alt": [
+   "गणेश विसर्जन",
+   "अनंत चौदस"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "भाद्रपद",
+   "month_amant": "भाद्रपद",
+   "paksha": "shukla",
+   "tithi": 14,
+   "n": 14,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-09-14",
+   "2028": "2028-09-02"
+  },
+  "gods": [
+   "vishnu",
+   "ganesh"
+  ],
+  "about": "विष्णु भगवान के अनंत रूप की पूजा करके चौदह गाँठ वाला धागा बाँधते हैं। इसी दिन गणपति का विसर्जन भी होता है।",
+  "about_en": "People worship Vishnu as the Endless One and tie a thread with fourteen knots. Ganpati is also bid farewell.",
+  "puja": "ganesh-visarjan-puja",
+  "katha": "anant-chaturdashi-vrat-katha",
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "pitru-paksha",
+  "name": "पितृ पक्ष",
+  "name_en": "Pitru Paksha begins",
+  "alt": [
+   "पितृ पक्ष",
+   "श्राद्ध पक्ष",
+   "महालय"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "आश्विन",
+   "month_amant": "भाद्रपद",
+   "paksha": "krishna",
+   "tithi": 1,
+   "n": 16,
+   "at": "aparahna"
+  },
+  "dates": {
+   "2027": "2027-09-16",
+   "2028": "2028-09-04"
+  },
+  "gods": [
+   "vishnu",
+   "yam"
+  ],
+  "about": "इन दिनों हम अपने गुज़रे हुए बड़ों को याद करते हैं, उनके नाम से जल देते हैं और भोजन कराते हैं।",
+  "about_en": "A fortnight to remember our ancestors, offering water and feeding others in their name.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ],
+  "note": "तारीख पहले दिन की है। पूर्णिमा का श्राद्ध एक दिन पहले होता है।"
+ },
+ {
+  "id": "vishwakarma-puja",
+  "name": "विश्वकर्मा पूजा",
+  "name_en": "Vishwakarma Puja",
+  "alt": [
+   "विश्वकर्मा पूजा",
+   "विश्वकर्मा जयंती"
+  ],
+  "rule": {
+   "type": "solar",
+   "sankranti": "kanya"
+  },
+  "dates": {
+   "2027": "2027-09-17",
+   "2028": "2028-09-16"
+  },
+  "gods": [
+   "vishwakarma"
+  ],
+  "about": "कारीगर, मज़दूर और कारखाने वाले अपने औज़ारों और मशीनों की पूजा करते हैं और विश्वकर्माजी को याद करते हैं।",
+  "about_en": "Craftsmen and workers honour their tools and machines and remember Vishwakarma.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad"
+  ]
+ },
+ {
+  "id": "sarva-pitru-amavasya",
+  "name": "सर्व पितृ अमावस्या",
+  "name_en": "Sarva Pitru Amavasya",
+  "alt": [
+   "महालय अमावस्या",
+   "पितृ विसर्जन"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "आश्विन",
+   "month_amant": "भाद्रपद",
+   "paksha": "krishna",
+   "tithi": 15,
+   "n": 30,
+   "at": "aparahna"
+  },
+  "dates": {
+   "2027": "2027-09-29",
+   "2028": "2028-09-18"
+  },
+  "gods": [
+   "vishnu",
+   "yam"
+  ],
+  "about": "यह पितृ पक्ष का आखिरी दिन है। जिनकी तिथि याद न हो, उन सब पूर्वजों का श्राद्ध आज करते हैं।",
+  "about_en": "The last day of Pitru Paksha, when all ancestors are remembered, even those whose day is not known.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "sharad-navratri",
+  "name": "शारदीय नवरात्रि",
+  "name_en": "Sharad Navratri",
+  "alt": [
+   "navratri",
+   "नवरात्रि",
+   "durga-puja",
+   "शारदीय नवरात्र"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "आश्विन",
+   "month_amant": "आश्विन",
+   "paksha": "shukla",
+   "tithi": 1,
+   "n": 1,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-09-30",
+   "2028": "2028-09-19"
+  },
+  "gods": [
+   "durga"
+  ],
+  "about": "माँ दुर्गा के नौ दिन। घर में कलश रखते हैं, व्रत करते हैं, गरबा खेलते हैं और बंगाल में दुर्गा पूजा होती है।",
+  "about_en": "The nine days of Durga, with the kalash, fasting and garba, and Durga Puja in Bengal.",
+  "puja": "navratri-ghatasthapana-puja",
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "durga-ashtami",
+  "name": "दुर्गा अष्टमी",
+  "name_en": "Durga Ashtami",
+  "alt": [
+   "दुर्गा अष्टमी",
+   "महाअष्टमी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "आश्विन",
+   "month_amant": "आश्विन",
+   "paksha": "shukla",
+   "tithi": 8,
+   "n": 8,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-10-07",
+   "2028": "2028-09-26"
+  },
+  "gods": [
+   "durga"
+  ],
+  "about": "नवरात्रि का आठवाँ दिन महागौरी का है। बहुत से घरों में आज कन्याओं का पूजन और भोजन होता है।",
+  "about_en": "The eighth day of Navratri. In many homes little girls are honoured and fed today.",
+  "puja": "kanya-pujan",
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "maha-navami",
+  "name": "महा नवमी",
+  "name_en": "Maha Navami",
+  "alt": [
+   "दुर्गा नवमी",
+   "महानवमी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "आश्विन",
+   "month_amant": "आश्विन",
+   "paksha": "shukla",
+   "tithi": 9,
+   "n": 9,
+   "at": "aparahna"
+  },
+  "dates": {
+   "2027": "2027-10-08",
+   "2028": "2028-09-26"
+  },
+  "gods": [
+   "durga"
+  ],
+  "about": "नवरात्रि का नौवाँ दिन माँ सिद्धिदात्री का है। कई घरों में हवन और कन्या पूजन आज होता है।",
+  "about_en": "The ninth day of Navratri, when many homes hold the havan and honour little girls.",
+  "puja": "kanya-pujan",
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "dussehra",
+  "name": "दशहरा, विजयादशमी",
+  "name_en": "Dussehra, Vijayadashami",
+  "alt": [
+   "दशहरा",
+   "विजयादशमी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "आश्विन",
+   "month_amant": "आश्विन",
+   "paksha": "shukla",
+   "tithi": 10,
+   "n": 10,
+   "at": "aparahna"
+  },
+  "dates": {
+   "2027": "2027-10-09",
+   "2028": "2028-09-27"
+  },
+  "gods": [
+   "ram",
+   "durga"
+  ],
+  "about": "इस दिन श्रीराम ने रावण को हराया और माँ दुर्गा ने महिषासुर को। यह सच की जीत का दिन है। लोग शस्त्र और वाहन की पूजा करते हैं।",
+  "about_en": "The day Ram defeated Ravan and Durga defeated Mahishasur: the victory of truth.",
+  "puja": "vahan-puja",
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "sharad-purnima",
+  "name": "शरद पूर्णिमा",
+  "name_en": "Sharad Purnima",
+  "alt": [
+   "शरद पूर्णिमा",
+   "कोजागरी पूर्णिमा",
+   "रास पूर्णिमा"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "आश्विन",
+   "month_amant": "आश्विन",
+   "paksha": "shukla",
+   "tithi": 15,
+   "n": 15,
+   "at": "midnight"
+  },
+  "dates": {
+   "2027": "2027-10-14",
+   "2028": "2028-10-02"
+  },
+  "gods": [
+   "krishna",
+   "lakshmi",
+   "chandra"
+  ],
+  "about": "इस रात चाँद सबसे सुंदर माना जाता है। लोग खीर बनाकर चाँदनी में रखते हैं और सुबह प्रसाद की तरह खाते हैं।",
+  "about_en": "The moon is thought loveliest on this night. Kheer is kept in the moonlight and eaten as prasad.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "own"
+  ],
+  "note": "2027: हिंदूपैड पर 15-10-2027 है, यहाँ द्रिक पंचांग की तारीख दी है। 2028: हिंदूपैड पर 3-10-2028 है, यहाँ द्रिक पंचांग की तारीख दी है।"
+ },
+ {
+  "id": "valmiki-jayanti",
+  "name": "वाल्मीकि जयंती",
+  "name_en": "Valmiki Jayanti",
+  "alt": [
+   "वाल्मीकि जयंती"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "आश्विन",
+   "month_amant": "आश्विन",
+   "paksha": "shukla",
+   "tithi": 15,
+   "n": 15,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-10-15",
+   "2028": "2028-10-03"
+  },
+  "gods": [
+   "guru",
+   "ram"
+  ],
+  "about": "यह महर्षि वाल्मीकि का जन्मदिन है, जिन्होंने रामायण लिखी।",
+  "about_en": "The birthday of the sage Valmiki, who wrote the Ramayana.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "own"
+  ]
+ },
+ {
+  "id": "karwa-chauth",
+  "name": "करवा चौथ",
+  "name_en": "Karwa Chauth",
+  "alt": [
+   "करवा चौथ",
+   "करवाचौथ"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "कार्तिक",
+   "month_amant": "आश्विन",
+   "paksha": "krishna",
+   "tithi": 4,
+   "n": 19,
+   "at": "moonrise"
+  },
+  "dates": {
+   "2027": "2027-10-18",
+   "2028": "2028-10-07"
+  },
+  "gods": [
+   "parvati",
+   "shiv",
+   "ganesh",
+   "chandra"
+  ],
+  "about": "सुहागिनें पति की लंबी आयु के लिए दिन भर व्रत रखती हैं और चाँद को अर्घ्य देकर जल पीती हैं।",
+  "about_en": "Married women fast all day for their husbands' long life and drink water after offering it to the moon.",
+  "puja": "karwa-chauth-puja",
+  "katha": "karwa-chauth-vrat-katha",
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "ahoi-ashtami",
+  "name": "अहोई अष्टमी",
+  "name_en": "Ahoi Ashtami",
+  "alt": [
+   "अहोई अष्टमी",
+   "अहोई आठे"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "कार्तिक",
+   "month_amant": "आश्विन",
+   "paksha": "krishna",
+   "tithi": 8,
+   "n": 23,
+   "at": "dusk"
+  },
+  "dates": {
+   "2027": "2027-10-22",
+   "2028": "2028-10-11"
+  },
+  "gods": [
+   "parvati"
+  ],
+  "about": "माताएँ बच्चों के लिए व्रत रखती हैं और शाम को अहोई माता की पूजा करके तारों को अर्घ्य देती हैं।",
+  "about_en": "Mothers fast for their children, worship Ahoi Mata, and offer water to the stars.",
+  "puja": "ahoi-ashtami-puja",
+  "katha": "ahoi-ashtami-vrat-katha",
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "govatsa-dwadashi",
+  "name": "गोवत्स द्वादशी",
+  "name_en": "Govatsa Dwadashi",
+  "alt": [
+   "बछ बारस",
+   "वसु बारस"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "कार्तिक",
+   "month_amant": "आश्विन",
+   "paksha": "krishna",
+   "tithi": 12,
+   "n": 27,
+   "at": "dusk"
+  },
+  "dates": {
+   "2027": "2027-10-26",
+   "2028": "2028-10-15"
+  },
+  "gods": [
+   "gau",
+   "krishna"
+  ],
+  "about": "गाय और उसके बछड़े की पूजा होती है। कई घरों में आज गाय का दूध और गेहूँ नहीं खाते।",
+  "about_en": "Cows and their calves are honoured. Many homes avoid cow's milk and wheat today.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ],
+  "note": "राजस्थान में बछ बारस भादों में मनाते हैं।"
+ },
+ {
+  "id": "dhanteras",
+  "name": "धनतेरस",
+  "name_en": "Dhanteras",
+  "alt": [
+   "धनतेरस",
+   "धनत्रयोदशी",
+   "धन्वंतरि जयंती"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "कार्तिक",
+   "month_amant": "आश्विन",
+   "paksha": "krishna",
+   "tithi": 13,
+   "n": 28,
+   "at": "dusk"
+  },
+  "dates": {
+   "2027": "2027-10-27",
+   "2028": "2028-10-15"
+  },
+  "gods": [
+   "lakshmi",
+   "kuber",
+   "yam"
+  ],
+  "about": "यह दीपावली का पहला दिन है। धन्वंतरि भगवान से स्वास्थ्य और लक्ष्मीजी से बरकत माँगते हैं और शाम को यम का दीपक जलाते हैं।",
+  "about_en": "The first day of Diwali. People pray to Dhanvantari for health and Lakshmi for plenty, and light a lamp for Yama.",
+  "puja": "dhanteras-puja",
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "narak-chaturdashi",
+  "name": "नरक चतुर्दशी, छोटी दीपावली",
+  "name_en": "Narak Chaturdashi, Chhoti Diwali",
+  "alt": [
+   "chhoti-diwali",
+   "रूप चौदस",
+   "काली चौदस",
+   "छोटी दिवाली"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "कार्तिक",
+   "month_amant": "आश्विन",
+   "paksha": "krishna",
+   "tithi": 14,
+   "n": 29,
+   "at": "dawn"
+  },
+  "dates": {
+   "2027": "2027-10-28",
+   "2028": "2028-10-17"
+  },
+  "gods": [
+   "krishna",
+   "yam",
+   "hanuman"
+  ],
+  "about": "इस दिन कृष्णजी ने नरकासुर को हराया था। लोग सुबह जल्दी उबटन लगाकर नहाते हैं और शाम को दीये जलाते हैं।",
+  "about_en": "The day Krishna defeated Narakasura. People bathe before dawn with oil and ubtan and light lamps in the evening.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "kali-puja",
+  "name": "काली पूजा",
+  "name_en": "Kali Puja",
+  "alt": [
+   "काली पूजा",
+   "श्यामा पूजा"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "कार्तिक",
+   "month_amant": "आश्विन",
+   "paksha": "krishna",
+   "tithi": 15,
+   "n": 30,
+   "at": "midnight"
+  },
+  "dates": {
+   "2027": "2027-10-28",
+   "2028": "2028-10-17"
+  },
+  "gods": [
+   "kali"
+  ],
+  "about": "दीपावली की रात बंगाल, असम और ओडिशा में माँ काली की पूजा होती है।",
+  "about_en": "On Diwali night Bengal, Assam and Odisha worship Mother Kali.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "own"
+  ],
+  "note": "यह तारीख किसी सूची से नहीं, तिथि की अपनी गणना से है।"
+ },
+ {
+  "id": "diwali",
+  "name": "दीपावली",
+  "name_en": "Diwali",
+  "alt": [
+   "दीपावली",
+   "दिवाली",
+   "लक्ष्मी पूजा"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "कार्तिक",
+   "month_amant": "आश्विन",
+   "paksha": "krishna",
+   "tithi": 15,
+   "n": 30,
+   "at": "dusk"
+  },
+  "dates": {
+   "2027": "2027-10-29",
+   "2028": "2028-10-17"
+  },
+  "gods": [
+   "lakshmi",
+   "ganesh",
+   "ram"
+  ],
+  "about": "श्रीराम के अयोध्या लौटने की खुशी में दीये जलाए गए थे। शाम को घर-घर लक्ष्मीजी और गणेशजी की पूजा होती है।",
+  "about_en": "Lamps were lit when Ram came home to Ayodhya. In the evening every home worships Lakshmi and Ganesh.",
+  "puja": "diwali-lakshmi-puja",
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "govardhan-puja",
+  "name": "गोवर्धन पूजा, अन्नकूट",
+  "name_en": "Govardhan Puja, Annakut",
+  "alt": [
+   "गोवर्धन पूजा",
+   "अन्नकूट",
+   "पड़वा"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "कार्तिक",
+   "month_amant": "कार्तिक",
+   "paksha": "shukla",
+   "tithi": 1,
+   "n": 1,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-10-30",
+   "2028": "2028-10-18"
+  },
+  "gods": [
+   "krishna",
+   "gau"
+  ],
+  "about": "कृष्णजी ने गोवर्धन पर्वत उठाकर सबको बारिश से बचाया था। लोग गोबर का गोवर्धन बनाकर अन्नकूट का भोग लगाते हैं।",
+  "about_en": "Krishna lifted Govardhan hill to shelter everyone from the rain. People make a small hill and offer a feast.",
+  "puja": "govardhan-puja",
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "bhai-dooj",
+  "name": "भाई दूज",
+  "name_en": "Bhai Dooj",
+  "alt": [
+   "भाई दूज",
+   "यम द्वितीया",
+   "भाऊ बीज"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "कार्तिक",
+   "month_amant": "कार्तिक",
+   "paksha": "shukla",
+   "tithi": 2,
+   "n": 2,
+   "at": "aparahna"
+  },
+  "dates": {
+   "2027": "2027-10-31",
+   "2028": "2028-10-19"
+  },
+  "gods": [
+   "yam",
+   "yamuna"
+  ],
+  "about": "यमराज इसी दिन अपनी बहन यमुना के घर भोजन करने गए थे। बहन भाई को तिलक लगाकर खाना खिलाती है।",
+  "about_en": "Yama visited his sister Yamuna on this day. Sisters put a tilak on their brothers and feed them.",
+  "puja": null,
+  "katha": "bhai-dooj-katha",
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "chitragupta-puja",
+  "name": "चित्रगुप्त पूजा",
+  "name_en": "Chitragupta Puja",
+  "alt": [
+   "चित्रगुप्त पूजा",
+   "कलम दवात पूजा"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "कार्तिक",
+   "month_amant": "कार्तिक",
+   "paksha": "shukla",
+   "tithi": 2,
+   "n": 2,
+   "at": "aparahna"
+  },
+  "dates": {
+   "2027": "2027-10-31",
+   "2028": "2028-10-19"
+  },
+  "gods": [
+   "yam"
+  ],
+  "about": "कायस्थ परिवार आज कलम, दवात और किताबों के साथ चित्रगुप्तजी की पूजा करते हैं, जो सबके कर्म लिखते हैं।",
+  "about_en": "Kayastha families worship Chitragupta, who keeps the record of deeds, with pen and ink.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "chhath-puja",
+  "name": "छठ पूजा",
+  "name_en": "Chhath Puja",
+  "alt": [
+   "chhath",
+   "छठ पूजा",
+   "छठ",
+   "सूर्य षष्ठी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "कार्तिक",
+   "month_amant": "कार्तिक",
+   "paksha": "shukla",
+   "tithi": 6,
+   "n": 6,
+   "at": "sunset"
+  },
+  "dates": {
+   "2027": "2027-11-04",
+   "2028": "2028-10-23"
+  },
+  "gods": [
+   "surya"
+  ],
+  "about": "बिहार, झारखंड और पूर्वी उत्तर प्रदेश का सबसे बड़ा पर्व। चार दिन के व्रत में डूबते और उगते सूर्य को अर्घ्य देते हैं।",
+  "about_en": "The greatest festival of Bihar, Jharkhand and eastern UP, with offerings to the setting and rising Sun.",
+  "puja": "chhath-puja",
+  "katha": "chhath-vrat-katha",
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ],
+  "note": "तारीख शाम के अर्घ्य की है। नहाय-खाय दो दिन पहले, खरना एक दिन पहले और सुबह का अर्घ्य अगले दिन होता है।"
+ },
+ {
+  "id": "gopashtami",
+  "name": "गोपाष्टमी",
+  "name_en": "Gopashtami",
+  "alt": [
+   "गोपाष्टमी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "कार्तिक",
+   "month_amant": "कार्तिक",
+   "paksha": "shukla",
+   "tithi": 8,
+   "n": 8,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-11-06",
+   "2028": "2028-10-25"
+  },
+  "gods": [
+   "gau",
+   "krishna"
+  ],
+  "about": "इस दिन कृष्णजी ने पहली बार गायें चराईं। लोग गायों को नहलाकर सजाते हैं और हरा चारा खिलाते हैं।",
+  "about_en": "The day Krishna first took the cows to graze. People bathe, decorate and feed cows.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "own"
+  ],
+  "note": "यह तारीख किसी सूची से नहीं, तिथि की अपनी गणना से है।"
+ },
+ {
+  "id": "devutthana-ekadashi",
+  "name": "देवउठनी एकादशी",
+  "name_en": "Devutthana Ekadashi",
+  "alt": [
+   "kartiki-ekadashi",
+   "devuthani-ekadashi",
+   "देवउठनी एकादशी",
+   "कार्तिकी एकादशी",
+   "देव दीपावली एकादशी",
+   "प्रबोधिनी एकादशी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "कार्तिक",
+   "month_amant": "कार्तिक",
+   "paksha": "shukla",
+   "tithi": 11,
+   "n": 11,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-11-10",
+   "2028": "2028-10-28"
+  },
+  "gods": [
+   "vishnu",
+   "vitthal",
+   "tulsi"
+  ],
+  "about": "विष्णु भगवान चार महीने बाद जागते हैं और विवाह जैसे शुभ काम फिर शुरू होते हैं। कई घरों में आज ही तुलसी विवाह होता है।",
+  "about_en": "Vishnu wakes after four months and weddings begin again. Many homes hold Tulsi Vivah today.",
+  "puja": "ekadashi-puja",
+  "katha": "ekadashi-devutthana-katha",
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "tulsi-vivah",
+  "name": "तुलसी विवाह",
+  "name_en": "Tulsi Vivah",
+  "alt": [
+   "तुलसी विवाह"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "कार्तिक",
+   "month_amant": "कार्तिक",
+   "paksha": "shukla",
+   "tithi": 12,
+   "n": 12,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-11-11",
+   "2028": "2028-10-29"
+  },
+  "gods": [
+   "tulsi",
+   "vishnu"
+  ],
+  "about": "तुलसी माता का विवाह शालिग्राम भगवान से कराया जाता है। घर में गन्ने का मंडप और दीये सजते हैं।",
+  "about_en": "The Tulsi plant is married to Lord Shaligram under a little canopy of sugarcane.",
+  "puja": "tulsi-vivah-puja",
+  "katha": "tulsi-vivah-katha",
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ],
+  "note": "कई घरों में यह एक दिन पहले, देवउठनी एकादशी को होता है।"
+ },
+ {
+  "id": "kartik-purnima",
+  "name": "कार्तिक पूर्णिमा, देव दीपावली",
+  "name_en": "Kartik Purnima, Dev Deepawali",
+  "alt": [
+   "dev-deepawali",
+   "कार्तिक पूर्णिमा",
+   "देव दीपावली",
+   "त्रिपुरारी पूर्णिमा"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "कार्तिक",
+   "month_amant": "कार्तिक",
+   "paksha": "shukla",
+   "tithi": 15,
+   "n": 15,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-11-14",
+   "2028": "2028-11-02"
+  },
+  "gods": [
+   "vishnu",
+   "shiv",
+   "ganga"
+  ],
+  "about": "काशी में गंगा के घाट लाखों दीयों से जगमगाते हैं। लोग सुबह नदी में नहाते हैं और दीपदान करते हैं।",
+  "about_en": "The ghats of Kashi glow with countless lamps. People bathe in rivers and float lamps.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ],
+  "note": "काशी की देव दीपावली शाम की पूर्णिमा से गिनते हैं, इसलिए कभी एक दिन पहले हो सकती है।"
+ },
+ {
+  "id": "kaal-bhairav-jayanti",
+  "name": "काल भैरव जयंती",
+  "name_en": "Kaal Bhairav Jayanti",
+  "alt": [
+   "काल भैरव अष्टमी",
+   "कालाष्टमी",
+   "भैरव अष्टमी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "मार्गशीर्ष",
+   "month_amant": "कार्तिक",
+   "paksha": "krishna",
+   "tithi": 8,
+   "n": 23,
+   "at": "midnight"
+  },
+  "dates": {
+   "2027": "2027-11-20",
+   "2028": "2028-11-09"
+  },
+  "gods": [
+   "bhairav",
+   "shiv"
+  ],
+  "about": "यह शिवजी के काल भैरव रूप का दिन है। लोग तेल का दीपक जलाते हैं और कुत्तों को रोटी खिलाते हैं।",
+  "about_en": "The day of Kaal Bhairav, a form of Shiva. People light an oil lamp and feed dogs.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "vivah-panchami",
+  "name": "विवाह पंचमी",
+  "name_en": "Vivah Panchami",
+  "alt": [
+   "विवाह पंचमी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "मार्गशीर्ष",
+   "month_amant": "मार्गशीर्ष",
+   "paksha": "shukla",
+   "tithi": 5,
+   "n": 5,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-12-03",
+   "2028": "2028-11-21"
+  },
+  "gods": [
+   "ram",
+   "sita"
+  ],
+  "about": "इस दिन श्रीराम और सीताजी का विवाह हुआ था। अयोध्या और जनकपुर में राम बारात निकलती है।",
+  "about_en": "The wedding day of Ram and Sita, celebrated with processions in Ayodhya and Janakpur.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "gita-jayanti",
+  "name": "गीता जयंती",
+  "name_en": "Gita Jayanti",
+  "alt": [
+   "गीता जयंती",
+   "मोक्षदा एकादशी"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "मार्गशीर्ष",
+   "month_amant": "मार्गशीर्ष",
+   "paksha": "shukla",
+   "tithi": 11,
+   "n": 11,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2027": "2027-12-09",
+   "2028": "2028-11-27"
+  },
+  "gods": [
+   "krishna"
+  ],
+  "about": "इस दिन कृष्णजी ने कुरुक्षेत्र में अर्जुन को गीता सुनाई थी। लोग गीता का पाठ करते हैं।",
+  "about_en": "The day Krishna spoke the Gita to Arjun at Kurukshetra.",
+  "puja": "ekadashi-puja",
+  "katha": "ekadashi-mokshada-katha",
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "datta-jayanti",
+  "name": "दत्तात्रेय जयंती",
+  "name_en": "Dattatreya Jayanti",
+  "alt": [
+   "dattatreya-jayanti",
+   "दत्त जयंती"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "मार्गशीर्ष",
+   "month_amant": "मार्गशीर्ष",
+   "paksha": "shukla",
+   "tithi": 15,
+   "n": 15,
+   "at": "dusk"
+  },
+  "dates": {
+   "2026": "2026-12-23",
+   "2027": "2027-12-13",
+   "2028": "2028-12-01"
+  },
+  "gods": [
+   "dattatreya"
+  ],
+  "about": "भगवान दत्तात्रेय में ब्रह्मा, विष्णु और शिव तीनों एक साथ माने जाते हैं। महाराष्ट्र में उनके मंदिरों में बड़ा उत्सव होता है।",
+  "about_en": "Dattatreya is honoured as Brahma, Vishnu and Shiva together, with great joy in Maharashtra.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "annapurna-jayanti",
+  "name": "अन्नपूर्णा जयंती",
+  "name_en": "Annapurna Jayanti",
+  "alt": [
+   "अन्नपूर्णा जयंती"
+  ],
+  "rule": {
+   "type": "tithi",
+   "month_purnimant": "मार्गशीर्ष",
+   "month_amant": "मार्गशीर्ष",
+   "paksha": "shukla",
+   "tithi": 15,
+   "n": 15,
+   "at": "sunrise"
+  },
+  "dates": {
+   "2026": "2026-12-23",
+   "2027": "2027-12-13",
+   "2028": "2028-12-01"
+  },
+  "gods": [
+   "annapurna",
+   "parvati"
+  ],
+  "about": "यह अन्न की देवी माँ अन्नपूर्णा का दिन है। रसोई साफ़ करके चूल्हे और अन्न की पूजा करते हैं और किसी को भोजन कराते हैं।",
+  "about_en": "The day of Annapurna, goddess of food. People honour the stove and grain and feed someone.",
+  "puja": null,
+  "katha": null,
+  "checked_with": [
+   "drik",
+   "hindupad",
+   "own"
+  ]
+ },
+ {
+  "id": "ekadashi",
+  "name": "एकादशी",
+  "name_en": "Ekadashi",
+  "alt": [
+   "एकादशी",
+   "ग्यारस",
+   "वैकुंठ एकादशी"
+  ],
+  "rule": {
+   "type": "monthly",
+   "paksha": [
+    "krishna",
+    "shukla"
+   ],
+   "tithi": 11,
+   "at": "sunrise",
+   "list": "ekadashi"
+  },
+  "dates": {},
+  "gods": [
+   "vishnu"
+  ],
+  "about": "महीने में दो बार आती है। विष्णु भगवान का व्रत रखते हैं और अन्न नहीं खाते।",
+  "about_en": "Twice a month, a fast for Vishnu without grains.",
+  "puja": "ekadashi-puja",
+  "katha": null
+ },
+ {
+  "id": "pradosh",
+  "name": "प्रदोष व्रत",
+  "name_en": "Pradosh Vrat",
+  "alt": [
+   "प्रदोष"
+  ],
+  "rule": {
+   "type": "monthly",
+   "paksha": [
+    "krishna",
+    "shukla"
+   ],
+   "tithi": 13,
+   "at": "dusk",
+   "list": "pradosh"
+  },
+  "dates": {},
+  "gods": [
+   "shiv",
+   "parvati"
+  ],
+  "about": "महीने में दो बार, त्रयोदशी की शाम को शिवजी की पूजा होती है।",
+  "about_en": "Twice a month, Shiva is worshipped at dusk on the thirteenth day.",
+  "puja": "somvar-abhishek-puja",
+  "katha": "pradosh-vrat-katha"
+ },
+ {
+  "id": "sankashti-chaturthi",
+  "name": "संकष्टी चतुर्थी",
+  "name_en": "Sankashti Chaturthi",
+  "alt": [
+   "संकष्टी",
+   "संकट चौथ",
+   "गणेश चौथ"
+  ],
+  "rule": {
+   "type": "monthly",
+   "paksha": [
+    "krishna"
+   ],
+   "tithi": 4,
+   "at": "moonrise",
+   "list": "sankashti"
+  },
+  "dates": {},
+  "gods": [
+   "ganesh"
+  ],
+  "about": "हर महीने कृष्ण चतुर्थी को गणेशजी का व्रत रखते हैं और चाँद देखकर खोलते हैं।",
+  "about_en": "Each month a fast for Ganesh, broken after seeing the moon.",
+  "puja": null,
+  "katha": "sankashti-chaturthi-vrat-katha"
+ },
+ {
+  "id": "satyanarayan-purnima",
+  "name": "पूर्णिमा, सत्यनारायण व्रत",
+  "name_en": "Purnima, Satyanarayan Vrat",
+  "alt": [
+   "पूर्णिमा",
+   "सत्यनारायण कथा",
+   "सत्यनारायण पूजा"
+  ],
+  "rule": {
+   "type": "monthly",
+   "paksha": [
+    "shukla"
+   ],
+   "tithi": 15,
+   "at": "sunrise",
+   "list": "purnima"
+  },
+  "dates": {},
+  "gods": [
+   "satyanarayan",
+   "vishnu",
+   "chandra"
+  ],
+  "about": "पूर्णिमा को बहुत से घरों में सत्यनारायण भगवान की पूजा और कथा होती है।",
+  "about_en": "On the full moon many homes hold the Satyanarayan puja and story.",
+  "puja": "satyanarayan-puja",
+  "katha": "satyanarayan-vrat-katha"
+ },
+ {
+  "id": "amavasya",
+  "name": "अमावस्या",
+  "name_en": "Amavasya",
+  "alt": [
+   "अमावस्या",
+   "मावस"
+  ],
+  "rule": {
+   "type": "monthly",
+   "paksha": [
+    "krishna"
+   ],
+   "tithi": 15,
+   "at": "sunrise",
+   "list": "amavasya"
+  },
+  "dates": {},
+  "gods": [
+   "vishnu",
+   "shiv"
+  ],
+  "about": "इस दिन पूर्वजों को याद करके जल देते हैं और दान करते हैं।",
+  "about_en": "A day to remember ancestors with water and give in charity.",
+  "puja": null,
+  "katha": null
+ },
+ {
+  "id": "solah-somvar",
+  "name": "सोलह सोमवार व्रत",
+  "name_en": "Solah Somvar Vrat",
+  "alt": [
+   "सोलह सोमवार"
+  ],
+  "rule": {
+   "type": "weekly",
+   "weekday": 1
+  },
+  "dates": {},
+  "gods": [
+   "shiv",
+   "parvati"
+  ],
+  "about": "लगातार सोलह सोमवार शिवजी का व्रत रखते हैं और सत्रहवें सोमवार को उसे पूरा करते हैं।",
+  "about_en": "A fast for Shiva on sixteen Mondays in a row, completed on the seventeenth.",
+  "puja": "somvar-abhishek-puja",
+  "katha": "solah-somvar-vrat-katha"
+ },
+ {
+  "id": "adhik-maas",
+  "name": "अधिक मास, पुरुषोत्तम मास",
+  "name_en": "Adhik Maas, Purushottam Maas",
+  "alt": [
+   "पुरुषोत्तम मास",
+   "मलमास"
+  ],
+  "rule": {
+   "type": "adhik-maas"
+  },
+  "dates": {},
+  "gods": [
+   "vishnu",
+   "krishna"
+  ],
+  "about": "लगभग तीन साल में एक बार पंचांग में एक महीना बढ़ जाता है। यह विष्णु भगवान का महीना माना जाता है।",
+  "about_en": "Every three years or so the calendar gains an extra month, sacred to Vishnu.",
+  "puja": null,
+  "katha": "ekadashi-padmini-katha"
+ }
+]

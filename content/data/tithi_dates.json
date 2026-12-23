@@ -1,0 +1,1491 @@
+{
+ "place": "नई दिल्ली",
+ "lat": 28.6356,
+ "lon": 77.2244,
+ "tz": "+05:30",
+ "from": "2026-12-23",
+ "to": "2028-12-31",
+ "note": "month = पूर्णिमांत महीना (उत्तर भारत). begins/ends = तिथि का आरंभ और अंत, IST.",
+ "source": "drikpanchang.com",
+ "ekadashi": [
+  {
+   "date": "2027-01-03",
+   "id": "ekadashi-saphala",
+   "name": "सफला एकादशी",
+   "month": "पौष",
+   "paksha": "कृष्ण",
+   "begins": "02:24 PM, Jan 02",
+   "ends": "04:08 PM, Jan 03",
+   "katha": "ekadashi-saphala-katha"
+  },
+  {
+   "date": "2027-01-18",
+   "id": "ekadashi-pausha-putrada",
+   "name": "पौष पुत्रदा एकादशी",
+   "month": "पौष",
+   "paksha": "शुक्ल",
+   "begins": "10:26 AM, Jan 18",
+   "ends": "07:49 AM, Jan 19",
+   "katha": "ekadashi-pausha-putrada-katha",
+   "second_day": "2027-01-19",
+   "vaishnav_date": "2027-01-19"
+  },
+  {
+   "date": "2027-02-02",
+   "id": "ekadashi-shattila",
+   "name": "षटतिला एकादशी",
+   "month": "माघ",
+   "paksha": "कृष्ण",
+   "begins": "08:41 AM, Feb 01",
+   "ends": "11:10 AM, Feb 02",
+   "katha": "ekadashi-shattila-katha"
+  },
+  {
+   "date": "2027-02-17",
+   "id": "ekadashi-jaya",
+   "name": "जया एकादशी",
+   "month": "माघ",
+   "paksha": "शुक्ल",
+   "begins": "08:19 PM, Feb 16",
+   "ends": "05:31 PM, Feb 17",
+   "katha": "ekadashi-jaya-katha"
+  },
+  {
+   "date": "2027-03-04",
+   "id": "ekadashi-vijaya",
+   "name": "विजया एकादशी",
+   "month": "फाल्गुन",
+   "paksha": "कृष्ण",
+   "begins": "04:44 AM, Mar 03",
+   "ends": "07:24 AM, Mar 04",
+   "katha": "ekadashi-vijaya-katha"
+  },
+  {
+   "date": "2027-03-18",
+   "id": "ekadashi-amalaki",
+   "name": "आमलकी एकादशी",
+   "month": "फाल्गुन",
+   "paksha": "शुक्ल",
+   "begins": "04:21 AM, Mar 18",
+   "ends": "01:51 AM, Mar 19",
+   "katha": "ekadashi-amalaki-katha"
+  },
+  {
+   "date": "2027-04-02",
+   "id": "ekadashi-papmochani",
+   "name": "पापमोचनी एकादशी",
+   "month": "चैत्र",
+   "paksha": "कृष्ण",
+   "begins": "12:45 AM, Apr 02",
+   "ends": "02:51 AM, Apr 03",
+   "katha": "ekadashi-papmochani-katha"
+  },
+  {
+   "date": "2027-04-17",
+   "id": "ekadashi-kamada",
+   "name": "कामदा एकादशी",
+   "month": "चैत्र",
+   "paksha": "शुक्ल",
+   "begins": "11:21 AM, Apr 16",
+   "ends": "09:27 AM, Apr 17",
+   "katha": "ekadashi-kamada-katha"
+  },
+  {
+   "date": "2027-05-02",
+   "id": "ekadashi-varuthini",
+   "name": "वरुथिनी एकादशी",
+   "month": "वैशाख",
+   "paksha": "कृष्ण",
+   "begins": "06:53 PM, May 01",
+   "ends": "07:51 PM, May 02",
+   "katha": "ekadashi-varuthini-katha"
+  },
+  {
+   "date": "2027-05-16",
+   "id": "ekadashi-mohini",
+   "name": "मोहिनी एकादशी",
+   "month": "वैशाख",
+   "paksha": "शुक्ल",
+   "begins": "06:17 PM, May 15",
+   "ends": "05:13 PM, May 16",
+   "katha": "ekadashi-mohini-katha"
+  },
+  {
+   "date": "2027-06-01",
+   "id": "ekadashi-apara",
+   "name": "अपरा एकादशी",
+   "month": "ज्येष्ठ",
+   "paksha": "कृष्ण",
+   "begins": "10:02 AM, May 31",
+   "ends": "09:39 AM, Jun 01",
+   "katha": "ekadashi-apara-katha"
+  },
+  {
+   "date": "2027-06-14",
+   "id": "ekadashi-nirjala",
+   "name": "निर्जला एकादशी",
+   "month": "ज्येष्ठ",
+   "paksha": "शुक्ल",
+   "begins": "02:11 AM, Jun 14",
+   "ends": "02:07 AM, Jun 15",
+   "katha": "ekadashi-nirjala-katha"
+  },
+  {
+   "date": "2027-06-30",
+   "id": "ekadashi-yogini",
+   "name": "योगिनी एकादशी",
+   "month": "आषाढ़",
+   "paksha": "कृष्ण",
+   "begins": "10:03 PM, Jun 29",
+   "ends": "08:30 PM, Jun 30",
+   "katha": "ekadashi-yogini-katha"
+  },
+  {
+   "date": "2027-07-14",
+   "id": "ekadashi-devshayani",
+   "name": "देवशयनी एकादशी",
+   "month": "आषाढ़",
+   "paksha": "शुक्ल",
+   "begins": "12:08 PM, Jul 13",
+   "ends": "01:10 PM, Jul 14",
+   "katha": "ekadashi-devshayani-katha"
+  },
+  {
+   "date": "2027-07-29",
+   "id": "ekadashi-kamika",
+   "name": "कामिका एकादशी",
+   "month": "श्रावण",
+   "paksha": "कृष्ण",
+   "begins": "07:33 AM, Jul 29",
+   "ends": "05:12 AM, Jul 30",
+   "katha": "ekadashi-kamika-katha",
+   "second_day": "2027-07-30",
+   "vaishnav_date": "2027-07-30"
+  },
+  {
+   "date": "2027-08-12",
+   "id": "ekadashi-shravana-putrada",
+   "name": "श्रावण पुत्रदा एकादशी",
+   "month": "श्रावण",
+   "paksha": "शुक्ल",
+   "begins": "12:58 AM, Aug 12",
+   "ends": "02:59 AM, Aug 13",
+   "katha": "ekadashi-shravana-putrada-katha"
+  },
+  {
+   "date": "2027-08-28",
+   "id": "ekadashi-aja",
+   "name": "अजा एकादशी",
+   "month": "भाद्रपद",
+   "paksha": "कृष्ण",
+   "begins": "03:25 PM, Aug 27",
+   "ends": "12:42 PM, Aug 28",
+   "katha": "ekadashi-aja-katha"
+  },
+  {
+   "date": "2027-09-11",
+   "id": "ekadashi-parivartini",
+   "name": "परिवर्तिनी (पार्श्व) एकादशी",
+   "month": "भाद्रपद",
+   "paksha": "शुक्ल",
+   "begins": "05:00 PM, Sep 10",
+   "ends": "07:35 PM, Sep 11",
+   "katha": "ekadashi-parivartini-katha"
+  },
+  {
+   "date": "2027-09-26",
+   "id": "ekadashi-indira",
+   "name": "इंदिरा एकादशी",
+   "month": "आश्विन",
+   "paksha": "कृष्ण",
+   "begins": "10:30 PM, Sep 25",
+   "ends": "07:49 PM, Sep 26",
+   "katha": "ekadashi-indira-katha"
+  },
+  {
+   "date": "2027-10-11",
+   "id": "ekadashi-papankusha",
+   "name": "पापांकुशा एकादशी",
+   "month": "आश्विन",
+   "paksha": "शुक्ल",
+   "begins": "11:40 AM, Oct 10",
+   "ends": "02:08 PM, Oct 11",
+   "katha": "ekadashi-papankusha-katha"
+  },
+  {
+   "date": "2027-10-25",
+   "id": "ekadashi-rama",
+   "name": "रमा एकादशी",
+   "month": "कार्तिक",
+   "paksha": "कृष्ण",
+   "begins": "05:40 AM, Oct 25",
+   "ends": "03:22 AM, Oct 26",
+   "katha": "ekadashi-rama-katha",
+   "vaishnav_date": "2027-10-26"
+  },
+  {
+   "date": "2027-11-10",
+   "id": "ekadashi-devutthana",
+   "name": "देवउठनी एकादशी",
+   "month": "कार्तिक",
+   "paksha": "शुक्ल",
+   "begins": "07:34 AM, Nov 09",
+   "ends": "09:11 AM, Nov 10",
+   "katha": "ekadashi-devutthana-katha"
+  },
+  {
+   "date": "2027-11-24",
+   "id": "ekadashi-utpanna",
+   "name": "उत्पन्ना एकादशी",
+   "month": "मार्गशीर्ष",
+   "paksha": "कृष्ण",
+   "begins": "01:44 PM, Nov 23",
+   "ends": "12:11 PM, Nov 24",
+   "katha": "ekadashi-utpanna-katha"
+  },
+  {
+   "date": "2027-12-09",
+   "id": "ekadashi-mokshada",
+   "name": "मोक्षदा एकादशी",
+   "month": "मार्गशीर्ष",
+   "paksha": "शुक्ल",
+   "begins": "02:58 AM, Dec 09",
+   "ends": "03:19 AM, Dec 10",
+   "katha": "ekadashi-mokshada-katha"
+  },
+  {
+   "date": "2027-12-23",
+   "id": "ekadashi-saphala",
+   "name": "सफला एकादशी",
+   "month": "पौष",
+   "paksha": "कृष्ण",
+   "begins": "11:40 PM, Dec 22",
+   "ends": "11:11 PM, Dec 23",
+   "katha": "ekadashi-saphala-katha"
+  },
+  {
+   "date": "2028-01-08",
+   "id": "ekadashi-pausha-putrada",
+   "name": "पौष पुत्रदा एकादशी",
+   "month": "पौष",
+   "paksha": "शुक्ल",
+   "begins": "08:30 PM, Jan 07",
+   "ends": "07:35 PM, Jan 08",
+   "katha": "ekadashi-pausha-putrada-katha"
+  },
+  {
+   "date": "2028-01-22",
+   "id": "ekadashi-shattila",
+   "name": "षटतिला एकादशी",
+   "month": "माघ",
+   "paksha": "कृष्ण",
+   "begins": "12:16 PM, Jan 21",
+   "ends": "01:04 PM, Jan 22",
+   "katha": "ekadashi-shattila-katha"
+  },
+  {
+   "date": "2028-02-06",
+   "id": "ekadashi-jaya",
+   "name": "जया एकादशी",
+   "month": "माघ",
+   "paksha": "शुक्ल",
+   "begins": "11:17 AM, Feb 06",
+   "ends": "09:24 AM, Feb 07",
+   "katha": "ekadashi-jaya-katha",
+   "second_day": "2028-02-07",
+   "vaishnav_date": "2028-02-07"
+  },
+  {
+   "date": "2028-02-20",
+   "id": "ekadashi-vijaya",
+   "name": "विजया एकादशी",
+   "month": "फाल्गुन",
+   "paksha": "कृष्ण",
+   "begins": "03:48 AM, Feb 20",
+   "ends": "05:45 AM, Feb 21",
+   "katha": "ekadashi-vijaya-katha",
+   "vaishnav_date": "2028-02-21"
+  },
+  {
+   "date": "2028-03-07",
+   "id": "ekadashi-amalaki",
+   "name": "आमलकी एकादशी",
+   "month": "फाल्गुन",
+   "paksha": "शुक्ल",
+   "begins": "11:00 PM, Mar 06",
+   "ends": "08:29 PM, Mar 07",
+   "katha": "ekadashi-amalaki-katha"
+  },
+  {
+   "date": "2028-03-21",
+   "id": "ekadashi-papmochani",
+   "name": "पापमोचनी एकादशी",
+   "month": "चैत्र",
+   "paksha": "कृष्ण",
+   "begins": "09:36 PM, Mar 20",
+   "ends": "12:13 AM, Mar 22",
+   "katha": "ekadashi-papmochani-katha"
+  },
+  {
+   "date": "2028-04-05",
+   "id": "ekadashi-kamada",
+   "name": "कामदा एकादशी",
+   "month": "चैत्र",
+   "paksha": "शुक्ल",
+   "begins": "07:45 AM, Apr 05",
+   "ends": "04:58 AM, Apr 06",
+   "katha": "ekadashi-kamada-katha",
+   "second_day": "2028-04-06",
+   "vaishnav_date": "2028-04-06"
+  },
+  {
+   "date": "2028-04-20",
+   "id": "ekadashi-varuthini",
+   "name": "वरुथिनी एकादशी",
+   "month": "वैशाख",
+   "paksha": "कृष्ण",
+   "begins": "04:14 PM, Apr 19",
+   "ends": "06:46 PM, Apr 20",
+   "katha": "ekadashi-varuthini-katha"
+  },
+  {
+   "date": "2028-05-05",
+   "id": "ekadashi-mohini",
+   "name": "मोहिनी एकादशी",
+   "month": "वैशाख",
+   "paksha": "शुक्ल",
+   "begins": "02:12 PM, May 04",
+   "ends": "11:32 AM, May 05",
+   "katha": "ekadashi-mohini-katha"
+  },
+  {
+   "date": "2028-05-20",
+   "id": "ekadashi-apara",
+   "name": "अपरा एकादशी",
+   "month": "ज्येष्ठ",
+   "paksha": "कृष्ण",
+   "begins": "10:10 AM, May 19",
+   "ends": "12:00 PM, May 20",
+   "katha": "ekadashi-apara-katha"
+  },
+  {
+   "date": "2028-06-03",
+   "id": "ekadashi-nirjala",
+   "name": "निर्जला एकादशी",
+   "month": "ज्येष्ठ",
+   "paksha": "शुक्ल",
+   "begins": "07:32 PM, Jun 02",
+   "ends": "05:25 PM, Jun 03",
+   "katha": "ekadashi-nirjala-katha"
+  },
+  {
+   "date": "2028-06-18",
+   "id": "ekadashi-yogini",
+   "name": "योगिनी एकादशी",
+   "month": "आषाढ़",
+   "paksha": "कृष्ण",
+   "begins": "02:27 AM, Jun 18",
+   "ends": "03:14 AM, Jun 19",
+   "katha": "ekadashi-yogini-katha"
+  },
+  {
+   "date": "2028-07-02",
+   "id": "ekadashi-devshayani",
+   "name": "देवशयनी एकादशी",
+   "month": "आषाढ़",
+   "paksha": "शुक्ल",
+   "begins": "01:14 AM, Jul 02",
+   "ends": "12:03 AM, Jul 03",
+   "katha": "ekadashi-devshayani-katha"
+  },
+  {
+   "date": "2028-07-18",
+   "id": "ekadashi-kamika",
+   "name": "कामिका एकादशी",
+   "month": "श्रावण",
+   "paksha": "कृष्ण",
+   "begins": "04:45 PM, Jul 17",
+   "ends": "04:25 PM, Jul 18",
+   "katha": "ekadashi-kamika-katha"
+  },
+  {
+   "date": "2028-08-01",
+   "id": "ekadashi-shravana-putrada",
+   "name": "श्रावण पुत्रदा एकादशी",
+   "month": "श्रावण",
+   "paksha": "शुक्ल",
+   "begins": "08:49 AM, Jul 31",
+   "ends": "08:51 AM, Aug 01",
+   "katha": "ekadashi-shravana-putrada-katha"
+  },
+  {
+   "date": "2028-08-16",
+   "id": "ekadashi-aja",
+   "name": "अजा एकादशी",
+   "month": "भाद्रपद",
+   "paksha": "कृष्ण",
+   "begins": "05:11 AM, Aug 16",
+   "ends": "03:48 AM, Aug 17",
+   "katha": "ekadashi-aja-katha",
+   "vaishnav_date": "2028-08-17"
+  },
+  {
+   "date": "2028-08-30",
+   "id": "ekadashi-parivartini",
+   "name": "परिवर्तिनी (पार्श्व) एकादशी",
+   "month": "भाद्रपद",
+   "paksha": "शुक्ल",
+   "begins": "07:30 PM, Aug 29",
+   "ends": "08:46 PM, Aug 30",
+   "katha": "ekadashi-parivartini-katha"
+  },
+  {
+   "date": "2028-09-15",
+   "id": "ekadashi-indira",
+   "name": "इंदिरा एकादशी",
+   "month": "आश्विन",
+   "paksha": "कृष्ण",
+   "begins": "03:55 PM, Sep 14",
+   "ends": "01:42 PM, Sep 15",
+   "katha": "ekadashi-indira-katha"
+  },
+  {
+   "date": "2028-09-29",
+   "id": "ekadashi-papankusha",
+   "name": "पापांकुशा एकादशी",
+   "month": "आश्विन",
+   "paksha": "शुक्ल",
+   "begins": "09:55 AM, Sep 28",
+   "ends": "12:07 PM, Sep 29",
+   "katha": "ekadashi-papankusha-katha"
+  },
+  {
+   "date": "2028-10-14",
+   "id": "ekadashi-rama",
+   "name": "रमा एकादशी",
+   "month": "कार्तिक",
+   "paksha": "कृष्ण",
+   "begins": "01:12 AM, Oct 14",
+   "ends": "10:28 PM, Oct 14",
+   "katha": "ekadashi-rama-katha"
+  },
+  {
+   "date": "2028-10-28",
+   "id": "ekadashi-devutthana",
+   "name": "देवउठनी एकादशी",
+   "month": "कार्तिक",
+   "paksha": "शुक्ल",
+   "begins": "03:46 AM, Oct 28",
+   "ends": "06:20 AM, Oct 29",
+   "katha": "ekadashi-devutthana-katha",
+   "vaishnav_date": "2028-10-29"
+  },
+  {
+   "date": "2028-11-12",
+   "id": "ekadashi-utpanna",
+   "name": "उत्पन्ना एकादशी",
+   "month": "मार्गशीर्ष",
+   "paksha": "कृष्ण",
+   "begins": "09:30 AM, Nov 12",
+   "ends": "06:41 AM, Nov 13",
+   "katha": "ekadashi-utpanna-katha",
+   "second_day": "2028-11-13",
+   "vaishnav_date": "2028-11-13"
+  },
+  {
+   "date": "2028-11-27",
+   "id": "ekadashi-mokshada",
+   "name": "मोक्षदा एकादशी",
+   "month": "मार्गशीर्ष",
+   "paksha": "शुक्ल",
+   "begins": "11:59 PM, Nov 26",
+   "ends": "02:17 AM, Nov 28",
+   "katha": "ekadashi-mokshada-katha"
+  },
+  {
+   "date": "2028-12-12",
+   "id": "ekadashi-saphala",
+   "name": "सफला एकादशी",
+   "month": "पौष",
+   "paksha": "कृष्ण",
+   "begins": "05:32 PM, Dec 11",
+   "ends": "03:12 PM, Dec 12",
+   "katha": "ekadashi-saphala-katha"
+  },
+  {
+   "date": "2028-12-27",
+   "id": "ekadashi-pausha-putrada",
+   "name": "पौष पुत्रदा एकादशी",
+   "month": "पौष",
+   "paksha": "शुक्ल",
+   "begins": "08:56 PM, Dec 26",
+   "ends": "10:27 PM, Dec 27",
+   "katha": "ekadashi-pausha-putrada-katha"
+  }
+ ],
+ "purnima": [
+  {
+   "date": "2026-12-23",
+   "vrat_date": "2026-12-23",
+   "month": "मार्गशीर्ष",
+   "begins": "10:47 AM, Dec 23",
+   "ends": "06:57 AM, Dec 24"
+  },
+  {
+   "date": "2027-01-22",
+   "vrat_date": "2027-01-22",
+   "month": "पौष",
+   "begins": "09:29 PM, Jan 21",
+   "ends": "05:46 PM, Jan 22"
+  },
+  {
+   "date": "2027-02-20",
+   "vrat_date": "2027-02-20",
+   "month": "माघ",
+   "begins": "07:59 AM, Feb 20",
+   "ends": "04:52 AM, Feb 21"
+  },
+  {
+   "date": "2027-03-22",
+   "vrat_date": "2027-03-22",
+   "month": "फाल्गुन",
+   "begins": "06:21 PM, Mar 21",
+   "ends": "04:13 PM, Mar 22"
+  },
+  {
+   "date": "2027-04-20",
+   "vrat_date": "2027-04-20",
+   "month": "चैत्र",
+   "begins": "04:51 AM, Apr 20",
+   "ends": "03:56 AM, Apr 21"
+  },
+  {
+   "date": "2027-05-20",
+   "vrat_date": "2027-05-20",
+   "month": "वैशाख",
+   "begins": "04:02 PM, May 19",
+   "ends": "04:28 PM, May 20"
+  },
+  {
+   "date": "2027-06-18",
+   "vrat_date": "2027-06-18",
+   "month": "ज्येष्ठ",
+   "begins": "04:34 AM, Jun 18",
+   "ends": "06:13 AM, Jun 19"
+  },
+  {
+   "date": "2027-07-18",
+   "vrat_date": "2027-07-18",
+   "month": "आषाढ़",
+   "begins": "06:48 PM, Jul 17",
+   "ends": "09:14 PM, Jul 18"
+  },
+  {
+   "date": "2027-08-17",
+   "vrat_date": "2027-08-16",
+   "month": "श्रावण",
+   "begins": "10:28 AM, Aug 16",
+   "ends": "12:58 PM, Aug 17"
+  },
+  {
+   "date": "2027-09-15",
+   "vrat_date": "2027-09-15",
+   "month": "भाद्रपद",
+   "begins": "02:48 AM, Sep 15",
+   "ends": "04:32 AM, Sep 16"
+  },
+  {
+   "date": "2027-10-15",
+   "vrat_date": "2027-10-15",
+   "month": "आश्विन",
+   "begins": "06:49 PM, Oct 14",
+   "ends": "07:16 PM, Oct 15"
+  },
+  {
+   "date": "2027-11-14",
+   "vrat_date": "2027-11-13",
+   "month": "कार्तिक",
+   "begins": "09:55 AM, Nov 13",
+   "ends": "08:55 AM, Nov 14"
+  },
+  {
+   "date": "2027-12-13",
+   "vrat_date": "2027-12-13",
+   "month": "मार्गशीर्ष",
+   "begins": "11:54 PM, Dec 12",
+   "ends": "09:38 PM, Dec 13"
+  },
+  {
+   "date": "2028-01-12",
+   "vrat_date": "2028-01-11",
+   "month": "पौष",
+   "begins": "12:45 PM, Jan 11",
+   "ends": "09:32 AM, Jan 12"
+  },
+  {
+   "date": "2028-02-10",
+   "vrat_date": "2028-02-10",
+   "month": "माघ",
+   "begins": "12:16 AM, Feb 10",
+   "ends": "08:32 PM, Feb 10"
+  },
+  {
+   "date": "2028-03-10",
+   "vrat_date": "2028-03-10",
+   "month": "फाल्गुन",
+   "begins": "10:20 AM, Mar 10",
+   "ends": "06:35 AM, Mar 11"
+  },
+  {
+   "date": "2028-04-09",
+   "vrat_date": "2028-04-09",
+   "month": "चैत्र",
+   "begins": "07:10 PM, Apr 08",
+   "ends": "03:55 PM, Apr 09"
+  },
+  {
+   "date": "2028-05-08",
+   "vrat_date": "2028-05-08",
+   "month": "वैशाख",
+   "begins": "03:32 AM, May 08",
+   "ends": "01:18 AM, May 09"
+  },
+  {
+   "date": "2028-06-07",
+   "vrat_date": "2028-06-06",
+   "month": "ज्येष्ठ",
+   "begins": "12:29 PM, Jun 06",
+   "ends": "11:38 AM, Jun 07"
+  },
+  {
+   "date": "2028-07-06",
+   "vrat_date": "2028-07-06",
+   "month": "आषाढ़",
+   "begins": "11:03 PM, Jul 05",
+   "ends": "11:40 PM, Jul 06"
+  },
+  {
+   "date": "2028-08-05",
+   "vrat_date": "2028-08-04",
+   "month": "श्रावण",
+   "begins": "11:51 AM, Aug 04",
+   "ends": "01:39 PM, Aug 05"
+  },
+  {
+   "date": "2028-09-03",
+   "vrat_date": "2028-09-03",
+   "month": "भाद्रपद",
+   "begins": "02:51 AM, Sep 03",
+   "ends": "05:16 AM, Sep 04"
+  },
+  {
+   "date": "2028-10-03",
+   "vrat_date": "2028-10-03",
+   "month": "आश्विन",
+   "begins": "07:33 PM, Oct 02",
+   "ends": "09:54 PM, Oct 03"
+  },
+  {
+   "date": "2028-11-02",
+   "vrat_date": "2028-11-01",
+   "month": "कार्तिक",
+   "begins": "01:07 PM, Nov 01",
+   "ends": "02:46 PM, Nov 02"
+  },
+  {
+   "date": "2028-12-01",
+   "vrat_date": "2028-12-01",
+   "month": "मार्गशीर्ष",
+   "begins": "06:40 AM, Dec 01",
+   "ends": "07:09 AM, Dec 02"
+  },
+  {
+   "date": "2028-12-31",
+   "vrat_date": "2028-12-31",
+   "month": "पौष",
+   "begins": "11:13 PM, Dec 30",
+   "ends": "10:17 PM, Dec 31"
+  }
+ ],
+ "amavasya": [
+  {
+   "date": "2027-01-07",
+   "darsh_date": "2027-01-07",
+   "month": "पौष",
+   "begins": "11:13 PM, Jan 06",
+   "ends": "01:53 AM, Jan 08"
+  },
+  {
+   "date": "2027-02-06",
+   "darsh_date": "2027-02-06",
+   "month": "माघ",
+   "begins": "07:05 PM, Feb 05",
+   "ends": "09:25 PM, Feb 06"
+  },
+  {
+   "date": "2027-03-08",
+   "darsh_date": "2027-03-07",
+   "month": "फाल्गुन",
+   "begins": "01:46 PM, Mar 07",
+   "ends": "02:58 PM, Mar 08"
+  },
+  {
+   "date": "2027-04-06",
+   "darsh_date": "2027-04-06",
+   "month": "चैत्र",
+   "begins": "05:40 AM, Apr 06",
+   "ends": "05:20 AM, Apr 07"
+  },
+  {
+   "date": "2027-05-06",
+   "darsh_date": "2027-05-06",
+   "month": "वैशाख",
+   "begins": "06:16 PM, May 05",
+   "ends": "04:27 PM, May 06"
+  },
+  {
+   "date": "2027-06-04",
+   "darsh_date": "2027-06-04",
+   "month": "ज्येष्ठ",
+   "begins": "04:05 AM, Jun 04",
+   "ends": "01:09 AM, Jun 05"
+  },
+  {
+   "date": "2027-07-04",
+   "darsh_date": "2027-07-03",
+   "month": "आषाढ़",
+   "begins": "12:05 PM, Jul 03",
+   "ends": "08:31 AM, Jul 04"
+  },
+  {
+   "date": "2027-08-02",
+   "darsh_date": "2027-08-02",
+   "month": "श्रावण",
+   "begins": "07:19 PM, Aug 01",
+   "ends": "03:34 PM, Aug 02"
+  },
+  {
+   "date": "2027-08-31",
+   "darsh_date": "2027-08-31",
+   "month": "भाद्रपद",
+   "begins": "02:40 AM, Aug 31",
+   "ends": "11:10 PM, Aug 31"
+  },
+  {
+   "date": "2027-09-30",
+   "darsh_date": "2027-09-29",
+   "month": "आश्विन",
+   "begins": "10:54 AM, Sep 29",
+   "ends": "08:05 AM, Sep 30"
+  },
+  {
+   "date": "2027-10-29",
+   "darsh_date": "2027-10-29",
+   "month": "कार्तिक",
+   "begins": "08:47 PM, Oct 28",
+   "ends": "07:05 PM, Oct 29"
+  },
+  {
+   "date": "2027-11-28",
+   "darsh_date": "2027-11-27",
+   "month": "मार्गशीर्ष",
+   "begins": "09:07 AM, Nov 27",
+   "ends": "08:53 AM, Nov 28"
+  },
+  {
+   "date": "2027-12-27",
+   "darsh_date": "2027-12-27",
+   "month": "पौष",
+   "begins": "12:22 AM, Dec 27",
+   "ends": "01:41 AM, Dec 28"
+  },
+  {
+   "date": "2028-01-26",
+   "darsh_date": "2028-01-26",
+   "month": "माघ",
+   "begins": "06:16 PM, Jan 25",
+   "ends": "08:41 PM, Jan 26"
+  },
+  {
+   "date": "2028-02-25",
+   "darsh_date": "2028-02-24",
+   "month": "फाल्गुन",
+   "begins": "01:26 PM, Feb 24",
+   "ends": "04:06 PM, Feb 25"
+  },
+  {
+   "date": "2028-03-26",
+   "darsh_date": "2028-03-25",
+   "month": "चैत्र",
+   "begins": "07:56 AM, Mar 25",
+   "ends": "10:00 AM, Mar 26"
+  },
+  {
+   "date": "2028-04-24",
+   "darsh_date": "2028-04-24",
+   "month": "वैशाख",
+   "begins": "12:20 AM, Apr 24",
+   "ends": "01:16 AM, Apr 25"
+  },
+  {
+   "date": "2028-05-24",
+   "darsh_date": "2028-05-23",
+   "month": "ज्येष्ठ",
+   "begins": "02:09 PM, May 23",
+   "ends": "01:45 PM, May 24"
+  },
+  {
+   "date": "2028-06-22",
+   "darsh_date": "2028-06-22",
+   "month": "आषाढ़",
+   "begins": "01:37 AM, Jun 22",
+   "ends": "11:56 PM, Jun 22"
+  },
+  {
+   "date": "2028-07-22",
+   "darsh_date": "2028-07-21",
+   "month": "श्रावण",
+   "begins": "11:17 AM, Jul 21",
+   "ends": "08:30 AM, Jul 22"
+  },
+  {
+   "date": "2028-08-20",
+   "darsh_date": "2028-08-20",
+   "month": "भाद्रपद",
+   "begins": "07:46 PM, Aug 19",
+   "ends": "04:13 PM, Aug 20"
+  },
+  {
+   "date": "2028-09-18",
+   "darsh_date": "2028-09-18",
+   "month": "आश्विन",
+   "begins": "03:46 AM, Sep 18",
+   "ends": "11:53 PM, Sep 18"
+  },
+  {
+   "date": "2028-10-18",
+   "darsh_date": "2028-10-17",
+   "month": "कार्तिक",
+   "begins": "12:04 PM, Oct 17",
+   "ends": "08:26 AM, Oct 18"
+  },
+  {
+   "date": "2028-11-16",
+   "darsh_date": "2028-11-16",
+   "month": "मार्गशीर्ष",
+   "begins": "09:34 PM, Nov 15",
+   "ends": "06:47 PM, Nov 16"
+  },
+  {
+   "date": "2028-12-16",
+   "darsh_date": "2028-12-15",
+   "month": "पौष",
+   "begins": "09:00 AM, Dec 15",
+   "ends": "07:35 AM, Dec 16"
+  }
+ ],
+ "pradosh": [
+  {
+   "date": "2027-01-05",
+   "name": "भौम प्रदोष",
+   "month": "पौष",
+   "paksha": "कृष्ण",
+   "begins": "06:15 PM, Jan 04",
+   "ends": "08:39 PM, Jan 05"
+  },
+  {
+   "date": "2027-01-20",
+   "name": "बुध प्रदोष",
+   "month": "पौष",
+   "paksha": "शुक्ल",
+   "begins": "04:41 AM, Jan 20",
+   "ends": "01:11 AM, Jan 21"
+  },
+  {
+   "date": "2027-02-03",
+   "name": "बुध प्रदोष",
+   "month": "माघ",
+   "paksha": "कृष्ण",
+   "begins": "01:50 PM, Feb 03",
+   "ends": "04:31 PM, Feb 04"
+  },
+  {
+   "date": "2027-02-18",
+   "name": "गुरु प्रदोष",
+   "month": "माघ",
+   "paksha": "शुक्ल",
+   "begins": "02:27 PM, Feb 18",
+   "ends": "11:14 AM, Feb 19"
+  },
+  {
+   "date": "2027-03-05",
+   "name": "शुक्र प्रदोष",
+   "month": "फाल्गुन",
+   "paksha": "कृष्ण",
+   "begins": "09:53 AM, Mar 05",
+   "ends": "12:03 PM, Mar 06"
+  },
+  {
+   "date": "2027-03-20",
+   "name": "शनि प्रदोष",
+   "month": "फाल्गुन",
+   "paksha": "शुक्ल",
+   "begins": "11:17 PM, Mar 19",
+   "ends": "08:45 PM, Mar 20"
+  },
+  {
+   "date": "2027-04-04",
+   "name": "रवि प्रदोष",
+   "month": "चैत्र",
+   "paksha": "कृष्ण",
+   "begins": "04:26 AM, Apr 04",
+   "ends": "05:23 AM, Apr 05"
+  },
+  {
+   "date": "2027-04-18",
+   "name": "रवि प्रदोष",
+   "month": "चैत्र",
+   "paksha": "शुक्ल",
+   "begins": "07:42 AM, Apr 18",
+   "ends": "06:08 AM, Apr 19"
+  },
+  {
+   "date": "2027-05-03",
+   "name": "सोम प्रदोष",
+   "month": "वैशाख",
+   "paksha": "कृष्ण",
+   "begins": "08:03 PM, May 03",
+   "ends": "07:30 PM, May 04"
+  },
+  {
+   "date": "2027-05-17",
+   "name": "सोम प्रदोष",
+   "month": "वैशाख",
+   "paksha": "शुक्ल",
+   "begins": "04:28 PM, May 17",
+   "ends": "04:03 PM, May 18"
+  },
+  {
+   "date": "2027-06-02",
+   "name": "बुध प्रदोष",
+   "month": "ज्येष्ठ",
+   "paksha": "कृष्ण",
+   "begins": "08:28 AM, Jun 02",
+   "ends": "06:34 AM, Jun 03"
+  },
+  {
+   "date": "2027-06-16",
+   "name": "बुध प्रदोष",
+   "month": "ज्येष्ठ",
+   "paksha": "शुक्ल",
+   "begins": "02:30 AM, Jun 16",
+   "ends": "03:20 AM, Jun 17"
+  },
+  {
+   "date": "2027-07-01",
+   "name": "गुरु प्रदोष",
+   "month": "आषाढ़",
+   "paksha": "कृष्ण",
+   "begins": "06:14 PM, Jul 01",
+   "ends": "03:23 PM, Jul 02"
+  },
+  {
+   "date": "2027-07-15",
+   "name": "गुरु प्रदोष",
+   "month": "आषाढ़",
+   "paksha": "शुक्ल",
+   "begins": "02:40 PM, Jul 15",
+   "ends": "04:34 PM, Jul 16"
+  },
+  {
+   "date": "2027-07-31",
+   "name": "शनि प्रदोष",
+   "month": "श्रावण",
+   "paksha": "कृष्ण",
+   "begins": "02:18 AM, Jul 31",
+   "ends": "10:57 PM, Jul 31"
+  },
+  {
+   "date": "2027-08-14",
+   "name": "शनि प्रदोष",
+   "month": "श्रावण",
+   "paksha": "शुक्ल",
+   "begins": "05:21 AM, Aug 14",
+   "ends": "07:53 AM, Aug 15"
+  },
+  {
+   "date": "2027-08-29",
+   "name": "रवि प्रदोष",
+   "month": "भाद्रपद",
+   "paksha": "कृष्ण",
+   "begins": "09:35 AM, Aug 29",
+   "ends": "06:12 AM, Aug 30"
+  },
+  {
+   "date": "2027-09-13",
+   "name": "सोम प्रदोष",
+   "month": "भाद्रपद",
+   "paksha": "शुक्ल",
+   "begins": "10:12 PM, Sep 12",
+   "ends": "12:39 AM, Sep 14"
+  },
+  {
+   "date": "2027-09-27",
+   "name": "सोम प्रदोष",
+   "month": "आश्विन",
+   "paksha": "कृष्ण",
+   "begins": "04:55 PM, Sep 27",
+   "ends": "01:54 PM, Sep 28"
+  },
+  {
+   "date": "2027-10-12",
+   "name": "भौम प्रदोष",
+   "month": "आश्विन",
+   "paksha": "शुक्ल",
+   "begins": "04:13 PM, Oct 12",
+   "ends": "05:48 PM, Oct 13"
+  },
+  {
+   "date": "2027-10-27",
+   "name": "बुध प्रदोष",
+   "month": "कार्तिक",
+   "paksha": "कृष्ण",
+   "begins": "01:03 AM, Oct 27",
+   "ends": "10:49 PM, Oct 27"
+  },
+  {
+   "date": "2027-11-11",
+   "name": "गुरु प्रदोष",
+   "month": "कार्तिक",
+   "paksha": "शुक्ल",
+   "begins": "10:07 AM, Nov 11",
+   "ends": "10:20 AM, Nov 12"
+  },
+  {
+   "date": "2027-11-25",
+   "name": "गुरु प्रदोष",
+   "month": "मार्गशीर्ष",
+   "paksha": "कृष्ण",
+   "begins": "10:50 AM, Nov 25",
+   "ends": "09:47 AM, Nov 26"
+  },
+  {
+   "date": "2027-12-11",
+   "name": "शनि प्रदोष",
+   "month": "मार्गशीर्ष",
+   "paksha": "शुक्ल",
+   "begins": "02:53 AM, Dec 11",
+   "ends": "01:42 AM, Dec 12"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "शनि प्रदोष",
+   "month": "पौष",
+   "paksha": "कृष्ण",
+   "begins": "11:08 PM, Dec 24",
+   "ends": "11:31 PM, Dec 25"
+  },
+  {
+   "date": "2028-01-09",
+   "name": "रवि प्रदोष",
+   "month": "पौष",
+   "paksha": "शुक्ल",
+   "begins": "05:55 PM, Jan 09",
+   "ends": "03:36 PM, Jan 10"
+  },
+  {
+   "date": "2028-01-23",
+   "name": "रवि प्रदोष",
+   "month": "माघ",
+   "paksha": "कृष्ण",
+   "begins": "02:22 PM, Jan 23",
+   "ends": "04:08 PM, Jan 24"
+  },
+  {
+   "date": "2028-02-08",
+   "name": "भौम प्रदोष",
+   "month": "माघ",
+   "paksha": "शुक्ल",
+   "begins": "06:51 AM, Feb 08",
+   "ends": "03:46 AM, Feb 09"
+  },
+  {
+   "date": "2028-02-22",
+   "name": "भौम प्रदोष",
+   "month": "फाल्गुन",
+   "paksha": "कृष्ण",
+   "begins": "08:07 AM, Feb 22",
+   "ends": "10:44 AM, Feb 23"
+  },
+  {
+   "date": "2028-03-08",
+   "name": "बुध प्रदोष",
+   "month": "फाल्गुन",
+   "paksha": "शुक्ल",
+   "begins": "05:27 PM, Mar 08",
+   "ends": "02:01 PM, Mar 09"
+  },
+  {
+   "date": "2028-03-23",
+   "name": "गुरु प्रदोष",
+   "month": "चैत्र",
+   "paksha": "कृष्ण",
+   "begins": "02:56 AM, Mar 23",
+   "ends": "05:33 AM, Mar 24"
+  },
+  {
+   "date": "2028-04-07",
+   "name": "शुक्र प्रदोष",
+   "month": "चैत्र",
+   "paksha": "शुक्ल",
+   "begins": "01:51 AM, Apr 07",
+   "ends": "10:32 PM, Apr 07"
+  },
+  {
+   "date": "2028-04-22",
+   "name": "शनि प्रदोष",
+   "month": "वैशाख",
+   "paksha": "कृष्ण",
+   "begins": "09:03 PM, Apr 21",
+   "ends": "10:56 PM, Apr 22"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "शनि प्रदोष",
+   "month": "वैशाख",
+   "paksha": "शुक्ल",
+   "begins": "08:48 AM, May 06",
+   "ends": "06:05 AM, May 07"
+  },
+  {
+   "date": "2028-05-21",
+   "name": "रवि प्रदोष",
+   "month": "ज्येष्ठ",
+   "paksha": "कृष्ण",
+   "begins": "01:19 PM, May 21",
+   "ends": "02:01 PM, May 22"
+  },
+  {
+   "date": "2028-06-04",
+   "name": "रवि प्रदोष",
+   "month": "ज्येष्ठ",
+   "paksha": "शुक्ल",
+   "begins": "03:29 PM, Jun 04",
+   "ends": "01:48 PM, Jun 05"
+  },
+  {
+   "date": "2028-06-20",
+   "name": "भौम प्रदोष",
+   "month": "आषाढ़",
+   "paksha": "कृष्ण",
+   "begins": "03:21 AM, Jun 20",
+   "ends": "02:47 AM, Jun 21"
+  },
+  {
+   "date": "2028-07-04",
+   "name": "भौम प्रदोष",
+   "month": "आषाढ़",
+   "paksha": "शुक्ल",
+   "begins": "11:17 PM, Jul 03",
+   "ends": "10:56 PM, Jul 04"
+  },
+  {
+   "date": "2028-07-19",
+   "name": "बुध प्रदोष",
+   "month": "श्रावण",
+   "paksha": "कृष्ण",
+   "begins": "03:21 PM, Jul 19",
+   "ends": "01:37 PM, Jul 20"
+  },
+  {
+   "date": "2028-08-02",
+   "name": "बुध प्रदोष",
+   "month": "श्रावण",
+   "paksha": "शुक्ल",
+   "begins": "09:24 AM, Aug 02",
+   "ends": "10:25 AM, Aug 03"
+  },
+  {
+   "date": "2028-08-18",
+   "name": "शुक्र प्रदोष",
+   "month": "भाद्रपद",
+   "paksha": "कृष्ण",
+   "begins": "01:43 AM, Aug 18",
+   "ends": "10:59 PM, Aug 18"
+  },
+  {
+   "date": "2028-09-01",
+   "name": "शुक्र प्रदोष",
+   "month": "भाद्रपद",
+   "paksha": "शुक्ल",
+   "begins": "10:30 PM, Aug 31",
+   "ends": "12:34 AM, Sep 02"
+  },
+  {
+   "date": "2028-09-16",
+   "name": "शनि प्रदोष",
+   "month": "आश्विन",
+   "paksha": "कृष्ण",
+   "begins": "10:51 AM, Sep 16",
+   "ends": "07:29 AM, Sep 17"
+  },
+  {
+   "date": "2028-09-30",
+   "name": "शनि प्रदोष",
+   "month": "आश्विन",
+   "paksha": "शुक्ल",
+   "begins": "02:33 PM, Sep 30",
+   "ends": "05:04 PM, Oct 01"
+  },
+  {
+   "date": "2028-10-15",
+   "name": "रवि प्रदोष",
+   "month": "कार्तिक",
+   "paksha": "कृष्ण",
+   "begins": "07:16 PM, Oct 15",
+   "ends": "03:45 PM, Oct 16"
+  },
+  {
+   "date": "2028-10-30",
+   "name": "सोम प्रदोष",
+   "month": "कार्तिक",
+   "paksha": "शुक्ल",
+   "begins": "08:50 AM, Oct 30",
+   "ends": "11:08 AM, Oct 31"
+  },
+  {
+   "date": "2028-11-14",
+   "name": "भौम प्रदोष",
+   "month": "मार्गशीर्ष",
+   "paksha": "कृष्ण",
+   "begins": "03:40 AM, Nov 14",
+   "ends": "12:35 AM, Nov 15"
+  },
+  {
+   "date": "2028-11-29",
+   "name": "बुध प्रदोष",
+   "month": "मार्गशीर्ष",
+   "paksha": "शुक्ल",
+   "begins": "04:13 AM, Nov 29",
+   "ends": "05:42 AM, Nov 30"
+  },
+  {
+   "date": "2028-12-13",
+   "name": "बुध प्रदोष",
+   "month": "पौष",
+   "paksha": "कृष्ण",
+   "begins": "12:55 PM, Dec 13",
+   "ends": "10:49 AM, Dec 14"
+  },
+  {
+   "date": "2028-12-29",
+   "name": "शुक्र प्रदोष",
+   "month": "पौष",
+   "paksha": "शुक्ल",
+   "begins": "11:21 PM, Dec 28",
+   "ends": "11:36 PM, Dec 29"
+  }
+ ],
+ "sankashti": [
+  {
+   "date": "2026-12-26",
+   "name": "अखुरथ संकष्टी",
+   "month": "पौष",
+   "begins": "08:04 PM, Dec 26",
+   "ends": "05:12 PM, Dec 27"
+  },
+  {
+   "date": "2027-01-25",
+   "name": "लम्बोदर संकष्टी",
+   "month": "माघ",
+   "begins": "08:10 AM, Jan 25",
+   "ends": "06:00 AM, Jan 26"
+  },
+  {
+   "date": "2027-02-24",
+   "name": "द्विजप्रिय संकष्टी",
+   "month": "फाल्गुन",
+   "begins": "09:48 PM, Feb 23",
+   "ends": "08:39 PM, Feb 24"
+  },
+  {
+   "date": "2027-03-25",
+   "name": "भालचन्द्र संकष्टी",
+   "month": "चैत्र",
+   "begins": "12:37 PM, Mar 25",
+   "ends": "12:43 PM, Mar 26"
+  },
+  {
+   "date": "2027-04-24",
+   "name": "विकट संकष्टी",
+   "month": "वैशाख",
+   "begins": "04:20 AM, Apr 24",
+   "ends": "05:41 AM, Apr 25"
+  },
+  {
+   "date": "2027-05-23",
+   "name": "एकदन्त संकष्टी",
+   "month": "ज्येष्ठ",
+   "begins": "08:41 PM, May 23",
+   "ends": "10:58 PM, May 24"
+  },
+  {
+   "date": "2027-06-22",
+   "name": "कृष्णपिङ्गल संकष्टी",
+   "month": "आषाढ़",
+   "begins": "01:07 PM, Jun 22",
+   "ends": "03:42 PM, Jun 23"
+  },
+  {
+   "date": "2027-07-22",
+   "name": "गजानन संकष्टी",
+   "month": "श्रावण",
+   "begins": "04:46 AM, Jul 22",
+   "ends": "06:56 AM, Jul 23"
+  },
+  {
+   "date": "2027-08-20",
+   "name": "हेरम्ब संकष्टी",
+   "month": "भाद्रपद",
+   "begins": "06:53 PM, Aug 20",
+   "ends": "08:04 PM, Aug 21"
+  },
+  {
+   "date": "2027-09-19",
+   "name": "विघ्नराज संकष्टी",
+   "month": "आश्विन",
+   "begins": "07:08 AM, Sep 19",
+   "ends": "07:08 AM, Sep 20"
+  },
+  {
+   "date": "2027-10-18",
+   "name": "वक्रतुण्ड संकष्टी",
+   "month": "कार्तिक",
+   "begins": "05:51 PM, Oct 18",
+   "ends": "04:42 PM, Oct 19"
+  },
+  {
+   "date": "2027-11-17",
+   "name": "गणाधिप संकष्टी",
+   "month": "मार्गशीर्ष",
+   "begins": "03:41 AM, Nov 17",
+   "ends": "01:35 AM, Nov 18"
+  },
+  {
+   "date": "2027-12-16",
+   "name": "अखुरथ संकष्टी",
+   "month": "पौष",
+   "begins": "01:21 PM, Dec 16",
+   "ends": "10:34 AM, Dec 17"
+  },
+  {
+   "date": "2028-01-15",
+   "name": "लम्बोदर संकष्टी",
+   "month": "माघ",
+   "begins": "11:16 PM, Jan 14",
+   "ends": "08:10 PM, Jan 15"
+  },
+  {
+   "date": "2028-02-13",
+   "name": "द्विजप्रिय संकष्टी",
+   "month": "फाल्गुन",
+   "begins": "09:39 AM, Feb 13",
+   "ends": "06:41 AM, Feb 14"
+  },
+  {
+   "date": "2028-03-13",
+   "name": "भालचन्द्र संकष्टी",
+   "month": "चैत्र",
+   "begins": "08:39 PM, Mar 13",
+   "ends": "06:22 PM, Mar 14"
+  },
+  {
+   "date": "2028-04-12",
+   "name": "विकट संकष्टी",
+   "month": "वैशाख",
+   "begins": "08:36 AM, Apr 12",
+   "ends": "07:29 AM, Apr 13"
+  },
+  {
+   "date": "2028-05-11",
+   "name": "एकदन्त संकष्टी",
+   "month": "ज्येष्ठ",
+   "begins": "09:51 PM, May 11",
+   "ends": "10:07 PM, May 12"
+  },
+  {
+   "date": "2028-06-10",
+   "name": "कृष्णपिङ्गल संकष्टी",
+   "month": "आषाढ़",
+   "begins": "12:31 PM, Jun 10",
+   "ends": "02:01 PM, Jun 11"
+  },
+  {
+   "date": "2028-07-10",
+   "name": "गजानन संकष्टी",
+   "month": "श्रावण",
+   "begins": "04:17 AM, Jul 10",
+   "ends": "06:33 AM, Jul 11"
+  },
+  {
+   "date": "2028-08-08",
+   "name": "हेरम्ब संकष्टी",
+   "month": "भाद्रपद",
+   "begins": "08:29 PM, Aug 08",
+   "ends": "10:55 PM, Aug 09"
+  },
+  {
+   "date": "2028-09-07",
+   "name": "विघ्नराज संकष्टी",
+   "month": "आश्विन",
+   "begins": "12:26 PM, Sep 07",
+   "ends": "02:29 PM, Sep 08"
+  },
+  {
+   "date": "2028-10-07",
+   "name": "वक्रतुण्ड संकष्टी",
+   "month": "कार्तिक",
+   "begins": "03:35 AM, Oct 07",
+   "ends": "04:51 AM, Oct 08"
+  },
+  {
+   "date": "2028-11-05",
+   "name": "गणाधिप संकष्टी",
+   "month": "मार्गशीर्ष",
+   "begins": "05:32 PM, Nov 05",
+   "ends": "05:43 PM, Nov 06"
+  },
+  {
+   "date": "2028-12-05",
+   "name": "अखुरथ संकष्टी",
+   "month": "पौष",
+   "begins": "06:03 AM, Dec 05",
+   "ends": "04:59 AM, Dec 06"
+  }
+ ],
+ "rule_notes": [
+  "एकादशी, पूर्णिमा और अमावस्या: जिस दिन सूर्योदय पर वह तिथि हो। प्रदोष: जिस शाम सूर्यास्त पर त्रयोदशी हो। संकष्टी: जिस रात चाँद निकलते समय कृष्ण चतुर्थी हो।",
+  "These simple rules give the listed date in 165 of 176 cases; the exceptions below follow finer rules (dashami touching dawn, tithi on two sunrises or on none).",
+  {
+   "ekadashi": {
+    "2027-01-18": "sunrise rule gives 2027-01-19",
+    "2027-03-04": "tithi at two sunrises, rule gives 2027-03-03",
+    "2028-02-06": "rule gives 2028-02-07",
+    "2028-11-12": "rule gives 2028-11-13"
+   },
+   "purnima": {
+    "2028-03-10": "tithi ends minutes after sunrise on 2028-03-11, rule gives 2028-03-11"
+   },
+   "pradosh": {
+    "2027-05-03": "rule gives 2027-05-04",
+    "2028-01-09": "trayodashi misses sunset",
+    "2028-10-15": "trayodashi misses sunset"
+   },
+   "sankashti": {
+    "2027-02-24": "chaturthi misses moonrise",
+    "2028-01-15": "chaturthi misses moonrise",
+    "2028-05-11": "chaturthi misses moonrise"
+   }
+  }
+ ]
+}

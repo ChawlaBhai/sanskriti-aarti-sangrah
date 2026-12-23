@@ -1,0 +1,1326 @@
+[
+ {
+  "id": "ganesh",
+  "name": "गणेशजी",
+  "name_en": "Ganesh",
+  "alt": [
+   "गणपति",
+   "विनायक",
+   "विघ्नहर्ता",
+   "गजानन",
+   "ganpati",
+   "ganapati"
+  ],
+  "day": [
+   3
+  ],
+  "about": "शिव-पार्वती के पुत्र, जिनका मुख हाथी का है। हर शुभ काम से पहले उन्हीं को याद करते हैं, क्योंकि वे रास्ते की रुकावटें दूर करते हैं।",
+  "about_en": "The elephant-headed son of Shiva and Parvati, remembered first before every good work because he clears the way.",
+  "mantra": "ॐ गं गणपतये नमः ॥",
+  "mantra_id": "ganesh-mantra",
+  "jaikara": "गणपति बाप्पा मोरया",
+  "symbols": [
+   "मोदक",
+   "परशु",
+   "पाश",
+   "एक दाँत",
+   "दूर्वा"
+  ],
+  "vahan": "मूषक (चूहा)",
+  "flower": "लाल गुड़हल और दूर्वा",
+  "bhog": "मोदक, लड्डू और गुड़",
+  "colour": "लाल"
+ },
+ {
+  "id": "shiv",
+  "name": "शिवजी",
+  "name_en": "Shiva",
+  "alt": [
+   "महादेव",
+   "भोलेनाथ",
+   "शंकर",
+   "शंभु",
+   "नीलकंठ",
+   "mahadev",
+   "bholenath",
+   "shankar"
+  ],
+  "day": [
+   1
+  ],
+  "about": "कैलाश पर रहने वाले भोले देवता, जो एक लोटे जल और सच्चे मन से खुश हो जाते हैं। संसार को बचाने के लिए उन्होंने ज़हर पी लिया था।",
+  "about_en": "The gentle lord of Kailash, pleased with a little water and a true heart. He drank poison to save the world.",
+  "mantra": "ॐ नमः शिवाय ॥",
+  "mantra_id": "om-namah-shivaya",
+  "jaikara": "हर हर महादेव",
+  "symbols": [
+   "त्रिशूल",
+   "डमरू",
+   "चंद्रमा",
+   "गंगा",
+   "नाग",
+   "तीसरी आँख",
+   "शिवलिंग"
+  ],
+  "vahan": "नंदी बैल",
+  "flower": "बेलपत्र, आक और धतूरा",
+  "bhog": "भाँग-धतूरा, खीर, फल और दूध",
+  "colour": "सफ़ेद"
+ },
+ {
+  "id": "parvati",
+  "name": "पार्वती माता",
+  "name_en": "Parvati",
+  "alt": [
+   "गौरी",
+   "उमा",
+   "गिरिजा",
+   "शिवा",
+   "gauri",
+   "uma",
+   "girija"
+  ],
+  "day": [],
+  "about": "हिमालय की बेटी और शिवजी की पत्नी। उन्होंने कठिन तप करके शिवजी को पाया। गणेशजी और कार्तिकेयजी उनके पुत्र हैं।",
+  "about_en": "Daughter of the Himalaya and wife of Shiva, whom she won by hard penance. Mother of Ganesh and Kartikeya.",
+  "mantra": "ॐ पार्वत्यै नमः ॥",
+  "jaikara": "पार्वती माता की जय",
+  "symbols": [
+   "कमल",
+   "शिवजी का साथ",
+   "सुहाग का सामान"
+  ],
+  "vahan": "शेर",
+  "flower": "लाल फूल",
+  "bhog": "हलवा, फल और नारियल",
+  "colour": "लाल"
+ },
+ {
+  "id": "durga",
+  "name": "दुर्गा माता",
+  "name_en": "Durga",
+  "alt": [
+   "अंबे",
+   "जगदंबा",
+   "भवानी",
+   "शेरावाली",
+   "नवदुर्गा",
+   "ambe",
+   "jagdamba",
+   "bhavani",
+   "sherawali"
+  ],
+  "day": [
+   5
+  ],
+  "about": "सब देवताओं की शक्ति से बनी माँ, जिन्होंने महिषासुर को हराया। भक्त उनसे हिम्मत और रक्षा माँगते हैं।",
+  "about_en": "The Mother formed from the power of all the gods, who defeated Mahishasur. People ask her for courage and protection.",
+  "mantra": "ॐ दुं दुर्गायै नमः ॥",
+  "mantra_id": "durga-mantra",
+  "jaikara": "जय माता दी",
+  "symbols": [
+   "त्रिशूल",
+   "चक्र",
+   "तलवार",
+   "धनुष",
+   "शंख",
+   "कमल"
+  ],
+  "vahan": "शेर",
+  "flower": "लाल गुड़हल",
+  "bhog": "हलवा, पूरी, चना और नारियल",
+  "colour": "लाल"
+ },
+ {
+  "id": "kali",
+  "name": "काली माता",
+  "name_en": "Kali",
+  "alt": [
+   "महाकाली",
+   "कालिका",
+   "श्यामा",
+   "mahakali",
+   "kalika"
+  ],
+  "day": [],
+  "about": "माँ दुर्गा का सबसे तेज़ रूप, जो बुराई को मिटाता है। देखने में उग्र हैं, पर अपने बच्चों के लिए बहुत दयालु हैं।",
+  "about_en": "The fiercest form of the Mother, who ends evil. Fearsome to look at, but very tender to her children.",
+  "mantra": "ॐ क्रीं कालिकायै नमः ॥",
+  "mantra_id": "kali-mantra",
+  "jaikara": "जय माँ काली",
+  "symbols": [
+   "खड्ग",
+   "मुंडमाला",
+   "खप्पर"
+  ],
+  "flower": "लाल गुड़हल",
+  "bhog": "खिचड़ी, खीर और फल",
+  "colour": "काला"
+ },
+ {
+  "id": "lakshmi",
+  "name": "लक्ष्मी माता",
+  "name_en": "Lakshmi",
+  "alt": [
+   "महालक्ष्मी",
+   "श्री",
+   "कमला",
+   "laxmi",
+   "mahalakshmi"
+  ],
+  "day": [
+   5
+  ],
+  "about": "विष्णु भगवान की पत्नी और धन, अन्न और सौभाग्य की देवी। माना जाता है कि वे साफ़ घर, मेहनत और प्रेम वाली जगह रहती हैं।",
+  "about_en": "Wife of Vishnu and goddess of wealth, food and good fortune, who is said to live where there is cleanliness, work and love.",
+  "mantra": "ॐ श्रीं महालक्ष्म्यै नमः ॥",
+  "jaikara": "लक्ष्मी माता की जय",
+  "symbols": [
+   "कमल",
+   "सोने के सिक्के",
+   "दो हाथी",
+   "कलश"
+  ],
+  "vahan": "उल्लू",
+  "flower": "कमल और लाल गुलाब",
+  "bhog": "खीर, बताशे और सफ़ेद मिठाई",
+  "colour": "लाल"
+ },
+ {
+  "id": "saraswati",
+  "name": "सरस्वती माता",
+  "name_en": "Saraswati",
+  "alt": [
+   "शारदा",
+   "वीणावादिनी",
+   "भारती",
+   "sharda",
+   "vagdevi"
+  ],
+  "day": [],
+  "about": "विद्या, संगीत और वाणी की देवी। बच्चे पढ़ाई शुरू करने से पहले उन्हें प्रणाम करते हैं।",
+  "about_en": "Goddess of learning, music and speech. Children bow to her before they begin their studies.",
+  "mantra": "ॐ ऐं सरस्वत्यै नमः ॥",
+  "mantra_id": "saraswati-mantra",
+  "jaikara": "सरस्वती माता की जय",
+  "symbols": [
+   "वीणा",
+   "पुस्तक",
+   "माला",
+   "हंस"
+  ],
+  "vahan": "हंस",
+  "flower": "पीले और सफ़ेद फूल",
+  "bhog": "पीले चावल, बूँदी और बेर",
+  "colour": "सफ़ेद"
+ },
+ {
+  "id": "vishnu",
+  "name": "विष्णु भगवान",
+  "name_en": "Vishnu",
+  "alt": [
+   "नारायण",
+   "हरि",
+   "श्रीहरि",
+   "लक्ष्मीपति",
+   "narayan",
+   "hari"
+  ],
+  "day": [
+   4
+  ],
+  "about": "संसार को पालने वाले भगवान। जब-जब धरती पर दुख बढ़ा, वे राम, कृष्ण और दूसरे रूपों में आए।",
+  "about_en": "The one who looks after the world. Whenever sorrow grew on earth, he came as Ram, Krishna and other forms.",
+  "mantra": "ॐ नमो भगवते वासुदेवाय ॥",
+  "mantra_id": "om-namo-bhagavate-vasudevaya",
+  "jaikara": "श्री हरि विष्णु की जय",
+  "symbols": [
+   "शंख",
+   "चक्र",
+   "गदा",
+   "कमल",
+   "शेषनाग"
+  ],
+  "vahan": "गरुड़",
+  "flower": "पीले फूल, कमल और तुलसी",
+  "bhog": "पंजीरी, पीली मिठाई और फल, तुलसी के साथ",
+  "colour": "पीला"
+ },
+ {
+  "id": "ram",
+  "name": "श्रीराम",
+  "name_en": "Ram",
+  "alt": [
+   "रघुनाथ",
+   "राघव",
+   "रामचंद्र",
+   "सियाराम",
+   "rama",
+   "raghunath",
+   "raghav"
+  ],
+  "day": [],
+  "about": "अयोध्या के राजकुमार और विष्णु भगवान के सातवें अवतार। पिता का वचन निभाने के लिए वे चौदह साल वन में रहे।",
+  "about_en": "Prince of Ayodhya and the seventh avatar of Vishnu, who lived fourteen years in the forest to keep his father's word.",
+  "mantra": "श्री राम जय राम जय जय राम ॥",
+  "mantra_id": "shri-ram-jai-ram",
+  "jaikara": "सियावर रामचंद्र की जय",
+  "symbols": [
+   "धनुष",
+   "बाण",
+   "पीला वस्त्र"
+  ],
+  "flower": "कमल और पीले फूल, तुलसी",
+  "bhog": "खीर, पंजीरी और फल",
+  "colour": "पीला"
+ },
+ {
+  "id": "sita",
+  "name": "सीता माता",
+  "name_en": "Sita",
+  "alt": [
+   "जानकी",
+   "वैदेही",
+   "मैथिली",
+   "सिया",
+   "janaki",
+   "vaidehi"
+  ],
+  "day": [],
+  "about": "राजा जनक की बेटी और श्रीराम की पत्नी, जो धरती से मिली थीं। वे धीरज, साहस और सच्चाई की मूर्ति हैं।",
+  "about_en": "Daughter of King Janak and wife of Ram, found in the earth. She stands for patience, courage and truth.",
+  "mantra": "ॐ सीतायै नमः ॥",
+  "jaikara": "जय सिया राम",
+  "symbols": [
+   "कमल",
+   "श्रीराम का साथ"
+  ],
+  "flower": "लाल और पीले फूल",
+  "bhog": "खीर और फल",
+  "colour": "पीला"
+ },
+ {
+  "id": "krishna",
+  "name": "कृष्णजी",
+  "name_en": "Krishna",
+  "alt": [
+   "कान्हा",
+   "गोपाल",
+   "श्याम",
+   "गोविंद",
+   "मुरलीधर",
+   "लड्डू गोपाल",
+   "kanha",
+   "gopal",
+   "govind",
+   "laddu gopal"
+  ],
+  "day": [
+   3
+  ],
+  "about": "माखन चुराने वाले नटखट कान्हा और अर्जुन को गीता सुनाने वाले भगवान। वे विष्णु भगवान के आठवें अवतार हैं।",
+  "about_en": "The playful butter thief who also spoke the Gita to Arjun. He is the eighth avatar of Vishnu.",
+  "mantra": "ॐ क्लीं कृष्णाय नमः ॥",
+  "mantra_id": "krishna-mantra",
+  "jaikara": "हाथी घोड़ा पालकी, जय कन्हैया लाल की",
+  "symbols": [
+   "बाँसुरी",
+   "मोरपंख",
+   "माखन की मटकी",
+   "सुदर्शन चक्र",
+   "गाय"
+  ],
+  "flower": "तुलसी और वैजयंती",
+  "bhog": "माखन, मिश्री और पंजीरी",
+  "colour": "पीला"
+ },
+ {
+  "id": "radha",
+  "name": "राधारानी",
+  "name_en": "Radha",
+  "alt": [
+   "राधिका",
+   "किशोरी जी",
+   "वृषभानु नंदिनी",
+   "श्री जी",
+   "radhika",
+   "kishori"
+  ],
+  "day": [],
+  "about": "बरसाना की लाड़ली, जिनका कृष्णजी के लिए प्रेम सबसे ऊँचा माना जाता है। वृंदावन में हर कोई उन्हीं का नाम लेकर मिलता है।",
+  "about_en": "The beloved of Barsana, whose love for Krishna is held highest. In Vrindavan people greet each other with her name.",
+  "mantra": "ॐ वृषभानुजायै विद्महे कृष्णप्रियायै धीमहि ।\nतन्नो राधा प्रचोदयात् ॥",
+  "mantra_id": "radha-gayatri",
+  "jaikara": "राधे राधे",
+  "symbols": [
+   "कमल",
+   "कृष्णजी का साथ"
+  ],
+  "flower": "कमल और गुलाब",
+  "bhog": "अरबी की सब्ज़ी, मालपुआ और रबड़ी",
+  "colour": "नीला"
+ },
+ {
+  "id": "hanuman",
+  "name": "हनुमानजी",
+  "name_en": "Hanuman",
+  "alt": [
+   "बजरंगबली",
+   "पवनपुत्र",
+   "मारुति",
+   "अंजनीपुत्र",
+   "संकटमोचन",
+   "बालाजी",
+   "bajrangbali",
+   "pawanputra",
+   "maruti",
+   "balaji"
+  ],
+  "day": [
+   2,
+   6
+  ],
+  "about": "श्रीराम के सबसे प्यारे सेवक, जो समुद्र लाँघकर लंका पहुँचे। वे बल, बुद्धि और भक्ति देते हैं और डर दूर करते हैं।",
+  "about_en": "Ram's dearest servant, who leapt across the sea to Lanka. He gives strength, wisdom and devotion, and takes away fear.",
+  "mantra": "ॐ हनुमते नमः ॥",
+  "jaikara": "बजरंगबली की जय",
+  "symbols": [
+   "गदा",
+   "पर्वत",
+   "राम नाम",
+   "सिंदूर"
+  ],
+  "flower": "लाल फूल और गेंदा",
+  "bhog": "बूँदी के लड्डू, गुड़-चना और इमरती",
+  "colour": "नारंगी"
+ },
+ {
+  "id": "surya",
+  "name": "सूर्य भगवान",
+  "name_en": "Surya",
+  "alt": [
+   "आदित्य",
+   "भास्कर",
+   "दिनकर",
+   "रवि",
+   "सूरज",
+   "aditya",
+   "bhaskar",
+   "ravi",
+   "sun"
+  ],
+  "day": [
+   0
+  ],
+  "about": "वे देवता जिन्हें हम रोज़ अपनी आँखों से देखते हैं। उनसे ही रोशनी, अन्न और स्वास्थ्य मिलता है।",
+  "about_en": "The god we see with our own eyes every day, giver of light, food and health.",
+  "mantra": "ॐ घृणिः सूर्याय नमः ॥",
+  "mantra_id": "surya-mantra",
+  "jaikara": "सूर्यनारायण भगवान की जय",
+  "symbols": [
+   "सात घोड़ों का रथ",
+   "दो कमल",
+   "प्रकाश"
+  ],
+  "vahan": "सात घोड़ों का रथ",
+  "flower": "लाल फूल और कमल",
+  "bhog": "गुड़, गेहूँ और खीर",
+  "colour": "लाल"
+ },
+ {
+  "id": "shani",
+  "name": "शनिदेव",
+  "name_en": "Shani",
+  "alt": [
+   "शनैश्चर",
+   "छायापुत्र",
+   "सूर्यपुत्र",
+   "shanidev",
+   "shanaishchar",
+   "saturn"
+  ],
+  "day": [
+   6
+  ],
+  "about": "सूर्य भगवान के पुत्र और न्याय के देवता। वे हर किसी को उसके कर्म का फल देते हैं, इसलिए उनसे डरना नहीं, अच्छा काम करना है।",
+  "about_en": "Son of the Sun and god of justice, who gives each person the fruit of their deeds. There is no need to fear him, only to do good.",
+  "mantra": "ॐ शं शनैश्चराय नमः ॥",
+  "mantra_id": "shani-mantra",
+  "jaikara": "शनिदेव महाराज की जय",
+  "symbols": [
+   "तराजू",
+   "धनुष",
+   "त्रिशूल"
+  ],
+  "vahan": "कौआ",
+  "flower": "नीले फूल",
+  "bhog": "काले तिल, उड़द और गुड़",
+  "colour": "काला"
+ },
+ {
+  "id": "chandra",
+  "name": "चंद्रदेव",
+  "name_en": "Chandra",
+  "alt": [
+   "चंद्रमा",
+   "सोम",
+   "चाँद",
+   "moon",
+   "som",
+   "chandrama"
+  ],
+  "day": [
+   1
+  ],
+  "about": "मन को ठंडक देने वाले चाँद, जो शिवजी के माथे पर रहते हैं। करवा चौथ और पूर्णिमा को उन्हें अर्घ्य देते हैं।",
+  "about_en": "The Moon who cools the mind and rests on Shiva's forehead. He is offered water on Karwa Chauth and full-moon nights.",
+  "mantra": "ॐ सों सोमाय नमः ॥",
+  "mantra_id": "chandra-mantra",
+  "jaikara": "चंद्रदेव की जय",
+  "symbols": [
+   "आधा चाँद",
+   "कमल"
+  ],
+  "vahan": "दस घोड़ों का रथ",
+  "flower": "सफ़ेद फूल",
+  "bhog": "खीर, दूध और चावल",
+  "colour": "सफ़ेद"
+ },
+ {
+  "id": "mangal",
+  "name": "मंगलदेव",
+  "name_en": "Mangal",
+  "alt": [
+   "भौम",
+   "अंगारक",
+   "कुज",
+   "mars",
+   "bhaum"
+  ],
+  "day": [
+   2
+  ],
+  "about": "धरती माता के पुत्र माने जाते हैं। उनसे साहस और शक्ति माँगते हैं।",
+  "about_en": "Held to be the son of Mother Earth. People ask him for courage and strength.",
+  "mantra": "ॐ अं अङ्गारकाय नमः ॥",
+  "mantra_id": "mangal-mantra",
+  "jaikara": "मंगलदेव की जय",
+  "symbols": [
+   "त्रिशूल",
+   "गदा"
+  ],
+  "vahan": "मेढ़ा",
+  "flower": "लाल फूल",
+  "bhog": "गुड़ और मसूर की दाल",
+  "colour": "लाल"
+ },
+ {
+  "id": "budh",
+  "name": "बुधदेव",
+  "name_en": "Budh",
+  "alt": [
+   "सौम्य",
+   "mercury",
+   "budha"
+  ],
+  "day": [
+   3
+  ],
+  "about": "चंद्रदेव के पुत्र, जो बुद्धि, बोली और व्यापार के देवता माने जाते हैं।",
+  "about_en": "Son of the Moon, held to be the god of intelligence, speech and trade.",
+  "mantra": "ॐ बुं बुधाय नमः ॥",
+  "mantra_id": "budh-mantra",
+  "jaikara": "बुधदेव की जय",
+  "symbols": [
+   "तलवार",
+   "ढाल",
+   "गदा"
+  ],
+  "vahan": "सिंह",
+  "flower": "सफ़ेद फूल और दूर्वा",
+  "bhog": "हरे मूँग",
+  "colour": "हरा"
+ },
+ {
+  "id": "brihaspati",
+  "name": "बृहस्पतिदेव",
+  "name_en": "Brihaspati",
+  "alt": [
+   "गुरु ग्रह",
+   "देवगुरु",
+   "जीव",
+   "jupiter",
+   "guruvar",
+   "brihaspati dev"
+  ],
+  "day": [
+   4
+  ],
+  "about": "देवताओं के गुरु। उनसे ज्ञान, अच्छी सलाह और घर की खुशी माँगते हैं।",
+  "about_en": "The teacher of the gods, asked for wisdom, good counsel and happiness at home.",
+  "mantra": "ॐ बृं बृहस्पतये नमः ॥",
+  "mantra_id": "brihaspati-mantra",
+  "jaikara": "बृहस्पतिदेव की जय",
+  "symbols": [
+   "पुस्तक",
+   "माला",
+   "कमंडल"
+  ],
+  "vahan": "हाथी",
+  "flower": "पीले फूल",
+  "bhog": "चने की दाल, गुड़ और केला",
+  "colour": "पीला"
+ },
+ {
+  "id": "shukra",
+  "name": "शुक्रदेव",
+  "name_en": "Shukra",
+  "alt": [
+   "शुक्राचार्य",
+   "भार्गव",
+   "venus",
+   "shukracharya"
+  ],
+  "day": [
+   5
+  ],
+  "about": "असुरों के गुरु शुक्राचार्य, जो कला, प्रेम और सुख के ग्रह माने जाते हैं।",
+  "about_en": "Shukracharya, teacher of the asuras, held to be the planet of art, love and comfort.",
+  "mantra": "ॐ शुं शुक्राय नमः ॥",
+  "mantra_id": "shukra-mantra",
+  "jaikara": "शुक्रदेव की जय",
+  "symbols": [
+   "माला",
+   "कमंडल",
+   "दंड"
+  ],
+  "vahan": "सफ़ेद घोड़ा",
+  "flower": "सफ़ेद फूल",
+  "bhog": "खीर, चावल और मिश्री",
+  "colour": "सफ़ेद"
+ },
+ {
+  "id": "rahu",
+  "name": "राहु",
+  "name_en": "Rahu",
+  "alt": [
+   "छाया ग्रह"
+  ],
+  "day": [],
+  "about": "नौ ग्रहों में से एक छाया ग्रह। कथा है कि समुद्र मंथन में उसने छिपकर अमृत पी लिया था, और ग्रहण उसी से जोड़े जाते हैं।",
+  "about_en": "A shadow planet among the nine. The story says he secretly drank the nectar, and eclipses are linked to him.",
+  "mantra": "ॐ रां राहवे नमः ॥",
+  "mantra_id": "rahu-mantra",
+  "symbols": [
+   "नाग का शरीर",
+   "आधा चाँद"
+  ],
+  "flower": "नीले फूल",
+  "bhog": "उड़द और काले तिल",
+  "colour": "नीला"
+ },
+ {
+  "id": "ketu",
+  "name": "केतु",
+  "name_en": "Ketu",
+  "alt": [
+   "छाया ग्रह"
+  ],
+  "day": [],
+  "about": "नौ ग्रहों में दूसरा छाया ग्रह। राहु का सिर अलग हुआ तो बाकी शरीर केतु कहलाया। उन्हें मोक्ष और वैराग्य से जोड़ते हैं।",
+  "about_en": "The second shadow planet, the body left when Rahu lost his head. He is linked with detachment and release.",
+  "mantra": "ॐ कें केतवे नमः ॥",
+  "mantra_id": "ketu-mantra",
+  "symbols": [
+   "ध्वज",
+   "गदा"
+  ],
+  "vahan": "गिद्ध",
+  "bhog": "तिल और उड़द",
+  "colour": "धुएँ जैसा"
+ },
+ {
+  "id": "navgrah",
+  "name": "नवग्रह",
+  "name_en": "Navgrah",
+  "alt": [
+   "नौ ग्रह",
+   "नवग्रह देवता",
+   "nine planets",
+   "navagraha"
+  ],
+  "day": [],
+  "about": "सूर्य, चंद्र, मंगल, बुध, गुरु, शुक्र, शनि, राहु और केतु। गृह प्रवेश और बड़ी पूजा में इन नौ को साथ याद करते हैं।",
+  "about_en": "The nine planets: Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu and Ketu, remembered together in big pujas.",
+  "jaikara": "नवग्रह देवता की जय",
+  "symbols": [
+   "नौ रंग",
+   "नौ अनाज"
+  ],
+  "flower": "नौ रंग के फूल",
+  "bhog": "नौ तरह के अनाज"
+ },
+ {
+  "id": "bhairav",
+  "name": "भैरव बाबा",
+  "name_en": "Bhairav",
+  "alt": [
+   "काल भैरव",
+   "बटुक भैरव",
+   "kaal bhairav",
+   "batuk bhairav",
+   "bhairon baba"
+  ],
+  "day": [
+   0,
+   6
+  ],
+  "about": "शिवजी का रक्षक रूप और काशी के कोतवाल। उनसे डर और बुरी नज़र से बचाने की प्रार्थना करते हैं।",
+  "about_en": "The guardian form of Shiva and keeper of Kashi, asked to protect from fear and harm.",
+  "mantra": "ॐ भैरवाय नमः ॥",
+  "jaikara": "काल भैरव की जय",
+  "symbols": [
+   "त्रिशूल",
+   "डमरू",
+   "खप्पर",
+   "दंड"
+  ],
+  "vahan": "कुत्ता",
+  "flower": "लाल और नीले फूल",
+  "bhog": "इमरती, उड़द के बड़े और गुड़",
+  "colour": "काला"
+ },
+ {
+  "id": "kartikeya",
+  "name": "कार्तिकेयजी",
+  "name_en": "Kartikeya",
+  "alt": [
+   "मुरुगन",
+   "स्कंद",
+   "षडानन",
+   "सुब्रह्मण्यम",
+   "खंडोबा",
+   "murugan",
+   "skanda",
+   "subramanya"
+  ],
+  "day": [],
+  "about": "शिव-पार्वती के वीर पुत्र और देवताओं के सेनापति। दक्षिण भारत में उन्हें मुरुगन कहकर बहुत प्रेम से पूजते हैं।",
+  "about_en": "The brave son of Shiva and Parvati and general of the gods, much loved in the south as Murugan.",
+  "mantra": "ॐ शरवणभव ॥",
+  "mantra_id": "kartikeya-mantra",
+  "jaikara": "कार्तिकेय भगवान की जय",
+  "symbols": [
+   "भाला (वेल)",
+   "छह मुख",
+   "मुर्गे का ध्वज"
+  ],
+  "vahan": "मोर",
+  "flower": "लाल और पीले फूल",
+  "bhog": "फल, गुड़ और पंचामृत",
+  "colour": "लाल"
+ },
+ {
+  "id": "dattatreya",
+  "name": "दत्तात्रेय भगवान",
+  "name_en": "Dattatreya",
+  "alt": [
+   "दत्त",
+   "गुरुदेव दत्त",
+   "अत्रिपुत्र",
+   "datta",
+   "guru datta"
+  ],
+  "day": [
+   4
+  ],
+  "about": "ऋषि अत्रि और माता अनसूया के पुत्र, जिनमें ब्रह्मा, विष्णु और शिव एक साथ माने जाते हैं। महाराष्ट्र में वे सबके गुरु हैं।",
+  "about_en": "Son of sage Atri and Anasuya, in whom Brahma, Vishnu and Shiva are one. In Maharashtra he is the guru of all.",
+  "jaikara": "अवधूत चिंतन श्री गुरुदेव दत्त",
+  "symbols": [
+   "तीन मुख",
+   "छह हाथ",
+   "चार कुत्ते",
+   "गाय",
+   "कमंडल"
+  ],
+  "flower": "पीले फूल",
+  "bhog": "खीर, पेड़े और फल",
+  "colour": "भगवा"
+ },
+ {
+  "id": "sai",
+  "name": "साईं बाबा",
+  "name_en": "Sai Baba",
+  "alt": [
+   "शिरडी साईं",
+   "साईनाथ",
+   "shirdi sai",
+   "sainath"
+  ],
+  "day": [
+   4
+  ],
+  "about": "शिरडी के संत, जिन्होंने सबको बराबर माना और श्रद्धा और सबूरी, यानी भरोसा और धीरज, सिखाया।",
+  "about_en": "The saint of Shirdi, who treated everyone as equal and taught faith and patience.",
+  "mantra": "ॐ साई राम ॥",
+  "jaikara": "अनंत कोटि ब्रह्मांड नायक साईनाथ महाराज की जय",
+  "symbols": [
+   "सफ़ेद कफ़नी",
+   "झोली",
+   "धूनी और उदी"
+  ],
+  "flower": "गुलाब और गेंदा",
+  "bhog": "खिचड़ी, हलवा और पेड़े",
+  "colour": "सफ़ेद"
+ },
+ {
+  "id": "santoshi",
+  "name": "संतोषी माता",
+  "name_en": "Santoshi Mata",
+  "alt": [
+   "संतोषी माँ",
+   "santoshi maa"
+  ],
+  "day": [
+   5
+  ],
+  "about": "संतोष देने वाली माता। शुक्रवार को उनका व्रत रखते हैं और उस दिन खट्टी चीज़ नहीं खाते।",
+  "about_en": "The mother who gives contentment. Her fast is kept on Fridays, when nothing sour is eaten.",
+  "mantra": "ॐ संतोष्यै नमः ॥",
+  "jaikara": "संतोषी माता की जय",
+  "symbols": [
+   "त्रिशूल",
+   "तलवार",
+   "चावल का पात्र"
+  ],
+  "flower": "लाल फूल",
+  "bhog": "गुड़ और भुने चने",
+  "colour": "लाल"
+ },
+ {
+  "id": "gayatri",
+  "name": "गायत्री माता",
+  "name_en": "Gayatri",
+  "alt": [
+   "वेदमाता",
+   "gayatri maa",
+   "ved mata"
+  ],
+  "day": [],
+  "about": "वेदों की माता मानी जाती हैं। गायत्री मंत्र में हम सूर्य के प्रकाश से अच्छी बुद्धि माँगते हैं।",
+  "about_en": "Held to be the mother of the Vedas. In the Gayatri mantra we ask the divine light for a clear mind.",
+  "mantra": "ॐ भूर्भुवः स्वः\nतत्सवितुर्वरेण्यं\nभर्गो देवस्य धीमहि\nधियो यो नः प्रचोदयात् ॥",
+  "mantra_id": "gayatri-mantra",
+  "jaikara": "गायत्री माता की जय",
+  "symbols": [
+   "पाँच मुख",
+   "वेद",
+   "कमल",
+   "माला"
+  ],
+  "vahan": "हंस",
+  "flower": "सफ़ेद और लाल कमल",
+  "bhog": "खीर और फल",
+  "colour": "पीला"
+ },
+ {
+  "id": "tulsi",
+  "name": "तुलसी माता",
+  "name_en": "Tulsi",
+  "alt": [
+   "वृंदा",
+   "विष्णुप्रिया",
+   "vrinda",
+   "tulsi ji"
+  ],
+  "day": [],
+  "about": "आँगन की सबसे प्यारी माता और विष्णु भगवान की प्रिय। रोज़ सुबह जल और शाम को दीपक देते हैं।",
+  "about_en": "The dearest mother of the courtyard, beloved of Vishnu, given water each morning and a lamp each evening.",
+  "mantra": "ॐ तुलस्यै नमः ॥",
+  "jaikara": "तुलसी महारानी की जय",
+  "symbols": [
+   "आँगन का तुलसी चौरा",
+   "हरे पत्ते",
+   "मंजरी"
+  ],
+  "flower": "लाल फूल",
+  "bhog": "मिश्री, फल और दूध",
+  "colour": "हरा"
+ },
+ {
+  "id": "ganga",
+  "name": "गंगा मैया",
+  "name_en": "Ganga",
+  "alt": [
+   "भागीरथी",
+   "जाह्नवी",
+   "सुरसरि",
+   "bhagirathi",
+   "jahnavi"
+  ],
+  "day": [],
+  "about": "राजा भगीरथ के तप से धरती पर आईं और शिवजी की जटा से होकर बहीं। लोग मानते हैं कि उनके जल से मन के पाप धुल जाते हैं।",
+  "about_en": "Brought to earth by King Bhagirath's penance, flowing through Shiva's hair. Her water is believed to wash away sins.",
+  "mantra": "ॐ गंगायै नमः ॥",
+  "jaikara": "हर हर गंगे",
+  "symbols": [
+   "कलश",
+   "कमल"
+  ],
+  "vahan": "मगर",
+  "flower": "सफ़ेद फूल",
+  "bhog": "दूध, बताशे और फूल",
+  "colour": "सफ़ेद"
+ },
+ {
+  "id": "yamuna",
+  "name": "यमुना मैया",
+  "name_en": "Yamuna",
+  "alt": [
+   "कालिंदी",
+   "यमुनाजी",
+   "kalindi",
+   "jamuna"
+  ],
+  "day": [],
+  "about": "सूर्य भगवान की बेटी और यमराज की बहन। उन्हीं के किनारे कृष्णजी ने बचपन की लीलाएँ कीं।",
+  "about_en": "Daughter of the Sun and sister of Yama. Krishna played on her banks as a child.",
+  "mantra": "ॐ यमुनायै नमः ॥",
+  "jaikara": "यमुना मैया की जय",
+  "symbols": [
+   "कलश",
+   "कमल"
+  ],
+  "vahan": "कछुआ",
+  "flower": "कमल",
+  "bhog": "दूध, मिश्री और पेड़े",
+  "colour": "नीला"
+ },
+ {
+  "id": "narmada",
+  "name": "नर्मदा मैया",
+  "name_en": "Narmada",
+  "alt": [
+   "रेवा",
+   "नर्मदाजी",
+   "rewa",
+   "reva"
+  ],
+  "day": [],
+  "about": "अमरकंटक से निकलने वाली नदी, जिन्हें शिवजी की बेटी मानते हैं। भक्त पैदल चलकर उनकी पूरी परिक्रमा करते हैं।",
+  "about_en": "The river that rises at Amarkantak, held to be Shiva's daughter. Devotees walk all the way around her.",
+  "mantra": "ॐ नर्मदायै नमः ॥",
+  "jaikara": "नर्मदे हर",
+  "symbols": [
+   "कलश",
+   "कमल",
+   "शिवलिंग जैसे पत्थर"
+  ],
+  "vahan": "मगर",
+  "flower": "सफ़ेद फूल",
+  "bhog": "हलवा और चिरौंजी",
+  "colour": "सफ़ेद"
+ },
+ {
+  "id": "gau",
+  "name": "गौ माता",
+  "name_en": "Gau Mata",
+  "alt": [
+   "गाय",
+   "कामधेनु",
+   "सुरभि",
+   "kamdhenu",
+   "surabhi",
+   "cow"
+  ],
+  "day": [],
+  "about": "दूध पिलाकर पालने वाली माता। कृष्णजी को गायें सबसे प्यारी थीं। पहली रोटी गाय के लिए निकालने की पुरानी रीत है।",
+  "about_en": "The mother who feeds us milk, dearest to Krishna. Many homes keep the first roti for the cow.",
+  "mantra": "ॐ सुरभ्यै नमः ॥",
+  "jaikara": "गौ माता की जय",
+  "symbols": [
+   "बछड़ा",
+   "घंटी"
+  ],
+  "flower": "गेंदे की माला",
+  "bhog": "हरा चारा, गुड़ और रोटी",
+  "colour": "सफ़ेद"
+ },
+ {
+  "id": "khatu-shyam",
+  "name": "खाटू श्याम बाबा",
+  "name_en": "Khatu Shyam",
+  "alt": [
+   "बर्बरीक",
+   "श्याम बाबा",
+   "हारे का सहारा",
+   "barbarik",
+   "shyam baba"
+  ],
+  "day": [],
+  "about": "भीम के पोते बर्बरीक, जिन्होंने कृष्णजी को अपना शीश दान कर दिया। इसलिए कृष्णजी ने उन्हें अपना नाम श्याम दिया।",
+  "about_en": "Barbarik, grandson of Bhim, who gave his head to Krishna and received Krishna's own name, Shyam.",
+  "mantra": "ॐ श्री श्याम देवाय नमः ॥",
+  "jaikara": "हारे का सहारा, बाबा श्याम हमारा",
+  "symbols": [
+   "तीन बाण",
+   "निशान (ध्वज)",
+   "मोरपंख"
+  ],
+  "vahan": "नीला घोड़ा",
+  "flower": "गुलाब",
+  "bhog": "खीर, चूरमा और पेड़े",
+  "colour": "केसरिया"
+ },
+ {
+  "id": "satyanarayan",
+  "name": "सत्यनारायण भगवान",
+  "name_en": "Satyanarayan",
+  "alt": [
+   "सत्य नारायण",
+   "satya narayan"
+  ],
+  "day": [],
+  "about": "विष्णु भगवान का वह रूप जो सच का है। पूर्णिमा को घर-घर उनकी कथा होती है।",
+  "about_en": "The form of Vishnu who is truth itself. His story is told in homes on full-moon days.",
+  "mantra": "श्री सत्यनारायणाय नमः ॥",
+  "jaikara": "सत्यनारायण भगवान की जय",
+  "symbols": [
+   "शंख",
+   "चक्र",
+   "गदा",
+   "कमल",
+   "केले के पत्ते"
+  ],
+  "vahan": "गरुड़",
+  "flower": "पीले फूल और तुलसी",
+  "bhog": "पंजीरी, शीरा, केला और पंचामृत",
+  "colour": "पीला"
+ },
+ {
+  "id": "jagannath",
+  "name": "जगन्नाथ भगवान",
+  "name_en": "Jagannath",
+  "alt": [
+   "पुरी जगन्नाथ",
+   "jagannath swami",
+   "puri"
+  ],
+  "day": [],
+  "about": "पुरी में भाई बलभद्र और बहन सुभद्रा के साथ विराजे कृष्णजी। साल में एक बार वे रथ पर बैठकर भक्तों से मिलने निकलते हैं।",
+  "about_en": "Krishna in Puri with his brother Balabhadra and sister Subhadra. Once a year he rides out to meet his devotees.",
+  "mantra": "ॐ जगन्नाथाय नमः ॥",
+  "jaikara": "जय जगन्नाथ",
+  "symbols": [
+   "बड़ी गोल आँखें",
+   "रथ",
+   "बलभद्रजी और सुभद्राजी"
+  ],
+  "flower": "तुलसी की माला",
+  "bhog": "खिचड़ी और छप्पन भोग का महाप्रसाद",
+  "colour": "पीला"
+ },
+ {
+  "id": "vitthal",
+  "name": "विट्ठल भगवान",
+  "name_en": "Vitthal",
+  "alt": [
+   "विठोबा",
+   "पांडुरंग",
+   "पंढरीनाथ",
+   "vithoba",
+   "pandurang",
+   "panduranga"
+  ],
+  "day": [],
+  "about": "पंढरपुर में ईंट पर खड़े कृष्णजी, जो भक्त पुंडलिक के कहने पर आज भी वहीं खड़े हैं। रुक्मिणीजी उनके साथ हैं।",
+  "about_en": "Krishna standing on a brick in Pandharpur, still waiting there as his devotee Pundalik asked. Rukmini is with him.",
+  "mantra": "जय जय राम कृष्ण हरि ॥",
+  "jaikara": "पुंडलिक वरदे हरि विट्ठल",
+  "symbols": [
+   "कमर पर दोनों हाथ",
+   "ईंट",
+   "तुलसी की माला"
+  ],
+  "flower": "तुलसी",
+  "bhog": "मक्खन, मिश्री और पेड़े",
+  "colour": "काला"
+ },
+ {
+  "id": "ramdev",
+  "name": "बाबा रामदेवजी",
+  "name_en": "Ramdevji",
+  "alt": [
+   "रामसा पीर",
+   "रामापीर",
+   "रुणिचा रा धणी",
+   "ramsa pir",
+   "ramdev pir",
+   "baba ramdev"
+  ],
+  "day": [],
+  "about": "राजस्थान के लोक देवता, जो जात-पात नहीं मानते थे और गरीबों की मदद करते थे। हिंदू और मुसलमान दोनों उन्हें पूजते हैं।",
+  "about_en": "A folk deity of Rajasthan who rejected caste and helped the poor. Hindus and Muslims both honour him.",
+  "jaikara": "बाबा रामदेवजी की जय",
+  "symbols": [
+   "कपड़े का घोड़ा",
+   "भाला",
+   "पगलिया (चरण चिह्न)",
+   "पाँच रंग का ध्वज"
+  ],
+  "vahan": "घोड़ा",
+  "bhog": "चूरमा और नारियल",
+  "colour": "केसरिया"
+ },
+ {
+  "id": "vishwakarma",
+  "name": "विश्वकर्माजी",
+  "name_en": "Vishwakarma",
+  "alt": [
+   "देव शिल्पी",
+   "vishvakarma",
+   "biswakarma"
+  ],
+  "day": [],
+  "about": "देवताओं के कारीगर, जिन्होंने द्वारका और सोने की लंका बनाई। हर मिस्त्री, कारीगर और इंजीनियर उन्हें याद करता है।",
+  "about_en": "The craftsman of the gods, who built Dwarka and golden Lanka, honoured by every craftsman and engineer.",
+  "mantra": "ॐ विश्वकर्मणे नमः ॥",
+  "jaikara": "विश्वकर्मा भगवान की जय",
+  "symbols": [
+   "हथौड़ी",
+   "नापने की पट्टी",
+   "पुस्तक",
+   "कमंडल"
+  ],
+  "vahan": "हाथी",
+  "flower": "पीले फूल",
+  "bhog": "फल, मिठाई और बूँदी",
+  "colour": "पीला"
+ },
+ {
+  "id": "brahma",
+  "name": "ब्रह्माजी",
+  "name_en": "Brahma",
+  "alt": [
+   "प्रजापति",
+   "विधाता",
+   "चतुर्मुख",
+   "prajapati"
+  ],
+  "day": [],
+  "about": "संसार की रचना करने वाले देवता, जो विष्णु भगवान की नाभि के कमल से निकले। पुष्कर में उनका बहुत प्रसिद्ध मंदिर है।",
+  "about_en": "The creator, who came from the lotus of Vishnu's navel. His famous temple is at Pushkar.",
+  "mantra": "ॐ ब्रह्मणे नमः ॥",
+  "jaikara": "ब्रह्माजी की जय",
+  "symbols": [
+   "चार मुख",
+   "चार वेद",
+   "कमंडल",
+   "माला"
+  ],
+  "vahan": "हंस",
+  "flower": "सफ़ेद कमल",
+  "bhog": "खीर और फल",
+  "colour": "लाल"
+ },
+ {
+  "id": "guru",
+  "name": "गुरुदेव",
+  "name_en": "Guru",
+  "alt": [
+   "गुरु",
+   "सतगुरु",
+   "वेदव्यास",
+   "संत",
+   "satguru",
+   "guruji"
+  ],
+  "day": [
+   4
+  ],
+  "about": "गुरु वे हैं जो अँधेरे से उजाले की ओर ले जाते हैं। इनमें हमारे शिक्षक, संत और माता-पिता सब आते हैं।",
+  "about_en": "A guru leads us from darkness to light. Our teachers, saints and parents are all gurus.",
+  "mantra": "श्री गुरुभ्यो नमः ॥",
+  "jaikara": "गुरुदेव की जय",
+  "symbols": [
+   "चरण पादुका",
+   "माला",
+   "पुस्तक"
+  ],
+  "flower": "पीले और सफ़ेद फूल",
+  "bhog": "फल और मिठाई",
+  "colour": "भगवा"
+ },
+ {
+  "id": "vaishno",
+  "name": "वैष्णो देवी",
+  "name_en": "Vaishno Devi",
+  "alt": [
+   "वैष्णवी",
+   "त्रिकुटा",
+   "माता रानी",
+   "पहाड़ावाली",
+   "mata rani",
+   "trikuta"
+  ],
+  "day": [],
+  "about": "जम्मू के त्रिकूट पर्वत की गुफ़ा में रहने वाली माता। भक्त कटरा से चढ़ाई करके तीन पिंडियों के दर्शन करते हैं।",
+  "about_en": "The Mother who lives in a cave on Trikuta hill in Jammu, where pilgrims climb from Katra to see her.",
+  "mantra": "ॐ वैष्णव्यै नमः ॥",
+  "jaikara": "जय माता दी",
+  "symbols": [
+   "तीन पिंडियाँ",
+   "त्रिशूल",
+   "गुफ़ा"
+  ],
+  "vahan": "शेर",
+  "flower": "लाल फूल",
+  "bhog": "नारियल, मिश्री और सूखे मेवे",
+  "colour": "लाल"
+ },
+ {
+  "id": "sheetla",
+  "name": "शीतला माता",
+  "name_en": "Sheetla Mata",
+  "alt": [
+   "बसोड़ा माता",
+   "sheetala mata",
+   "shitala"
+  ],
+  "day": [],
+  "about": "ठंडक देने वाली माता। माताएँ उनसे बच्चों को बुखार और चेचक जैसी बीमारियों से बचाने की प्रार्थना करती हैं।",
+  "about_en": "The cooling Mother, asked to protect children from fevers and illnesses.",
+  "mantra": "ॐ ह्रीं श्रीं शीतलायै नमः ॥",
+  "jaikara": "शीतला माता की जय",
+  "symbols": [
+   "झाड़ू",
+   "सूप",
+   "जल का कलश",
+   "नीम के पत्ते"
+  ],
+  "vahan": "गधा",
+  "flower": "सफ़ेद और लाल फूल, नीम",
+  "bhog": "एक दिन पहले बना ठंडा भोजन, दही और मीठे चावल"
+ },
+ {
+  "id": "khodiyar",
+  "name": "खोडियार माता",
+  "name_en": "Khodiyar Mata",
+  "alt": [
+   "खोडल",
+   "आई खोडियार",
+   "khodal",
+   "khodiyar maa"
+  ],
+  "day": [],
+  "about": "गुजरात और सौराष्ट्र की कुलदेवी। माना जाता है कि वे अपने भाई को बचाने के लिए पाताल से अमृत लाई थीं।",
+  "about_en": "The family goddess of many homes in Gujarat, believed to have brought nectar from below to save her brother.",
+  "jaikara": "जय माँ खोडियार",
+  "symbols": [
+   "त्रिशूल",
+   "मगर"
+  ],
+  "vahan": "मगरमच्छ",
+  "flower": "लाल फूल",
+  "bhog": "लापसी और नारियल",
+  "colour": "लाल"
+ },
+ {
+  "id": "annapurna",
+  "name": "अन्नपूर्णा माता",
+  "name_en": "Annapurna",
+  "alt": [
+   "अन्नदा",
+   "काशी की अन्नपूर्णा",
+   "annada"
+  ],
+  "day": [],
+  "about": "पार्वती माता का वह रूप जो सबको भोजन देता है। काशी में शिवजी ने भी उनसे भिक्षा ली थी। वे घर की रसोई की माता हैं।",
+  "about_en": "The form of Parvati who feeds everyone. In Kashi even Shiva asked her for food. She is the mother of the kitchen.",
+  "mantra": "ॐ अन्नपूर्णायै नमः ॥",
+  "jaikara": "अन्नपूर्णा माता की जय",
+  "symbols": [
+   "अन्न का पात्र",
+   "सोने की कलछी"
+  ],
+  "flower": "लाल फूल",
+  "bhog": "खीर, चावल और हर तरह का अन्न",
+  "colour": "लाल"
+ },
+ {
+  "id": "narasimha",
+  "name": "नृसिंह भगवान",
+  "name_en": "Narasimha",
+  "alt": [
+   "नरसिंह",
+   "उग्र नृसिंह",
+   "लक्ष्मी नृसिंह",
+   "narsimha",
+   "nrisimha",
+   "narsingh"
+  ],
+  "day": [],
+  "about": "विष्णु भगवान का आधे सिंह, आधे मनुष्य वाला रूप। वे खंभे से निकलकर भक्त प्रह्लाद को बचाने आए।",
+  "about_en": "Vishnu as half lion, half man, who burst from a pillar to save his devotee Prahlad.",
+  "mantra": "उग्रं वीरं महाविष्णुं ज्वलन्तं सर्वतोमुखम् ।\nनृसिंहं भीषणं भद्रं मृत्युमृत्युं नमाम्यहम् ॥",
+  "mantra_id": "narasimha-mantra",
+  "jaikara": "नृसिंह भगवान की जय",
+  "symbols": [
+   "सिंह का मुख",
+   "चक्र",
+   "शंख",
+   "तेज़ नाखून"
+  ],
+  "flower": "पीले फूल और तुलसी",
+  "bhog": "पानक (गुड़ का शरबत), फल और मिठाई",
+  "colour": "पीला"
+ },
+ {
+  "id": "kuber",
+  "name": "कुबेरजी",
+  "name_en": "Kuber",
+  "alt": [
+   "धनपति",
+   "यक्षराज",
+   "धनाध्यक्ष",
+   "kubera"
+  ],
+  "day": [],
+  "about": "देवताओं के खजाने के रखवाले और यक्षों के राजा। धनतेरस को लक्ष्मीजी के साथ उनकी पूजा होती है।",
+  "about_en": "Keeper of the gods' treasure and king of the yakshas, worshipped with Lakshmi on Dhanteras.",
+  "mantra": "ॐ कुबेराय नमः ॥",
+  "jaikara": "कुबेर महाराज की जय",
+  "symbols": [
+   "धन की थैली",
+   "नेवला",
+   "सोने का कलश"
+  ],
+  "flower": "पीले और लाल फूल",
+  "bhog": "सफ़ेद मिठाई, खीर और लड्डू",
+  "colour": "पीला"
+ },
+ {
+  "id": "yam",
+  "name": "यमराज",
+  "name_en": "Yamraj",
+  "alt": [
+   "धर्मराज",
+   "यमदेव",
+   "yama",
+   "dharmraj"
+  ],
+  "day": [],
+  "about": "सूर्य भगवान के पुत्र और धर्म के राजा, जो हर जीव के कर्म का हिसाब रखते हैं। धनतेरस और भाई दूज को उन्हें याद करते हैं।",
+  "about_en": "Son of the Sun and king of dharma, who keeps account of every soul. Remembered on Dhanteras and Bhai Dooj.",
+  "mantra": "ॐ यमाय नमः ॥",
+  "jaikara": "धर्मराज की जय",
+  "symbols": [
+   "दंड",
+   "पाश"
+  ],
+  "vahan": "भैंसा",
+  "bhog": "काले तिल और दीपक",
+  "colour": "काला"
+ }
+]
