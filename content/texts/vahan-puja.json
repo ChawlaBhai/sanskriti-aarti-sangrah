@@ -1,0 +1,107 @@
+{
+ "id": "vahan-puja",
+ "kind": "puja",
+ "god": "ganesh",
+ "also": [
+  "hanuman"
+ ],
+ "title": "वाहन पूजा",
+ "title_en": "Vahan Puja",
+ "alt": [
+  "vehicle puja",
+  "gaadi puja",
+  "car puja",
+  "bike puja",
+  "nayi gaadi",
+  "गाड़ी की पूजा",
+  "नई गाड़ी"
+ ],
+ "lang": "hi",
+ "rank": 2,
+ "about": "नई गाड़ी, स्कूटर या साइकिल की सरल पूजा।",
+ "about_en": "A simple puja for a new car, scooter or bicycle.",
+ "when": "गाड़ी घर लाने पर, और कई घरों में दशहरे को भी।",
+ "festivals": [
+  "dussehra"
+ ],
+ "samagri": [
+  "जल का लोटा और आम का पत्ता",
+  "रोली या सिंदूर और घी",
+  "साबुत चावल",
+  "फूलों की माला",
+  "कलावा",
+  "नारियल",
+  "दीपक या कपूर और धूप",
+  "मिठाई"
+ ],
+ "sections": [
+  {
+   "type": "step",
+   "title": "गाड़ी खड़ी कीजिए",
+   "do": "गाड़ी को समतल जगह पर खड़ी करके बंद कर दीजिए और हाथ वाला ब्रेक लगा दीजिए। आम के पत्ते से तीन बार जल छिड़किए।"
+  },
+  {
+   "type": "step",
+   "title": "गणेशजी को प्रणाम",
+   "do": "हाथ जोड़कर प्रार्थना कीजिए कि हर सफ़र बिना रुकावट और सुरक्षित हो।",
+   "lines": [
+    "वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ ।",
+    "निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥",
+    "ॐ गं गणपतये नमः"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "स्वस्तिक और तिलक",
+   "do": "सिंदूर में घी मिलाकर आगे की ओर छोटा सा स्वस्तिक बनाइए और चावल लगाइए।"
+  },
+  {
+   "type": "step",
+   "title": "माला और कलावा",
+   "do": "आगे माला पहनाइए और हैंडल या शीशे पर कलावा बाँधिए। माला ऐसी हो कि चलाने वाले को सामने साफ़ दिखे।"
+  },
+  {
+   "type": "step",
+   "title": "आरती और मिठाई",
+   "do": "कपूर या दीपक से आरती कीजिए। आग को पेट्रोल की टंकी से दूर रखिए। मिठाई चढ़ाकर बाँटिए।",
+   "lines": [
+    "कदलीगर्भसम्भूतं कर्पूरं तु प्रदीपितम् ।",
+    "आरार्तिकमहं कुर्वे पश्य मां वरदो भव ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "नारियल",
+   "do": "नारियल गाड़ी के चारों ओर सात बार घुमाकर सामने ज़मीन पर फोड़िए। टुकड़े उठा लीजिए ताकि पहिये में न लगें।"
+  },
+  {
+   "type": "step",
+   "title": "पहली यात्रा",
+   "do": "बड़ों का आशीर्वाद लेकर पहले पास के मंदिर तक जाइए। हेलमेट और सीट बेल्ट लगाना भी अपनों की रक्षा का संकल्प है।"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/astrology-articles/pooja-vidhi-for-new-vehicle-car-119042300041_1.html"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-rudrashtakam-goswami-tulasidas-krat"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/nitya-karma-puja-prakash-gita-press-gorakhpur_202012"
+  },
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/ganesh-chaturthi-puja-vidhi"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "पूजा का क्रम एक ही जगह से मिला है। पहिये के नीचे नींबू रखना कुछ इलाकों की रीत है, यह ज़रूरी नहीं है।"
+}

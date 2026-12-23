@@ -1,0 +1,180 @@
+{
+ "id": "hartalika-teej-puja",
+ "kind": "puja",
+ "god": "parvati",
+ "also": [
+  "shiv",
+  "ganesh"
+ ],
+ "title": "हरतालिका तीज की पूजा",
+ "title_en": "Hartalika Teej Puja",
+ "alt": [
+  "hartalika teej vrat vidhi",
+  "hartalika vrat",
+  "teej puja",
+  "हरतालिका व्रत",
+  "तीज"
+ ],
+ "lang": "hi",
+ "rank": 2,
+ "about": "मिट्टी या रेत के शिव-पार्वती बनाकर पूजा करने और रात को जागरण करने की विधि।",
+ "about_en": "Making Shiva and Parvati from clay or sand, worshipping them, and keeping a night vigil.",
+ "when": "भाद्रपद शुक्ल तृतीया को, शाम को सूरज डूबने के आसपास।",
+ "festivals": [
+  "hartalika-teej"
+ ],
+ "samagri": [
+  "साफ़ गीली मिट्टी या बालू",
+  "चौकी, लाल कपड़ा और केले के पत्ते",
+  "बेलपत्र, शमी के पत्ते और दूर्वा",
+  "फूल और फूलों का फुलेरा",
+  "सुहाग का पूरा सामान",
+  "शिवजी के लिए वस्त्र और जनेऊ",
+  "दूध, दही, घी, शहद और शक्कर",
+  "कलश और नारियल",
+  "रोली, चंदन और चावल",
+  "फल, मिठाई, भीगे चने और ककड़ी",
+  "धूप, दीपक और कपूर"
+ ],
+ "sections": [
+  {
+   "type": "step",
+   "title": "संकल्प",
+   "do": "सुबह नहाकर शिव-पार्वती को याद कीजिए और व्रत का संकल्प लीजिए। यह व्रत बिना जल के रखते हैं, पर बीमार, गर्भवती और बुज़ुर्ग महिलाएँ फल और जल ले सकती हैं।"
+  },
+  {
+   "type": "step",
+   "title": "मूर्तियाँ बनाइए",
+   "do": "शाम से पहले मिट्टी या बालू से शिवजी, पार्वतीजी और गणेशजी बनाइए। न बना सकें तो चित्र रखिए। चौकी को केले के पत्तों से सजाइए और ऊपर फुलेरा बाँधिए।"
+  },
+  {
+   "type": "step",
+   "title": "तैयारी और शुद्धि",
+   "do": "नहाकर साफ़ कपड़े पहनिए और पूजा की जगह पोंछ लीजिए। आसन बिछाकर पूर्व या उत्तर की ओर मुँह करके बैठिए। दाहिने हाथ से थोड़ा जल अपने ऊपर और पूजा के सामान पर छिड़किए और यह मंत्र बोलिए।",
+   "lines": [
+    "अपवित्रः पवित्रो वा सर्वावस्थां गतोऽपि वा ।",
+    "यः स्मरेत् पुण्डरीकाक्षं स बाह्याभ्यन्तरः शुचिः ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "आचमन",
+   "do": "दाहिनी हथेली में एक-एक बूँद जल लेकर तीन बार पीजिए, हर बार एक नाम बोलिए। फिर हाथ धो लीजिए।",
+   "lines": [
+    "ॐ केशवाय नमः ।",
+    "ॐ नारायणाय नमः ।",
+    "ॐ माधवाय नमः ।"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "दीपक जलाना",
+   "do": "घी या तेल का दीपक और धूप जलाइए। दीपक को कपड़े और परदे से दूर, सीधी जगह पर रखिए। हाथ जोड़कर यह बोलिए।",
+   "lines": [
+    "शुभं करोति कल्याणं आरोग्यं धनसम्पदः ।",
+    "शत्रुबुद्धिविनाशाय दीपज्योतिर्नमोऽस्तु ते ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "पहले गणेशजी की पूजा",
+   "do": "हर पूजा गणेशजी से शुरू होती है। उनकी मूर्ति या चित्र न हो तो एक सुपारी पर कलावा लपेटकर, चावल पर रखकर उन्हें गणेशजी मान लीजिए। रोली, चावल, फूल और दूर्वा चढ़ाइए और यह बोलिए।",
+   "lines": [
+    "वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ ।",
+    "निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥",
+    "ॐ गं गणपतये नमः"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "शिवजी की पूजा",
+   "do": "फूल से जल और पंचामृत छिड़किए। वस्त्र, जनेऊ, चंदन, बेलपत्र और फूल चढ़ाइए।",
+   "lines": [
+    "त्रिदलं त्रिगुणाकारं त्रिनेत्रं च त्रियायुधम् ।",
+    "त्रिजन्मपापसंहारं एकबिल्वं शिवार्पणम् ॥",
+    "ॐ नमः शिवाय"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "पार्वतीजी का श्रृंगार",
+   "do": "रोली, सिंदूर, चुनरी, चूड़ी, मेहंदी और सुहाग का सामान चढ़ाइए। माँ से अपने घर के सुख की प्रार्थना कीजिए।",
+   "lines": [
+    "सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके ।",
+    "शरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "भोग, कथा और आरती",
+   "do": "फल और मिठाई का भोग लगाइए। हरतालिका की कथा सुनिए और गणेशजी, शिवजी और पार्वतीजी की आरती कीजिए।",
+   "links": [
+    "hartalika-teej-vrat-katha",
+    "ganesh-aarti",
+    "shiv-omkara-aarti",
+    "parvati-aarti"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "रात का जागरण",
+   "do": "हो सके तो रात में भजन गाइए और बीच-बीच में आरती कीजिए। पूरी रात जागना ज़रूरी नहीं, जितना शरीर सहे।"
+  },
+  {
+   "type": "step",
+   "title": "सुबह व्रत खोलना",
+   "do": "सुबह नहाकर फिर पूजा कीजिए और माँ को सिंदूर चढ़ाकर थोड़ा अपनी माँग में लगाइए। ककड़ी और हलवे का भोग लगाकर व्रत खोलिए। सुहाग का सामान किसी महिला को दान कीजिए और मिट्टी की मूर्तियाँ जल या गमले में विसर्जित कीजिए।"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/teej-festival/hartalika-teej-vrat-2025-puja-samagri-vidhi-katha-muhurat-and-paran-date-time-125082500073_1.html"
+  },
+  {
+   "name": "Webdunia",
+   "url": "http://hindi.webdunia.com/other-festivals/hartalika-vrat-and-puja-vidhi-113083000034_1.html"
+  },
+  {
+   "name": "Aaj Tak",
+   "url": "https://www.aajtak.in/religion/news/story/hartalika-teej-2025-date-25-or-26-august-shubh-muhurt-pujan-vidhi-tvisu-dskc-2309031-2025-08-24"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/tridalam-trigunakaram"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/belpatra-mantra"
+  },
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/sampurna-puja-vidhi"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/nitya-karma-puja-prakash-gita-press-gorakhpur_202012"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/deepa-jyotih-parabrahma-janardanah"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-rudrashtakam-goswami-tulasidas-krat"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/narayani-stuti-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source"
+}

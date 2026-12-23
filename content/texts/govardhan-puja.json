@@ -1,0 +1,142 @@
+{
+ "id": "govardhan-puja",
+ "kind": "puja",
+ "god": "krishna",
+ "also": [
+  "gau"
+ ],
+ "title": "गोवर्धन पूजा और अन्नकूट",
+ "title_en": "Govardhan Puja and Annakut",
+ "alt": [
+  "annakut",
+  "annakoot",
+  "giriraj puja",
+  "padwa",
+  "गिरिराज पूजा",
+  "अन्नकूट",
+  "पड़वा"
+ ],
+ "lang": "hi",
+ "rank": 1,
+ "about": "दीपावली के अगले दिन गोबर से गोवर्धन पर्वत बनाकर कृष्णजी, गाय और अन्न की पूजा।",
+ "about_en": "The day after Diwali, a small Govardhan hill is made and Krishna, cows and food are honoured.",
+ "when": "कार्तिक शुक्ल प्रतिपदा को, सुबह या शाम।",
+ "festivals": [
+  "govardhan-puja"
+ ],
+ "samagri": [
+  "गाय का गोबर, या मिट्टी",
+  "कृष्णजी का चित्र या मूर्ति",
+  "रोली, हल्दी, चंदन और चावल",
+  "फूल और तुलसी",
+  "मिट्टी का दीपक और तेल",
+  "खील, बताशे और दही",
+  "कढ़ी-चावल, मिली-जुली सब्ज़ी और मिठाई",
+  "दूध, दही, घी, शहद और शक्कर",
+  "गन्ना",
+  "जल का लोटा"
+ ],
+ "sections": [
+  {
+   "type": "step",
+   "title": "गोवर्धन बनाइए",
+   "do": "आँगन या दरवाज़े पर गोबर से लेटे हुए गोवर्धन की आकृति बनाइए। गोबर न मिले तो मिट्टी से, या थाली में अन्न का छोटा ढेर बनाकर भी पूजा होती है। ऊपर घास और फूल लगाइए और बीच में कृष्णजी को बिठाइए।"
+  },
+  {
+   "type": "step",
+   "title": "दीपक",
+   "do": "गोवर्धन की नाभि की जगह पर मिट्टी का दीपक रखकर जलाइए।",
+   "lines": [
+    "शुभं करोति कल्याणं आरोग्यं धनसम्पदः ।",
+    "शत्रुबुद्धिविनाशाय दीपज्योतिर्नमोऽस्तु ते ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "पहले गणेशजी की पूजा",
+   "do": "हर पूजा गणेशजी से शुरू होती है। उनकी मूर्ति या चित्र न हो तो एक सुपारी पर कलावा लपेटकर, चावल पर रखकर उन्हें गणेशजी मान लीजिए। रोली, चावल, फूल और दूर्वा चढ़ाइए और यह बोलिए।",
+   "lines": [
+    "वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ ।",
+    "निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥",
+    "ॐ गं गणपतये नमः"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "गोवर्धन और कृष्णजी की पूजा",
+   "do": "रोली, हल्दी, चंदन और चावल से तिलक कीजिए। फूल, खील और बताशे चढ़ाइए और दही या दूध की धारा दीजिए।",
+   "lines": [
+    "गोवर्धन धराधार गोकुलत्राणकारक ।",
+    "बहुबाहुकृतच्छाय गवां कोटिप्रदो भव ॥",
+    "ॐ नमो भगवते वासुदेवाय"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "अन्नकूट का भोग",
+   "do": "कढ़ी, चावल, सब्ज़ी, पूरी और मिठाई, जो भी घर में बना हो, सामने सजाइए। छप्पन भोग ज़रूरी नहीं। भोग पर तुलसी रखिए।",
+   "lines": [
+    "त्वदीयं वस्तु गोविन्द तुभ्यमेव समर्पये ।",
+    "गृहाण सुमुखो भूत्वा प्रसीद परमेश्वर ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "गाय की सेवा",
+   "do": "पास में गाय हो तो उसे तिलक लगाकर गुड़ और हरा चारा खिलाइए।"
+  },
+  {
+   "type": "step",
+   "title": "परिक्रमा",
+   "do": "हाथ में जल का लोटा लेकर पतली धारा गिराते हुए गोवर्धन की सात परिक्रमा कीजिए। घर के लोग पीछे खील बोते चलते हैं। चलना कठिन हो तो एक परिक्रमा कीजिए।"
+  },
+  {
+   "type": "step",
+   "title": "आरती और प्रसाद",
+   "do": "गिरिराजजी की आरती कीजिए, जयकारा लगाइए, “गिरिराज धरण की जय!” और सब साथ बैठकर अन्नकूट का प्रसाद खाइए।",
+   "links": [
+    "giridhari-aarti"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/govardhan-puja-vidhi"
+  },
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/dipawali-special/govardhan-puja-2026-date-shubh-muhurat-vidhi-katha-126110600044_1.html"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/deepa-jyotih-parabrahma-janardanah"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-rudrashtakam-goswami-tulasidas-krat"
+  },
+  {
+   "name": "Drik Panchang",
+   "url": "https://www.drikpanchang.com/vrat-katha/govardhan-puja/govardhan-puja-vrat-katha.html?lang=hi"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/gopal-sahastranam-stotram"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/tvadiyam-vastu-govinda-samarpaye"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "गोवर्धन का श्लोक एक ही जगह से मिला है।"
+}

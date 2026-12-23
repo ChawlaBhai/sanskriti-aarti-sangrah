@@ -1,0 +1,90 @@
+{
+ "id": "surya-arghya",
+ "kind": "puja",
+ "god": "surya",
+ "title": "सूर्य को अर्घ्य",
+ "title_en": "Offering Water to the Sun",
+ "alt": [
+  "surya ko jal",
+  "surya arghya mantra",
+  "suraj ko jal",
+  "surya jal",
+  "सूर्य को जल",
+  "सूर्य अर्घ्य"
+ ],
+ "lang": "hi",
+ "rank": 1,
+ "about": "रोज़ सुबह उगते सूर्य को जल चढ़ाने की सरल विधि। इसमें पाँच मिनट लगते हैं।",
+ "about_en": "The simple morning practice of offering water to the rising sun. It takes about five minutes.",
+ "when": "रोज़ सुबह सूरज निकलने के समय, और रविवार को विशेष रूप से।",
+ "days": [
+  0
+ ],
+ "festivals": [
+  "rath-saptami",
+  "chhath-puja",
+  "makar-sankranti"
+ ],
+ "samagri": [
+  "ताँबे का लोटा",
+  "साफ़ जल",
+  "थोड़ी रोली या लाल चंदन",
+  "साबुत चावल",
+  "लाल फूल"
+ ],
+ "sections": [
+  {
+   "type": "step",
+   "title": "तैयारी",
+   "do": "नहाकर साफ़ कपड़े पहनिए। ताँबे के लोटे में जल भरिए और उसमें थोड़ी रोली, चावल और लाल फूल डालिए।"
+  },
+  {
+   "type": "step",
+   "title": "सूर्य की ओर मुँह कीजिए",
+   "do": "छत, आँगन या खिड़की के पास पूर्व की ओर मुँह करके खड़े होइए। खड़ा होना कठिन हो तो बैठ जाइए।"
+  },
+  {
+   "type": "step",
+   "title": "अर्घ्य दीजिए",
+   "do": "दोनों हाथों से लोटा सीने के सामने ऊपर उठाइए और पतली धारा में जल छोड़िए। नीचे गमला या बरतन रखिए ताकि जल पैरों में न आए। सूर्य को सीधे देर तक मत देखिए, इससे आँखों को नुकसान होता है।",
+   "lines": [
+    "एहि सूर्य सहस्रांशो तेजोराशे जगत्पते ।",
+    "अनुकम्पय मां भक्त्या गृहाणार्घ्यं दिवाकर ॥",
+    "ॐ सूर्याय नमः"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "परिक्रमा और प्रार्थना",
+   "do": "अपनी जगह पर ही तीन बार घूमिए, या बस हाथ जोड़ लीजिए। सूर्य भगवान से स्वास्थ्य और उजाला माँगिए।",
+   "links": [
+    "surya-aarti",
+    "aditya-hridayam"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "जल का क्या करें",
+   "do": "नीचे इकट्ठा हुआ जल किसी पौधे में डाल दीजिए।"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/hindu-religion/surya-ko-jal-dene-ki-vidhi-124021400026_1.html"
+  },
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/astrology-tantra-mantra-yantra/sun-worship-116110400045_1.html"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/nitya-karma-puja-prakash-gita-press-gorakhpur_202012"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/surya-arghya-pradana-mantra"
+  }
+ ],
+ "checked": "two-source"
+}

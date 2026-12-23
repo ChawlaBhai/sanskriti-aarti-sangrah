@@ -1,0 +1,103 @@
+{
+ "id": "holika-puja",
+ "kind": "puja",
+ "god": "narasimha",
+ "also": [
+  "vishnu",
+  "ganesh"
+ ],
+ "title": "होलिका पूजन",
+ "title_en": "Holika Puja",
+ "alt": [
+  "holika dahan",
+  "chhoti holi",
+  "holi puja",
+  "होलिका दहन",
+  "छोटी होली"
+ ],
+ "lang": "hi",
+ "rank": 1,
+ "about": "होली से एक रात पहले होलिका की पूजा और परिक्रमा की विधि। यह भक्त प्रह्लाद की रक्षा की याद में होती है।",
+ "about_en": "Worship and circling of the Holika fire the night before Holi, remembering how Prahlad was saved.",
+ "when": "फाल्गुन पूर्णिमा की शाम, सूरज डूबने के बाद और भद्रा का समय छोड़कर।",
+ "festivals": [
+  "holika-dahan"
+ ],
+ "samagri": [
+  "जल का लोटा",
+  "रोली, हल्दी की गाँठ और चावल",
+  "फूल और माला",
+  "कच्चा सूत",
+  "गुड़ और बताशे",
+  "साबुत मूँग",
+  "नारियल",
+  "गोबर के बड़कुल्ले या उपले",
+  "गेहूँ की नई बालियाँ और चने",
+  "अगरबत्ती और दीपक"
+ ],
+ "sections": [
+  {
+   "type": "step",
+   "title": "होलिका के पास जाइए",
+   "do": "शाम को पूजा की थाली लेकर होलिका के पास जाइए और पूर्व या उत्तर की ओर मुँह करके खड़े होइए। होलिका के लिए हरे पेड़ मत काटिए।"
+  },
+  {
+   "type": "step",
+   "title": "गणेशजी को प्रणाम",
+   "do": "थोड़ा जल छिड़ककर गणेशजी और गौरी माता को याद कीजिए।",
+   "lines": [
+    "वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ ।",
+    "निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "पूजा",
+   "do": "रोली, चावल, फूल, गुड़, मूँग और हल्दी चढ़ाइए। होलिका, प्रह्लाद और नृसिंह भगवान को बारी-बारी से याद कीजिए।",
+   "lines": [
+    "ॐ होलिकायै नमः",
+    "ॐ प्रह्लादाय नमः",
+    "ॐ नृसिंहाय नमः"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "सूत और परिक्रमा",
+   "do": "कच्चा सूत लपेटते हुए तीन या सात परिक्रमा कीजिए। अंत में लोटे का जल चढ़ा दीजिए। यह सब आग जलने से पहले कीजिए।"
+  },
+  {
+   "type": "step",
+   "title": "होलिका दहन",
+   "do": "अग्नि जल जाए तो दूर से प्रणाम कीजिए, नारियल चढ़ाइए और गेहूँ की बालियाँ लंबी लकड़ी से सेंकिए। सिल्क या ढीले कपड़े, दुपट्टा और बच्चे आग से दूर रखिए।"
+  },
+  {
+   "type": "step",
+   "title": "घर लौटकर",
+   "do": "भुनी बालियाँ और प्रसाद सबको दीजिए और बड़ों के पैर छुइए। अगली सुबह ठंडी राख का टीका लगाने की रीत है।"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/holi-special/holika-dahan-significance-pooja-vidhi-118021800037_1.html"
+  },
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/holi-special/holi-festival-115022700054_2.html"
+  },
+  {
+   "name": "Aaj Tak",
+   "url": "https://www.aajtak.in/religion/news/story/holika-dahan-2025-ka-shubh-muhurat-timing-13-march-know-holika-dahan-kitne-baje-hoga-know-bhadra-timings-pujan-ki-vidhi-upay-tvist-dskc-2185127-2025-03-13"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-rudrashtakam-goswami-tulasidas-krat"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "वेबसाइटों पर मिला होलिका का श्लोक (अहकूटा भयत्रस्तैः) अशुद्ध छपा है और सही पाठ किसी पुस्तक से नहीं मिला, इसलिए उसे नहीं दिया।"
+}

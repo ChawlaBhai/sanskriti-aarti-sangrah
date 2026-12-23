@@ -1,0 +1,83 @@
+{
+ "id": "ekadashi-papankusha-katha",
+ "kind": "katha",
+ "god": "vishnu",
+ "also": [
+  "krishna"
+ ],
+ "title": "पापांकुशा एकादशी व्रत कथा",
+ "title_en": "Papankusha Ekadashi Story",
+ "alt": [
+  "papankusha ekadashi katha",
+  "papakunsha ekadashi",
+  "पापाकुंशा एकादशी"
+ ],
+ "lang": "hi",
+ "rank": 2,
+ "about": "आश्विन महीने की शुक्ल पक्ष की एकादशी की कथा, जो दशहरे के बाद आती है। यह पाप पर अंकुश लगाने वाली मानी जाती है।",
+ "about_en": "The story of the Ekadashi in the bright half of Ashwin, just after Dussehra. It is said to rein in one's wrongdoing.",
+ "when": "आश्विन शुक्ल एकादशी को, विष्णु भगवान की पूजा के बाद।",
+ "festivals": [
+  "ekadashi"
+ ],
+ "sections": [
+  {
+   "type": "para",
+   "lines": [
+    "श्रीकृष्ण ने कहा, “आश्विन की शुक्ल एकादशी का नाम पापांकुशा है। जैसे महावत अंकुश से हाथी को सही राह पर रखता है, वैसे ही यह व्रत मन को पाप से रोकता है।”"
+   ]
+  },
+  {
+   "type": "para",
+   "lines": [
+    "पुराने समय में विंध्य पर्वत पर क्रोधन नाम का एक शिकारी रहता था। जैसा नाम था, वैसा ही उसका स्वभाव था। सारा जीवन उसने मारपीट, लूट और झूठ में बिता दिया।"
+   ]
+  },
+  {
+   "type": "para",
+   "lines": [
+    "जब उसका अंतिम समय आया तो यमराज के दूत एक दिन पहले आकर बोले, “कल तेरे प्राण पूरे हो जाएँगे, कल हम तुझे लेने आएँगे।” यह सुनकर क्रोधन डर से काँप गया। उसे अपने सारे बुरे काम याद आने लगे।"
+   ]
+  },
+  {
+   "type": "para",
+   "lines": [
+    "वह दौड़ता हुआ अंगिरा ऋषि के आश्रम पहुँचा और उनके चरणों में गिरकर बोला, “महाराज, मैंने जीवन भर पाप ही किए हैं। अब मेरे पास समय नहीं है। मुझे बचा लीजिए।”"
+   ]
+  },
+  {
+   "type": "para",
+   "lines": [
+    "ऋषि ने देखा कि उसका पछतावा सच्चा है। उन्होंने कहा, “आज आश्विन की शुक्ल पक्ष की पापांकुशा एकादशी है। आज ही श्रद्धा से भगवान विष्णु का व्रत और पूजन कर।”"
+   ]
+  },
+  {
+   "type": "para",
+   "lines": [
+    "क्रोधन ने पूरे मन से व्रत किया और सारी रात भगवान का नाम लेता रहा। उसका मन शांत और साफ़ हो गया। अगले दिन दूत आए तो वे उसे यमलोक न ले जा सके। भगवान की कृपा से वह विष्णुलोक गया।"
+   ]
+  },
+  {
+   "type": "para",
+   "lines": [
+    "अच्छे काम के लिए कभी देर नहीं होती। जिस दिन मन बदल जाए, उसी दिन से नया जीवन शुरू हो जाता है। बोलो विष्णु भगवान की जय!"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/katha/papankusha-ekadashi-vrat-katha"
+  },
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/ekadashi-vrat-katha/papankusha-ekadashi-katha-120102400073_1.html"
+  },
+  {
+   "name": "Drik Panchang",
+   "url": "https://www.drikpanchang.com/ekadashis/papankusha/legends/papankusha-ekadashi-vrat-katha.html?lang=hi"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "कथा दोनों स्रोतों से मिलाकर अपने सरल शब्दों में लिखी गई है।"
+}

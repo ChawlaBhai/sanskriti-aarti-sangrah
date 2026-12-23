@@ -1,0 +1,161 @@
+{
+ "id": "dhanteras-puja",
+ "kind": "puja",
+ "god": "lakshmi",
+ "also": [
+  "kuber",
+  "vishnu",
+  "yam"
+ ],
+ "title": "धनतेरस की पूजा और यम का दीपक",
+ "title_en": "Dhanteras Puja and Yama Deep",
+ "alt": [
+  "dhan teras",
+  "dhanvantari puja",
+  "kuber puja",
+  "yam deep daan",
+  "धनत्रयोदशी",
+  "यम दीपदान",
+  "धन्वंतरि पूजा"
+ ],
+ "lang": "hi",
+ "rank": 1,
+ "about": "धन्वंतरि भगवान, लक्ष्मीजी और कुबेरजी की पूजा, और शाम को यमराज के नाम का दीपक जलाने की विधि।",
+ "about_en": "Worship of Dhanvantari, Lakshmi and Kuber, and lighting the evening lamp for Yama.",
+ "when": "कार्तिक कृष्ण त्रयोदशी की शाम, सूरज डूबने के बाद।",
+ "festivals": [
+  "dhanteras"
+ ],
+ "samagri": [
+  "धन्वंतरि भगवान, लक्ष्मीजी और कुबेरजी का चित्र",
+  "चौकी और लाल या पीला कपड़ा",
+  "कलश, आम के पत्ते और नारियल",
+  "रोली, हल्दी, चंदन और चावल",
+  "पीले और लाल फूल",
+  "तुलसी के पत्ते",
+  "सफ़ेद मिठाई, बताशे और फल",
+  "नया बरतन या जो खरीदा हो",
+  "घी के दीपक और धूप",
+  "यम के लिए मिट्टी या आटे का चार मुँह वाला दीपक और तेल"
+ ],
+ "sections": [
+  {
+   "type": "step",
+   "title": "चौकी सजाइए",
+   "do": "चौकी पर कपड़ा बिछाकर भगवान के चित्र रखिए। पास में जल का कलश रखिए। नया बरतन खाली न रखिए, उसमें चावल या मिठाई रख दीजिए।"
+  },
+  {
+   "type": "step",
+   "title": "तैयारी और शुद्धि",
+   "do": "नहाकर साफ़ कपड़े पहनिए और पूजा की जगह पोंछ लीजिए। आसन बिछाकर पूर्व या उत्तर की ओर मुँह करके बैठिए। दाहिने हाथ से थोड़ा जल अपने ऊपर और पूजा के सामान पर छिड़किए और यह मंत्र बोलिए।",
+   "lines": [
+    "अपवित्रः पवित्रो वा सर्वावस्थां गतोऽपि वा ।",
+    "यः स्मरेत् पुण्डरीकाक्षं स बाह्याभ्यन्तरः शुचिः ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "आचमन",
+   "do": "दाहिनी हथेली में एक-एक बूँद जल लेकर तीन बार पीजिए, हर बार एक नाम बोलिए। फिर हाथ धो लीजिए।",
+   "lines": [
+    "ॐ केशवाय नमः ।",
+    "ॐ नारायणाय नमः ।",
+    "ॐ माधवाय नमः ।"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "दीपक जलाना",
+   "do": "घी या तेल का दीपक और धूप जलाइए। दीपक को कपड़े और परदे से दूर, सीधी जगह पर रखिए। हाथ जोड़कर यह बोलिए।",
+   "lines": [
+    "शुभं करोति कल्याणं आरोग्यं धनसम्पदः ।",
+    "शत्रुबुद्धिविनाशाय दीपज्योतिर्नमोऽस्तु ते ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "पहले गणेशजी की पूजा",
+   "do": "हर पूजा गणेशजी से शुरू होती है। उनकी मूर्ति या चित्र न हो तो एक सुपारी पर कलावा लपेटकर, चावल पर रखकर उन्हें गणेशजी मान लीजिए। रोली, चावल, फूल और दूर्वा चढ़ाइए और यह बोलिए।",
+   "lines": [
+    "वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ ।",
+    "निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥",
+    "ॐ गं गणपतये नमः"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "धन्वंतरि भगवान की पूजा",
+   "do": "धन्वंतरि भगवान आयुर्वेद और स्वास्थ्य के देवता हैं। उन्हें चंदन, पीले फूल, तुलसी और मिठाई चढ़ाइए और घर में सबके स्वास्थ्य की प्रार्थना कीजिए।",
+   "lines": [
+    "ॐ धन्वन्तरये नमः"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "लक्ष्मीजी और कुबेरजी की पूजा",
+   "do": "लक्ष्मीजी को लाल फूल और कुबेरजी को सफ़ेद मिठाई चढ़ाइए। नई चीज़ पर रोली का तिलक लगाकर चावल चढ़ाइए। कुछ खरीदना ज़रूरी नहीं है।",
+   "lines": [
+    "ॐ श्रीं महालक्ष्म्यै नमः",
+    "ॐ कुबेराय नमः"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "आरती",
+   "do": "लक्ष्मीजी और कुबेरजी की आरती कीजिए और प्रसाद बाँटिए।",
+   "links": [
+    "lakshmi-aarti",
+    "kuber-aarti"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "यम का दीपक",
+   "do": "मुख्य दरवाज़े के बाहर, दक्षिण की ओर मुँह करके तेल का दीपक रखिए। हाथ जोड़कर घर के सब लोगों की लंबी आयु माँगिए। दीपक ऐसी जगह रखिए जहाँ कपड़ा या सूखी चीज़ पास न हो।",
+   "lines": [
+    "यमाय धर्मराजाय मृत्यवे चान्तकाय च ।",
+    "वैवस्वताय कालाय सर्वभूतक्षयाय च ॥"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/dhanteras-puja-vidhi"
+  },
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/yam-deep-daan-vidhi"
+  },
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/dipawali-special/dhanteras-2026-pooja-pujan-samagri-list-vidhi-muhurat-kharidi-126110500029_1.html"
+  },
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/sampurna-puja-vidhi"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/nitya-karma-puja-prakash-gita-press-gorakhpur_202012"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/deepa-jyotih-parabrahma-janardanah"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-rudrashtakam-goswami-tulasidas-krat"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "यम का दीपक कोई घर धनतेरस को और कोई अगले दिन, नरक चतुर्दशी को जलाता है।"
+}

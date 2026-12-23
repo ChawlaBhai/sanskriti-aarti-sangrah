@@ -1,0 +1,153 @@
+{
+ "id": "somvar-abhishek-puja",
+ "kind": "puja",
+ "god": "shiv",
+ "also": [
+  "parvati"
+ ],
+ "title": "सोमवार का शिव अभिषेक",
+ "title_en": "Monday Shiv Abhishek",
+ "alt": [
+  "somvar puja",
+  "sawan somvar",
+  "jalabhishek",
+  "shiv ji ko jal",
+  "shivling puja",
+  "जलाभिषेक",
+  "सावन सोमवार"
+ ],
+ "lang": "hi",
+ "rank": 1,
+ "about": "सोमवार को घर पर शिवजी को जल चढ़ाने की सरल विधि। सावन के सोमवार को इसका विशेष महत्व है।",
+ "about_en": "A simple way to bathe the Shivling with water at home on Mondays, special in the month of Sawan.",
+ "when": "सोमवार की सुबह, या शाम को सूरज डूबने के आसपास।",
+ "days": [
+  1
+ ],
+ "festivals": [
+  "sawan-somvar",
+  "solah-somvar",
+  "pradosh"
+ ],
+ "samagri": [
+  "शिवलिंग या शिवजी का चित्र",
+  "ताँबे या पीतल का लोटा",
+  "साफ़ जल",
+  "थोड़ा कच्चा दूध",
+  "बेलपत्र",
+  "सफ़ेद फूल",
+  "चंदन या भस्म",
+  "साबुत चावल",
+  "धूप और दीपक",
+  "फल या मिश्री"
+ ],
+ "sections": [
+  {
+   "type": "step",
+   "title": "जगह तैयार कीजिए",
+   "do": "नहाकर शिवलिंग को थाली में रखिए, ताकि जल इकट्ठा हो जाए। उत्तर की ओर मुँह करके आराम से बैठिए।",
+   "lines": [
+    "अपवित्रः पवित्रो वा सर्वावस्थां गतोऽपि वा ।",
+    "यः स्मरेत् पुण्डरीकाक्षं स बाह्याभ्यन्तरः शुचिः ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "संकल्प",
+   "do": "हाथ में थोड़ा जल लेकर अपना नाम बोलिए और जिस भाव से पूजा कर रहे हैं, वह शिवजी से कह दीजिए। जल छोड़ दीजिए।"
+  },
+  {
+   "type": "step",
+   "title": "जल चढ़ाइए",
+   "do": "दोनों हाथों से लोटा पकड़कर पतली धारा में जल चढ़ाइए और बोलते रहिए।",
+   "lines": [
+    "ॐ नमः शिवाय"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "दूध और फिर जल",
+   "do": "थोड़ा दूध चढ़ाइए और फिर साफ़ जल से नहलाइए। दूध के लिए ताँबे की जगह पीतल, चाँदी या मिट्टी का बरतन लेना अच्छा माना जाता है। दूध थोड़ा ही काफ़ी है, बाकी किसी बच्चे को दे दीजिए।"
+  },
+  {
+   "type": "step",
+   "title": "बेलपत्र और फूल",
+   "do": "शिवलिंग को धीरे से पोंछकर चंदन या भस्म लगाइए। फिर बेलपत्र, चावल और सफ़ेद फूल चढ़ाइए।",
+   "lines": [
+    "त्रिदलं त्रिगुणाकारं त्रिनेत्रं च त्रियायुधम् ।",
+    "त्रिजन्मपापसंहारं एकबिल्वं शिवार्पणम् ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "धूप, दीप, भोग और जप",
+   "do": "धूप और दीपक दिखाइए, फल या मिश्री का भोग लगाइए। एक माला “ॐ नमः शिवाय” जपिए।",
+   "lines": [
+    "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् ।",
+    "उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय मामृतात् ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "कथा और आरती",
+   "do": "व्रत हो तो सोमवार की कथा सुनिए और फिर आरती कीजिए।",
+   "lines": [
+    "कर्पूरगौरं करुणावतारं संसारसारं भुजगेन्द्रहारम् ।",
+    "सदा वसन्तं हृदयारविन्दे भवं भवानीसहितं नमामि ॥"
+   ],
+   "links": [
+    "somvar-vrat-katha",
+    "shiv-omkara-aarti"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "समाप्त करना",
+   "do": "एक मिनट चुप बैठिए। चढ़ाया हुआ जल पौधों में डाल दीजिए, वह पैरों में न आए। प्रसाद बाँटिए।"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/shiva-puja-vidhi"
+  },
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/shivratri-special/shivling-par-jal-chadane-ke-vidhi-and-fayde-125022500046_1.html"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/tridalam-trigunakaram"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/belpatra-mantra"
+  },
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/sampurna-puja-vidhi"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/nitya-karma-puja-prakash-gita-press-gorakhpur_202012"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/mahamrityunjay-mantra"
+  },
+  {
+   "name": "Hindi Wikipedia",
+   "url": "https://hi.wikipedia.org/wiki/महामृत्युंजय_मंत्र"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/karpura-gauram-karuna-avataram"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/karpur-gauram"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "बेलपत्र के मंत्र में कहीं त्रियायुधम् और कहीं त्रिधायुतम् मिलता है। बेलपत्र की कौन सी ओर ऊपर रहे, इसमें रीत अलग मिलती है।"
+}

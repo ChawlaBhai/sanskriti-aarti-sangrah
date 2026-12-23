@@ -1,0 +1,171 @@
+{
+ "id": "hanuman-puja",
+ "kind": "puja",
+ "god": "hanuman",
+ "also": [
+  "ram",
+  "sita"
+ ],
+ "title": "हनुमानजी की पूजा",
+ "title_en": "Hanuman Puja",
+ "alt": [
+  "bajrangbali puja",
+  "mangalvar puja",
+  "sindoor chola",
+  "hanuman ji ki puja",
+  "बजरंगबली की पूजा",
+  "मंगलवार पूजा"
+ ],
+ "lang": "hi",
+ "rank": 1,
+ "about": "मंगलवार या शनिवार को घर पर हनुमानजी की सरल पूजा।",
+ "about_en": "A simple home puja of Hanuman for Tuesdays and Saturdays.",
+ "when": "मंगलवार और शनिवार को, सुबह या शाम। हनुमान जयंती पर भी।",
+ "days": [
+  2,
+  6
+ ],
+ "festivals": [
+  "hanuman-jayanti"
+ ],
+ "samagri": [
+  "हनुमानजी का चित्र या मूर्ति",
+  "लाल कपड़ा",
+  "सिंदूर और चमेली का तेल",
+  "लाल फूल और माला",
+  "तुलसी के पत्ते",
+  "धूप और दीपक",
+  "गुड़-चना, बूँदी या बेसन के लड्डू",
+  "जल का लोटा"
+ ],
+ "sections": [
+  {
+   "type": "step",
+   "title": "तैयारी",
+   "do": "नहाकर लाल या पीले कपड़े पर हनुमानजी को बिठाइए। चित्र हो तो साफ़ कपड़े से पोंछिए।",
+   "lines": [
+    "अपवित्रः पवित्रो वा सर्वावस्थां गतोऽपि वा ।",
+    "यः स्मरेत् पुण्डरीकाक्षं स बाह्याभ्यन्तरः शुचिः ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "दीपक जलाना",
+   "do": "घी या तेल का दीपक और धूप जलाइए। दीपक को कपड़े और परदे से दूर, सीधी जगह पर रखिए। हाथ जोड़कर यह बोलिए।",
+   "lines": [
+    "शुभं करोति कल्याणं आरोग्यं धनसम्पदः ।",
+    "शत्रुबुद्धिविनाशाय दीपज्योतिर्नमोऽस्तु ते ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "श्रीराम को याद कीजिए",
+   "do": "हनुमानजी की पूजा से पहले गणेशजी और श्रीराम का नाम लीजिए। हनुमानजी को राम नाम सबसे प्यारा है।",
+   "lines": [
+    "वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ ।",
+    "निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥",
+    "रामाय रामभद्राय रामचन्द्राय वेधसे ।",
+    "रघुनाथाय नाथाय सीतायाः पतये नमः ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "संकल्प और आवाहन",
+   "do": "हाथ में जल लेकर अपनी प्रार्थना कहिए और जल छोड़ दीजिए। फिर हाथ जोड़कर हनुमानजी को बुलाइए।",
+   "lines": [
+    "मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम् ।",
+    "वातात्मजं वानरयूथमुख्यं श्रीरामदूतं शरणं प्रपद्ये ॥",
+    "ॐ हनुमते नमः"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "सिंदूर और फूल",
+   "do": "सिंदूर में थोड़ा चमेली का तेल मिलाकर अनामिका से तिलक लगाइए। लाल फूल, माला और तुलसी चढ़ाइए। चित्र पर तेल मत लगाइए।"
+  },
+  {
+   "type": "step",
+   "title": "भोग",
+   "do": "गुड़-चना या लड्डू का भोग लगाइए और जल रखिए।",
+   "lines": [
+    "शर्कराखण्डखाद्यानि दधिक्षीरघृतानि च ।",
+    "आहारं भक्ष्यभोज्यं च नैवेद्यं प्रतिगृह्यताम् ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "चालीसा और आरती",
+   "do": "हनुमान चालीसा पढ़िए। समय हो तो बजरंग बाण या सुंदरकांड भी पढ़ सकते हैं। फिर आरती कीजिए और बोलिए, “बजरंगबली की जय!”",
+   "links": [
+    "hanuman-chalisa",
+    "bajrang-baan",
+    "sundarkand",
+    "hanuman-aarti"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "भूल-चूक की क्षमा",
+   "do": "हाथ जोड़कर कहिए कि पूजा में जो भी कमी रह गई हो, भगवान उसे क्षमा करें।",
+   "lines": [
+    "आवाहनं न जानामि न जानामि विसर्जनम् ।",
+    "पूजां चैव न जानामि क्षमस्व परमेश्वर ॥",
+    "मन्त्रहीनं क्रियाहीनं भक्तिहीनं जनार्दन ।",
+    "यत्पूजितं मया देव परिपूर्णं तदस्तु मे ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "प्रसाद",
+   "do": "प्रसाद सबको दीजिए, और बंदरों, गाय या किसी भूखे को भी कुछ खिलाइए।"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/hanuman-puja-vidhi"
+  },
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/jay-hanuman/hanuman-puja-vidhi-savdhaniya-abd-niyan-at-home-122042500029_1.html"
+  },
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/sampurna-puja-vidhi"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/nitya-karma-puja-prakash-gita-press-gorakhpur_202012"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/deepa-jyotih-parabrahma-janardanah"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-rudrashtakam-goswami-tulasidas-krat"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/shri-rama-raksha-stotram-in-sanskrit/"
+  },
+  {
+   "name": "HinduNidhi",
+   "url": "https://hindunidhi.com/ek-mukhi-hanumat-kavacham-sanskrit/"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press"
+  },
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/ganesh-chaturthi-puja-vidhi"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "कुछ घरों में महिलाएँ हनुमानजी को चोला नहीं चढ़ातीं, पर पूजा, पाठ और आरती सब करते हैं।"
+}

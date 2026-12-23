@@ -1,0 +1,117 @@
+{
+ "id": "ahoi-ashtami-puja",
+ "kind": "puja",
+ "god": "parvati",
+ "title": "अहोई अष्टमी की पूजा",
+ "title_en": "Ahoi Ashtami Puja",
+ "alt": [
+  "ahoi mata",
+  "hoi ashtami",
+  "ahoi aathe",
+  "अहोई माता",
+  "अहोई आठे"
+ ],
+ "lang": "hi",
+ "rank": 2,
+ "about": "माताएँ अपने बच्चों के सुख और लंबी आयु के लिए यह व्रत रखती हैं और शाम को अहोई माता की पूजा करती हैं।",
+ "about_en": "Mothers keep this fast for their children's well-being and worship Ahoi Mata in the evening.",
+ "when": "कार्तिक कृष्ण अष्टमी को, शाम को तारे निकलने के समय।",
+ "festivals": [
+  "ahoi-ashtami"
+ ],
+ "samagri": [
+  "अहोई माता का चित्र या दीवार पर बनाने के लिए गेरू",
+  "चौकी और लाल कपड़ा",
+  "जल का कलश या करवा",
+  "गेहूँ",
+  "रोली, चावल और कलावा",
+  "फूल",
+  "दूध और चावल या हलवा-पूरी",
+  "सिंघाड़े, मूली और फल",
+  "चाँदी की अहोई या स्याहू माला, यदि रीत हो",
+  "दीपक और धूप"
+ ],
+ "sections": [
+  {
+   "type": "step",
+   "title": "सुबह का संकल्प",
+   "do": "नहाकर अहोई माता को प्रणाम कीजिए और कहिए, “माँ, मेरे बच्चों को स्वस्थ और सुखी रखना।” अपनी शक्ति के अनुसार बिना जल के या फल लेकर व्रत रखिए।"
+  },
+  {
+   "type": "step",
+   "title": "माता का चित्र",
+   "do": "दीवार पर गेरू से अहोई माता और सेई के बच्चों का चित्र बनाइए या छपा हुआ चित्र लगाइए। सामने चौकी पर लाल कपड़ा बिछाइए।"
+  },
+  {
+   "type": "step",
+   "title": "कलश रखिए",
+   "do": "थोड़े गेहूँ पर जल से भरा कलश या करवा रखिए। उस पर स्वस्तिक बनाइए और कलावा बाँधिए।",
+   "lines": [
+    "कलशस्य मुखे विष्णुः कण्ठे रुद्रः समाश्रितः ।",
+    "मूले त्वस्य स्थितो ब्रह्मा मध्ये मातृगणाः स्मृताः ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "शाम की पूजा",
+   "do": "दीपक जलाइए। पहले गणेशजी को याद कीजिए, फिर अहोई माता को रोली, चावल और फूल चढ़ाइए। हलवा-पूरी या दूध-चावल का भोग रखिए। जिनके घर चाँदी की माला की रीत है, वे उसकी भी पूजा करें।",
+   "lines": [
+    "वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ ।",
+    "निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥",
+    "सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके ।",
+    "शरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "कथा और आरती",
+   "do": "हाथ में गेहूँ के सात दाने लेकर कथा सुनिए और आरती कीजिए।",
+   "links": [
+    "ahoi-ashtami-vrat-katha",
+    "ahoi-aarti"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "तारों को अर्घ्य",
+   "do": "तारे दिखें तो कलश या करवे से जल की धारा दीजिए और बच्चों के लिए आशीर्वाद माँगिए।"
+  },
+  {
+   "type": "step",
+   "title": "व्रत खोलना",
+   "do": "बच्चों के हाथ से जल पीकर व्रत खोलिए। सास या घर की बड़ी महिला के पैर छूकर उन्हें भोग और भेंट दीजिए।"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/other-festivals/ahoi-ashtami-shubh-muhurat-2025-125100700027_1.html"
+  },
+  {
+   "name": "Aaj Tak",
+   "url": "https://www.aajtak.in/religion/news/story/ahoi-ashtami-2026-date-shubh-muhurat-puja-vidhi-star-moon-rise-time-tvisz-dskc-2685001-2026-10-31"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press"
+  },
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/ghatasthapana-vidhi"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-rudrashtakam-goswami-tulasidas-krat"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/narayani-stuti-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "कुछ घरों में तारों को और कुछ में चाँद को अर्घ्य देते हैं। चाँद इस दिन बहुत रात को निकलता है।"
+}

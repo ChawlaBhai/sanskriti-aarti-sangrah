@@ -1,0 +1,174 @@
+{
+ "id": "ekadashi-puja",
+ "kind": "puja",
+ "god": "vishnu",
+ "also": [
+  "lakshmi",
+  "tulsi"
+ ],
+ "title": "एकादशी का व्रत और पूजा",
+ "title_en": "Ekadashi Fast and Puja",
+ "alt": [
+  "ekadashi vrat vidhi",
+  "gyaras",
+  "ekadashi vrat",
+  "paran",
+  "ग्यारस",
+  "एकादशी व्रत",
+  "पारण"
+ ],
+ "lang": "hi",
+ "rank": 1,
+ "about": "दशमी की शाम से द्वादशी को व्रत खोलने तक, एकादशी के व्रत की पूरी विधि।",
+ "about_en": "The complete Ekadashi fast, from the evening before to breaking it on the twelfth day.",
+ "when": "हर महीने की दोनों एकादशी को।",
+ "festivals": [
+  "ekadashi"
+ ],
+ "samagri": [
+  "विष्णु भगवान का चित्र या मूर्ति",
+  "पीला कपड़ा",
+  "तुलसी के पत्ते, एक दिन पहले तोड़े हुए",
+  "पीले फूल और माला",
+  "चंदन",
+  "दूध, दही, घी, शहद और शक्कर",
+  "फल और मिश्री",
+  "घी का दीपक और धूप",
+  "दान के लिए अन्न या फल"
+ ],
+ "sections": [
+  {
+   "type": "step",
+   "title": "एक दिन पहले, दशमी",
+   "do": "शाम को हल्का सादा भोजन कीजिए, जिसमें लहसुन-प्याज़ न हो। अगले दिन के लिए तुलसी के पत्ते आज ही तोड़ लीजिए, क्योंकि एकादशी को तुलसी नहीं तोड़ते।"
+  },
+  {
+   "type": "step",
+   "title": "एकादशी की सुबह, संकल्प",
+   "do": "नहाकर भगवान के सामने हाथ में जल लीजिए और कहिए कि आप फल लेकर या बिना अन्न के व्रत रखेंगे। उतना ही व्रत लीजिए जितना शरीर सह सके।"
+  },
+  {
+   "type": "step",
+   "title": "दीपक जलाना",
+   "do": "घी या तेल का दीपक और धूप जलाइए। दीपक को कपड़े और परदे से दूर, सीधी जगह पर रखिए। हाथ जोड़कर यह बोलिए।",
+   "lines": [
+    "शुभं करोति कल्याणं आरोग्यं धनसम्पदः ।",
+    "शत्रुबुद्धिविनाशाय दीपज्योतिर्नमोऽस्तु ते ॥",
+    "वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ ।",
+    "निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "भगवान का स्नान और तिलक",
+   "do": "मूर्ति हो तो पंचामृत और जल से नहलाकर पोंछिए। चित्र हो तो फूल से जल छिड़किए। चंदन का तिलक लगाइए।",
+   "lines": [
+    "शान्ताकारं भुजगशयनं पद्मनाभं सुरेशं",
+    "विश्वाधारं गगनसदृशं मेघवर्णं शुभाङ्गम् ।",
+    "लक्ष्मीकान्तं कमलनयनं योगिभिर्ध्यानगम्यं",
+    "वन्दे विष्णुं भवभयहरं सर्वलोकैकनाथम् ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "फूल और तुलसी",
+   "do": "पीले फूल और तुलसी चढ़ाइए। तुलसी के बिना विष्णु भगवान की पूजा अधूरी मानी जाती है।",
+   "lines": [
+    "माल्यादीनि सुगन्धीनि मालत्यादीनि भक्तितः ।",
+    "मयाऽऽहृतानि पुष्पाणि गृहाण परमेश्वर ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "भोग और जप",
+   "do": "फल और मिश्री पर तुलसी रखकर भोग लगाइए। फिर एक माला जपिए।",
+   "lines": [
+    "त्वदीयं वस्तु गोविन्द तुभ्यमेव समर्पये ।",
+    "गृहाण सुमुखो भूत्वा प्रसीद परमेश्वर ॥",
+    "ॐ नमो भगवते वासुदेवाय"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "कथा और आरती",
+   "do": "उस दिन की एकादशी की कथा पढ़िए या सुनिए और आरती कीजिए।",
+   "links": [
+    "ekadashi-aarti",
+    "om-jai-jagdish-aarti"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "दिन भर क्या करें",
+   "do": "चावल, गेहूँ, दाल और दूसरा अन्न नहीं खाते। फल, दूध, मेवा, साबूदाना, सिंघाड़े या कुट्टू का आटा और सेंधा नमक ले सकते हैं। दिन में भगवान का नाम लीजिए और किसी की बुराई मत कीजिए। शाम को फिर दीपक जलाइए।"
+  },
+  {
+   "type": "step",
+   "title": "द्वादशी को व्रत खोलना",
+   "do": "अगले दिन सूरज निकलने के बाद नहाकर पूजा कीजिए। किसी को अन्न, फल या भोजन दीजिए। फिर तुलसी और जल लेकर व्रत खोलिए। पंचांग में दिया व्रत खोलने का समय देख लीजिए, इसे द्वादशी बीतने से पहले खोलते हैं।"
+  },
+  {
+   "type": "step",
+   "title": "भूल-चूक की क्षमा",
+   "do": "हाथ जोड़कर कहिए कि पूजा में जो भी कमी रह गई हो, भगवान उसे क्षमा करें।",
+   "lines": [
+    "आवाहनं न जानामि न जानामि विसर्जनम् ।",
+    "पूजां चैव न जानामि क्षमस्व परमेश्वर ॥",
+    "मन्त्रहीनं क्रियाहीनं भक्तिहीनं जनार्दन ।",
+    "यत्पूजितं मया देव परिपूर्णं तदस्तु मे ॥"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/vishnu-puja-vidhi"
+  },
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/dev-uthani-ekadashi-vidhi"
+  },
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/ekadashi-vrat-katha/kamika-ekadashi-2026-vrat-puja-vidhi-paran-samay-126080800031_1.html"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/deepa-jyotih-parabrahma-janardanah"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-rudrashtakam-goswami-tulasidas-krat"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-vishnu-sahasranam-path"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/sri-vishnu-sahasranama-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press"
+  },
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/ganesh-chaturthi-puja-vidhi"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/tvadiyam-vastu-govinda-samarpaye"
+  },
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/sampurna-puja-vidhi"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "कई घरों में एकादशी को विष्णु पूजा में भी चावल नहीं चढ़ाते, उसकी जगह तिल या फूल लेते हैं। वैष्णव परंपरा में व्रत कभी एक दिन बाद होता है।"
+}

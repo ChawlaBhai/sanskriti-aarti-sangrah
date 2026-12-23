@@ -1,0 +1,137 @@
+{
+ "id": "shani-puja",
+ "kind": "puja",
+ "god": "shani",
+ "also": [
+  "hanuman",
+  "shiv"
+ ],
+ "title": "शनिदेव की पूजा",
+ "title_en": "Shani Puja",
+ "alt": [
+  "shanidev puja",
+  "shanivar puja",
+  "shani tel",
+  "sade sati",
+  "शनिवार पूजा",
+  "साढ़ेसाती"
+ ],
+ "lang": "hi",
+ "rank": 1,
+ "about": "शनिवार को शनिदेव की सरल पूजा। शनिदेव न्याय के देवता हैं और अच्छे कर्म से प्रसन्न होते हैं।",
+ "about_en": "A simple Saturday puja of Shani Dev, the god of justice, who is pleased by good deeds.",
+ "when": "शनिवार को, सूरज डूबने के बाद।",
+ "days": [
+  6
+ ],
+ "festivals": [
+  "shani-jayanti"
+ ],
+ "samagri": [
+  "सरसों या तिल का तेल",
+  "काले तिल",
+  "साबुत उड़द",
+  "नीले या काले-बैंगनी फूल",
+  "शमी के पत्ते, मिलें तो",
+  "लोहे का दीपक या मिट्टी का दीया",
+  "धूप",
+  "गुड़",
+  "दान के लिए तेल, अन्न, कंबल या चप्पल"
+ ],
+ "sections": [
+  {
+   "type": "step",
+   "title": "कहाँ करें",
+   "do": "कई लोग शनिदेव की पूजा मंदिर में करते हैं और घर में उनकी मूर्ति नहीं रखते। घर पर दीपक जलाकर, पश्चिम की ओर मुँह करके भी प्रार्थना कर सकते हैं।",
+   "lines": [
+    "अपवित्रः पवित्रो वा सर्वावस्थां गतोऽपि वा ।",
+    "यः स्मरेत् पुण्डरीकाक्षं स बाह्याभ्यन्तरः शुचिः ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "दीपक",
+   "do": "सरसों या तिल के तेल का दीपक जलाइए। पीपल के पेड़ के नीचे दीपक रखने की भी रीत है। पेड़ की जड़ या सूखे पत्तों से दूर रखिए।",
+   "lines": [
+    "शुभं करोति कल्याणं आरोग्यं धनसम्पदः ।",
+    "शत्रुबुद्धिविनाशाय दीपज्योतिर्नमोऽस्तु ते ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "तेल चढ़ाइए",
+   "do": "मंदिर में शनिदेव की शिला पर थोड़ा सरसों का तेल धीरे से चढ़ाइए। फ़र्श पर फिसलन हो जाती है, इसलिए सँभलकर चलिए।",
+   "lines": [
+    "ॐ शं शनैश्चराय नमः"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "तिल, उड़द और फूल",
+   "do": "काले तिल, उड़द, गुड़ और नीले फूल चढ़ाइए। शनिदेव के चरणों की ओर देखकर प्रणाम कीजिए।",
+   "lines": [
+    "नीलाञ्जनसमाभासं रविपुत्रं यमाग्रजम् ।",
+    "छायामार्ताण्डसम्भूतं तं नमामि शनैश्चरम् ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "पाठ और आरती",
+   "do": "शनि चालीसा और हनुमान चालीसा पढ़िए, फिर आरती कीजिए।",
+   "links": [
+    "shani-chalisa",
+    "hanuman-chalisa",
+    "shani-aarti"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "दान",
+   "do": "किसी गरीब, बुज़ुर्ग या मेहनत करने वाले को तेल, अन्न, कंबल या चप्पल दीजिए। शनिदेव की सबसे बड़ी पूजा है सच बोलना और किसी का हक न मारना। उनसे डरने की ज़रूरत नहीं।",
+   "lines": [
+    "आवाहनं न जानामि न जानामि विसर्जनम् ।",
+    "पूजां चैव न जानामि क्षमस्व परमेश्वर ॥"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/shani-dev/shanidev-jayanti-shani-puja-vidhi-aarti-chalisa-mantra-and-katha-126051500040_1.html"
+  },
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/astrology-tantra-mantra-yantra/easy-ways-to-impress-lord-shani-118041000026_1.html"
+  },
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/sampurna-puja-vidhi"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/nitya-karma-puja-prakash-gita-press-gorakhpur_202012"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/deepa-jyotih-parabrahma-janardanah"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/navagraha-stotram-in-sanskrit/"
+  },
+  {
+   "name": "sa.wikisource.org",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%B5%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "पूजा का क्रम एक ही वेबसाइट के दो पन्नों से है। श्लोक दो जगह मिलाया गया है।"
+}

@@ -1,0 +1,138 @@
+{
+ "id": "vat-savitri-puja",
+ "kind": "puja",
+ "god": "brahma",
+ "also": [
+  "vishnu",
+  "shiv",
+  "yam"
+ ],
+ "title": "वट सावित्री की पूजा",
+ "title_en": "Vat Savitri Puja",
+ "alt": [
+  "vat savitri vrat vidhi",
+  "badgad puja",
+  "bargad puja",
+  "vat purnima",
+  "बरगद पूजा",
+  "वट पूर्णिमा",
+  "बड़मावस"
+ ],
+ "lang": "hi",
+ "rank": 2,
+ "about": "बरगद के पेड़ के नीचे सावित्री और सत्यवान की पूजा और धागा लपेटने की विधि।",
+ "about_en": "Worship of Savitri and Satyavan under a banyan tree, winding a thread around it.",
+ "when": "ज्येष्ठ अमावस्या को सुबह। महाराष्ट्र और गुजरात में ज्येष्ठ पूर्णिमा को।",
+ "festivals": [
+  "vat-savitri",
+  "vat-purnima"
+ ],
+ "samagri": [
+  "सावित्री-सत्यवान का चित्र या छोटी मूर्ति",
+  "कच्चा सूत",
+  "बाँस का पंखा",
+  "जल का लोटा",
+  "रोली, हल्दी, सिंदूर और चावल",
+  "फूल",
+  "लाल कपड़ा",
+  "सुहाग का सामान",
+  "भीगे हुए काले चने",
+  "आम, खरबूज़ा और दूसरे फल",
+  "पूरी और गुलगुले",
+  "धूप और दीपक"
+ ],
+ "sections": [
+  {
+   "type": "step",
+   "title": "तैयार होइए",
+   "do": "सुबह नहाकर अच्छे कपड़े पहनिए और श्रृंगार कीजिए। हाथ में जल लेकर पति और परिवार के सुख के लिए व्रत का संकल्प लीजिए।"
+  },
+  {
+   "type": "step",
+   "title": "बरगद के नीचे",
+   "do": "सारा सामान टोकरी में लेकर बरगद के पेड़ के पास जाइए। जड़ के पास सफ़ाई करके सावित्री-सत्यवान का चित्र रखिए। पास में बरगद न हो तो गमले में लगे बरगद की या चित्र की पूजा कीजिए। इसके लिए डाल मत तोड़िए।",
+   "lines": [
+    "वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ ।",
+    "निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "जल और तिलक",
+   "do": "बरगद की जड़ में जल चढ़ाइए। पेड़ और सावित्री-सत्यवान को रोली, हल्दी, चावल और फूल चढ़ाइए। सावित्री माता को लाल कपड़ा और सुहाग का सामान चढ़ाइए।"
+  },
+  {
+   "type": "step",
+   "title": "अर्घ्य",
+   "do": "हाथ में जल और फूल लेकर सावित्री माता को अर्घ्य दीजिए।",
+   "lines": [
+    "अवैधव्यं च सौभाग्यं देहि त्वं मम सुव्रते ।",
+    "पुत्रान् पौत्रांश्च सौख्यं च गृहाणार्घ्यं नमोऽस्तु ते ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "भोग और पंखा",
+   "do": "भीगे चने, फल, पूरी और गुलगुले चढ़ाइए। बाँस के पंखे से सावित्री-सत्यवान को हवा कीजिए।"
+  },
+  {
+   "type": "step",
+   "title": "सूत लपेटिए",
+   "do": "कच्चा सूत तने पर लपेटते हुए परिक्रमा कीजिए। सात, ग्यारह, इक्कीस या एक सौ आठ बार, जितनी शक्ति हो, उतना कीजिए।",
+   "lines": [
+    "यानि कानि च पापानि जन्मान्तरकृतानि च ।",
+    "तानि सर्वाणि नश्यन्तु प्रदक्षिणपदे पदे ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "कथा",
+   "do": "भीगे चने हाथ में लेकर सावित्री-सत्यवान की कथा सुनिए।",
+   "links": [
+    "vat-savitri-vrat-katha"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "घर लौटकर",
+   "do": "पति को उसी पंखे से हवा कीजिए और एक-दूसरे का आशीर्वाद लीजिए। सास को चने और भेंट देकर उनके पैर छुइए।"
+  },
+  {
+   "type": "step",
+   "title": "व्रत खोलना",
+   "do": "कई घरों में बरगद की कोंपल और सात चने जल से निगलकर व्रत खोलते हैं। ऐसा न कर सकें तो फल और मीठे से खोलिए।"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/vat-savitri-vrat/at-savitri-vrat-arth-puja-vidhi-aarti-chalisa-katha-126051500015_1.html"
+  },
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/vat-savitri-vrat/kaise-kare-vat-savitri-vrat-ki-puja-122061300004_1.html"
+  },
+  {
+   "name": "Aaj Tak",
+   "url": "https://www.aajtak.in/religion/news/story/vat-savitri-vrat-6-june-2024-shubh-muhurat-pujan-samagri-list-for-vat-savitri-vrat-puja-and-pujan-vidhi-tlifdg-1957210-2024-06-03"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-rudrashtakam-goswami-tulasidas-krat"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/nitya-karma-puja-prakash-gita-press-gorakhpur_202012"
+  },
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/ganesh-chaturthi-puja-vidhi"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "अर्घ्य का श्लोक वेबदुनिया से है। उसके पहले तीन चरण दूसरी जगह भी मिले, आखिरी चरण वहाँ अलग है।"
+}

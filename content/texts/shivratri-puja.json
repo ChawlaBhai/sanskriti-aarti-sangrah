@@ -1,0 +1,223 @@
+{
+ "id": "shivratri-puja",
+ "kind": "puja",
+ "god": "shiv",
+ "also": [
+  "parvati",
+  "ganesh"
+ ],
+ "title": "महाशिवरात्रि की पूजा",
+ "title_en": "Mahashivratri Puja",
+ "alt": [
+  "shivratri puja",
+  "mahashivratri vidhi",
+  "char prahar puja",
+  "shiv abhishek",
+  "चार पहर की पूजा",
+  "शिवरात्रि व्रत विधि"
+ ],
+ "lang": "hi",
+ "rank": 1,
+ "about": "महाशिवरात्रि पर शिवलिंग के अभिषेक, रात के चार पहर की पूजा और जागरण की विधि।",
+ "about_en": "Mahashivratri worship: bathing the Shivling, the four watches of the night, and staying awake.",
+ "when": "फाल्गुन कृष्ण चतुर्दशी की शाम से अगली सुबह तक। केवल एक बार करें तो आधी रात का समय सबसे अच्छा है।",
+ "festivals": [
+  "mahashivratri"
+ ],
+ "samagri": [
+  "शिवलिंग या शिवजी का चित्र",
+  "जल का लोटा और थोड़ा गंगाजल",
+  "दूध, दही, घी, शहद और शक्कर",
+  "बेलपत्र",
+  "सफ़ेद फूल, आक के फूल और धतूरा, मिलें तो",
+  "चंदन और भस्म",
+  "साबुत चावल",
+  "धूप, दीपक और कपूर",
+  "फल और खीर या मिठाई",
+  "शिवलिंग के नीचे रखने के लिए बड़ी थाली"
+ ],
+ "sections": [
+  {
+   "type": "step",
+   "title": "व्रत और संकल्प",
+   "do": "सुबह नहाकर हाथ में जल लीजिए और व्रत का संकल्प कीजिए। फल, दूध या जल लेकर भी व्रत हो जाता है। दवा लेने वाले अपनी दवा न छोड़ें।"
+  },
+  {
+   "type": "step",
+   "title": "तैयारी और शुद्धि",
+   "do": "नहाकर साफ़ कपड़े पहनिए और पूजा की जगह पोंछ लीजिए। आसन बिछाकर पूर्व या उत्तर की ओर मुँह करके बैठिए। दाहिने हाथ से थोड़ा जल अपने ऊपर और पूजा के सामान पर छिड़किए और यह मंत्र बोलिए।",
+   "lines": [
+    "अपवित्रः पवित्रो वा सर्वावस्थां गतोऽपि वा ।",
+    "यः स्मरेत् पुण्डरीकाक्षं स बाह्याभ्यन्तरः शुचिः ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "आचमन",
+   "do": "दाहिनी हथेली में एक-एक बूँद जल लेकर तीन बार पीजिए, हर बार एक नाम बोलिए। फिर हाथ धो लीजिए।",
+   "lines": [
+    "ॐ केशवाय नमः ।",
+    "ॐ नारायणाय नमः ।",
+    "ॐ माधवाय नमः ।"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "पहले गणेशजी की पूजा",
+   "do": "हर पूजा गणेशजी से शुरू होती है। उनकी मूर्ति या चित्र न हो तो एक सुपारी पर कलावा लपेटकर, चावल पर रखकर उन्हें गणेशजी मान लीजिए। रोली, चावल, फूल और दूर्वा चढ़ाइए और यह बोलिए।",
+   "lines": [
+    "वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ ।",
+    "निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥",
+    "ॐ गं गणपतये नमः"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "शिवलिंग को जल से स्नान",
+   "do": "शिवलिंग को थाली में रखिए। बैठकर, दाहिने हाथ से, जल की पतली धारा धीरे-धीरे चढ़ाइए और नाम जपते रहिए। शंख से शिवजी को जल नहीं चढ़ाते।",
+   "lines": [
+    "ॐ नमः शिवाय",
+    "मन्दाकिन्यास्तु यद्वारि सर्वपापहरं शुभम् ।",
+    "तदिदं कल्पितं देव स्नानार्थं प्रतिगृह्यताम् ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "पंचामृत से अभिषेक",
+   "do": "दूध, दही, घी, शहद और शक्कर एक-एक करके चढ़ाइए। हर चीज़ के बाद थोड़ा जल चढ़ाइए। अंत में साफ़ जल से नहलाकर धीरे से पोंछ दीजिए।"
+  },
+  {
+   "type": "step",
+   "title": "चंदन, भस्म और बेलपत्र",
+   "do": "चंदन या भस्म का तिलक लगाइए। तीन पत्तों वाला साबुत बेलपत्र, चिकनी ओर नीचे करके चढ़ाइए। फिर फूल और धतूरा चढ़ाइए। शिवजी को तुलसी, केतकी का फूल और हल्दी नहीं चढ़ाते।",
+   "lines": [
+    "त्रिदलं त्रिगुणाकारं त्रिनेत्रं च त्रियायुधम् ।",
+    "त्रिजन्मपापसंहारं एकबिल्वं शिवार्पणम् ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "धूप, दीप और भोग",
+   "do": "धूप और दीपक दिखाइए। फल, खीर या मिठाई का भोग लगाइए।",
+   "lines": [
+    "वनस्पतिरसोद्भूतो गन्धाढ्यो गन्ध उत्तमः ।",
+    "आघ्रेयः सर्वदेवानां धूपोऽयं प्रतिगृह्यताम् ॥",
+    "शर्कराखण्डखाद्यानि दधिक्षीरघृतानि च ।",
+    "आहारं भक्ष्यभोज्यं च नैवेद्यं प्रतिगृह्यताम् ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "जप",
+   "do": "आँखें बंद करके एक माला या जितना मन हो, “ॐ नमः शिवाय” जपिए। फिर महामृत्युंजय मंत्र बोलिए।",
+   "lines": [
+    "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् ।",
+    "उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय मामृतात् ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "कथा, पाठ और आरती",
+   "do": "शिवरात्रि की कथा सुनिए, शिव चालीसा या रुद्राष्टकम् पढ़िए और आरती कीजिए।",
+   "lines": [
+    "कर्पूरगौरं करुणावतारं संसारसारं भुजगेन्द्रहारम् ।",
+    "सदा वसन्तं हृदयारविन्दे भवं भवानीसहितं नमामि ॥"
+   ],
+   "links": [
+    "mahashivratri-vrat-katha",
+    "shiv-chalisa",
+    "rudrashtakam",
+    "shiv-omkara-aarti"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "रात के चार पहर",
+   "do": "हो सके तो रात को चार बार, लगभग तीन-तीन घंटे पर, जल या दूध और बेलपत्र चढ़ाइए। कई घरों में पहले पहर दूध, दूसरे में दही, तीसरे में घी और चौथे में शहद से अभिषेक करते हैं। जाग न सकें तो एक बार की पूजा भी पूरी है।"
+  },
+  {
+   "type": "step",
+   "title": "परिक्रमा",
+   "do": "शिवलिंग की पूरी परिक्रमा नहीं करते। जहाँ से जल बहता है, वहाँ तक जाकर उसी रास्ते लौट आते हैं।"
+  },
+  {
+   "type": "step",
+   "title": "भूल-चूक की क्षमा",
+   "do": "हाथ जोड़कर कहिए कि पूजा में जो भी कमी रह गई हो, भगवान उसे क्षमा करें।",
+   "lines": [
+    "आवाहनं न जानामि न जानामि विसर्जनम् ।",
+    "पूजां चैव न जानामि क्षमस्व परमेश्वर ॥",
+    "मन्त्रहीनं क्रियाहीनं भक्तिहीनं जनार्दन ।",
+    "यत्पूजितं मया देव परिपूर्णं तदस्तु मे ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "व्रत खोलना",
+   "do": "अगली सुबह नहाकर शिवजी को जल चढ़ाइए, किसी को अन्न या फल दीजिए और फिर भोजन कीजिए।"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/mahashivratri-puja-vidhi"
+  },
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/shivratri-special/worship-method-122021900045_1.html"
+  },
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/shivratri-special/shivling-par-jal-chadane-ke-vidhi-and-fayde-125022500046_1.html"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/tridalam-trigunakaram"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/belpatra-mantra"
+  },
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/sampurna-puja-vidhi"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/nitya-karma-puja-prakash-gita-press-gorakhpur_202012"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-rudrashtakam-goswami-tulasidas-krat"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  },
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/ganesh-chaturthi-puja-vidhi"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/mahamrityunjay-mantra"
+  },
+  {
+   "name": "Hindi Wikipedia",
+   "url": "https://hi.wikipedia.org/wiki/महामृत्युंजय_मंत्र"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/karpura-gauram-karuna-avataram"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/karpur-gauram"
+  }
+ ],
+ "checked": "two-source"
+}

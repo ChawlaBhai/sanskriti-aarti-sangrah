@@ -1,0 +1,78 @@
+{
+ "id": "ekadashi-varuthini-katha",
+ "kind": "katha",
+ "god": "vishnu",
+ "also": [
+  "krishna"
+ ],
+ "title": "वरुथिनी एकादशी व्रत कथा",
+ "title_en": "Varuthini Ekadashi Story",
+ "alt": [
+  "varuthini ekadashi katha",
+  "baruthini ekadashi",
+  "mandhata ki katha",
+  "बरूथिनी एकादशी"
+ ],
+ "lang": "hi",
+ "rank": 2,
+ "about": "वैशाख महीने की कृष्ण पक्ष की एकादशी की कथा। संकट में भी भगवान को पुकारने वाले राजा मांधाता की रक्षा होती है।",
+ "about_en": "The story of the Ekadashi in the dark half of Vaishakh. King Mandhata calls on God in danger and is saved.",
+ "when": "वैशाख कृष्ण एकादशी को, विष्णु भगवान की पूजा के बाद।",
+ "festivals": [
+  "ekadashi"
+ ],
+ "sections": [
+  {
+   "type": "para",
+   "lines": [
+    "श्रीकृष्ण ने कहा, “वैशाख की कृष्ण एकादशी का नाम वरुथिनी है। यह सौभाग्य देने वाली और रक्षा करने वाली है।” पुराने समय में नर्मदा नदी के किनारे मांधाता नाम के एक दानी और तपस्वी राजा राज करते थे।"
+   ]
+  },
+  {
+   "type": "para",
+   "lines": [
+    "एक दिन वे जंगल में बैठकर तप कर रहे थे। तभी एक भालू आया और उनका पैर चबाने लगा। राजा बहुत पीड़ा में थे, पर उन्होंने न क्रोध किया, न तप छोड़ा। वे मन ही मन भगवान विष्णु को पुकारते रहे।"
+   ]
+  },
+  {
+   "type": "para",
+   "lines": [
+    "भालू उन्हें घसीटकर घने वन में ले जाने लगा। भक्त की पुकार सुनकर भगवान विष्णु प्रकट हुए और उन्होंने अपने चक्र से भालू को मार दिया। पर राजा का एक पैर भालू खा चुका था, इसलिए वे बहुत दुखी थे।"
+   ]
+  },
+  {
+   "type": "para",
+   "lines": [
+    "भगवान ने कहा, “राजन, दुख मत करो। यह तुम्हारे किसी पुराने कर्म का फल था। तुम मथुरा जाओ और वहाँ मेरे वराह रूप की पूजा करके वरुथिनी एकादशी का व्रत करो। तुम्हारा शरीर फिर पहले जैसा हो जाएगा।”"
+   ]
+  },
+  {
+   "type": "para",
+   "lines": [
+    "राजा मथुरा गए और पूरी श्रद्धा से व्रत किया। थोड़े ही समय में उनका पैर ठीक हो गया और वे पहले जैसे स्वस्थ और सुंदर हो गए। अंत में उन्हें स्वर्ग मिला।"
+   ]
+  },
+  {
+   "type": "para",
+   "lines": [
+    "श्रीकृष्ण बोले, “जो भी डर या दुख में हो, वह वरुथिनी एकादशी का व्रत करके भगवान को याद करे।” इस दिन अन्न और जल का दान बहुत अच्छा माना जाता है। बोलो विष्णु भगवान की जय!"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/katha/varuthini-ekadashi-vrat-katha"
+  },
+  {
+   "name": "Aaj Tak",
+   "url": "https://www.aajtak.in/religion/vrat-katha/varuthini-ekadashi-vrat-katha-2522573"
+  },
+  {
+   "name": "Drik Panchang",
+   "url": "https://www.drikpanchang.com/ekadashis/varuthini/legends/hindi/varuthini-ekadashi-vrat-katha.html?lang=hi"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "कथा दोनों स्रोतों से मिलाकर अपने सरल शब्दों में लिखी गई है।"
+}

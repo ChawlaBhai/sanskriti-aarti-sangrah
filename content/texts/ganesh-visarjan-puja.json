@@ -1,0 +1,117 @@
+{
+ "id": "ganesh-visarjan-puja",
+ "kind": "puja",
+ "god": "ganesh",
+ "title": "गणपति विसर्जन",
+ "title_en": "Ganesh Visarjan",
+ "alt": [
+  "ganpati visarjan",
+  "ganesh visarjan vidhi",
+  "bappa visarjan",
+  "गणेश विसर्जन"
+ ],
+ "lang": "hi",
+ "rank": 1,
+ "about": "गणपति को प्रेम से विदा करने की विधि। इसे घर पर टब या बाल्टी में भी कर सकते हैं।",
+ "about_en": "How to lovingly bid Ganpati farewell. It can be done at home in a tub or bucket too.",
+ "when": "आपके घर की रीत के दिन, या अनंत चतुर्दशी को।",
+ "festivals": [
+  "anant-chaturdashi",
+  "ganesh-chaturthi"
+ ],
+ "samagri": [
+  "फूल और दूर्वा",
+  "रोली और चावल",
+  "मोदक या लड्डू और फल",
+  "दीपक, धूप और कपूर",
+  "लकड़ी का पाटा और साफ़ कपड़ा",
+  "बड़ा टब या बाल्टी और साफ़ जल",
+  "थोड़ा गंगाजल, हो तो"
+ ],
+ "sections": [
+  {
+   "type": "step",
+   "title": "अंतिम पूजा",
+   "do": "गणेशजी को तिलक लगाइए, फूल, दूर्वा और मोदक चढ़ाइए। दीपक और धूप जलाइए।",
+   "lines": [
+    "वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ ।",
+    "निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "आरती",
+   "do": "पूरा परिवार मिलकर आरती कीजिए।",
+   "links": [
+    "ganesh-aarti"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "क्षमा माँगिए",
+   "do": "हाथ जोड़कर कहिए, “बाप्पा, सेवा में जो कमी रह गई हो, उसे क्षमा कीजिए।”",
+   "lines": [
+    "आवाहनं न जानामि न जानामि विसर्जनम् ।",
+    "पूजां चैव न जानामि क्षमस्व परमेश्वर ॥",
+    "मन्त्रहीनं क्रियाहीनं भक्तिहीनं जनार्दन ।",
+    "यत्पूजितं मया देव परिपूर्णं तदस्तु मे ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "विदा की प्रार्थना",
+   "do": "हाथ में चावल लेकर मूर्ति पर धीरे से छोड़िए और अगले बरस फिर आने का न्योता दीजिए। फिर मूर्ति को अपनी जगह से हल्का सा खिसका दीजिए।",
+   "lines": [
+    "यान्तु देवगणाः सर्वे पूजामादाय मामकीम् ।",
+    "इष्टकामसमृद्ध्यर्थं पुनरागमनाय च ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "पाटे पर बिठाइए",
+   "do": "लकड़ी के पाटे पर साफ़ कपड़ा और फूल रखिए। गणेशजी को दोनों हाथों से उठाकर उस पर बिठाइए। जयकारा लगाइए, “गणपति बाप्पा मोरया, अगले बरस तू जल्दी आ!”"
+  },
+  {
+   "type": "step",
+   "title": "जल में विसर्जन",
+   "do": "टब में साफ़ जल और थोड़ा गंगाजल डालिए। मूर्ति से फूल, माला, कपड़ा और गहने हटा लीजिए। फिर मूर्ति को धीरे-धीरे जल में उतारिए और घुलने दीजिए। बाहर जाएँ तो नगर के बताए कुंड या तालाब में ही विसर्जन कीजिए और बच्चों को गहरे जल से दूर रखिए।"
+  },
+  {
+   "type": "step",
+   "title": "बाद में",
+   "do": "मिट्टी घुल जाए तो वह जल और मिट्टी गमलों या पेड़ में डाल दीजिए। फूल और पत्ते भी मिट्टी में दबा दीजिए। प्रसाद सबको बाँटिए।"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/ganesh-chaturthi-puja-vidhi"
+  },
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/ganesh-utsav-special/ganpati-visarjan-simple-procedure-for-immersion-of-the-ganpati-idol-at-home-126092200014_1.html"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-rudrashtakam-goswami-tulasidas-krat"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press"
+  },
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/sampurna-puja-vidhi"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/download/zeFv_stotra-ratnavali-gita-press/Stotra%20Ratnavali%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "यान्तु देवगणाः श्लोक केवल गीता प्रेस की पुस्तक में मिला।"
+}

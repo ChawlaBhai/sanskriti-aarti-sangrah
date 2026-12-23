@@ -1,0 +1,132 @@
+{
+ "id": "daily-puja-short",
+ "kind": "puja",
+ "god": "all",
+ "also": [
+  "ganesh"
+ ],
+ "title": "रोज़ की छोटी पूजा",
+ "title_en": "Five-minute Daily Puja",
+ "alt": [
+  "daily puja",
+  "nitya puja",
+  "panchopachar",
+  "ghar ki puja",
+  "roz ki puja",
+  "पंचोपचार पूजा",
+  "नित्य पूजा"
+ ],
+ "lang": "hi",
+ "rank": 1,
+ "about": "घर के मंदिर में रोज़ की सरल पूजा, जो पाँच मिनट में हो जाती है। इसमें चंदन, फूल, धूप, दीप और भोग, ये पाँच चीज़ें चढ़ाते हैं।",
+ "about_en": "A simple daily puja at the home shrine that takes about five minutes, with five offerings: sandal, flowers, incense, lamp and food.",
+ "when": "रोज़ सुबह नहाने के बाद, और चाहें तो शाम को भी।",
+ "samagri": [
+  "साफ़ जल का लोटा",
+  "चंदन या रोली",
+  "साबुत चावल",
+  "फूल या तुलसी के पत्ते",
+  "धूप या अगरबत्ती",
+  "घी या तेल का दीपक",
+  "भोग के लिए मिश्री, फल या घर का सादा भोजन",
+  "घंटी"
+ ],
+ "sections": [
+  {
+   "type": "step",
+   "title": "मन और जगह तैयार कीजिए",
+   "do": "हाथ-पैर धोकर मंदिर के सामने बैठिए। कल के फूल हटा दीजिए और जगह पोंछ दीजिए। एक पल आँखें बंद करके अपने भगवान को याद कीजिए।",
+   "lines": [
+    "अपवित्रः पवित्रो वा सर्वावस्थां गतोऽपि वा ।",
+    "यः स्मरेत् पुण्डरीकाक्षं स बाह्याभ्यन्तरः शुचिः ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "गणेशजी को याद कीजिए",
+   "do": "हाथ जोड़कर गणेशजी से प्रार्थना कीजिए कि दिन बिना रुकावट बीते।",
+   "lines": [
+    "वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ ।",
+    "निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "दीपक और धूप जलाइए",
+   "do": "दीपक जलाकर भगवान के सामने रखिए और धूप दिखाइए।",
+   "lines": [
+    "शुभं करोति कल्याणं आरोग्यं धनसम्पदः ।",
+    "शत्रुबुद्धिविनाशाय दीपज्योतिर्नमोऽस्तु ते ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "चंदन, चावल और फूल चढ़ाइए",
+   "do": "भगवान को चंदन या रोली का तिलक लगाइए, चावल और फूल चढ़ाइए। शिवजी को बेलपत्र और विष्णु भगवान को तुलसी प्रिय है। मन में अपने भगवान का नाम लेते रहिए।",
+   "lines": [
+    "श्रीखण्डं चन्दनं दिव्यं गन्धाढ्यं सुमनोहरम् ।",
+    "विलेपनं सुरश्रेष्ठ चन्दनं प्रतिगृह्यताम् ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "भोग लगाइए",
+   "do": "मिश्री, फल या जो घर में बना हो, वह भगवान के सामने रखिए और पास में जल रखिए। एक पल आँखें बंद करके कहिए, “भगवान, आपका दिया आपको अर्पित है।”",
+   "lines": [
+    "त्वदीयं वस्तु गोविन्द तुभ्यमेव समर्पये ।",
+    "गृहाण सुमुखो भूत्वा प्रसीद परमेश्वर ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "आरती और प्रार्थना",
+   "do": "घंटी बजाकर अपने भगवान की आरती गाइए। समय कम हो तो बस यह प्रार्थना बोलिए और सिर झुका दीजिए। फिर प्रसाद सबको दीजिए।",
+   "lines": [
+    "त्वमेव माता च पिता त्वमेव त्वमेव बन्धुश्च सखा त्वमेव ।",
+    "त्वमेव विद्या द्रविणं त्वमेव त्वमेव सर्वं मम देवदेव ॥"
+   ],
+   "links": [
+    "om-jai-jagdish-aarti"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/sampurna-puja-vidhi"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/nitya-karma-puja-prakash-gita-press-gorakhpur_202012"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-rudrashtakam-goswami-tulasidas-krat"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/deepa-jyotih-parabrahma-janardanah"
+  },
+  {
+   "name": "Puja Sangrah",
+   "url": "https://pujasangrah.com/puja/ganesh-chaturthi-puja-vidhi"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/tvadiyam-vastu-govinda-samarpaye"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/guru-stotram-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source"
+}

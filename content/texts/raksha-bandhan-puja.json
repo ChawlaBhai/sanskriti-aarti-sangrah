@@ -1,0 +1,97 @@
+{
+ "id": "raksha-bandhan-puja",
+ "kind": "puja",
+ "god": "all",
+ "title": "राखी बाँधने की विधि",
+ "title_en": "Raksha Bandhan Vidhi",
+ "alt": [
+  "rakhi",
+  "rakhi vidhi",
+  "rakshabandhan",
+  "rakhi mantra",
+  "राखी",
+  "रक्षासूत्र"
+ ],
+ "lang": "hi",
+ "rank": 1,
+ "about": "बहन के भाई को राखी बाँधने की सरल विधि, मंत्र के साथ।",
+ "about_en": "How a sister ties the rakhi on her brother's wrist, with the traditional mantra.",
+ "when": "श्रावण पूर्णिमा को, भद्रा का समय छोड़कर।",
+ "festivals": [
+  "raksha-bandhan"
+ ],
+ "samagri": [
+  "राखी",
+  "रोली और हल्दी",
+  "साबुत चावल",
+  "दीपक",
+  "मिठाई",
+  "नारियल",
+  "सिर ढकने का रूमाल",
+  "पूजा की थाली"
+ ],
+ "sections": [
+  {
+   "type": "step",
+   "title": "थाली सजाइए",
+   "do": "नहाकर थाली में रोली, चावल, दीपक, मिठाई और राखी रखिए। पहली राखी या कलावा घर के भगवान को चढ़ाइए।",
+   "lines": [
+    "वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ ।",
+    "निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "भाई को बिठाइए",
+   "do": "भाई को पूर्व की ओर मुँह करके आसन पर बिठाइए और उसके सिर पर रूमाल रखिए। हाथ में नारियल दे सकते हैं।"
+  },
+  {
+   "type": "step",
+   "title": "तिलक",
+   "do": "माथे पर रोली और हल्दी का तिलक लगाइए और उस पर चावल लगाइए।"
+  },
+  {
+   "type": "step",
+   "title": "राखी बाँधिए",
+   "do": "दाहिनी कलाई पर राखी बाँधते हुए यह मंत्र बोलिए।",
+   "lines": [
+    "येन बद्धो बली राजा दानवेन्द्रो महाबलः ।",
+    "तेन त्वामनुबध्नामि रक्षे मा चल मा चल ॥"
+   ]
+  },
+  {
+   "type": "step",
+   "title": "आरती और मिठाई",
+   "do": "दीपक से आरती उतारिए, मिठाई खिलाइए और उसके सुख और लंबी आयु की प्रार्थना कीजिए।"
+  },
+  {
+   "type": "step",
+   "title": "आशीर्वाद और भेंट",
+   "do": "जो छोटा हो, वह बड़े के पैर छुए। भाई अपनी शक्ति के अनुसार भेंट दे और बहन का साथ निभाने का वचन दे। भाई दूर हो तो राखी के साथ आशीर्वाद भेज दीजिए। बहनें आपस में, और भाभी, गुरु या सैनिकों को भी राखी बाँधी जाती है।"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Webdunia",
+   "url": "https://hindi.webdunia.com/raksha-bandhan-special/raksha-bandhan-2026-rakhi-bandhne-ki-vidhi-mantra-126082000004_1.html"
+  },
+  {
+   "name": "Aaj Tak",
+   "url": "https://www.aajtak.in/religion/worship/story/raksha-bandhan-2024-know-pujan-thali-how-to-do-puja-on-rakhi-chant-this-mantra-tlifdg-1998767-2024-08-19"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-rudrashtakam-goswami-tulasidas-krat"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  },
+  {
+   "name": "Nityakarma Puja Prakash (Gita Press), archive.org",
+   "url": "https://archive.org/details/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "मंत्र के तीसरे चरण में कहीं \"त्वामनुबध्नामि\" और कहीं \"त्वामभिबध्नामि\" मिलता है। यहाँ गीता प्रेस का पाठ लिया है।"
+}
