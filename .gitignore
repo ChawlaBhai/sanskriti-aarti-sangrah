@@ -1,37 +1,17 @@
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
-
-node_modules
-dist
-dist-ssr
-*.local
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
+.gradle/
+build/
+local.properties
+*.apk
+*.keystore
+.kotlin/
+.idea/
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
-
-# Capacitor
-android/app/build
-android/.gradle
-android/local.properties
-android/captures
-android/app/release
-android/app/debug
-ios/App/App/public
-ios/App/build
-
-# Compiled files
-public/data/*.json.bak
+content/raw/
+__pycache__/
+app/src/main/assets/
+# working files, kept on this computer only
+research/
+content/BRIEF.md
+content/tools/*
+!content/tools/check.py
+!content/tools/build.py

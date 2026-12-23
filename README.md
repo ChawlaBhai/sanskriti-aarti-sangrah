@@ -1,114 +1,74 @@
-# 🕉️ Sanskriti - The Divine Aarti Sangrah
+<div align="center">
+<img src="app/src/main/res/drawable-nodpi/sym_diya.webp" width="110" alt="">
 
-![Sanskriti Banner](public/banner.png)
+# संस्कृति · Sanskriti
 
-> **"A journey into the heart of devotion, right in your pocket."**
+**The whole aarti sangrah in one phone. Big letters, no ads, no internet.**
 
-Sanskriti is a premium, open-source devotional application designed for the modern seeker. Built with a focus on simplicity, speed, and privacy, it brings together a vast collection of Aartis, Bhajans, and Shlokas in one beautiful package.
+![Home, library, a god's page and the calendar](docs/home.webp)
+</div>
 
----
+## Made for my Dadi
 
-## 👵 The Story Behind Sanskriti
+Every morning I saw my Dadi squinting at old, torn prayer books. She would look for her aartis on YouTube and get stuck on the ads. The apps were too complicated, or asked for permissions they had no need for.
 
-Sanskriti wasn't born in a corporate office; it was born at home. 
+So I made her this one. Every choice has one test: can Dadi do it alone?
 
-I saw my **Dadi (Grandmother)** struggling every morning—squinting at old, torn prayer books, trying to find her favorite aartis on YouTube (and getting frustrated by ads), and dealing with apps that were too complex or asked for unnecessary permissions. 
+## What is inside
 
-I built Sanskriti to solve her daily problems:
-- **Big, clear fonts** so she can read without strain.
-*   **Zero Ads** so her devotion isn't interrupted.
-*   **Purely Offline** because she shouldn't have to worry about data or connectivity.
-*   **One-tap access** to everything she needs.
+**789 texts**, all on the phone.
 
-What started as a small tool for my Dadi is now a gift to every devotee who seeks a peaceful, distraction-free prayer experience.
+| | |
+|---|---|
+| आरती | 72 |
+| चालीसा | 38 |
+| स्तोत्र | 179, with Lingashtakam, Shiv Tandav, Vishnu Sahasranama and the full Durga Saptashati |
+| मंत्र, श्लोक | 253 |
+| भजन | 154, by Meera, Surdas, Kabir, Tulsidas, Tukaram and others |
+| पूजा विधि | 28, step by step |
+| व्रत कथा | 49, with every Ekadashi |
+| 108 नाम | 16 |
+| श्रीमद्भगवद्गीता | all 18 chapters (counted in the stotras) |
 
----
+## How it works
 
-## ✨ Why Sanskriti?
+- **Home knows the day.** Tuesday opens with Hanumanji, and his aarti, chalisa and mantra are one tap away. On Diwali it is Lakshmiji.
+- **My daily path.** Keep what you read every day in one list and tick it off.
+- **Made for reading.** Letters go bigger with one tap, the page can look like paper, it can scroll by itself or read aloud, and the volume keys turn the page.
+- **Tithi, vrat and festivals,** worked out on the phone for Delhi sunrise.
+- **Jaap mala** with 108 beads. Tap anywhere, a bell rings at the end.
+- **Search any way you type:** हनुमान चालीसा, hanuman chalisa or hanumaan chaleesa.
+- **Hindi or English,** with an English-letters line for those who can't read Devanagari.
 
-In a world full of distractions and data-hungry apps, **Sanskriti** stands out by being:
+![Reading page, paper page, jaap mala and a puja](docs/read.webp)
 
-*   **🔒 Privacy First**: No permissions asked. No tracking. No data collection. Just you and your devotion.
-*   **📶 100% Offline**: Every single word and lyric is stored locally. No internet? No problem.
-*   **🚫 Ad-Free & Free Forever**: No annoying pop-ups, no subscriptions, no hidden costs. Open source for all.
-*   **🪶 Feather-Light**: High-quality content packed into just **~5 MB**.
-*   **🎨 Premium Aesthetics**: Modern, fluid UI with smooth animations (thanks to Framer Motion).
+## Nine widgets
 
----
+![Widgets](docs/widgets.webp)
 
-## 📱 Features
+## Privacy
 
-- **150+ Aartis**: Dedicated sections for every deity.
-- **200+ Bhajans**: Soulful lyrics and significance.
-- **Divine Shlokas**: With deep meanings and correct pronunciations.
-- **Quick Search**: Find any aarti or deity in milliseconds.
-- **Favorites**: Create your own divine playlist.
-- **Hindi & English**: Support for both languages to ensure accessibility.
-- **Haptic Feedback**: Subtle physical responses for a more tactile experience.
+The app does not ask for internet permission, so nothing can leave the phone. No ads, no login, no tracking.
 
----
+## About the texts
 
-## 📥 Download APK
+Each text comes from a real source and is compared with a second one where I could find it. If only one source was found, the app says so on that page. Film songs and modern bhajans are left out because they belong to their writers. Dates can differ by a day between cities and traditions, so check with your pandit for a big vrat.
 
-Ready to experience peace? Download the latest stable version here:
+Found a wrong word? Please [open an issue](https://github.com/ChawlaBhai/sanskriti-aarti-sangrah/issues) with the line and the book. How the texts are kept: [content/README.md](content/README.md).
 
-[**⬇️ Download Sanskriti v1.0.0 (APK)**](https://github.com/ChawlaBhai/sanskriti-aarti-sangrah/releases/download/v1.0.0/sanskriti-v1.0.0.apk)  
-*(Replace with your actual release link after pushing)*
+## Build
 
----
+Kotlin, Jetpack Compose and Glance. JDK 17, Android SDK 35, Python 3. Keep the project in a folder without `:` in its path.
 
-## 🛠️ Tech Stack
+```bash
+./gradlew :app:testDebugUnitTest
+./gradlew :app:assembleRelease
+```
 
-This project is built with cutting-edge web technologies and wrapped for mobile:
+The gods' symbols are modelled in Blender with [`art/symbols.py`](art/symbols.py). The first version, made with React, is on the `classic-v1` branch.
 
-- **Frontend**: [React 19](https://react.dev/) + [Vite](https://vitejs.dev/)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-- **Animations**: [Framer Motion](https://www.framer.com/motion/)
-- **Icons**: [Lucide React](https://lucide.dev/)
-- **Mobile Bridge**: [Capacitor 8](https://capacitorjs.com/)
+## Credits
 
----
+Sundarkand text from [DharmicData](https://github.com/bhavykhatri/DharmicData) (ODbL 1.0). Fonts Noto Serif Devanagari and Anek Devanagari (SIL Open Font License). Every text lists its sources in its own file. Code under the MIT License.
 
-## 🚀 Development & Build
-
-### Prerequisites
-- Node.js (Latest LTS)
-- Android Studio (for APK builds)
-
-### Steps
-1. **Clone the repo**
-   ```bash
-   git clone https://github.com/ChawlaBhai/sanskriti-aarti-sangrah.git
-   ```
-2. **Install Dependencies**
-   ```bash
-   npm install
-   ```
-3. **Run in Development**
-   ```bash
-   npm run dev
-   ```
-4. **Build for Android**
-   ```bash
-   npm run build
-   npx cap sync
-   npx cap open android
-   ```
-
----
-
-## 🤝 Contributing
-
-This is a **Free for All** project. Contributions are welcome! Whether it's adding new aartis, fixing bugs, or improving the UI, feel free to open a Pull Request.
-
----
-
-## ⚖️ License
-
-Distributed under the **MIT License**. See `LICENSE` for more information.
-
----
-
-<p align="center">
-  Made with ❤️ for the world.
-</p>
+Made with love by [Sahaj Chawla](https://github.com/ChawlaBhai), for Dadi.
