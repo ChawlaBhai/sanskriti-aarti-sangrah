@@ -1,0 +1,144 @@
+{
+  "id": "brihaspati-aarti",
+  "kind": "aarti",
+  "god": "brihaspati",
+  "also": [
+    "vishnu",
+    "navgrah"
+  ],
+  "title": "जय बृहस्पति देवा",
+  "title_en": "Jai Brihaspati Deva",
+  "alt": [
+    "गुरुवार की आरती",
+    "बृहस्पतिवार आरती",
+    "brihaspativar aarti",
+    "guruvar aarti"
+  ],
+  "lang": "hi",
+  "author": "जेठानन्द",
+  "rank": 1,
+  "about": "यह देवताओं के गुरु बृहस्पति देव की आरती है। गुरुवार के व्रत में केले की पूजा और कथा के बाद इसे गाते हैं।",
+  "about_en": "The aarti of Brihaspati Dev, guru of the gods, sung on Thursday after the katha and the worship of the banana tree.",
+  "when": "गुरुवार के व्रत और कथा के बाद",
+  "days": [
+    4
+  ],
+  "festivals": [],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय बृहस्पति देवा, जय बृहस्पति देवा।",
+        "छिन-छिन भोग लगाऊँ, कदली फल मेवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुम पूरण परमात्मा, तुम अन्तर्यामी।",
+        "जगतपिता जगदीश्वर, तुम सबके स्वामी॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय बृहस्पति देवा, जय बृहस्पति देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "चरणामृत निज निर्मल, सब पातक हर्ता।",
+        "सकल मनोरथ दायक, कृपा करो भर्ता॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय बृहस्पति देवा, जय बृहस्पति देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तन, मन, धन अर्पण कर, जो जन शरण पड़े।",
+        "प्रभु प्रकट तब होकर, आकर द्वार खड़े॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय बृहस्पति देवा, जय बृहस्पति देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दीनदयाल दयानिधि, भक्तन हितकारी।",
+        "पाप दोष सब हर्ता, भव बंधन हारी॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय बृहस्पति देवा, जय बृहस्पति देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सकल मनोरथ दायक, सब संशय हारो।",
+        "विषय विकार मिटाओ, संतन सुखकारी॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय बृहस्पति देवा, जय बृहस्पति देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जो कोई आरती तेरी, प्रेम सहित गावे।",
+        "जेठानन्द आनन्दकर, सो निश्चय पावे॥"
+      ],
+      "n": 6
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय बृहस्पति देवा, जय बृहस्पति देवा॥"
+      ]
+    },
+    {
+      "type": "para",
+      "lines": [
+        "सब बोलो विष्णु भगवान की जय।",
+        "बोलो बृहस्पति देव भगवान की जय॥"
+      ],
+      "n": 7
+    }
+  ],
+  "sources": [
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/shri-brihaspati-dev-ji-ki-aarti-in-hindi"
+    },
+    {
+      "name": "भारतकोश",
+      "url": "https://bharatdiscovery.org/india/वृहस्पतिदेव_जी_की_आरती"
+    },
+    {
+      "name": "आरती संग्रह, आचार्य अखिलेश द्विवेदी, मुंबई",
+      "url": "https://archive.org/details/m_20240804_20240804_0748"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Signed 'जेठानन्द' in the last verse; nothing more is known of the author. All sources agree apart from spelling."
+}

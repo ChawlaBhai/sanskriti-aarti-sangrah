@@ -1,0 +1,116 @@
+{
+  "id": "parvati-aarti",
+  "kind": "aarti",
+  "god": "parvati",
+  "also": [
+    "shiv"
+  ],
+  "title": "जय पार्वती माता",
+  "title_en": "Jai Parvati Mata",
+  "alt": [
+    "पार्वती माता की आरती",
+    "gauri mata aarti",
+    "गौरी माता"
+  ],
+  "lang": "hi",
+  "author": "",
+  "rank": 2,
+  "about": "यह शिव जी की अर्धांगिनी माँ पार्वती की आरती है। सुहागिनें हरतालिका तीज और गणगौर पर इसे गाती हैं।",
+  "about_en": "The aarti of Maa Parvati, consort of Shiva, sung by married women at Hartalika Teej and Gangaur.",
+  "when": "तीज, गणगौर और सोमवार को",
+  "days": [
+    1
+  ],
+  "festivals": [
+    "हरतालिका तीज",
+    "गणगौर"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जय पार्वती माता, जय पार्वती माता।",
+        "ब्रह्म सनातन देवी, शुभ फल की दाता॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अरिकुल कंटक नाशिनि, निज सेवक त्राता।",
+        "जगजननी जगदम्बा, हरिहर गुण गाता॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सिंह को वाहन साजे, कुंडल है साथा।",
+        "देव वधू जस गावत, नृत्य करत ताथा॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सतयुग रूप शील अतिसुंदर, नाम सती कहलाता।",
+        "हेमाचल घर जन्मी, सखियन सँग राता॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "शुम्भ निशुम्भ विदारे, हेमाचल स्थाता।",
+        "सहस्र भुजा तनु धरिके, चक्र लियो हाथा॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सृष्टि रूप तुही है जननी, शिव संग रंगराता।",
+        "नन्दी भृंगी बीन लही, सारा जग मदमाता॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "देवन अरज करत हम, चरण ध्यान लाता।",
+        "तेरी कृपा रहे तो, मन नहीं भरमाता॥"
+      ],
+      "n": 6
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मैयाजी की आरती, भक्ति भाव से जो नर गाता।",
+        "नित्य सुखी रह करके, सुख संपत्ति पाता॥"
+      ],
+      "n": 7
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय पार्वती माता, जय पार्वती माता।",
+        "ब्रह्म सनातन देवी, शुभ फल की दाता॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/shri-parvati-maa"
+    },
+    {
+      "name": "भारतकोश",
+      "url": "https://bharatdiscovery.org/india/पार्वती_माता_की_आरती"
+    },
+    {
+      "name": "आरती चालीसा संग्रह, रणधीर प्रकाशन हरिद्वार",
+      "url": "https://archive.org/details/hindi-book-aarti-chalisa-sangrah"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "'ब्रह्म सनातन देवी' (two sources) for the site's 'ब्रह्मा'. 'सखियन सँग राता' follows the Haridwar book and Bharatkosh. The Haridwar book has a shorter version with some verses missing; other last verse: 'सदा सुखी नित रहता'."
+}

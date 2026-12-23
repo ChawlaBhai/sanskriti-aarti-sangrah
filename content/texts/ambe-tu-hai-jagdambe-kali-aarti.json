@@ -1,0 +1,127 @@
+{
+  "id": "ambe-tu-hai-jagdambe-kali-aarti",
+  "kind": "aarti",
+  "god": "durga",
+  "also": [
+    "kali"
+  ],
+  "title": "अम्बे तू है जगदम्बे काली",
+  "title_en": "Ambe Tu Hai Jagdambe Kali",
+  "alt": [
+    "काली माता की आरती",
+    "ओ मैया हम सब उतारें तेरी आरती",
+    "kali mata aarti"
+  ],
+  "lang": "hi",
+  "author": "",
+  "rank": 1,
+  "about": "यह माँ काली और दुर्गा की आरती है। इसमें बच्चे अपनी माँ से दुख दूर करने की विनती करते हैं।",
+  "about_en": "An aarti to Maa Kali and Durga, in which children ask their Mother to take away their sorrow.",
+  "when": "नवरात्रि में, शुक्रवार और शनिवार को, जगराते में",
+  "days": [
+    2,
+    5,
+    6
+  ],
+  "festivals": [
+    "नवरात्रि"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "अम्बे तू है जगदम्बे काली, जय दुर्गे खप्पर वाली,",
+        "तेरे ही गुण गावें भारती, ओ मैया हम सब उतारें तेरी आरती॥",
+        "ओ मैया हम सब उतारें तेरी आरती॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तेरे भक्त जनों पर माता भीर पड़ी है भारी।",
+        "दानव दल पर टूट पड़ो माँ करके सिंह सवारी॥",
+        "सौ-सौ सिंहों से बलशाली, है अष्ट भुजाओं वाली,",
+        "दुष्टों को तू ही ललकारती॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ओ मैया हम सब उतारें तेरी आरती॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "माँ-बेटे का है इस जग में बड़ा ही निर्मल नाता।",
+        "पूत-कपूत सुने हैं पर ना माता सुनी कुमाता॥",
+        "सब पे करुणा दर्शाने वाली, अमृत बरसाने वाली,",
+        "दुखियों के दुखड़े निवारती॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ओ मैया हम सब उतारें तेरी आरती॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "नहीं माँगते धन और दौलत, न चाँदी न सोना।",
+        "हम तो माँगें तेरे चरणों में छोटा सा कोना॥",
+        "सबकी बिगड़ी बनाने वाली, लाज बचाने वाली,",
+        "सतियों के सत को संवारती॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ओ मैया हम सब उतारें तेरी आरती॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "चरण शरण में खड़े तुम्हारी, ले पूजा की थाली।",
+        "वरद हस्त सर पर रख दो माँ संकट हरने वाली॥",
+        "माँ भर दो भक्ति रस प्याली, अष्ट भुजाओं वाली,",
+        "भक्तों के कारज तू ही सारती॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ओ मैया हम सब उतारें तेरी आरती॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "द्रिक पंचांग",
+      "url": "https://www.drikpanchang.com/lyrics/aarti/durga-mata/durga-mata-aarti.html?lang=hi"
+    },
+    {
+      "name": "आरती संग्रह, आचार्य अखिलेश द्विवेदी, मुंबई",
+      "url": "https://archive.org/details/m_20240804_20240804_0748"
+    },
+    {
+      "name": "आरती चालीसा संग्रह, रणधीर प्रकाशन हरिद्वार",
+      "url": "https://archive.org/details/hindi-book-aarti-chalisa-sangrah"
+    },
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/maa-durga-maa-kali"
+    },
+    {
+      "name": "भारतकोश",
+      "url": "https://bharatdiscovery.org/india/काली_माता_की_आरती"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Author not known; it is in several printed home books without a name. 'तेरे चरणों में छोटा सा कोना' also sung 'तेरे मन में इक छोटा सा कोना'. The last verse is missing in some books, which sing 'सतियों के सत को संवारती' last."
+}

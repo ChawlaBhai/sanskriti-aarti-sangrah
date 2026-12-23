@@ -1,0 +1,144 @@
+{
+  "id": "balaknath-aarti",
+  "kind": "aarti",
+  "god": "guru",
+  "also": [
+    "shiv"
+  ],
+  "title": "ॐ जय कलाधारी हरे",
+  "title_en": "Om Jai Kaladhari Hare",
+  "alt": [
+    "बाबा बालक नाथ की आरती",
+    "baba balak nath aarti"
+  ],
+  "lang": "hi",
+  "author": "",
+  "rank": 3,
+  "about": "यह हिमाचल के सिद्ध बाबा बालकनाथ जी की आरती है। रविवार को बाबा को रोट चढ़ाकर इसे गाते हैं।",
+  "about_en": "The aarti of Baba Balak Nath of Himachal. Sung on Sundays when the rot sweet is offered.",
+  "when": "रविवार को",
+  "days": [
+    0
+  ],
+  "festivals": [],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय कलाधारी हरे, स्वामी जय पौणाहारी हरे,",
+        "भक्त जनों की नैया, दस जनों की नैया,",
+        "भव से पार करे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बालक उमर सुहानी, नाम बालक नाथा,",
+        "अमर हुए शंकर से, सुन के अमर गाथा॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय कलाधारी हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "शीश पे बाल सुनहरी, गले रुद्राक्षी माला,",
+        "हाथ में झोली चिमटा, आसन मृगशाला॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय कलाधारी हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सुंदर सेली सिंगी, वैरागन सोहे,",
+        "गऊ पालक रखवालक, भगतन मन मोहे॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय कलाधारी हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अंग भभूत रमाई, मूर्ति प्रभु रंगी,",
+        "भय भंजन दुःख नाशक, भरथरी के संगी॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय कलाधारी हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "रोट चढ़त रविवार को, फल फूल मिश्री मेवा,",
+        "धूप दीप कुदनुं से, आनंद सिद्ध देवा॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय कलाधारी हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भक्तन हित अवतार लियो, प्रभु देख के कल्लू काला,",
+        "दुष्ट दमन शत्रुहन, सबके प्रतिपाला॥"
+      ],
+      "n": 6
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय कलाधारी हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "श्री बालक नाथ जी की आरती, जो कोई नित गावे,",
+        "कहते हैं सेवक तेरे, मन वांछित फल पावे॥"
+      ],
+      "n": 7
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय कलाधारी हरे॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/om-jai-kaladhari-hare-shri-baba-balaknath-aarti"
+    },
+    {
+      "name": "आरती संग्रह, आचार्य अखिलेश द्विवेदी, मुंबई",
+      "url": "https://archive.org/details/m_20240804_20240804_0748"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Author and date unknown. 'कुदनुं' is as printed in both sources; meaning not clear."
+}

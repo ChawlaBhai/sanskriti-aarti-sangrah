@@ -1,0 +1,144 @@
+{
+  "id": "purushottam-aarti",
+  "kind": "aarti",
+  "god": "vishnu",
+  "also": [
+    "krishna"
+  ],
+  "title": "जय पुरुषोत्तम देवा",
+  "title_en": "Jai Purushottam Deva",
+  "alt": [
+    "अधिक मास की आरती",
+    "मलमास आरती",
+    "adhik maas aarti"
+  ],
+  "lang": "hi",
+  "author": "प्रभुदास (छाप)",
+  "rank": 3,
+  "about": "यह पुरुषोत्तम मास, यानी अधिक मास की आरती है। तीन साल में एक बार आने वाले इस महीने में रोज़ गाई जाती है।",
+  "about_en": "The aarti of Purushottam or Adhik Maas, the extra month that comes about every three years.",
+  "when": "अधिक मास में रोज़ कथा के बाद",
+  "days": [],
+  "festivals": [
+    "पुरुषोत्तम मास"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जय पुरुषोत्तम देवा, स्वामी जय पुरुषोत्तम देवा।",
+        "महिमा अमित तुम्हारी, सुर-मुनि करें सेवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सब मासों में उत्तम, तुमको बतलाया।",
+        "कृपा हुई जब हरि की, कृष्ण रूप पाया॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय पुरुषोत्तम देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पूजा तुमको जिसने, सर्व सुख दीना।",
+        "निर्मल करके काया, पाप छार कीना॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय पुरुषोत्तम देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मेधावी मुनि कन्या, महिमा जब जानी।",
+        "द्रौपदी नाम सती से, जग ने सन्मानी॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय पुरुषोत्तम देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "विप्र सुदेव सेवा कर, मृत सुत पुनि पाया।",
+        "धाम हरि का पाया, यश जग में छाया॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय पुरुषोत्तम देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "नृप दृढ़धन्वा पर जब, तुमने कृपा करी।",
+        "व्रतविधि नियम और पूजा, कीनी भक्ति भरी॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय पुरुषोत्तम देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "शूद्र मणिग्रीव पापी, दीपदान किया।",
+        "निर्मल बुद्धि तुम करके, हरि धाम दिया॥"
+      ],
+      "n": 6
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय पुरुषोत्तम देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पुरुषोत्तम व्रत-पूजा, हित चित से करते।",
+        "प्रभुदास भव नद से, सहज ही वे तरते॥"
+      ],
+      "n": 7
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय पुरुषोत्तम देवा॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "द्रिक पंचांग",
+      "url": "https://www.drikpanchang.com/lyrics/aarti/lord-purushottam/lord-purushottam-aarti.html?lang=hi"
+    },
+    {
+      "name": "वेबदुनिया",
+      "url": "https://hindi.webdunia.com/aarti-chalisa/purushottam-maas-ki-aarti-126052100017_1.html"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Signed 'प्रभुदास'; both sources agree."
+}

@@ -1,0 +1,119 @@
+{
+  "id": "dattatreya-aarti",
+  "kind": "aarti",
+  "god": "dattatreya",
+  "also": [
+    "guru"
+  ],
+  "title": "त्रिगुणात्मक त्रैमूर्ती दत्त हा जाणा",
+  "title_en": "Trigunatmak Traimurti Datta",
+  "alt": [
+    "दत्ताची आरती",
+    "दत्त आरती",
+    "datta aarti",
+    "trigunatmak traimurti"
+  ],
+  "lang": "mr",
+  "author": "संत एकनाथ",
+  "rank": 1,
+  "about": "यह गुरु दत्तात्रेय की प्रसिद्ध मराठी आरती है। इसे संत एकनाथ महाराज ने लिखा था।",
+  "about_en": "The well known Marathi aarti of Guru Dattatreya by Sant Eknath.",
+  "when": "गुरुवार और दत्त जयंती पर",
+  "days": [
+    4
+  ],
+  "festivals": [
+    "दत्त जयंती",
+    "गुरु पूर्णिमा"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "त्रिगुणात्मक त्रैमूर्ती दत्त हा जाणा।",
+        "त्रिगुणी अवतार त्रैलोक्य राणा॥",
+        "नेति नेति शब्द न ये अनुमाना।",
+        "सुरवर मुनिजन योगी समाधी न ये ध्याना॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय देव जय देव जय श्री गुरुदत्ता।",
+        "आरती ओवाळिता हरली भवचिंता॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सबाह्य अभ्यंतरी तू एक दत्त।",
+        "अभाग्यासी कैची कळेल ही मात॥",
+        "पराही परतली तेथे कैचा हेत।",
+        "जन्ममरणाचाही पुरलासे अंत॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय देव जय देव जय श्री गुरुदत्ता।",
+        "आरती ओवाळिता हरली भवचिंता॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दत्त येऊनिया उभा ठाकला।",
+        "भावे साष्टांगेसी प्रणिपात केला॥",
+        "प्रसन्न होऊनि आशीर्वाद दिधला।",
+        "जन्ममरणाचा फेरा चुकवीला॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय देव जय देव जय श्री गुरुदत्ता।",
+        "आरती ओवाळिता हरली भवचिंता॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दत्त दत्त ऐसें लागले ध्यान।",
+        "हरपले मन झाले उन्मन॥",
+        "मी तू पणाची झाली बोळवण।",
+        "एका जनार्दनी श्रीदत्तध्यान॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय देव जय देव जय श्री गुरुदत्ता।",
+        "आरती ओवाळिता हरली भवचिंता॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/datta-aarti"
+    },
+    {
+      "name": "मराठी आरती संग्रह",
+      "url": "https://archive.org/details/rudrashtadhyayi-gita-press-gorakhpur_20230218"
+    },
+    {
+      "name": "मराठी आरती संग्रह",
+      "url": "https://archive.org/details/UndatedAartiSangrah265D"
+    },
+    {
+      "name": "वेबदुनिया",
+      "url": "https://hindi.webdunia.com/aarti-chalisa/shri-dattatreya-ji-ki-aarti-126122100036_1.html"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Printed books read 'सद्भावे साष्टांगे' and 'हारपले मन'."
+}

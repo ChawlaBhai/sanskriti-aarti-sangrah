@@ -1,0 +1,130 @@
+{
+  "id": "ganesh-aarti",
+  "kind": "aarti",
+  "god": "ganesh",
+  "also": [],
+  "title": "श्री गणेश जी की आरती",
+  "title_en": "Jai Ganesh Deva",
+  "alt": [
+    "जय गणेश देवा",
+    "गणपति आरती",
+    "ganesh ji ki aarti",
+    "jai ganesh jai ganesh"
+  ],
+  "lang": "hi",
+  "author": "परंपरागत",
+  "rank": 1,
+  "about": "हर पूजा की शुरुआत गणपति जी से होती है। यह उनकी सबसे प्यारी और सबसे ज़्यादा गाई जाने वाली आरती है।",
+  "about_en": "Every puja begins with Ganesh ji. This is his best loved aarti, sung first in almost every home.",
+  "when": "हर पूजा में सबसे पहले, बुधवार को और गणेश चतुर्थी पर",
+  "days": [
+    3
+  ],
+  "festivals": [
+    "गणेश चतुर्थी",
+    "दीपावली"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जय गणेश जय गणेश, जय गणेश देवा।",
+        "माता जाकी पार्वती, पिता महादेवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "एक दंत दयावंत, चार भुजा धारी।",
+        "माथे सिंदूर सोहे, मूसे की सवारी॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय गणेश जय गणेश, जय गणेश देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पान चढ़े फूल चढ़े, और चढ़े मेवा।",
+        "लड्डुवन का भोग लगे, संत करें सेवा॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय गणेश जय गणेश, जय गणेश देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अंधन को आँख देत, कोढ़िन को काया।",
+        "बाँझन को पुत्र देत, निर्धन को माया॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय गणेश जय गणेश, जय गणेश देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सूर श्याम शरण आए, सफल कीजे सेवा।",
+        "माता जाकी पार्वती, पिता महादेवा॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय गणेश जय गणेश, जय गणेश देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दीनन की लाज राखो, शंभु सुतवारी।",
+        "कामना को पूर्ण करो, जाऊँ बलिहारी॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय गणेश जय गणेश, जय गणेश देवा॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/shri-ganesh-ji-aarti-in-hindi-english"
+    },
+    {
+      "name": "आरती-संग्रह, गीताप्रेस गोरखपुर",
+      "url": "https://archive.org/details/0153-aarti-sangrah"
+    },
+    {
+      "name": "आरती चालीसा संग्रह, रणधीर प्रकाशन हरिद्वार",
+      "url": "https://archive.org/details/hindi-book-aarti-chalisa-sangrah"
+    },
+    {
+      "name": "भारतकोश",
+      "url": "https://bharatdiscovery.org/india/गणेश_जी_की_आरती"
+    },
+    {
+      "name": "आरती संग्रह, आचार्य अखिलेश द्विवेदी, मुंबई",
+      "url": "https://archive.org/details/m_20240804_20240804_0748"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Order follows the common sung order. 'फूल चढ़े' (three printed books) also sung as 'फल चढ़े'. Last line is printed as 'कामना को पूरा करो जग बलिहारी' in Gita Press. The 'सूर श्याम' verse is not in Gita Press; it is in the Haridwar book."
+}

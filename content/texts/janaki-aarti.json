@@ -1,0 +1,90 @@
+{
+  "id": "janaki-aarti",
+  "kind": "aarti",
+  "god": "sita",
+  "also": [
+    "ram"
+  ],
+  "title": "आरती कीजै श्रीजनक लली की",
+  "title_en": "Aarti Keejai Shri Janak Lali Ki",
+  "alt": [
+    "सीता माता की आरती",
+    "जानकी जी की आरती",
+    "sita ji ki aarti"
+  ],
+  "lang": "braj",
+  "author": "भारतेंदु हरिश्चंद्र",
+  "rank": 2,
+  "about": "यह राजा जनक की लाडली सीता माता की आरती है। इसे हिंदी के बड़े कवि भारतेंदु हरिश्चंद्र ने लिखा था।",
+  "about_en": "The aarti of Sita Mata, beloved daughter of Janak, by the poet Bharatendu Harishchandra.",
+  "when": "जानकी नवमी और विवाह पंचमी पर",
+  "days": [],
+  "festivals": [
+    "जानकी नवमी",
+    "विवाह पंचमी"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती कीजै श्रीजनक लली की।",
+        "राम मधुप मन कमल कली की॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "रामचन्द्र, मुखचन्द्र चकोरी।",
+        "अन्तर साँवर बाहर गोरी।",
+        "सकल सुमंगल सुफल फली की॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती कीजै श्रीजनक लली की॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पिय दृगमृग जुग बंधन डोरी, पीय प्रेम रस-राशि किशोरी।",
+        "पिय मन गति विश्राम थली की॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती कीजै श्रीजनक लली की॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "रूप-रास गुननिधि जग स्वामिनि, प्रेम प्रवीन राम अभिरामिनि।",
+        "सरबस धन हरिचन्द अली की॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती कीजै श्रीजनक लली की॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/janaki-mata-aarti"
+    },
+    {
+      "name": "आरती-संग्रह, गीताप्रेस गोरखपुर",
+      "url": "https://archive.org/details/0153-aarti-sangrah"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "The more common 'आरती श्री जनक दुलारी की' is by Hanuman Prasad Poddar (died 1971) and was left out for copyright."
+}

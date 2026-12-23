@@ -1,0 +1,132 @@
+{
+  "id": "narmada-aarti",
+  "kind": "aarti",
+  "god": "narmada",
+  "also": [],
+  "title": "ॐ जय जगदानन्दी",
+  "title_en": "Om Jai Jagadanandi",
+  "alt": [
+    "नर्मदा जी की आरती",
+    "रेवा मैया",
+    "narmada maiya aarti"
+  ],
+  "lang": "hi",
+  "author": "शिवानन्द स्वामी",
+  "rank": 2,
+  "about": "यह नर्मदा मैया की आरती है, जो अमरकंटक से निकलकर सबको तृप्त करती हैं। नर्मदा तट पर रोज़ शाम को इसे गाते हैं।",
+  "about_en": "The aarti of Mother Narmada, who rises at Amarkantak. Sung every evening on her banks.",
+  "when": "नर्मदा जयंती और नर्मदा परिक्रमा में",
+  "days": [],
+  "festivals": [
+    "नर्मदा जयंती"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जगदानन्दी, मैया जय आनंद कन्दी।",
+        "ब्रह्मा हरिहर शंकर रेवा, शिव हरि शंकर रुद्री पालन्ती॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "देवी नारद शारद तुम वरदायक, अभिनव पदचण्डी।",
+        "सुर नर मुनि जन सेवत, सुर नर मुनि शारद पदवन्ती॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जगदानन्दी, मैया जय आनंद कन्दी॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "देवी धूमक वाहन राजत, वीणा वाद्यन्ती।",
+        "झूमकत झूमकत झूमकत, झननन झननन रमती राजन्ती॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जगदानन्दी, मैया जय आनंद कन्दी॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "देवी बाजत ताल मृदंगा, सुरमण्डल रमती।",
+        "तोड़ीतान तोड़ीतान तोड़ीतान, तुरड़ड़ तुरड़ड़ तुरड़ड़ रमती सुरवन्ती॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जगदानन्दी, मैया जय आनंद कन्दी॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "देवी सकल भुवन पर आप विराजत, निशदिन आनन्दी।",
+        "गावत गंगा शंकर, सेवत रेवा शंकर तुम भव मेटन्ती॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जगदानन्दी, मैया जय आनंद कन्दी॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मैया जी को कंचन थाल विराजत, अगर कपूर बाती।",
+        "अमरकंटक में विराजत, घाटन घाट कोटि रतन ज्योति॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जगदानन्दी, मैया जय आनंद कन्दी॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मैया जी की आरती निशदिन पढ़ि गावें, हो रेवा जुग जुग नर गावें।",
+        "भजत शिवानंद स्वामी, जपत हरि मन वांछित फल पावें॥"
+      ],
+      "n": 6
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जगदानन्दी, मैया जय आनंद कन्दी॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "द्रिक पंचांग",
+      "url": "https://www.drikpanchang.com/lyrics/aarti/narmada-mata/narmada-mata-aarti.html?lang=hi"
+    },
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/shri-narmada-maiya"
+    },
+    {
+      "name": "आरती चालीसा संग्रह, रणधीर प्रकाशन हरिद्वार",
+      "url": "https://archive.org/details/hindi-book-aarti-chalisa-sangrah"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "All three sources print 'अमरकंठ'; the place is अमरकंटक, corrected here. The word count of the drum syllables varies from source to source."
+}

@@ -1,0 +1,103 @@
+{
+  "id": "narsingh-kunwar-aarti",
+  "kind": "aarti",
+  "god": "narasimha",
+  "also": [
+    "vishnu",
+    "shani"
+  ],
+  "title": "आरती कीजै नरसिंह कुँवर की",
+  "title_en": "Aarti Keejai Narsingh Kunwar Ki",
+  "alt": [
+    "शनिवार की आरती",
+    "नरसिंह कुँवर की आरती",
+    "shanivar aarti"
+  ],
+  "lang": "hi",
+  "author": "कबीर दास (छाप)",
+  "rank": 2,
+  "about": "यह कबीर दास जी के नाम से गाई जाने वाली पुरानी आरती है। इसमें प्रह्लाद, वामन, विभीषण और कृष्ण की कथाएँ हैं।",
+  "about_en": "An old aarti that carries Kabir Das's name, recalling Prahlad, Vaman, Vibhishan and Krishna.",
+  "when": "शनिवार के व्रत की कथा के बाद और नरसिंह जयंती पर",
+  "days": [
+    6
+  ],
+  "festivals": [
+    "नरसिंह जयंती"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती कीजै नरसिंह कुँवर की।",
+        "वेद विमल यश गाऊँ मेरे प्रभुजी॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पहली आरती प्रह्लाद उबारे।",
+        "हिरणाकुश नख उदर विदारे॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दूसरी आरती वामन सेवा।",
+        "बलि के द्वारे पधारे हरि देवा॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तीसरी आरती ब्रह्म पधारे।",
+        "सहसबाहु की भुजा उखारे॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "चौथी आरती असुर संहारे।",
+        "भक्त विभीषण लंक पधारे॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पाँचवीं आरती कंस पछारे।",
+        "गोपी ग्वाल सखा प्रतिपाले॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुलसी को पत्र कंठ मणि हीरा।",
+        "हरषि-निरखि गावे दास कबीरा॥"
+      ],
+      "n": 6
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती कीजै नरसिंह कुँवर की॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/shri-shani-dev-aarti-keejai-narasinh-kunwar-ki"
+    },
+    {
+      "name": "द्रिक पंचांग",
+      "url": "https://www.drikpanchang.com/lyrics/aarti/lord-narasimha/aarti-kijai-narsingh-kunwarki.html?lang=hi"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Used as the closing aarti of the Shanivar vrat katha."
+}

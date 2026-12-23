@@ -1,0 +1,98 @@
+{
+  "id": "yei-ho-vitthale-aarti",
+  "kind": "aarti",
+  "god": "vitthal",
+  "also": [],
+  "title": "येई हो विठ्ठले माझे माउली ये",
+  "title_en": "Yei Ho Vitthale",
+  "alt": [
+    "येई हो विठ्ठले",
+    "yei ho vitthale",
+    "vitthal aarti"
+  ],
+  "lang": "mr",
+  "author": "विष्णुदास नामा",
+  "rank": 1,
+  "about": "इस मराठी आरती में भक्त विठ्ठल को माँ कहकर बुलाता है और राह देखता है। इसे संत विष्णुदास नामा ने लिखा था।",
+  "about_en": "In this Marathi aarti the devotee calls Vitthal 'my mother' and waits for him. By Sant Vishnudas Nama.",
+  "when": "एकादशी और गणेशोत्सव में",
+  "days": [
+    3
+  ],
+  "festivals": [
+    "आषाढ़ी एकादशी"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "येई हो विठ्ठले माझे माउली ये।",
+        "निढळावरी कर ठेवुनि वाट मी पाहे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "आलिया गेलिया हाती धाडी निरोप।",
+        "पंढरपुरी आहे माझा मायबाप॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "येई हो विठ्ठले माझे माउली ये॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पिवळा पीतांबर कैसा गगनीं झळकला।",
+        "गरूडावरी बैसोनि माझा केवारी आला॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "येई हो विठ्ठले माझे माउली ये॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "विठोबाचें राज्य आम्हां नित्य दिपवाळी।",
+        "विष्णुदास नामा जीवेंभावें ओवाळी॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "येई हो विठ्ठले माझे माउली ये॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "असो नसो भाव आम्हां तुझिया ठायां।",
+        "कृपादृष्टी पाहे माझ्या पंढरीराया॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "येई हो विठ्ठले माझे माउली ये॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "मराठी आरती संग्रह",
+      "url": "https://archive.org/details/rudrashtadhyayi-gita-press-gorakhpur_20230218"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Only one readable source found that allows automated reading. Three scan errors corrected (ठेवुनि, कृपादृष्टी, तुझिया). Many sing the verse 'विठोबाचे राज्य' last, since it carries the poet's name."
+}

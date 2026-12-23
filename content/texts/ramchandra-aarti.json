@@ -1,0 +1,95 @@
+{
+  "id": "ramchandra-aarti",
+  "kind": "aarti",
+  "god": "ram",
+  "also": [
+    "sita",
+    "krishna"
+  ],
+  "title": "आरती कीजै रामचन्द्र जी की",
+  "title_en": "Aarti Keejai Ramchandra Ji Ki",
+  "alt": [
+    "राम जी की आरती",
+    "ram ji ki aarti",
+    "पहली आरती पुष्पन की माला"
+  ],
+  "lang": "hi",
+  "author": "नामदेव",
+  "rank": 1,
+  "about": "यह श्री राम जी की पुरानी आरती है, जिसमें एक-एक करके पाँच आरतियाँ गाई जाती हैं। इसे भक्त नामदेव जी की रचना माना जाता है।",
+  "about_en": "An old aarti of Shri Ram in which five lamps are offered one by one. It carries the name of the saint Namdev.",
+  "when": "रामनवमी पर और रोज़ शाम की पूजा में",
+  "days": [],
+  "festivals": [
+    "रामनवमी",
+    "दशहरा"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती कीजै रामचन्द्र जी की।",
+        "हरि हरि दुष्ट दलन सीतापति जी की॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पहली आरती पुष्पन की माला।",
+        "काली नाग नाथ लाये गोपाला॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दूसरी आरती देवकी नन्दन।",
+        "भक्त उबारन कंस निकन्दन॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तीसरी आरती त्रिभुवन मोहे।",
+        "रत्न सिंहासन सीता रामजी सोहे॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "चौथी आरती चहुँ युग पूजा।",
+        "देव निरंजन स्वामी और न दूजा॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पाँचवीं आरती राम को भावे।",
+        "रामजी का यश नामदेव जी गावें॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती कीजै रामचन्द्र जी की।",
+        "हरि हरि दुष्ट दलन सीतापति जी की॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/shri-ramchandra-ji-2"
+    },
+    {
+      "name": "भारतकोश",
+      "url": "https://bharatdiscovery.org/india/रामचंद्र_जी_की_आरती"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Both sources agree. The signature line names Namdev; which Namdev is not certain."
+}

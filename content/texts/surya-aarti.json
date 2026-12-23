@@ -1,0 +1,142 @@
+{
+  "id": "surya-aarti",
+  "kind": "aarti",
+  "god": "surya",
+  "also": [
+    "navgrah"
+  ],
+  "title": "जय कश्यप नन्दन",
+  "title_en": "Jai Kashyap Nandan",
+  "alt": [
+    "सूर्य देव की आरती",
+    "surya dev ki aarti",
+    "ravivar aarti"
+  ],
+  "lang": "hi",
+  "author": "",
+  "rank": 1,
+  "about": "यह सूर्य देव की आरती है, जो रोज़ हमें उजाला और सेहत देते हैं। रविवार को और छठ पर इसे गाते हैं।",
+  "about_en": "The aarti of Surya Dev, who gives us light and health each day. Sung on Sundays and at Chhath.",
+  "when": "रविवार की सुबह सूर्य को जल देकर",
+  "days": [
+    0
+  ],
+  "festivals": [
+    "छठ पूजा",
+    "रथ सप्तमी",
+    "मकर संक्रांति"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय कश्यप नन्दन, प्रभु जय अदिति नन्दन।",
+        "त्रिभुवन तिमिर निकंदन, भक्त हृदय चन्दन॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सप्त अश्वरथ राजित, एक चक्रधारी।",
+        "दुखहारी, सुखकारी, मानस मल हारी॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय कश्यप नन्दन, प्रभु जय अदिति नन्दन॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सुर मुनि भूसुर वन्दित, विमल विभवशाली।",
+        "अघ-दल-दलन दिवाकर, दिव्य किरण माली॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय कश्यप नन्दन, प्रभु जय अदिति नन्दन॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सकल सुकर्म प्रसविता, सविता शुभकारी।",
+        "विश्व विलोचन मोचन, भव-बंधन भारी॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय कश्यप नन्दन, प्रभु जय अदिति नन्दन॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कमल समूह विकासक, नाशक त्रय तापा।",
+        "सेवत सहज हरत अति, मनसिज संतापा॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय कश्यप नन्दन, प्रभु जय अदिति नन्दन॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "नेत्र व्याधि हर सुरवर, भू-पीड़ा हारी।",
+        "वृष्टि विमोचन संतत, परहित व्रतधारी॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय कश्यप नन्दन, प्रभु जय अदिति नन्दन॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सूर्यदेव करुणाकर, अब करुणा कीजै।",
+        "हर अज्ञान मोह सब, तत्त्वज्ञान दीजै॥"
+      ],
+      "n": 6
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय कश्यप नन्दन, प्रभु जय अदिति नन्दन॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/shri-surya-dev-jai-kashyapa-nandana"
+    },
+    {
+      "name": "आरती-संग्रह, गीताप्रेस गोरखपुर",
+      "url": "https://archive.org/details/0153-aarti-sangrah"
+    },
+    {
+      "name": "आरती संग्रह, आचार्य अखिलेश द्विवेदी, मुंबई",
+      "url": "https://archive.org/details/m_20240804_20240804_0748"
+    },
+    {
+      "name": "द्रिक पंचांग",
+      "url": "https://www.drikpanchang.com/lyrics/aarti/lord-surya/surya-deva-aarti.html?lang=hi"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Printed unsigned in Gita Press Aarti Sangrah."
+}

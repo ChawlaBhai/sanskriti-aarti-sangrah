@@ -1,0 +1,151 @@
+{
+  "id": "lakshmi-narayan-aarti",
+  "kind": "aarti",
+  "god": "vishnu",
+  "also": [
+    "lakshmi"
+  ],
+  "title": "जय लक्ष्मी-विष्णो",
+  "title_en": "Jai Lakshmi Vishno",
+  "alt": [
+    "लक्ष्मी नारायण की आरती",
+    "laxmi narayan aarti"
+  ],
+  "lang": "hi",
+  "author": "",
+  "rank": 2,
+  "about": "यह माँ लक्ष्मी और भगवान नारायण की एक साथ की जाने वाली आरती है।",
+  "about_en": "An aarti to Maa Lakshmi and Lord Narayan together.",
+  "when": "गुरुवार को और लक्ष्मी-नारायण पूजा में",
+  "days": [
+    4
+  ],
+  "festivals": [
+    "दीपावली",
+    "एकादशी"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जय लक्ष्मी-विष्णो।",
+        "जय लक्ष्मीनारायण, जय लक्ष्मी-विष्णो।",
+        "जय माधव, जय श्रीपति, जय जय जय विष्णो॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जय चम्पा सम-वर्णे जय नीरदकान्ते।",
+        "जय मन्द-स्मित-शोभे जय अद्भुत शान्ते॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय लक्ष्मी-विष्णो॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कमल वराभय-हस्ते शंखादिकधारिन्।",
+        "जय कमलालयवासिनि गरुडासनचारिन्॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय लक्ष्मी-विष्णो॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सच्चिन्मयकरचरणे सच्चिन्मयमूर्ते।",
+        "दिव्यानन्द-विलासिनि जय सुखमयमूर्ते॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय लक्ष्मी-विष्णो॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुम त्रिभुवन की माता, तुम सबके त्राता।",
+        "तुम लोक-त्रय-जननी, तुम सबके धाता॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय लक्ष्मी-विष्णो॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुम धन जन सुख सन्तति जय देनेवाली।",
+        "परमानन्द बिधाता तुम हो वनमाली॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय लक्ष्मी-विष्णो॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुम हो सुमति घरों में, तुम सबके स्वामी।",
+        "चेतन और अचेतन के अन्तर्यामी॥"
+      ],
+      "n": 6
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय लक्ष्मी-विष्णो॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "शरणागत हूँ मुझ पर कृपा करो माता।",
+        "जय लक्ष्मी-नारायण नव-मंगल दाता॥"
+      ],
+      "n": 7
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय लक्ष्मी-विष्णो॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "द्रिक पंचांग",
+      "url": "https://www.drikpanchang.com/lyrics/aarti/lord-narayan/shri-lakshminarayana-aarti.html?lang=hi"
+    },
+    {
+      "name": "आरती-संग्रह, गीताप्रेस गोरखपुर",
+      "url": "https://archive.org/details/0153-aarti-sangrah"
+    },
+    {
+      "name": "वेबदुनिया",
+      "url": "https://hindi.webdunia.com/aarti-chalisa/shri-lakshminarayana-aarti-123110400082_1.html"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Line breaks of the refrain follow the Gita Press book."
+}

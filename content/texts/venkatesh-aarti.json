@@ -1,0 +1,70 @@
+{
+  "id": "venkatesh-aarti",
+  "kind": "aarti",
+  "god": "vishnu",
+  "also": [],
+  "title": "शेषाचल अवतार तारक तूं देवा",
+  "title_en": "Sheshachal Avatar (Tirupati Balaji)",
+  "alt": [
+    "व्यंकटेश आरती",
+    "तिरुपति बालाजी की आरती",
+    "tirupati balaji aarti",
+    "venkatesh aarti"
+  ],
+  "lang": "mr",
+  "author": "",
+  "rank": 3,
+  "about": "यह तिरुपति बालाजी, यानी भगवान वेंकटेश की मराठी आरती है।",
+  "about_en": "A Marathi aarti of Lord Venkatesh, Tirupati Balaji.",
+  "when": "शनिवार और वैकुंठ एकादशी पर",
+  "days": [
+    6
+  ],
+  "festivals": [
+    "वैकुंठ एकादशी"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "शेषाचल अवतार तारक तूं देवा।",
+        "सुरवर मुनिवर भावें करिती जन सेवा॥",
+        "कमलारमणा अससी अगणित गुण ठेवा।",
+        "कमलाक्षा मज रक्षुनि सत्वर वर द्यावा॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय देव जय देव जय व्यंकटेशा।",
+        "केवळ करुणासिंधु पुरविसी आशा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हे निजवैकुंठ म्हणुनी ध्यातों मी तू तें।",
+        "दाखविसी गुण कैसे सकळिक लोकाते॥",
+        "देखुनि तुझे स्वरूप सुख अद्भुत होते।",
+        "ध्यातां तुजला श्रीपति दृढ मानस होते॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय देव जय देव जय व्यंकटेशा।",
+        "केवळ करुणासिंधु पुरविसी आशा॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/venkatesh-ji-ki-aarti"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Author unknown; no printed copy found to compare."
+}

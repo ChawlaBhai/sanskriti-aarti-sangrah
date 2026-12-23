@@ -1,0 +1,95 @@
+{
+  "id": "durge-durghat-bhari-aarti",
+  "kind": "aarti",
+  "god": "durga",
+  "also": [],
+  "title": "दुर्गे दुर्घट भारी",
+  "title_en": "Durge Durghat Bhari",
+  "alt": [
+    "देवीची आरती",
+    "दुर्गा देवी आरती",
+    "durge durghat bhari"
+  ],
+  "lang": "mr",
+  "author": "नरहरि",
+  "rank": 1,
+  "about": "यह दुर्गा माता की प्रसिद्ध मराठी आरती है। भक्त माँ से जन्म-मरण के दुख से छुड़ाने की विनती करता है।",
+  "about_en": "The famous Marathi aarti of Durga, asking her to free us from the sorrows of birth and death.",
+  "when": "नवरात्रि और गणेशोत्सव में",
+  "days": [
+    5
+  ],
+  "festivals": [
+    "नवरात्रि",
+    "गणेश चतुर्थी"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "दुर्गे दुर्घट भारी तुजविण संसारी।",
+        "अनाथनाथे अंबे करुणा विस्तारी॥",
+        "वारी वारी जन्ममरणाते वारी।",
+        "हारी पडलो आता संकट निवारी॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय देवी जय देवी महिषासुरमथिनी।",
+        "सुरवर ईश्वर वरदे तारक संजीवनी॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "त्रिभुवनभुवनी पाहता तुज ऐसी नाही।",
+        "चारी श्रमले परंतु न बोलवे काही॥",
+        "साही विवाद करिता पडले प्रवाही।",
+        "ते तू भक्तांलागी पावसि लवलाही॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय देवी जय देवी महिषासुरमथिनी।",
+        "सुरवर ईश्वर वरदे तारक संजीवनी॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "प्रसन्नवदने प्रसन्न होसी निजदासा।",
+        "क्लेशांपासुनि सोडवि तोडी भवपाशा॥",
+        "अंबे तुजवाचून कोण पुरविल आशा।",
+        "नरहरि तल्लिन झाला पदपंकजलेशा॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय देवी जय देवी महिषासुरमथिनी।",
+        "सुरवर ईश्वर वरदे तारक संजीवनी॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "शुभ पंचांग",
+      "url": "https://shubhpanchang.com/mr/aarti/maa-durga/durge-durghat-bhari"
+    },
+    {
+      "name": "मराठी आरती संग्रह",
+      "url": "https://archive.org/details/rudrashtadhyayi-gita-press-gorakhpur_20230218"
+    },
+    {
+      "name": "द्रिक पंचांग",
+      "url": "https://www.drikpanchang.com/marathi/lyrics/aarti/goddesses/durga-mata/durga-mata-aarti.html?lang=mr"
+    }
+  ],
+  "checked": "two-source",
+  "notes": ""
+}

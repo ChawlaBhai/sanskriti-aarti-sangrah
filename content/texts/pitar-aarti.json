@@ -1,0 +1,72 @@
+{
+  "id": "pitar-aarti",
+  "kind": "aarti",
+  "god": "all",
+  "also": [],
+  "title": "जय जय पितरजी महाराज",
+  "title_en": "Jai Jai Pitar Ji Maharaj",
+  "alt": [
+    "पितर जी की आरती",
+    "pitar aarti"
+  ],
+  "lang": "raj",
+  "author": "",
+  "rank": 3,
+  "about": "यह घर के पितरों की आरती है। अमावस्या और श्राद्ध के दिनों में परिवार पितरों से रक्षा और आशीर्वाद माँगता है।",
+  "about_en": "The aarti of the family ancestors, asking their protection on Amavasya and in the Shraddh days.",
+  "when": "अमावस्या और पितृ पक्ष में",
+  "days": [],
+  "festivals": [
+    "पितृ पक्ष",
+    "अमावस्या"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जय जय पितरजी महाराज, मैं शरण पड़्यो हूँ थारी।",
+        "शरण पड़्यो हूँ थारी बाबा, शरण पड़्यो हूँ थारी॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "आप ही रक्षक आप ही दाता, आप ही खेवनहारे।",
+        "मैं मूरख हूँ कछु नहिं जाणू, आप ही हो रखवारे॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "आप खड़े हैं हरदम, हर घड़ी, करने मेरी रखवारी।",
+        "हम सब जन हैं शरण आपकी, है ये अरज गुजारी॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "देश और परदेश सब जगह, आप ही करो सहाई।",
+        "काम पड़े पर नाम आपको, लगे बहुत सुखदाई॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भक्त सभी हैं शरण आपकी, अपने सहित परिवार।",
+        "रक्षा करो आप ही सबकी, रटूँ मैं बारम्बार॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "आरती चालीसा संग्रह, रणधीर प्रकाशन हरिद्वार",
+      "url": "https://archive.org/details/hindi-book-aarti-chalisa-sangrah"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Only in the Haridwar chalisa book. Author unknown."
+}

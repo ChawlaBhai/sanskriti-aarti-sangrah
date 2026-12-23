@@ -1,0 +1,117 @@
+{
+  "id": "janakinath-aarti",
+  "kind": "aarti",
+  "god": "ram",
+  "also": [
+    "sita",
+    "hanuman"
+  ],
+  "title": "जय जानकीनाथा",
+  "title_en": "Jai Janakinatha",
+  "alt": [
+    "राम जी की आरती",
+    "जय रघुनाथा",
+    "janki nath aarti"
+  ],
+  "lang": "hi",
+  "author": "मनीराम",
+  "rank": 2,
+  "about": "यह श्री राम, सीता जी और चारों भाइयों की आरती है। इसमें कौशल्या माता सोने की थाली में आरती करती हैं।",
+  "about_en": "An aarti to Shri Ram, Sita ji and the four brothers, in which Mother Kaushalya holds the golden lamp.",
+  "when": "रामनवमी और रोज़ की राम पूजा में",
+  "days": [],
+  "festivals": [
+    "रामनवमी"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जानकीनाथा, जय श्री रघुनाथा।",
+        "दोउ कर जोरें बिनवौं, प्रभु सुनिये बाता॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुम रघुनाथ हमारे, प्राण पिता माता।",
+        "तुम ही सज्जन-संगी, भक्ति मुक्ति दाता॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जानकीनाथा, जय श्री रघुनाथा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "लख चौरासी काटो, मेटो यम त्रासा।",
+        "निशदिन प्रभु मोहि राखिये, अपने ही पासा॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जानकीनाथा, जय श्री रघुनाथा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "राम भरत लछिमन सँग शत्रुहन भैया।",
+        "जगमग ज्योति विराजै, शोभा अति लहिया॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जानकीनाथा, जय श्री रघुनाथा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हनुमत नाद बजावत, नेवर झमकाता।",
+        "स्वर्णथाल कर आरती, कौशल्या माता॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जानकीनाथा, जय श्री रघुनाथा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सुभग मुकुट सिर, धनु सर, कर शोभा भारी।",
+        "मनीराम दर्शन करि, पल-पल बलिहारी॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जानकीनाथा, जय श्री रघुनाथा॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/jankinatha-ji-ki-aarti"
+    },
+    {
+      "name": "आरती-संग्रह, गीताप्रेस गोरखपुर",
+      "url": "https://archive.org/details/0153-aarti-sangrah"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Gita Press reading. Some temples add a closing 'हो प्रभु जय सीता माता, हो प्रभु जय लक्ष्मण भ्राता'."
+}

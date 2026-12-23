@@ -1,0 +1,109 @@
+{
+  "id": "parvatvasini-aarti",
+  "kind": "aarti",
+  "god": "durga",
+  "also": [
+    "vaishno"
+  ],
+  "title": "सुन मेरी देवी पर्वतवासिनी",
+  "title_en": "Sun Meri Devi Parvatvasini",
+  "alt": [
+    "विंध्येश्वरी माता की आरती",
+    "ज्वाला माता की आरती",
+    "vindhyeshwari aarti",
+    "jwala mata aarti"
+  ],
+  "lang": "hi",
+  "author": "ध्यानू भगत (छाप)",
+  "rank": 2,
+  "about": "यह पहाड़ों पर बसने वाली ज्वाला माता और विंध्येश्वरी माता की पुरानी आरती है। इसे भक्त ध्यानू की रचना कहते हैं।",
+  "about_en": "An old aarti of the mountain-dwelling Mother, Jwala Ji and Vindhyeshwari, attributed to the devotee Dhyanu.",
+  "when": "नवरात्रि में और माता के जागरण में",
+  "days": [],
+  "festivals": [
+    "नवरात्रि"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "सुन मेरी देवी पर्वतवासिनी, तेरा पार न पाया॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पान सुपारी ध्वजा नारियल ले तेरी भेंट चढ़ाया॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "सुन मेरी देवी पर्वतवासिनी, तेरा पार न पाया॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सुवा चोली तेरे अंग विराजै केसर तिलक लगाया।",
+        "नंगे पाँव तेरे अकबर जाकर सोने का छत्र चढ़ाया॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "सुन मेरी देवी पर्वतवासिनी, तेरा पार न पाया॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ऊँचे-ऊँचे पर्वत बना देवालय नीचे शहर बसाया।",
+        "सत्ययुग त्रेता द्वापर मध्ये कलियुग राज सवाया॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "सुन मेरी देवी पर्वतवासिनी, तेरा पार न पाया॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "धूप दीप नैवेद्य आरती मोहन भोग लगाया।",
+        "ध्यानू भगत मैया तेरा गुण गावै मनवांछित फल पाया॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "सुन मेरी देवी पर्वतवासिनी, तेरा पार न पाया॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "आरती-संग्रह, गीताप्रेस गोरखपुर",
+      "url": "https://archive.org/details/0153-aarti-sangrah"
+    },
+    {
+      "name": "भारतकोश",
+      "url": "https://bharatdiscovery.org/india/विन्ध्येश्वरी_माता_की_आरती"
+    },
+    {
+      "name": "आरती चालीसा संग्रह, रणधीर प्रकाशन हरिद्वार",
+      "url": "https://archive.org/details/hindi-book-aarti-chalisa-sangrah"
+    },
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/sun-meri-devi-parvat-vasani"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Gita Press reading. Bharatkosh has 'नंगे पग अकबर आया' for 'नंगे पाँव तेरे अकबर जाकर'."
+}

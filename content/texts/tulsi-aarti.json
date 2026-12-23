@@ -1,0 +1,134 @@
+{
+  "id": "tulsi-aarti",
+  "kind": "aarti",
+  "god": "tulsi",
+  "also": [
+    "vishnu"
+  ],
+  "title": "जय जय तुलसी माता",
+  "title_en": "Jai Jai Tulsi Mata",
+  "alt": [
+    "तुलसी माता की आरती",
+    "tulsi mata ki aarti"
+  ],
+  "lang": "hi",
+  "author": "",
+  "rank": 2,
+  "about": "यह घर के आँगन में बसने वाली तुलसी माता की आरती है। शाम को तुलसी के पास दीया जलाकर इसे गाते हैं।",
+  "about_en": "The aarti of Tulsi Mata, who lives in the courtyard. Sung in the evening beside a lamp lit near the plant.",
+  "when": "रोज़ शाम को, कार्तिक में और तुलसी विवाह पर",
+  "days": [],
+  "festivals": [
+    "तुलसी विवाह",
+    "कार्तिक मास",
+    "देवउठनी एकादशी"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जय जय तुलसी माता, मैया जय तुलसी माता।",
+        "सब जग की सुख दाता, सबकी वर माता॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सब योगों से ऊपर, सब रोगों से ऊपर।",
+        "रज से रक्षा करके, सबकी भव त्राता॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय जय तुलसी माता, मैया जय तुलसी माता॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बटु पुत्री है श्यामा, सूर बल्ली है ग्राम्या।",
+        "विष्णुप्रिये जो नर तुमको सेवे, सो नर तर जाता॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय जय तुलसी माता, मैया जय तुलसी माता॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हरि के शीश विराजत, त्रिभुवन से हो वंदित।",
+        "पतित जनों की तारिणी, तुम हो विख्याता॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय जय तुलसी माता, मैया जय तुलसी माता॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "लेकर जन्म विजन में, आई दिव्य भवन में।",
+        "मानव लोक तुम्हीं से, सुख-संपति पाता॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय जय तुलसी माता, मैया जय तुलसी माता॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हरि को तुम अति प्यारी, श्याम वर्ण सुकुमारी।",
+        "प्रेम अजब है उनका, तुमसे कैसा नाता॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय जय तुलसी माता, मैया जय तुलसी माता॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हमारी विपद हरो तुम, कृपा करो माता॥"
+      ],
+      "n": 6
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय जय तुलसी माता, मैया जय तुलसी माता॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/jai-jai-tulsi-mata"
+    },
+    {
+      "name": "भारतकोश",
+      "url": "https://bharatdiscovery.org/india/तुलसी_माता_की_आरती"
+    },
+    {
+      "name": "आरती चालीसा संग्रह, रणधीर प्रकाशन हरिद्वार",
+      "url": "https://archive.org/details/hindi-book-aarti-chalisa-sangrah"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "The Haridwar book has 'रुज से रक्षा करके' (from illness) and 'प्रेम अजब है श्री हरि का, तुम से'. The last line 'हमारी विपद हरो तुम' is only on Bhakti Bharat."
+}

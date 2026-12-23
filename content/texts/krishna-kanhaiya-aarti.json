@@ -1,0 +1,111 @@
+{
+  "id": "krishna-kanhaiya-aarti",
+  "kind": "aarti",
+  "god": "krishna",
+  "also": [],
+  "title": "आरती श्रीकृष्ण कन्हैया की",
+  "title_en": "Aarti Shri Krishna Kanhaiya Ki",
+  "alt": [
+    "कृष्ण कन्हैया की आरती"
+  ],
+  "lang": "braj",
+  "author": "दामोदर (छाप)",
+  "rank": 3,
+  "about": "यह कन्हैया के जन्म से लेकर गीता के उपदेश तक की लीलाओं की आरती है।",
+  "about_en": "An aarti that tells Kanhaiya's story from his birth in prison to the teaching of the Geeta.",
+  "when": "जन्माष्टमी की रात",
+  "days": [],
+  "festivals": [
+    "जन्माष्टमी"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती श्रीकृष्ण कन्हैया की॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मथुरा कारागृह अवतारी, गोकुल जसुदा गोद विहारी।",
+        "नन्दलाल नटवर गिरधारी, वासुदेव हलधर भैया की॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती श्रीकृष्ण कन्हैया की॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मोर मुकुट पीताम्बर छाजै, कटि काछनि, कर मुरलि विराजै।",
+        "पूर्ण सरद ससि मुख लखि लाजै, काम कोटि छवि जितवैया की॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती श्रीकृष्ण कन्हैया की॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "गोपीजन रस रास विलासी, कौरव कालिय, कंस बिनासी।",
+        "हिमकर भानु, कृसानु प्रकासी, सर्वभूत हिय बसवैया की॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती श्रीकृष्ण कन्हैया की॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कहुँ रन चढ़ै भागि कहुँ जावै, कहुँ नृप कर, कहुँ गाय चरावै।",
+        "कहुँ जोगेस, बेद जस गावै, जग नचाय ब्रज नचवैया की॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती श्रीकृष्ण कन्हैया की॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अगुन सगुन लीला बपु धारी, अनुपम गीता ज्ञान प्रचारी।",
+        "दामोदर सब विधि बलिहारी, विप्र धेनु सुर रखवैया की॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती श्रीकृष्ण कन्हैया की॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "द्रिक पंचांग",
+      "url": "https://www.drikpanchang.com/lyrics/aarti/lord-krishna/shri-krishna-kanhaiya-aarti.html?lang=hi"
+    },
+    {
+      "name": "आरती-संग्रह, गीताप्रेस गोरखपुर",
+      "url": "https://archive.org/details/0153-aarti-sangrah"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "'पूर्ण सरद ससि' as in Gita Press; the site misprints 'सरक'. 'जोगेस' (योगेश) for the site's 'जागेस'."
+}

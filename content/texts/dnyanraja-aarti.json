@@ -1,0 +1,94 @@
+{
+  "id": "dnyanraja-aarti",
+  "kind": "aarti",
+  "god": "guru",
+  "also": [],
+  "title": "आरती ज्ञानराजा",
+  "title_en": "Aarti Dnyanraja",
+  "alt": [
+    "ज्ञानेश्वर महाराज आरती",
+    "ज्ञानराजाची आरती",
+    "dnyaneshwar aarti"
+  ],
+  "lang": "mr",
+  "author": "रामा जनार्दनी",
+  "rank": 2,
+  "about": "यह संत ज्ञानेश्वर महाराज की मराठी आरती है। वारकरी भक्त इसे कीर्तन के अंत में गाते हैं।",
+  "about_en": "The Marathi aarti of Sant Dnyaneshwar, sung by Warkari devotees at the end of kirtan.",
+  "when": "हरिपाठ और कीर्तन के बाद",
+  "days": [],
+  "festivals": [
+    "आषाढ़ी एकादशी"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती ज्ञानराजा। महाकैवल्यतेजा।",
+        "सेविती साधुसंत। मनु वेधला माझा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "लोपलें ज्ञान जगी। हित नेणती कोणी।",
+        "अवतार पांडुरंग। नाम ठेवियलें ज्ञानी॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती ज्ञानराजा। महाकैवल्यतेजा।",
+        "सेविती साधुसंत। मनु वेधला माझा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कनकाचें ताट करी। उभ्या गोपिका नारी।",
+        "नारद तुंबर हो। साम गायन करी॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती ज्ञानराजा। महाकैवल्यतेजा।",
+        "सेविती साधुसंत। मनु वेधला माझा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "प्रकट गुह्य बोले। विश्व ब्रह्मचि केलें।",
+        "रामा जनार्दनी॥",
+        "पायीं टकचि ठेलें॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती ज्ञानराजा। महाकैवल्यतेजा।",
+        "सेविती साधुसंत। मनु वेधला माझा॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "मराठी विकिस्रोत",
+      "url": "https://mr.wikisource.org/wiki/%E0%A4%A8%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%A8%E0%A5%87%E0%A4%AE%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80/%E0%A4%86%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%BE"
+    },
+    {
+      "name": "मराठी आरती संग्रह",
+      "url": "https://archive.org/details/rudrashtadhyayi-gita-press-gorakhpur_20230218"
+    },
+    {
+      "name": "मराठी आरती संग्रह",
+      "url": "https://archive.org/details/UndatedAartiSangrah265D"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Printed aarti books end 'पायी मस्तक ठेविले'; the older reading 'टकचि ठेलें' is from Wikisource."
+}

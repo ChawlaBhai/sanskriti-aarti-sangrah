@@ -1,0 +1,117 @@
+{
+  "id": "yugal-kishor-aarti",
+  "kind": "aarti",
+  "god": "krishna",
+  "also": [
+    "radha"
+  ],
+  "title": "आरती युगलकिशोर की कीजै",
+  "title_en": "Aarti Yugal Kishor Ki Keejai",
+  "alt": [
+    "राधा कृष्ण की आरती",
+    "जुगल किशोर की आरती",
+    "yugal kishore aarti"
+  ],
+  "lang": "braj",
+  "author": "परमानन्द स्वामी",
+  "rank": 2,
+  "about": "यह श्री राधा और कृष्ण की जोड़ी की आरती है। इसमें दोनों के रूप को देखकर मन वारने की बात है।",
+  "about_en": "An aarti to Radha and Krishna together, in which the heart is offered to the divine pair.",
+  "when": "राधा-कृष्ण की पूजा में, सुबह-शाम",
+  "days": [],
+  "festivals": [
+    "राधाष्टमी",
+    "जन्माष्टमी"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती युगलकिशोर की कीजै।",
+        "तन मन धन न्यौछावर कीजै॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "गौर श्याम मुख निरखन लीजै।",
+        "हरि का रूप नयन भरि पीजै॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "रवि शशि कोटि बदन की शोभा।",
+        "ताहि निरखि मेरो मन लोभा॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ओढ़े नील पीत पट सारी।",
+        "कुंजबिहारी गिरिवरधारी॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "फूलन सेज फूल की माला।",
+        "रत्न सिंहासन बैठे नंदलाला॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कंचन थार कपूर की बाती।",
+        "हरि आए निर्मल भई छाती॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "श्री पुरुषोत्तम गिरिवरधारी।",
+        "आरती करें सकल नर नारी॥"
+      ],
+      "n": 6
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "नंदनंदन वृषभानु किशोरी।",
+        "परमानंद स्वामी अविचल जोरी॥"
+      ],
+      "n": 7
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती युगलकिशोर की कीजै॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/aarti-shri-yugal-kishoreki-keejai"
+    },
+    {
+      "name": "आरती चालीसा संग्रह, रणधीर प्रकाशन हरिद्वार",
+      "url": "https://archive.org/details/hindi-book-aarti-chalisa-sangrah"
+    },
+    {
+      "name": "भारतकोश",
+      "url": "https://bharatdiscovery.org/india/युगलकिशोर_जी_की_आरती"
+    },
+    {
+      "name": "द्रिक पंचांग",
+      "url": "https://www.drikpanchang.com/lyrics/aarti/lord-krishna/shri-gopala-aarti.html?lang=hi"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Some books read 'राधे धन न्यौछावर कीजै'. Order of the couplets differs a little between the sources."
+}

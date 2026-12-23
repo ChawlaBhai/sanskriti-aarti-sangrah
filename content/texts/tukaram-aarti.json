@@ -1,0 +1,83 @@
+{
+  "id": "tukaram-aarti",
+  "kind": "aarti",
+  "god": "guru",
+  "also": [],
+  "title": "आरती तुकारामा",
+  "title_en": "Aarti Tukarama",
+  "alt": [
+    "तुकाराम महाराज आरती",
+    "tukaram maharaj aarti"
+  ],
+  "lang": "mr",
+  "author": "रामेश्वर भट्ट",
+  "rank": 2,
+  "about": "यह संत तुकाराम महाराज की मराठी आरती है। इसमें उनके अभंगों के नदी में सुरक्षित रहने की कथा आती है।",
+  "about_en": "The Marathi aarti of Sant Tukaram, recalling how the river kept his abhangas safe.",
+  "when": "कीर्तन के बाद और तुकाराम बीज पर",
+  "days": [],
+  "festivals": [
+    "तुकाराम बीज"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती तुकारामा।",
+        "स्वामी सद्गुरु धामा॥",
+        "सच्चिदानंद मूर्ती।",
+        "पाय दाखवी आम्हा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "राघवे सागरात।",
+        "पाषाण तारिले॥",
+        "तैसे हें तुकोबाचे।",
+        "अभंग उदकी रक्षिले॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती तुकारामा।",
+        "स्वामी सद्गुरु धामा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुकिता तुलनेसी।",
+        "ब्रह्म तुकासी आले॥",
+        "म्हणोनि रामेश्वरे।",
+        "चरणी मस्तक ठेविले॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती तुकारामा।",
+        "स्वामी सद्गुरु धामा॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/tukaram-aarti"
+    },
+    {
+      "name": "मराठी आरती संग्रह",
+      "url": "https://archive.org/details/rudrashtadhyayi-gita-press-gorakhpur_20230218"
+    },
+    {
+      "name": "मराठी आरती संग्रह",
+      "url": "https://archive.org/details/UndatedAartiSangrah265D"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "'तुकारामा … धामा' follows both printed books; the site prints 'तुकाराम … धाम'. The books also have a variant 'ना तुलनेसी'."
+}

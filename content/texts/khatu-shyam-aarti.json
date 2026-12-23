@@ -1,0 +1,153 @@
+{
+  "id": "khatu-shyam-aarti",
+  "kind": "aarti",
+  "god": "khatu-shyam",
+  "also": [
+    "krishna"
+  ],
+  "title": "ॐ जय श्री श्याम हरे",
+  "title_en": "Om Jai Shri Shyam Hare",
+  "alt": [
+    "खाटू श्याम जी की आरती",
+    "श्याम बाबा की आरती",
+    "khatu shyam aarti"
+  ],
+  "lang": "hi",
+  "author": "",
+  "rank": 1,
+  "about": "यह हारे के सहारे खाटू श्याम बाबा की आरती है। एकादशी और फाल्गुन मेले में लाखों भक्त इसे गाते हैं।",
+  "about_en": "The aarti of Khatu Shyam Baba, support of the defeated. Sung on Ekadashi and at the Phalgun fair.",
+  "when": "एकादशी पर और रोज़ शाम को",
+  "days": [],
+  "festivals": [
+    "फाल्गुन मेला",
+    "एकादशी"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय श्री श्याम हरे, बाबा जय श्री श्याम हरे।",
+        "खाटू धाम विराजत, अनुपम रूप धरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "रतन जड़ित सिंहासन, सिर पर चँवर ढुरे।",
+        "तन केसरिया बागो, कुण्डल श्रवण पड़े॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय श्री श्याम हरे, बाबा जय श्री श्याम हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "गल पुष्पों की माला, सिर पर मुकुट धरे।",
+        "खेवत धूप अग्नि पर, दीपक ज्योति जले॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय श्री श्याम हरे, बाबा जय श्री श्याम हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मोदक खीर चूरमा, सुवरण थाल भरे।",
+        "सेवक भोग लगावत, सेवा नित्य करे॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय श्री श्याम हरे, बाबा जय श्री श्याम हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "झाँझ कटोरा और घड़ियावल, शंख मृदंग घुरे।",
+        "भक्त आरती गावे, जय-जयकार करे॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय श्री श्याम हरे, बाबा जय श्री श्याम हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जो ध्यावे फल पावे, सब दुःख से उबरे।",
+        "सेवक जन निज मुख से, श्री श्याम-श्याम उचरे॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय श्री श्याम हरे, बाबा जय श्री श्याम हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "श्री श्याम बिहारी जी की आरती, जो कोई नर गावे।",
+        "कहत मनोहर स्वामी, मनवांछित फल पावे॥"
+      ],
+      "n": 6
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय श्री श्याम हरे, बाबा जय श्री श्याम हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जय श्री श्याम हरे, बाबा जय श्री श्याम हरे।",
+        "निज भक्तों के तुमने, पूरण काज करे॥"
+      ],
+      "n": 7
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय श्री श्याम हरे, बाबा जय श्री श्याम हरे॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/shri-khatu-shyam-ji-ki-aarti"
+    },
+    {
+      "name": "भारतकोश",
+      "url": "https://bharatdiscovery.org/india/श्यामबाबा_जी_की_आरती"
+    },
+    {
+      "name": "शुभ पंचांग",
+      "url": "https://shubhpanchang.com/hi/aarti/khatu-shyam-ji/om-jai-shri-shyam-hare"
+    },
+    {
+      "name": "आरती चालीसा संग्रह, रणधीर प्रकाशन हरिद्वार",
+      "url": "https://archive.org/details/hindi-book-aarti-chalisa-sangrah"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Signed 'मनोहर स्वामी'; nothing is known of the date, so authorship is unsure. The Haridwar book has a different shorter form with 'रत्नसिंहासन राजत, सेवक भक्त खड़े'. One site prints 'कहत भक्त-जन' for the signature."
+}

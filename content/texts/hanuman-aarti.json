@@ -1,0 +1,164 @@
+{
+  "id": "hanuman-aarti",
+  "kind": "aarti",
+  "god": "hanuman",
+  "also": [
+    "ram"
+  ],
+  "title": "आरती कीजै हनुमान लला की",
+  "title_en": "Aarti Keejai Hanuman Lala Ki",
+  "alt": [
+    "हनुमान जी की आरती",
+    "हनुमान लला की आरती",
+    "bajrangbali aarti"
+  ],
+  "lang": "hi",
+  "author": "परंपरागत",
+  "rank": 1,
+  "about": "यह बजरंगबली की सबसे प्रसिद्ध आरती है। इसमें लंका जलाने और संजीवनी लाने की कथा है, जिससे मन का डर दूर होता है।",
+  "about_en": "The best known aarti of Hanuman ji. It tells how he burnt Lanka and brought the Sanjeevani, and it takes fear away.",
+  "when": "मंगलवार और शनिवार को, हनुमान चालीसा के बाद",
+  "days": [
+    2,
+    6
+  ],
+  "festivals": [
+    "हनुमान जयंती"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती कीजै हनुमान लला की।",
+        "दुष्ट दलन रघुनाथ कला की॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जाके बल से गिरिवर काँपे।",
+        "रोग दोष जाके निकट न झाँके॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अंजनि पुत्र महा बलदाई।",
+        "सन्तन के प्रभु सदा सहाई॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दे बीरा रघुनाथ पठाए।",
+        "लंका जारि सिया सुधि लाए॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "लंका सो कोट समुद्र सी खाई।",
+        "जात पवनसुत बार न लाई॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "लंका जारि असुर संहारे।",
+        "सियारामजी के काज सँवारे॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "लक्ष्मण मूर्छित पड़े सकारे।",
+        "आनि सजीवन प्राण उबारे॥"
+      ],
+      "n": 6
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पैठि पाताल तोरि जम कारे।",
+        "अहिरावण की भुजा उखारे॥"
+      ],
+      "n": 7
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बाईं भुजा असुरदल मारे।",
+        "दाहिनी भुजा संतजन तारे॥"
+      ],
+      "n": 8
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सुर नर मुनि आरती उतारें।",
+        "जय जय जय हनुमान उचारें॥"
+      ],
+      "n": 9
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कंचन थार कपूर लौ छाई।",
+        "आरती करत अंजना माई॥"
+      ],
+      "n": 10
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जो हनुमानजी की आरती गावे।",
+        "बसि बैकुण्ठ परम पद पावे॥"
+      ],
+      "n": 11
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "लंक विध्वंस किये रघुराई।",
+        "तुलसीदास स्वामी कीर्ति गाई॥"
+      ],
+      "n": 12
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती कीजै हनुमान लला की।",
+        "दुष्ट दलन रघुनाथ कला की॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "द्रिक पंचांग",
+      "url": "https://www.drikpanchang.com/lyrics/aarti/lord-hanuman/shree-hanuman-aarti.html?lang=hi"
+    },
+    {
+      "name": "आरती-संग्रह, गीताप्रेस गोरखपुर",
+      "url": "https://archive.org/details/0153-aarti-sangrah"
+    },
+    {
+      "name": "आरती चालीसा संग्रह, रणधीर प्रकाशन हरिद्वार",
+      "url": "https://archive.org/details/hindi-book-aarti-chalisa-sangrah"
+    },
+    {
+      "name": "आरती संग्रह, आचार्य अखिलेश द्विवेदी, मुंबई",
+      "url": "https://archive.org/details/m_20240804_20240804_0748"
+    },
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/shri-hanuman-ji-ki-aarti"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "The 'लंक विध्वंस किये रघुराई / तुलसीदास स्वामी कीर्ति गाई' line is in the Mumbai book and on Bhakti Bharat, not in all books; some place it after the last verse. Often attributed to Swami Ramanand or Tulsidas; not certain."
+}

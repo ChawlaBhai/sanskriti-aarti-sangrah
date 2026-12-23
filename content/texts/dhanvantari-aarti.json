@@ -1,0 +1,91 @@
+{
+  "id": "dhanvantari-aarti",
+  "kind": "aarti",
+  "god": "vishnu",
+  "also": [],
+  "title": "जय धन्वन्तरि देवा",
+  "title_en": "Jai Dhanvantari Deva",
+  "alt": [
+    "धन्वंतरि जी की आरती",
+    "dhanteras aarti"
+  ],
+  "lang": "hi",
+  "author": "",
+  "rank": 2,
+  "about": "यह आयुर्वेद के देवता धन्वंतरि भगवान की आरती है। धनतेरस पर अच्छी सेहत के लिए इसे गाते हैं।",
+  "about_en": "The aarti of Dhanvantari, god of Ayurveda. Sung on Dhanteras for good health.",
+  "when": "धनतेरस पर",
+  "days": [],
+  "festivals": [
+    "धनतेरस"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जय धन्वन्तरि देवा, जय धन्वन्तरि जी देवा।",
+        "जरा-रोग से पीड़ित जन-जन सुख देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुम समुद्र से निकले, अमृत कलश लिए।",
+        "देवासुर के संकट आकर दूर किए॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "आयुर्वेद बनाया, जग में फैलाया।",
+        "सदा स्वस्थ रहने का, साधन बतलाया॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भुजा चार अति सुन्दर, शंख सुधा धारी।",
+        "आयुर्वेद वनस्पति से शोभा भारी॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुमको जो नित ध्यावे, रोग नहीं आवे।",
+        "असाध्य रोग भी उसका, निश्चय मिट जावे॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हाथ जोड़कर प्रभुजी, दास खड़ा तेरा।",
+        "वैद्य-समाज तुम्हारे चरणों का घेरा॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "धन्वन्तरिजी की आरती जो कोई नर गावे।",
+        "रोग-शोक न आए, सुख-समृद्धि पावे॥"
+      ],
+      "n": 6
+    }
+  ],
+  "sources": [
+    {
+      "name": "द्रिक पंचांग",
+      "url": "https://www.drikpanchang.com/lyrics/aarti/lord-dhanvantari/lord-dhanvantari-aarti.html?lang=hi"
+    },
+    {
+      "name": "आरती संग्रह, आचार्य अखिलेश द्विवेदी, मुंबई",
+      "url": "https://archive.org/details/m_20240804_20240804_0748"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Author unknown."
+}

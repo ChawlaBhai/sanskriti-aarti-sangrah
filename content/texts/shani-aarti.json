@@ -1,0 +1,116 @@
+{
+  "id": "shani-aarti",
+  "kind": "aarti",
+  "god": "shani",
+  "also": [
+    "navgrah"
+  ],
+  "title": "जय जय श्री शनिदेव",
+  "title_en": "Jai Jai Shri Shani Dev",
+  "alt": [
+    "शनि देव की आरती",
+    "shani dev aarti"
+  ],
+  "lang": "hi",
+  "author": "",
+  "rank": 1,
+  "about": "यह सूर्यपुत्र शनिदेव की आरती है। शनिवार को तेल चढ़ाकर और दीया जलाकर इसे गाते हैं।",
+  "about_en": "The aarti of Shani Dev, son of the Sun. It is sung on Saturday after offering oil and lighting a lamp.",
+  "when": "शनिवार की शाम को और शनि अमावस्या पर",
+  "days": [
+    6
+  ],
+  "festivals": [
+    "शनि जयंती",
+    "शनि अमावस्या"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जय जय श्री शनिदेव भक्तन हितकारी।",
+        "सूरज के पुत्र प्रभु छाया महतारी॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "श्याम अंग वक्र दृष्टि चतुर्भुजा धारी।",
+        "नीलाम्बर धार नाथ गज की असवारी॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय जय श्री शनिदेव भक्तन हितकारी॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "क्रीट मुकुट शीश राजित दिपत है लिलारी।",
+        "मुक्तन की माला गले शोभित बलिहारी॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय जय श्री शनिदेव भक्तन हितकारी॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मोदक मिष्ठान पान चढ़त हैं सुपारी।",
+        "लोहा तिल तेल उड़द महिषी अति प्यारी॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय जय श्री शनिदेव भक्तन हितकारी॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "देव दनुज ऋषि मुनि सुमिरत नर नारी।",
+        "विश्वनाथ धरत ध्यान शरण हैं तुम्हारी॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय जय श्री शनिदेव भक्तन हितकारी॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/shri-shani-dev-ji"
+    },
+    {
+      "name": "भारतकोश",
+      "url": "https://bharatdiscovery.org/india/शनिदेव_जी_की_आरती"
+    },
+    {
+      "name": "द्रिक पंचांग",
+      "url": "https://www.drikpanchang.com/lyrics/aarti/lord-shanidev/shri-shanidev-aarti.html?lang=hi"
+    },
+    {
+      "name": "आरती संग्रह, आचार्य अखिलेश द्विवेदी, मुंबई",
+      "url": "https://archive.org/details/m_20240804_20240804_0748"
+    },
+    {
+      "name": "चालीसा आरती संग्रह, श्री श्याम ज्योतिष दरबार",
+      "url": "https://archive.org/details/chalisa-aarti-sangrah-shri-shyam-jyotish-darbar"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "'श्याम अंग वक्र दृष्टि' and 'सुमिरत' follow Drik and the Jyotish Darbar book; other sites print 'अंक', 'दृष्ट', 'सुमरिन'. 'राजित' is printed 'रजित' or 'सहज' elsewhere."
+}

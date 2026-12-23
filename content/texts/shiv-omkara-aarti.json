@@ -1,0 +1,174 @@
+{
+  "id": "shiv-omkara-aarti",
+  "kind": "aarti",
+  "god": "shiv",
+  "also": [
+    "brahma",
+    "vishnu"
+  ],
+  "title": "ॐ जय शिव ओंकारा",
+  "title_en": "Om Jai Shiv Omkara",
+  "alt": [
+    "शिव जी की आरती",
+    "jai shiv omkara",
+    "shiv ji ki aarti"
+  ],
+  "lang": "hi",
+  "author": "शिवानन्द स्वामी",
+  "rank": 1,
+  "about": "यह भोलेनाथ की सबसे प्रसिद्ध आरती है। इसमें ब्रह्मा, विष्णु और महेश तीनों को एक ही रूप माना गया है।",
+  "about_en": "The best known aarti of Lord Shiva. It says that Brahma, Vishnu and Shiva are one.",
+  "when": "सोमवार को, सावन में, शिवरात्रि पर और रोज़ की शिव पूजा में",
+  "days": [
+    1
+  ],
+  "festivals": [
+    "महाशिवरात्रि",
+    "सावन"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय शिव ओंकारा, स्वामी जय शिव ओंकारा।",
+        "ब्रह्मा, विष्णु, सदाशिव, अर्द्धांगी धारा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "एकानन चतुरानन पंचानन राजे।",
+        "हंसासन गरुड़ासन वृषवाहन साजे॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय शिव ओंकारा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दो भुज चार चतुर्भुज दसभुज अति सोहे।",
+        "त्रिगुण रूप निरखते त्रिभुवन जन मोहे॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय शिव ओंकारा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अक्षमाला वनमाला मुण्डमाला धारी।",
+        "त्रिपुरारी कंसारी कर माला धारी॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय शिव ओंकारा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "श्वेताम्बर पीताम्बर बाघम्बर अंगे।",
+        "सनकादिक गरुड़ादिक भूतादिक संगे॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय शिव ओंकारा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कर के मध्य कमण्डलु चक्र त्रिशूलधारी।",
+        "सुखकारी दुखहारी जग पालनकारी॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय शिव ओंकारा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ब्रह्मा विष्णु सदाशिव जानत अविवेका।",
+        "प्रणवाक्षर में शोभित ये तीनों एका॥"
+      ],
+      "n": 6
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय शिव ओंकारा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "काशी में विश्वनाथ विराजत, नन्दी ब्रह्मचारी।",
+        "नित उठ दर्शन पावत, महिमा अति भारी॥"
+      ],
+      "n": 7
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय शिव ओंकारा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "त्रिगुणस्वामी जी की आरती जो कोई नर गावे।",
+        "कहत शिवानन्द स्वामी, मनवांछित फल पावे॥"
+      ],
+      "n": 8
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय शिव ओंकारा॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "द्रिक पंचांग",
+      "url": "https://www.drikpanchang.com/lyrics/aarti/lord-shiva/shiva-aarti.html?lang=hi"
+    },
+    {
+      "name": "आरती-संग्रह, गीताप्रेस गोरखपुर",
+      "url": "https://archive.org/details/0153-aarti-sangrah"
+    },
+    {
+      "name": "आरती चालीसा संग्रह, रणधीर प्रकाशन हरिद्वार",
+      "url": "https://archive.org/details/hindi-book-aarti-chalisa-sangrah"
+    },
+    {
+      "name": "आरती संग्रह, आचार्य अखिलेश द्विवेदी, मुंबई",
+      "url": "https://archive.org/details/m_20240804_20240804_0748"
+    },
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/shri-shiv-shankar-bholenath"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Signed by Shivanand Swami. Second line of the अक्षमाला verse is also sung 'चन्दन मृगमद सोहै, भाले शशिधारी'. 'प्रणवाक्षर में शोभित' (Gita Press, Haridwar) for the site's 'प्रणवाक्षर मध्ये'. Three later verses found only on websites (लक्ष्मी व सावित्री; पर्वत सोहैं पार्वती; जटा में गंग) are left out; the printed books do not have them."
+}

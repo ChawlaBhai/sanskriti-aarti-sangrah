@@ -1,0 +1,130 @@
+{
+  "id": "gayatri-aarti",
+  "kind": "aarti",
+  "god": "gayatri",
+  "also": [],
+  "title": "आरती श्री गायत्री जी की",
+  "title_en": "Aarti Shri Gayatri Ji Ki",
+  "alt": [
+    "गायत्री माता की आरती",
+    "gayatri mata aarti"
+  ],
+  "lang": "hi",
+  "author": "",
+  "rank": 2,
+  "about": "यह वेदों की माता गायत्री जी की आरती है। इसमें कहा गया है कि असली आरती ज्ञान के दीप और श्रद्धा की बाती से होती है।",
+  "about_en": "The aarti of Gayatri, mother of the Vedas. The true aarti, it says, is a lamp of knowledge with a wick of faith.",
+  "when": "गायत्री जप और हवन के बाद",
+  "days": [],
+  "festivals": [
+    "गायत्री जयंती"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती श्री गायत्री जी की॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ज्ञान दीप और श्रद्धा की बाती,",
+        "सो भक्ति ही पूर्ति करै जहँ घी की॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती श्री गायत्री जी की॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मानस की शुचि थाल के ऊपर,",
+        "देवी की ज्योति जगै जहँ नीकी॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती श्री गायत्री जी की॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "शुद्ध मनोरथ के जहाँ घंटा,",
+        "बाजैं करैं पूरी आसहु ही की॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती श्री गायत्री जी की॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जाके समक्ष हमें तिहुँ लोक के,",
+        "गद्दी मिलै तबहूँ लगै फीकी॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती श्री गायत्री जी की॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "संकट आवै न पास कबहुँ तिन्हें,",
+        "सम्पदा और सुख की बनै लीकी॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती श्री गायत्री जी की॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "आरती प्रेम सों नेम सों करि,",
+        "ध्यावहिं मूरति ब्रह्म लली की॥"
+      ],
+      "n": 6
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती श्री गायत्री जी की॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "शुभ पंचांग",
+      "url": "https://shubhpanchang.com/hi/aarti/gayatri-mata/aarti-shri-gayatri-ji-ki"
+    },
+    {
+      "name": "आरती चालीसा संग्रह, रणधीर प्रकाशन हरिद्वार",
+      "url": "https://archive.org/details/hindi-book-aarti-chalisa-sangrah"
+    },
+    {
+      "name": "भारतकोश",
+      "url": "https://bharatdiscovery.org/india/गायत्री_माता_की_आरती"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "'ज्ञान दीप' and 'बाजैं करैं पूरी आसहु' follow the Haridwar book and Bharatkosh. The other popular one, 'जयति जय गायत्री माता', was left out because its author could not be settled."
+}

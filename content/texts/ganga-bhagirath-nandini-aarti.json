@@ -1,0 +1,66 @@
+{
+  "id": "ganga-bhagirath-nandini-aarti",
+  "kind": "aarti",
+  "god": "ganga",
+  "also": [],
+  "title": "जय जय भगीरथनन्दिनि",
+  "title_en": "Jai Jai Bhagirath Nandini",
+  "alt": [
+    "तुलसीदास जी की गंगा आरती",
+    "ganga stuti"
+  ],
+  "lang": "braj",
+  "author": "गोस्वामी तुलसीदास",
+  "rank": 3,
+  "about": "यह गोस्वामी तुलसीदास जी की लिखी गंगा जी की वंदना है। इसमें गंगा जी से निर्मल बुद्धि माँगी गई है।",
+  "about_en": "Goswami Tulsidas's praise of Ganga ji, asking her for a pure mind.",
+  "when": "गंगा दशहरा और गंगा पूजा में",
+  "days": [],
+  "festivals": [
+    "गंगा दशहरा"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "जय जय भगीरथनन्दिनि, मुनि-चय-चकोर-चन्दिनि,",
+        "नर-नाग-बिबुध-बन्दिनि, जय जह्नु बालिका।",
+        "विष्णु-पद-सरोजजासि, ईस-सीस पर बिभासि,",
+        "त्रिपथगासि, पुन्यरासि, पाप-छालिका॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बिमल बिपुल बहसि बारि, सीतल त्रयताप-हारि,",
+        "भँवर बर बिभंग-तर तरंग-मालिका।",
+        "पुरजन पूजोपहार सोभित ससि धवल धार,",
+        "भंजन भव-भार, भक्ति-कल्प थालिका॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "निज तट बासी बिहंग, जल-थल-चर पसु-पतंग,",
+        "कीट, जटिल तापस, सब सरिस पालिका।",
+        "तुलसी तव तीर तीर सुमिरत रघुबंस-बीर,",
+        "बिचरत मति देहि मोह-महिष-कालिका॥"
+      ],
+      "n": 3
+    }
+  ],
+  "sources": [
+    {
+      "name": "द्रिक पंचांग",
+      "url": "https://www.drikpanchang.com/lyrics/aarti/ganga-mata/ganga-bhagiratha-nandini-aarti.html?lang=hi"
+    },
+    {
+      "name": "आरती-संग्रह, गीताप्रेस गोरखपुर",
+      "url": "https://archive.org/details/0153-aarti-sangrah"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "From Vinay Patrika; printed as an aarti in Gita Press."
+}

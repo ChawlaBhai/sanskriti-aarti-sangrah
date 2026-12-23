@@ -1,0 +1,77 @@
+{
+  "id": "brahma-aarti",
+  "kind": "aarti",
+  "god": "brahma",
+  "also": [
+    "all",
+    "vishnu"
+  ],
+  "title": "पितु मातु सहायक स्वामी सखा",
+  "title_en": "Pitu Matu Sahayak Swami Sakha",
+  "alt": [
+    "ब्रह्मा जी की आरती",
+    "brahma ji ki aarti"
+  ],
+  "lang": "hi",
+  "author": "प्रताप नारायण मिश्र",
+  "rank": 3,
+  "about": "यह ब्रह्मा जी की आरती और प्रार्थना है। इसमें भगवान को माता, पिता, मित्र और सहारा सब कुछ माना गया है।",
+  "about_en": "A prayer sung as Brahma ji's aarti. God is seen as father, mother, friend and support.",
+  "when": "सुबह की प्रार्थना में",
+  "days": [],
+  "festivals": [],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "पितु मातु सहायक स्वामी सखा, तुम ही एक नाथ हमारे हो।",
+        "जिनके कुछ और आधार नहीं, तिनके तुम ही रखवारे हो॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सब भाँति सदा सुखदायक हो, दुःख निर्गुण नाशन हारे हो।",
+        "प्रतिपाल करो सिगरे जग को, अतिशय करुणा उर धारे हो॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भुलिहैं हम तो तुमको, तुम तो हमरी सुधि नाहिं बिसारे हो।",
+        "उपकारन को कछु अन्त नहीं, छिन ही छिन जो विस्तारे हो॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "महाराज महा महिमा तुम्हरी, मुझसे बिरले बुधवारे हो।",
+        "शुभ शान्ति निकेतन प्रेमनिधि, मन मन्दिर के उजियारे हो॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "इस जीवन के तुम जीवन हो, इन प्राणन के तुम प्यारे हो।",
+        "तुम सों प्रभु पाय 'प्रताप' हरि, केहि के अब और सहारे हो॥"
+      ],
+      "n": 5
+    }
+  ],
+  "sources": [
+    {
+      "name": "द्रिक पंचांग",
+      "url": "https://www.drikpanchang.com/lyrics/aarti/lord-brahma/shri-brahma-aarti.html?lang=hi"
+    },
+    {
+      "name": "आरती चालीसा संग्रह, रणधीर प्रकाशन हरिद्वार",
+      "url": "https://archive.org/details/hindi-book-aarti-chalisa-sangrah"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "By Pratap Narayan Mishra (died 1894). Both sources read 'दुःख निर्गुण नाशन हारे' and 'मुझसे बिरले बुधवारे', which look like old misprints (दुर्गुण; समुझें … बुधिवारे); left as printed, please check a printed book."
+}

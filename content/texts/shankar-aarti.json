@@ -1,0 +1,143 @@
+{
+  "id": "shankar-aarti",
+  "kind": "aarti",
+  "god": "shiv",
+  "also": [],
+  "title": "जयति जयति जग-निवास",
+  "title_en": "Jayati Jayati Jag Nivas",
+  "alt": [
+    "शंकर जी की आरती",
+    "shankar ji ki aarti"
+  ],
+  "lang": "hi",
+  "author": "",
+  "rank": 3,
+  "about": "यह शंकर भगवान की सुंदर आरती है। इसमें उनकी जटा, चंद्रमा, त्रिशूल और दयालु स्वभाव का वर्णन है।",
+  "about_en": "A graceful aarti of Shankar, describing his matted hair, moon, trident and kindness.",
+  "when": "सोमवार और शिवरात्रि को",
+  "days": [
+    1
+  ],
+  "festivals": [
+    "महाशिवरात्रि",
+    "सावन"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जयति जयति जग-निवास, शंकर सुखकारी॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अजर अमर अज अरूप, सत चित आनन्दरूप।",
+        "व्यापक ब्रह्मस्वरूप, भव! भव-भय-हारी॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जयति जयति जग-निवास, शंकर सुखकारी॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "शोभित बिधुबाल भाल, सुरसरिमय जटाजाल।",
+        "तीन नयन अति विशाल, मदन-दहन-कारी॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जयति जयति जग-निवास, शंकर सुखकारी॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भक्तहेतु धरत शूल, करत कठिन शूल फूल।",
+        "हिय की सब हरत हूल अचल शान्तिकारी॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जयति जयति जग-निवास, शंकर सुखकारी॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अमल अरुण चरण कमल सफल करत काम सकल।",
+        "भक्ति-मुक्ति देत विमल, माया-भ्रम-टारी॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जयति जयति जग-निवास, शंकर सुखकारी॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कार्तिकेययुत गणेश, हिमतनया सह महेश।",
+        "राजत कैलास-देश, अकल कलाधारी॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जयति जयति जग-निवास, शंकर सुखकारी॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "भूषण तन भूति ब्याल, मुण्डमाल कर कपाल।",
+        "सिंह-चर्म हस्ति खाल, डमरू कर धारी॥"
+      ],
+      "n": 6
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जयति जयति जग-निवास, शंकर सुखकारी॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अशरण जन नित्य शरण, आशुतोष आर्तिहरण।",
+        "सब बिधि कल्याण-करण जय जय त्रिपुरारी॥"
+      ],
+      "n": 7
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जयति जयति जग-निवास, शंकर सुखकारी॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "द्रिक पंचांग",
+      "url": "https://www.drikpanchang.com/lyrics/aarti/lord-shiva/lord-shankara-aarti.html?lang=hi"
+    },
+    {
+      "name": "आरती-संग्रह, गीताप्रेस गोरखपुर",
+      "url": "https://archive.org/details/0153-aarti-sangrah"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Printed without an author's name by Gita Press ('हियको सब हरत हूल'). The collection's editor wrote some of its unsigned aartis, but this one is not among those traced to him."
+}

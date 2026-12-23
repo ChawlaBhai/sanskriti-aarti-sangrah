@@ -1,0 +1,88 @@
+{
+  "id": "ghalin-lotangan-aarti",
+  "kind": "aarti",
+  "god": "all",
+  "also": [
+    "vitthal",
+    "ganesh",
+    "krishna"
+  ],
+  "title": "घालीन लोटांगण",
+  "title_en": "Ghalin Lotangan",
+  "alt": [
+    "आरती के बाद की प्रार्थना",
+    "ghalin lotangan"
+  ],
+  "lang": "mr",
+  "author": "संत नामदेव और पारंपरिक श्लोक",
+  "rank": 1,
+  "about": "महाराष्ट्र में हर आरती के अंत में यह प्रार्थना गाई जाती है। भक्त अपने स्थान पर घूमकर भगवान को प्रणाम करते हैं।",
+  "about_en": "The prayer that ends every aarti in Maharashtra, sung while turning in place and bowing.",
+  "when": "हर आरती के अंत में",
+  "days": [],
+  "festivals": [
+    "गणेश चतुर्थी"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "घालीन लोटांगण, वंदीन चरण।",
+        "डोळ्यांनी पाहीन रूप तुझे।",
+        "प्रेमे आलिंगन, आनंदे पूजिन।",
+        "भावे ओवाळीन म्हणे नामा॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "त्वमेव माता च पिता त्वमेव।",
+        "त्वमेव बंधुश्च सखा त्वमेव।",
+        "त्वमेव विद्या द्रविणं त्वमेव।",
+        "त्वमेव सर्वं मम देव देव॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कायेन वाचा मनसेंद्रियैर्वा।",
+        "बुद्ध्यात्मना वा प्रकृतिस्वभावात्।",
+        "करोमि यद्यत् सकलं परस्मै।",
+        "नारायणायेति समर्पयामि॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "अच्युतं केशवं रामनारायणं।",
+        "कृष्णदामोदरं वासुदेवं हरिम्।",
+        "श्रीधरं माधवं गोपिकावल्लभं।",
+        "जानकीनायकं रामचंद्रं भजे॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "हरे राम हरे राम, राम राम हरे हरे।",
+        "हरे कृष्ण हरे कृष्ण, कृष्ण कृष्ण हरे हरे॥"
+      ],
+      "n": 5
+    }
+  ],
+  "sources": [
+    {
+      "name": "शुभ पंचांग",
+      "url": "https://shubhpanchang.com/hi/aarti/lord-vishnu/ghalin-lotangan"
+    },
+    {
+      "name": "मराठी आरती संग्रह",
+      "url": "https://archive.org/details/rudrashtadhyayi-gita-press-gorakhpur_20230218"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "First verse by Namdev; then three traditional Sanskrit shlokas and the Hare Rama mantra."
+}

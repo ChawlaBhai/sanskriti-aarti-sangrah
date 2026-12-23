@@ -1,0 +1,109 @@
+{
+  "id": "ganga-aarti",
+  "kind": "aarti",
+  "god": "ganga",
+  "also": [],
+  "title": "ॐ जय गंगे माता",
+  "title_en": "Om Jai Gange Mata",
+  "alt": [
+    "गंगा मैया की आरती",
+    "ganga maiya aarti"
+  ],
+  "lang": "hi",
+  "author": "",
+  "rank": 2,
+  "about": "यह सबके पाप धोने वाली गंगा मैया की आरती है। हरिद्वार और काशी के घाटों पर शाम को यह गाई जाती है।",
+  "about_en": "The aarti of Mother Ganga, who washes away all sins. Sung at dusk on the ghats.",
+  "when": "गंगा स्नान के समय, गंगा दशहरा पर",
+  "days": [],
+  "festivals": [
+    "गंगा दशहरा",
+    "मकर संक्रांति",
+    "कार्तिक पूर्णिमा"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय गंगे माता, श्री जय गंगे माता।",
+        "जो नर तुमको ध्याता, मनवांछित फल पाता॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "चंद्र सी ज्योति तुम्हारी, जल निर्मल आता।",
+        "शरण पड़े जो तेरी, सो नर तर जाता॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय गंगे माता, श्री जय गंगे माता॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पुत्र सगर के तारे, सब जग को ज्ञाता।",
+        "कृपा दृष्टि तुम्हारी, त्रिभुवन सुख दाता॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय गंगे माता, श्री जय गंगे माता॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "एक ही बार जो तेरी, शरणागति आता।",
+        "यम की त्रास मिटा कर, परमगति पाता॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय गंगे माता, श्री जय गंगे माता॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "आरती मातु तुम्हारी, जो जन नित्य गाता।",
+        "दास वही सहज में, मुक्ति को पाता॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय गंगे माता, श्री जय गंगे माता॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/shri-ganga-maiya-ji"
+    },
+    {
+      "name": "आरती चालीसा संग्रह, रणधीर प्रकाशन हरिद्वार",
+      "url": "https://archive.org/details/hindi-book-aarti-chalisa-sangrah"
+    },
+    {
+      "name": "भारतकोश",
+      "url": "https://bharatdiscovery.org/india/गंगा_माता_की_आरती"
+    },
+    {
+      "name": "द्रिक पंचांग",
+      "url": "https://www.drikpanchang.com/lyrics/aarti/ganga-mata/ganga-mata-aarti.html?lang=hi"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Also begins 'मैया जय गंगे माता' on Drik."
+}

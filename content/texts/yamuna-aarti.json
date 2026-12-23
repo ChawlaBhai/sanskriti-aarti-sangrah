@@ -1,0 +1,76 @@
+{
+  "id": "yamuna-aarti",
+  "kind": "aarti",
+  "god": "yamuna",
+  "also": [
+    "krishna"
+  ],
+  "title": "जय कालिंदी, हरिप्रिया जय",
+  "title_en": "Jai Kalindi",
+  "alt": [
+    "यमुना जी की आरती",
+    "यमुना मैया",
+    "yamuna ji ki aarti"
+  ],
+  "lang": "braj",
+  "author": "",
+  "rank": 2,
+  "about": "यह श्री कृष्ण की प्यारी यमुना मैया की आरती है। यमुना जी के नाम लेकर उनकी जय बोली जाती है।",
+  "about_en": "The aarti of Yamuna Maiya, dear to Shri Krishna, hailing her by her many names.",
+  "when": "यमुना छठ और भाई दूज पर",
+  "days": [],
+  "festivals": [
+    "यमुना छठ",
+    "भाई दूज"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "जय कालिंदी, हरिप्रिया जय।",
+        "जय रबि-तनया, तपोमयी जय॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जय श्यामा, अति अभिरामा जय।",
+        "जय सुखदा श्रीहरि रामा जय॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जय ब्रज-मण्डल-वासिनि जय जय।",
+        "जय द्वारकानिवासिनि जय जय॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जय कलि-कलुष-नसावनि जय जय।",
+        "जय यमुने जय पावनि, जय जय॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जय निर्वाण-प्रदायिनि जय जय।",
+        "जय हरि-प्रेम-दायिनि जय जय॥"
+      ],
+      "n": 5
+    }
+  ],
+  "sources": [
+    {
+      "name": "आरती-संग्रह, गीताप्रेस गोरखपुर",
+      "url": "https://archive.org/details/0153-aarti-sangrah"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Only the Gita Press book was found for this one. The site version 'ॐ जय यमुना माता' is signed 'बेचैन', a recent pen-name, and was left out."
+}

@@ -1,0 +1,182 @@
+{
+  "id": "om-jai-jagdish-aarti",
+  "kind": "aarti",
+  "god": "vishnu",
+  "also": [
+    "satyanarayan",
+    "all"
+  ],
+  "title": "ॐ जय जगदीश हरे",
+  "title_en": "Om Jai Jagdish Hare",
+  "alt": [
+    "जय जगदीश हरे",
+    "jagdish ji ki aarti",
+    "om jay jagdish"
+  ],
+  "lang": "hi",
+  "author": "पंडित श्रद्धाराम फिल्लौरी",
+  "rank": 1,
+  "about": "यह भगवान विष्णु की आरती है, जो घर की लगभग हर पूजा के अंत में सब मिलकर गाते हैं। इसे पंडित श्रद्धाराम फिल्लौरी जी ने लिखा था।",
+  "about_en": "The aarti of Lord Vishnu that families sing together at the end of almost every puja. Written by Pandit Shraddharam Phillauri about 1870.",
+  "when": "रोज़ सुबह-शाम की पूजा में, हर पूजा के अंत में",
+  "days": [
+    4
+  ],
+  "festivals": [
+    "सत्यनारायण पूजा",
+    "एकादशी"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जगदीश हरे, स्वामी जय जगदीश हरे।",
+        "भक्त जनों के संकट, क्षण में दूर करे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "जो ध्यावे फल पावे, दुःख बिनसे मन का।",
+        "स्वामी दुःख बिनसे मन का।",
+        "सुख सम्पत्ति घर आवे, कष्ट मिटे तन का॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जगदीश हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "मात-पिता तुम मेरे, शरण गहूँ मैं किसकी।",
+        "स्वामी शरण गहूँ मैं किसकी।",
+        "तुम बिन और न दूजा, आस करूँ जिसकी॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जगदीश हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुम पूरण परमात्मा, तुम अन्तर्यामी।",
+        "स्वामी तुम अन्तर्यामी।",
+        "पारब्रह्म परमेश्वर, तुम सबके स्वामी॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जगदीश हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुम करुणा के सागर, तुम पालन-कर्ता।",
+        "स्वामी तुम पालन-कर्ता।",
+        "मैं मूरख खल कामी, कृपा करो भर्ता॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जगदीश हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुम हो एक अगोचर, सबके प्राणपति।",
+        "स्वामी सबके प्राणपति।",
+        "किस विधि मिलूँ दयामय, तुमको मैं कुमति॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जगदीश हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "दीनबन्धु दुखहर्ता, तुम ठाकुर मेरे।",
+        "स्वामी तुम ठाकुर मेरे।",
+        "अपने हाथ उठाओ, द्वार पड़ा तेरे॥"
+      ],
+      "n": 6
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जगदीश हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "विषय-विकार मिटाओ, पाप हरो देवा।",
+        "स्वामी पाप हरो देवा।",
+        "श्रद्धा-भक्ति बढ़ाओ, सन्तन की सेवा॥"
+      ],
+      "n": 7
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जगदीश हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तन मन धन सब कुछ है तेरा।",
+        "स्वामी सब कुछ है तेरा।",
+        "तेरा तुझको अर्पण, क्या लागे मेरा॥"
+      ],
+      "n": 8
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय जगदीश हरे॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "द्रिक पंचांग",
+      "url": "https://www.drikpanchang.com/lyrics/aarti/lord-narayan/jai-jagdish-aarti.html?lang=hi"
+    },
+    {
+      "name": "आरती-संग्रह, गीताप्रेस गोरखपुर",
+      "url": "https://archive.org/details/0153-aarti-sangrah"
+    },
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/om-jai-jagdish-hare"
+    },
+    {
+      "name": "आरती संग्रह, खेमराज श्रीकृष्णदास",
+      "url": "https://archive.org/details/arti-sangrah-khemraj-publishers"
+    },
+    {
+      "name": "आरती संग्रह, आचार्य अखिलेश द्विवेदी, मुंबई",
+      "url": "https://archive.org/details/m_20240804_20240804_0748"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "Some books close with 'कहत शिवानन्द स्वामी'; that verse belongs to other aartis and is left out. 'तन मन धन' closing is in the Mumbai and Khemraj books. 'मूरख खल कामी' (books) is also sung 'मूरख फलकामी'."
+}

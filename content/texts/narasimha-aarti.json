@@ -1,0 +1,92 @@
+{
+  "id": "narasimha-aarti",
+  "kind": "aarti",
+  "god": "narasimha",
+  "also": [
+    "vishnu"
+  ],
+  "title": "ॐ जय नरसिंह हरे",
+  "title_en": "Om Jai Narsingh Hare",
+  "alt": [
+    "नृसिंह भगवान की आरती",
+    "narsimha aarti"
+  ],
+  "lang": "hi",
+  "author": "",
+  "rank": 2,
+  "about": "यह भक्त प्रह्लाद को बचाने वाले भगवान नरसिंह की आरती है। इसे गाने से डर दूर होता है।",
+  "about_en": "The aarti of Lord Narasimha, who saved his devotee Prahlad. It is sung to drive out fear.",
+  "when": "नरसिंह जयंती पर",
+  "days": [],
+  "festivals": [
+    "नरसिंह जयंती",
+    "होली"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय नरसिंह हरे, प्रभु जय नरसिंह हरे।",
+        "स्तंभ फाड़ प्रभु प्रकटे, स्तंभ फाड़ प्रभु प्रकटे, जन का ताप हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुम हो दीन दयाला, भक्तन हितकारी, प्रभु भक्तन हितकारी।",
+        "अद्भुत रूप बनाकर, अद्भुत रूप बनाकर, प्रकटे भय हारी॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय नरसिंह हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सबके हृदय विदारण, दस्यु जियो मारी, प्रभु दस्यु जियो मारी।",
+        "दास जान अपनायो, दास जान अपनायो, जन पर कृपा करी॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय नरसिंह हरे॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "ब्रह्मा करत आरती, माला पहिनावे, प्रभु माला पहिनावे।",
+        "शिवजी जय जय कहकर, पुष्पन बरसावे॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय नरसिंह हरे॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/narasimha-bhagwan-ki-aarti"
+    },
+    {
+      "name": "द्रिक पंचांग",
+      "url": "https://www.drikpanchang.com/lyrics/aarti/lord-narasimha/om-jai-narsingh-hare.html?lang=hi"
+    },
+    {
+      "name": "आरती संग्रह, आचार्य अखिलेश द्विवेदी, मुंबई",
+      "url": "https://archive.org/details/m_20240804_20240804_0748"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "The three sources agree; 'दस्यु' is printed 'दुस्यु' in all."
+}

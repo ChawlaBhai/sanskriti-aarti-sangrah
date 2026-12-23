@@ -1,0 +1,143 @@
+{
+  "id": "bhairav-aarti",
+  "kind": "aarti",
+  "god": "bhairav",
+  "also": [
+    "shiv"
+  ],
+  "title": "जय भैरव देवा",
+  "title_en": "Jai Bhairav Deva",
+  "alt": [
+    "भैरव जी की आरती",
+    "काल भैरव आरती",
+    "बटुक भैरव आरती",
+    "bhairav baba aarti"
+  ],
+  "lang": "hi",
+  "author": "धरणीधर",
+  "rank": 2,
+  "about": "यह भगवान शिव के रूप भैरव बाबा की आरती है, जो घर की रक्षा करते हैं और डर दूर करते हैं।",
+  "about_en": "The aarti of Bhairav Baba, a form of Shiva who guards the home and removes fear.",
+  "when": "रविवार, मंगलवार और भैरव अष्टमी पर",
+  "days": [
+    0,
+    2,
+    6
+  ],
+  "festivals": [
+    "काल भैरव अष्टमी"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "जय भैरव देवा, प्रभु जय भैरव देवा।",
+        "जय काली और गौरा देवी कृत सेवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुम्ही पाप उद्धारक दुःख सिन्धु तारक।",
+        "भक्तों के सुख कारक भीषण वपु धारक॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय भैरव देवा, प्रभु जय भैरव देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "वाहन श्वान विराजत कर त्रिशूल धारी।",
+        "महिमा अमित तुम्हारी जय जय भयहारी॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय भैरव देवा, प्रभु जय भैरव देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तुम बिन देवा सेवा सफल नहीं होवे।",
+        "चौमुख दीपक दर्शन दुःख खोवे॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय भैरव देवा, प्रभु जय भैरव देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "तेल चटकि दधि मिश्रित भाषावलि तेरी।",
+        "कृपा कीजिये भैरव, करिए नहीं देरी॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय भैरव देवा, प्रभु जय भैरव देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "पाँव घुँघरू बाजत अरु डमरू डमकावत।",
+        "बटुकनाथ बन बालक जन मन हरषावत॥"
+      ],
+      "n": 5
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय भैरव देवा, प्रभु जय भैरव देवा॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "बटुकनाथ जी की आरती जो कोई नर गावे।",
+        "कहे धरणीधर नर मनवांछित फल पावे॥"
+      ],
+      "n": 6
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "जय भैरव देवा, प्रभु जय भैरव देवा॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/shri-bhairav-ji"
+    },
+    {
+      "name": "भारतकोश",
+      "url": "https://bharatdiscovery.org/india/भैरव_जी_की_आरती"
+    },
+    {
+      "name": "आरती चालीसा संग्रह, रणधीर प्रकाशन हरिद्वार",
+      "url": "https://archive.org/details/hindi-book-aarti-chalisa-sangrah"
+    },
+    {
+      "name": "द्रिक पंचांग",
+      "url": "https://www.drikpanchang.com/lyrics/aarti/lord-bhairava/batuka-bhairava-aarti.html?lang=hi"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "The printed book gives 'सुर नर मुनि सब करते प्रभु तुम्हरी सेवा' as the second line, and 'चतुर्वर्तिका दीपक दर्शन दुःख खोवे'. Signed धरणीधर."
+}

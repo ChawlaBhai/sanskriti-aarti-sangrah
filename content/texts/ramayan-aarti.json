@@ -1,0 +1,119 @@
+{
+  "id": "ramayan-aarti",
+  "kind": "aarti",
+  "god": "ram",
+  "also": [
+    "sita",
+    "hanuman"
+  ],
+  "title": "आरती श्री रामायण जी की",
+  "title_en": "Aarti Shri Ramayan Ji Ki",
+  "alt": [
+    "रामायण जी की आरती",
+    "रामचरितमानस आरती",
+    "ramayan aarti"
+  ],
+  "lang": "awa",
+  "author": "परंपरागत",
+  "rank": 1,
+  "about": "यह श्री रामचरितमानस की आरती है। रामायण पाठ या सुंदरकांड पूरा होने पर इसे गाते हैं।",
+  "about_en": "The aarti of the holy Ramcharitmanas, sung when a Ramayan or Sundarkand reading is complete.",
+  "when": "रामायण और सुंदरकांड के पाठ के बाद",
+  "days": [],
+  "festivals": [
+    "रामनवमी"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती श्री रामायण जी की।",
+        "कीरति कलित ललित सिय पी की॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "गावत ब्रह्मादिक मुनि नारद।",
+        "बाल्मीकि बिग्यान बिसारद॥",
+        "शुक सनकादिक शेष अरु शारद।",
+        "बरनि पवनसुत कीरति नीकी॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती श्री रामायण जी की॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "गावत बेद पुरान अष्टदस।",
+        "छओं शास्त्र सब ग्रंथन को रस॥",
+        "मुनि जन धन संतन को सरबस।",
+        "सार अंश सम्मत सब ही की॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती श्री रामायण जी की॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "गावत संतत शंभु भवानी।",
+        "अरु घटसंभव मुनि बिग्यानी॥",
+        "ब्यास आदि कबिबर्ज बखानी।",
+        "कागभुशुंडि गरुड़ के ही की॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती श्री रामायण जी की॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कलिमल हरनि बिषय रस फीकी।",
+        "सुभग सिंगार मुक्ति जुबती की॥",
+        "दलनि रोग भव मूरि अमी की।",
+        "तात मातु सब बिधि तुलसी की॥"
+      ],
+      "n": 4
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "आरती श्री रामायण जी की॥"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "भक्ति भारत",
+      "url": "https://www.bhaktibharat.com/aarti/shri-ramayan-ji"
+    },
+    {
+      "name": "भारतकोश",
+      "url": "https://bharatdiscovery.org/india/रामायण_जी_की_आरती"
+    },
+    {
+      "name": "आरती चालीसा संग्रह, रणधीर प्रकाशन हरिद्वार",
+      "url": "https://archive.org/details/hindi-book-aarti-chalisa-sangrah"
+    },
+    {
+      "name": "आरती संग्रह, आचार्य अखिलेश द्विवेदी, मुंबई",
+      "url": "https://archive.org/details/m_20240804_20240804_0748"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "'संतन को सरबस' as in the printed books; Bhakti Bharat's 'संतान' is a misprint. Printed at the end of the Ramcharitmanas."
+}

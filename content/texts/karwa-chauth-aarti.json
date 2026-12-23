@@ -1,0 +1,82 @@
+{
+  "id": "karwa-chauth-aarti",
+  "kind": "aarti",
+  "god": "parvati",
+  "also": [],
+  "title": "ॐ जय करवा मैया",
+  "title_en": "Om Jai Karwa Maiya",
+  "alt": [
+    "करवा माता की आरती",
+    "करवा चौथ की आरती",
+    "karwa chauth aarti"
+  ],
+  "lang": "hi",
+  "author": "",
+  "rank": 2,
+  "about": "यह करवा चौथ के व्रत की आरती है। सुहागिनें कथा सुनने के बाद पति की लंबी उम्र के लिए इसे गाती हैं।",
+  "about_en": "The Karwa Chauth aarti, sung by married women after the katha for their husbands' long life.",
+  "when": "करवा चौथ की कथा के बाद",
+  "days": [],
+  "festivals": [
+    "करवा चौथ"
+  ],
+  "sections": [
+    {
+      "type": "refrain",
+      "lines": [
+        "ॐ जय करवा मैया,",
+        "माता जय करवा मैया।",
+        "जो व्रत करे तुम्हारा,",
+        "पार करो नैया॥"
+      ]
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "सब जग की हो माता,",
+        "तुम हो रुद्राणी।",
+        "यश तुम्हारा गावत,",
+        "जग के सब प्राणी॥"
+      ],
+      "n": 1
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "कार्तिक कृष्ण चतुर्थी,",
+        "जो नारी व्रत करती।",
+        "दीर्घायु पति होवे,",
+        "दुख सारे हरती॥"
+      ],
+      "n": 2
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "होय सुहागिन नारी,",
+        "सुख सम्पत्ति पावे।",
+        "गणपति जी बड़े दयालु,",
+        "विघ्न सभी नाशे॥"
+      ],
+      "n": 3
+    },
+    {
+      "type": "verse",
+      "lines": [
+        "करवा मैया की आरती,",
+        "व्रत कर जो गावे।",
+        "व्रत हो जाता पूरन,",
+        "सब विधि सुख पावे॥"
+      ],
+      "n": 4
+    }
+  ],
+  "sources": [
+    {
+      "name": "वेबदुनिया",
+      "url": "https://hindi.webdunia.com/aarti-chalisa/karva-chauth-mata-ki-aarti-125100800070_1.html"
+    }
+  ],
+  "checked": "one-source",
+  "notes": "Compared on two pages of the same website only. Author and age unknown."
+}
