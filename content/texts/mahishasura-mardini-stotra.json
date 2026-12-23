@@ -1,0 +1,300 @@
+{
+ "id": "mahishasura-mardini-stotra",
+ "kind": "stotra",
+ "god": "durga",
+ "title": "महिषासुरमर्दिनि स्तोत्रम् (अयि गिरिनन्दिनि)",
+ "title_en": "Mahishasura Mardini Stotra (Aigiri Nandini)",
+ "alt": [
+  "aigiri nandini",
+  "ayi giri nandini",
+  "aigiri nandini nanditha medini",
+  "mahishasur mardini"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "जय जय हे महिषासुरमर्दिनि की धुन वाला जोशीला स्तोत्र। माँ दुर्गा के बल, रूप और दया का गुणगान है।",
+ "about_en": "The stirring hymn with the refrain Jaya Jaya He Mahishasura Mardini. It praises Mother Durga's strength, beauty and mercy.",
+ "when": "नवरात्रि और दुर्गा पूजा में",
+ "days": [],
+ "festivals": [
+  "navratri",
+  "durga-puja"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अयि गिरिनन्दिनि नन्दितमेदिनि विश्वविनोदिनि नन्दिनुते",
+    "गिरिवरविन्ध्यशिरोधिनिवासिनि विष्णुविलासिनि जिष्णुनुते ।",
+    "भगवति हे शितिकण्ठकुटुम्बिनि भूरिकुटुम्बिनि भूरिकृते",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 1,
+   "meaning": "हे हिमालय की बेटी, धरती को आनंद देने वाली, सारे जगत को हर्ष से भरने वाली, नंदी जिनकी स्तुति करते हैं। हे विंध्य पर्वत की चोटी पर रहने वाली, विष्णु को प्रसन्न करने वाली, इंद्र जिनकी स्तुति करते हैं। हे नीलकंठ शिव की गृहिणी, सारा जगत जिनका परिवार है। हे महिषासुर को मारने वाली, सुंदर जटा वाली, पर्वत की बेटी, आपकी जय हो, जय हो।",
+   "meaning_en": "O daughter of the mountain, who gladden the earth and delight the world, praised by Nandi. You live on the peak of the Vindhya, you please Vishnu and Indra praises you. Wife of blue-throated Shiv, the whole world is your family. Victory, victory to you, slayer of Mahishasur, with lovely braided hair, daughter of the mountain."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सुरवरवर्षिणि दुर्धरधर्षिणि दुर्मुखमर्षिणि हर्षरते",
+    "त्रिभुवनपोषिणि शङ्करतोषिणि किल्बिषमोषिणि घोषरते ।",
+    "दनुजनिरोषिणि दितिसुतरोषिणि दुर्मदशोषिणि सिन्धुसुते",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 2,
+   "meaning": "देवताओं पर वर बरसाने वाली, दुर्धर और दुर्मुख दैत्यों को दबाने वाली, सदा हर्ष में रहने वाली। तीनों लोकों को पालने वाली, शिवजी को प्रसन्न करने वाली, पाप हरने वाली, जयघोष में मगन रहने वाली। दानवों पर क्रोध करने वाली, दुष्टों का घमंड सुखा देने वाली, सागर की बेटी, आपकी जय हो।",
+   "meaning_en": "You shower boons on the gods, you crush the demons Durdhar and Durmukh, you rejoice in joy. You feed the three worlds, please Shiv, remove sin and love the sound of victory. You are angry with the demons and dry up the pride of the wicked, daughter of the ocean. Victory to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अयि जगदम्ब मदम्ब कदम्बवनप्रियवासिनि हासरते",
+    "शिखरिशिरोमणितुङ्गहिमालयशृङ्गनिजालयमध्यगते ।",
+    "मधुमधुरे मधुकैटभगञ्जिनि कैटभभञ्जिनि रासरते",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 3,
+   "meaning": "हे जगत की माँ, हे मेरी माँ, कदंब के वन में प्रेम से रहने वाली, हँसी में मगन, ऊँचे हिमालय की चोटी पर अपने घर में रहने वाली। शहद जैसी मीठी, मधु और कैटभ का नाश करने वाली, रास में रमने वाली, आपकी जय हो।",
+   "meaning_en": "Mother of the world, my mother, who love to live in the kadamba forest and love to laugh, whose home is on the high peak of the Himalaya. Sweet as honey, destroyer of Madhu and Kaitabh, who delight in dance. Victory to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अयि शतखण्ड विखण्डितरुण्ड वितुण्डितशुण्ड गजाधिपते",
+    "रिपुगजगण्ड विदारणचण्ड पराक्रमशुण्ड मृगाधिपते ।",
+    "निजभुजदण्ड निपातितखण्डविपातितमुण्डभटाधिपते",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 4,
+   "meaning": "शत्रु के हाथियों की सूँड़ और सिर के सौ टुकड़े करने वाली, जिनका सिंह शत्रु के हाथियों के मस्तक चीर डालता है, जो अपनी भुजाओं से दैत्य सेनापतियों के सिर गिरा देती हैं, आपकी जय हो।",
+   "meaning_en": "You cut the enemy's lordly elephants into a hundred pieces, trunk and head. Your lion, fierce in strength, tears open their temples. With your own arms you bring down the heads of the demon captains. Victory to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अयि रणदुर्मद शत्रुवधोदित दुर्धरनिर्जर शक्तिभृते",
+    "चतुरविचारधुरीण महाशिव दूतकृत प्रमथाधिपते ।",
+    "दुरितदुरीहदुराशयदुर्मतिदानवदूतकृतान्तमते",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 5,
+   "meaning": "युद्ध में मतवाले शत्रुओं को मारने के लिए कभी न घटने वाली शक्ति धारण करने वाली। चतुर विचार वाले, गणों के स्वामी महादेव को अपना दूत बनाने वाली। बुरी नीयत वाले दानव के दूत का अंत करने वाली, आपकी जय हो।",
+   "meaning_en": "To kill enemies drunk with war you hold power that never fades. You made Shiv himself, wise in counsel and lord of the ganas, your messenger. You ended the messenger of the evil-minded demon. Victory to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अयि शरणागतवैरिवधूवर वीरवराभयदायकरे",
+    "त्रिभुवन मस्तक शूलविरोधिशिरोधिकृतामल शूलकरे ।",
+    "दुमिदुमितामर दुन्दुभिनाद महो मुखरीकृत तिग्मकरे",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 6,
+   "meaning": "शरण में आई शत्रुओं की पत्नियों के वीर पतियों को भी अभय देने वाली। तीनों लोकों को सताने वालों के सिर पर त्रिशूल चलाने वाली। देवताओं के नगाड़ों की दुम दुम से दिशाओं को गुँजाने वाली, आपकी जय हो।",
+   "meaning_en": "You give safety even to the brave husbands of enemy wives who come to you for shelter. You set your trident on the heads of those who torment the three worlds. The drums of the gods sound dum dum for you and fill every side. Victory to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अयि निजहुङ्कृतिमात्र निराकृत धूम्रविलोचन धूम्रशते",
+    "समरविशोषित शोणितबीज समुद्भवशोणित बीजलते ।",
+    "शिव शिव शुम्भ निशुम्भ महाहव तर्पित भूत पिशाचरते",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 7,
+   "meaning": "अपनी हुंकार से ही धूम्रलोचन को सौ टुकड़ों के धुएँ में उड़ा देने वाली। युद्ध में रक्तबीज के खून से उपजे दैत्यों को सुखा देने वाली। शुंभ और निशुंभ के महायुद्ध से शिव के भूत पिशाचों को तृप्त करने वाली, आपकी जय हो।",
+   "meaning_en": "With only the sound Hum you blew Dhumralochan away in smoke. In battle you dried up the demons who sprang from Raktabij's blood. In the great war with Shumbh and Nishumbh you satisfied Shiv's ghosts and spirits. Victory to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "धनुरनुसङ्ग रणक्षणसङ्ग परिस्फुरदङ्ग नटत्कटके",
+    "कनक पिशङ्गपृषत्कनिषङ्गरसद्भट शृङ्ग हतावटुके ।",
+    "कृतचतुरङ्ग बलक्षितिरङ्ग घटद्बहुरङ्ग रटद्बटुके",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 8,
+   "meaning": "युद्ध के समय धनुष सँभालते हुए जिनके अंग चमकते हैं और कंगन नाचते हैं। जिनके सुनहरे बाणों और तरकस से शत्रु के योद्धा गिरते हैं। जो चारों अंगों वाली सेना को रणभूमि में खेल की तरह बिखेर देती हैं, आपकी जय हो।",
+   "meaning_en": "In battle, as you hold your bow, your limbs flash and your bangles dance. Your golden arrows and quiver bring down shouting warriors. You scatter the fourfold army on the field as though on a stage. Victory to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सुरललना ततथेयि तथेयि कृताभिनयोदर नृत्यरते",
+    "कृत कुकुथः कुकुथो गडदादिकताल कुतूहल गानरते ।",
+    "धुधुकुट धुक्कुट धिन्धिमित ध्वनि धीर मृदङ्ग निनादरते",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 9,
+   "meaning": "देवलोक की नारियों के ता थेई के नाच में मगन रहने वाली। कुकुथ और गडद जैसे तालों के गान में रमने वाली। मृदंग की गहरी धुधुकुट धिंधिमि ध्वनि में डूबी रहने वाली, आपकी जय हो।",
+   "meaning_en": "You love the ta-theyi dance of the heavenly women. You enjoy songs set to many playful beats. You are lost in the deep dhudhukuta dhindhimi of the mridang drum. Victory to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "जय जय जप्य जये जय शब्दपरस्तुति तत्पर विश्वनुते",
+    "झण झण झिञ्झिमि झिङ्कृतनूपुर शिञ्जितमोहित भूतपते ।",
+    "नटितनटार्ध नटीनटनायक नाटितनाट्य सुगानरते",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 10,
+   "meaning": "जय जय के शब्दों से सारा जगत जिनकी स्तुति में लगा है। जिनके नूपुर की झन झन से भूतनाथ शिव मोहित हो जाते हैं। जो नटराज के साथ आधे अंग में नाचती हैं और सुंदर गान में मगन रहती हैं, आपकी जय हो।",
+   "meaning_en": "The whole world is busy praising you with cries of victory. The jhan-jhan of your anklets charms Shiv, lord of spirits. You share half the body of the great dancer and delight in his dance and song. Victory to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अयि सुमनः सुमनः सुमनः सुमनः सुमनोहर कान्तियुते",
+    "श्रित रजनी रजनी रजनी रजनी रजनीकर वक्त्रवृते ।",
+    "सुनयन विभ्रमर भ्रमर भ्रमर भ्रमर भ्रमराधिपते",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 11,
+   "meaning": "फूल जैसे सुंदर मन वाली, फूलों से भी मनोहर शोभा वाली। चाँदनी रात जैसी, चाँद जैसे मुख वाली। जिनकी सुंदर आँखें भौंरों को भी लजाती हैं, आपकी जय हो।",
+   "meaning_en": "Your mind is lovely as a flower and your glow lovelier than flowers. You are like a moonlit night, your face like the moon. Your beautiful eyes put the bees to shame. Victory to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सहित महाहव मल्लमतल्लिक मल्लित रल्लक मल्लरते",
+    "विरचित वल्लिक पल्लिक मल्लिक भिल्लिक भिल्लिक वर्ग वृते ।",
+    "सितकृत फुल्लसमुल्लसितारुण तल्लज पल्लव सल्ललिते",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 12,
+   "meaning": "महायुद्ध में बड़े बड़े योद्धाओं से भिड़ने में आनंद लेने वाली। बेलों, चमेली और भीलनियों के समूह से घिरी रहने वाली। खिले हुए लाल कोमल पत्तों जैसी सुंदर, आपकी जय हो।",
+   "meaning_en": "You take joy in meeting great champions in mighty battle. You are surrounded by vines, jasmine and groups of forest women. You are lovely as fresh, red, opening leaves. Victory to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अविरलगण्डगलन्मदमेदुर मत्तमतङ्गज राजपते",
+    "त्रिभुवनभूषणभूतकलानिधि रूपपयोनिधि राजसुते ।",
+    "अयि सुदतीजन लालसमानस मोहनमन्मथ राजसुते",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 13,
+   "meaning": "मस्त हाथी जैसी राजसी चाल वाली। तीनों लोकों का गहना, कलाओं और रूप का सागर, राजकुमारी। सुंदर स्त्रियों के भी मन को मोहने वाली, आपकी जय हो।",
+   "meaning_en": "You walk with the majesty of a great elephant in his pride. Jewel of the three worlds, ocean of art and beauty, daughter of a king. You charm even the hearts of lovely women. Victory to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कमलदलामल कोमलकान्ति कलाकलितामल भाललते",
+    "सकलविलासकलानिलय क्रमकेलिचलत्कलहंसकुले ।",
+    "अलिकुल सङ्कुल कुवलय मण्डल मौलिमिलद्बकुलालि कुले",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 14,
+   "meaning": "जिनका माथा कमल की पंखुड़ी जैसा कोमल और उजला है। जिनकी चाल हंसों के झुंड जैसी मनोहर है। जिनकी चोटी के फूलों पर भौंरों के झुंड मँडराते हैं, आपकी जय हो।",
+   "meaning_en": "Your forehead is clear and soft as a lotus petal. Your graceful step is like a line of swans. Bees crowd around the lotus and bakul flowers in your hair. Victory to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "करमुरलीरववीजितकूजित लज्जितकोकिल मञ्जुमते",
+    "मिलित पुलिन्द मनोहर गुञ्जित रञ्जितशैल निकुञ्जगते ।",
+    "निजगुणभूत महाशबरीगण सद्गुणसम्भृत केलितले",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 15,
+   "meaning": "जिनकी बाँसुरी जैसी मीठी बोली से कोयल भी लजा जाती है। जो भीलों के मीठे गीतों से गूँजते पहाड़ी कुंजों में घूमती हैं। जो अपनी गुणवान भीलनी सखियों के साथ खेलती हैं, आपकी जय हो।",
+   "meaning_en": "Your voice, like a flute, puts the cuckoo to shame. You wander in mountain groves that ring with the songs of the forest people. You play with your good forest companions. Victory to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कटितटपीत दुकूलविचित्र मयूखतिरस्कृत चन्द्ररुचे",
+    "प्रणतसुरासुर मौलिमणिस्फुरदंशुलसन्नख चन्द्ररुचे ।",
+    "जितकनकाचल मौलिपदोर्जित निर्भरकुञ्जर कुम्भकुचे",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 16,
+   "meaning": "कमर के पीले रेशमी वस्त्र की चमक से चाँद को भी फीका करने वाली। प्रणाम करते देवताओं और असुरों के मुकुट की मणियों से जिनके पैर के नख चाँद जैसे चमकते हैं। जिनका रूप सोने के पर्वत से भी बढ़कर है, आपकी जय हो।",
+   "meaning_en": "The glow of the yellow silk at your waist dims the moon. Your toenails shine like moons in the light of crown jewels, as gods and demons bow. Your form surpasses the golden mountain. Victory to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "विजित सहस्रकरैक सहस्रकरैक सहस्रकरैकनुते",
+    "कृत सुरतारक सङ्गरतारक सङ्गरतारक सूनुसुते ।",
+    "सुरथसमाधि समानसमाधि समाधिसमाधि सुजातरते",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 17,
+   "meaning": "हज़ार हाथों वाले असुर को अपने हाथों से जीतने वाली, हज़ार किरणों वाले सूर्य भी जिनकी स्तुति करते हैं। तारकासुर को मारने वाले कार्तिकेय की माता। राजा सुरथ और समाधि वैश्य की भक्ति से प्रसन्न होने वाली, आपकी जय हो।",
+   "meaning_en": "With your hands you defeated the thousand-armed demon, and the thousand-rayed sun praises you. Mother of Kartikeya, who saved the gods by fighting Tarak. You were pleased by the deep devotion of King Suratha and the merchant Samadhi. Victory to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पदकमलं करुणानिलये वरिवस्यति योऽनुदिनं स शिवे",
+    "अयि कमले कमलानिलये कमलानिलयः स कथं न भवेत् ।",
+    "तव पदमेव परं पदमित्यनुशीलयतो मम किं न शिवे",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 18,
+   "meaning": "हे दया की घर, हे कल्याणी, जो रोज़ आपके चरण कमलों की सेवा करता है, हे कमल में रहने वाली, वह लक्ष्मी का घर कैसे न बन जाए। आपके चरण ही सबसे ऊँचा धाम हैं, ऐसा मानने वाले मुझे क्या नहीं मिलेगा। आपकी जय हो।",
+   "meaning_en": "O home of mercy, whoever serves your lotus feet every day, O lotus-dweller, how could he not become a home of fortune? For me, who hold your feet as the highest place, what could be lacking? Victory to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कनकलसत्कल सिन्धुजलैरनुसिञ्चिनुते गुणरङ्गभुवं",
+    "भजति स किं न शचीकुचकुम्भ तटीपरिरम्भ सुखानुभवम् ।",
+    "तव चरणं शरणं करवाणि नतामरवाणि निवासि शिवं",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 19,
+   "meaning": "जो आपके गुणों से भरे आँगन को सुनहरे कलश के नदी जल से सींचता है, वह इंद्र जैसा सुख क्यों न पाए। हे वाणी में बसने वाली, देवता जिनके आगे झुकते हैं, मैं आपके कल्याणकारी चरणों की शरण लेता हूँ। आपकी जय हो।",
+   "meaning_en": "One who washes your courtyard with river water from a shining golden jar, how would he not enjoy the happiness of Indra himself? I take shelter at your feet, home of all good, you who live in speech, before whom the gods bow. Victory to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तव विमलेन्दुकुलं वदनेन्दुमलं सकलं ननु कूलयते",
+    "किमु पुरुहूत पुरीन्दुमुखी सुमुखीभिरसौ विमुखीक्रियते ।",
+    "मम तु मतं शिवनामधने भवती कृपया किमुत क्रियते",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 20,
+   "meaning": "जो आपके निर्मल चाँद जैसे मुख का ध्यान करता है, उससे इंद्रपुरी की चंद्रमुखी सुंदरियाँ भी क्यों मुँह मोड़ेंगी। हे शिव नाम को अपना धन मानने वाली, मेरा तो विश्वास है कि आपकी कृपा से कुछ भी मिल सकता है। आपकी जय हो।",
+   "meaning_en": "One who holds your spotless moon-like face in mind, would even the moon-faced beauties of Indra's city turn from him? You whose wealth is the name of Shiv, I believe that by your grace anything can be. Victory to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अयि मयि दीनदयालुतया कृपयैव त्वया भवितव्यमुमे",
+    "अयि जगतो जननी कृपयासि यथासि तथानुमितासिरते ।",
+    "यदुचितमत्र भवत्युररि कुरुतादुरुतापमपाकुरु ते",
+    "जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥"
+   ],
+   "n": 21,
+   "meaning": "हे उमा, आप दीनों पर दया करती हैं, मुझ पर भी कृपा कीजिए। आप दया के कारण ही जगत की माता हैं, मैं भी आपको अपनी माता मानता हूँ। अब जो आपको ठीक लगे वही कीजिए और मेरा भारी दुख दूर कीजिए। आपकी जय हो।",
+   "meaning_en": "O Uma, you are kind to the poor, be kind to me too. In your mercy you are mother of the world, and so I hold you as mine. Do what seems right to you here, and take away my heavy pain. Victory to you."
+  },
+  {
+   "type": "para",
+   "label": "समाप्ति",
+   "lines": [
+    "इति श्रीमहिषासुरमर्दिनिस्तोत्रं सम्पूर्णम् ॥"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "स्तोत्रनिधि (stotranidhi.com)",
+   "url": "https://stotranidhi.com/hi/mahishasuramardini-stotram-in-sanskrit/"
+  },
+  {
+   "name": "भक्तिभारत (bhaktibharat.com)",
+   "url": "https://www.bhaktibharat.com/mantra/mahishasura-mardini-stotram"
+  },
+  {
+   "name": "स्तोत्रसङ्ग्रहः (stotrasamhita, GitHub)",
+   "url": "https://github.com/stotrasamhita/stotra-sangrahah/blob/master/stotras/shakti/MahishasuramardiniStotram.tex"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Traditionally credited to Adi Shankaracharya. This text is sung with many small differences. Verse 2: किल्बिषमोषिणि घोषरते follows two sources against one (कल्मषमोषिणि घोररते). Verse 10: झण झण झिञ्झिमि झिङ्कृत is the commonly sung form, two sources have भण भण भिञ्जिमि भिङ्कृत. Verse 14: मौलिमिलद्बकुलालि for मिलद्भकुलालि. Verse 21: अनुमितासि for अनुभितासि. One source does not have verse 9."
+}

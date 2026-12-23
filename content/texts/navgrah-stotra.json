@@ -1,0 +1,178 @@
+{
+ "id": "navgrah-stotra",
+ "kind": "stotra",
+ "god": "navgrah",
+ "also": [
+  "surya",
+  "chandra",
+  "mangal",
+  "budh",
+  "brihaspati",
+  "shukra",
+  "shani",
+  "rahu",
+  "ketu"
+ ],
+ "title": "नवग्रह स्तोत्रम्",
+ "title_en": "Navgrah Stotra",
+ "alt": [
+  "japa kusuma sankasham",
+  "navagraha stotram"
+ ],
+ "lang": "sa",
+ "author": "महर्षि व्यास",
+ "rank": 1,
+ "about": "व्यास जी का रचा नौ ग्रहों को प्रणाम। हर ग्रह का एक श्लोक है, इसलिए ग्रह शांति के लिए सबसे सरल पाठ यही है।",
+ "about_en": "Vyasa's salutation to the nine grahas, one verse for each. It is the simplest prayer for peace from the planets.",
+ "when": "रोज़ सुबह स्नान के बाद, या ग्रह शांति की पूजा में",
+ "days": [],
+ "festivals": [],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "जपाकुसुमसङ्काशं काश्यपेयं महाद्युतिम्।",
+    "तमोऽरिं सर्वपापघ्नं प्रणतोऽस्मि दिवाकरम्॥"
+   ],
+   "n": 1,
+   "label": "सूर्य",
+   "meaning": "गुड़हल के फूल जैसे लाल, कश्यप के पुत्र, महान तेज वाले, अंधकार के शत्रु और सब पाप मिटाने वाले सूर्यदेव को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to the Sun, red as the hibiscus flower, son of Kashyap, of great brightness, enemy of darkness, destroyer of all sins."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "दधिशङ्खतुषाराभं क्षीरोदार्णवसम्भवम्।",
+    "नमामि शशिनं सोमं शम्भोर्मुकुटभूषणम्॥"
+   ],
+   "n": 2,
+   "label": "चन्द्र",
+   "meaning": "दही, शंख और ओस जैसे सफ़ेद, क्षीरसागर से निकले, शिवजी के मुकुट के आभूषण चंद्रदेव को मैं नमन करता हूँ।",
+   "meaning_en": "I bow to the Moon, white as curd, conch and dew, born from the ocean of milk, the ornament on Shiv's crown."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "धरणीगर्भसम्भूतं विद्युत्कान्तिसमप्रभम्।",
+    "कुमारं शक्तिहस्तं तं मङ्गलं प्रणमाम्यहम्॥"
+   ],
+   "n": 3,
+   "label": "मङ्गल",
+   "meaning": "धरती के गर्भ से जन्मे, बिजली जैसे चमकते, हाथ में शक्ति लिए कुमार मंगल को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Mangal, born of the earth, bright as lightning, the youth who holds a spear."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "प्रियङ्गुकलिकाश्यामं रूपेणाप्रतिमं बुधम्।",
+    "सौम्यं सौम्यगुणोपेतं तं बुधं प्रणमाम्यहम्॥"
+   ],
+   "n": 4,
+   "label": "बुध",
+   "meaning": "प्रियंगु की कली जैसे साँवले, रूप में बेजोड़, शांत और अच्छे गुणों वाले बुध को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Budh, dark as the priyangu bud, matchless in beauty, gentle and full of gentle virtues."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "देवानां च ऋषीणां च गुरुं काञ्चनसन्निभम्।",
+    "बुद्धिभूतं त्रिलोकेशं तं नमामि बृहस्पतिम्॥"
+   ],
+   "n": 5,
+   "label": "बृहस्पति",
+   "meaning": "देवताओं और ऋषियों के गुरु, सोने जैसे चमकते, बुद्धि के रूप, तीनों लोकों के स्वामी बृहस्पति को मैं नमन करता हूँ।",
+   "meaning_en": "I bow to Brihaspati, teacher of gods and sages, shining like gold, wisdom itself, lord of the three worlds."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "हिमकुन्दमृणालाभं दैत्यानां परमं गुरुम्।",
+    "सर्वशास्त्रप्रवक्तारं भार्गवं प्रणमाम्यहम्॥"
+   ],
+   "n": 6,
+   "label": "शुक्र",
+   "meaning": "बर्फ़, कुंद के फूल और कमल की डंडी जैसे सफ़ेद, दैत्यों के परम गुरु, सब शास्त्रों को समझाने वाले भार्गव शुक्र को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Shukra, son of Bhrigu, white as snow, jasmine and lotus stalk, the great teacher of the daityas, who explains all the scriptures."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नीलाञ्जनसमाभासं रविपुत्रं यमाग्रजम्।",
+    "छायामार्ताण्डसम्भूतं तं नमामि शनैश्चरम्॥"
+   ],
+   "n": 7,
+   "label": "शनि",
+   "meaning": "नीले काजल जैसे रंग वाले, सूर्य के पुत्र, यम के बड़े भाई, छाया और सूर्य से जन्मे शनिदेव को मैं नमन करता हूँ।",
+   "meaning_en": "I bow to Shani, dark blue like collyrium, son of the Sun, elder brother of Yama, born of Chhaya and Martanda."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अर्धकायं महावीर्यं चन्द्रादित्यविमर्दनम्।",
+    "सिंहिकागर्भसम्भूतं तं राहुं प्रणमाम्यहम्॥"
+   ],
+   "n": 8,
+   "label": "राहु",
+   "meaning": "आधे शरीर वाले, बड़े पराक्रमी, चंद्रमा और सूर्य को भी सताने वाले, सिंहिका के पुत्र राहु को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Rahu, half-bodied, of great strength, who troubles even the Moon and Sun, born of Simhika."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पलाशपुष्पसङ्काशं तारकाग्रहमस्तकम्।",
+    "रौद्रं रौद्रात्मकं घोरं तं केतुं प्रणमाम्यहम्॥"
+   ],
+   "n": 9,
+   "label": "केतु",
+   "meaning": "पलाश के फूल जैसे रंग वाले, तारों और ग्रहों में प्रमुख, रौद्र और भयंकर केतु को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Ketu, coloured like the palash flower, chief among stars and planets, fierce, of fierce nature and terrible."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "इति व्यासमुखोद्गीतं यः पठेत् सुसमाहितः।",
+    "दिवा वा यदि वा रात्रौ विघ्नशान्तिर्भविष्यति॥"
+   ],
+   "n": 10,
+   "label": "फलश्रुतिः",
+   "meaning": "व्यास जी के मुख से निकला यह स्तोत्र जो मन लगाकर दिन या रात में पढ़ता है, उसके विघ्न शांत हो जाते हैं।",
+   "meaning_en": "One who recites with a steady mind, by day or by night, this hymn sung by Vyasa finds his obstacles calmed."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नरनारीनृपाणां च भवेद्दुःस्वप्ननाशनम्।",
+    "ऐश्वर्यमतुलं तेषामारोग्यं पुष्टिवर्धनम्॥"
+   ],
+   "n": 11,
+   "meaning": "स्त्री, पुरुष और राजाओं के बुरे सपने मिटते हैं और उन्हें बड़ा ऐश्वर्य, अच्छी सेहत और बल मिलता है।",
+   "meaning_en": "For women, men and kings it destroys bad dreams and brings great prosperity, good health and strength."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ग्रहनक्षत्रजाः पीडास्तस्कराग्निसमुद्भवाः।",
+    "ताः सर्वाः प्रशमं यान्ति व्यासो ब्रूते न संशयः॥"
+   ],
+   "n": 12,
+   "meaning": "ग्रह, नक्षत्र, चोर और आग से होने वाली सब पीड़ाएँ शांत हो जाती हैं। व्यास जी कहते हैं, इसमें संदेह नहीं।",
+   "meaning_en": "All troubles that come from planets, stars, thieves and fire are calmed. Vyasa says so, there is no doubt."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/navagraha-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%B5%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+  },
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/navagraha-stotram-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "The pages agree on every verse."
+}

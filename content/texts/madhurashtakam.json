@@ -1,0 +1,120 @@
+{
+ "id": "madhurashtakam",
+ "kind": "stotra",
+ "god": "krishna",
+ "title": "मधुराष्टकम्",
+ "title_en": "Madhurashtakam",
+ "alt": [
+  "adharam madhuram",
+  "madhurashtak",
+  "madhurashtaka"
+ ],
+ "lang": "sa",
+ "author": "श्री वल्लभाचार्य",
+ "rank": 1,
+ "about": "श्रीकृष्ण की हर बात मीठी है, यही इस स्तोत्र का भाव है। उनके होंठ, हँसी, चाल, बाँसुरी और गोपियाँ, सब मधुर हैं।",
+ "about_en": "A sweet hymn that says everything about Krishna is lovely: his smile, his walk, his flute and his friends.",
+ "when": "जन्माष्टमी पर, और रोज़ पूजा में",
+ "days": [],
+ "festivals": [
+  "janmashtami"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अधरं मधुरं वदनं मधुरं नयनं मधुरं हसितं मधुरम् ।",
+    "हृदयं मधुरं गमनं मधुरं मधुराधिपतेरखिलं मधुरम् ॥"
+   ],
+   "n": 1,
+   "meaning": "उनके होंठ मीठे हैं, मुखड़ा मीठा है, आँखें मीठी हैं, हँसी मीठी है। उनका मन मीठा है, चाल मीठी है। मधुरता के राजा श्रीकृष्ण का सब कुछ मीठा है।",
+   "meaning_en": "His lips are sweet, his face is sweet, his eyes are sweet, his smile is sweet. His heart is sweet and so is his walk. Everything about Krishna, the lord of sweetness, is sweet."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वचनं मधुरं चरितं मधुरं वसनं मधुरं वलितं मधुरम् ।",
+    "चलितं मधुरं भ्रमितं मधुरं मधुराधिपतेरखिलं मधुरम् ॥"
+   ],
+   "n": 2,
+   "meaning": "उनकी बोली मीठी है, उनके काम मीठे हैं, उनके वस्त्र मीठे हैं, उनका अंग मोड़ना मीठा है। उनका चलना और घूमना भी मीठा है। मधुरता के राजा का सब कुछ मीठा है।",
+   "meaning_en": "His words are sweet, his deeds are sweet, his clothes are sweet, his graceful bend is sweet. The way he moves and wanders is sweet. Everything about the lord of sweetness is sweet."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वेणुर्मधुरो रेणुर्मधुरः पाणिर्मधुरः पादौ मधुरौ ।",
+    "नृत्यं मधुरं सख्यं मधुरं मधुराधिपतेरखिलं मधुरम् ॥"
+   ],
+   "n": 3,
+   "meaning": "उनकी बाँसुरी मीठी है, चरणों की धूल मीठी है, हाथ मीठे हैं, दोनों पैर मीठे हैं। उनका नाच मीठा है, उनकी मित्रता मीठी है। मधुरता के राजा का सब कुछ मीठा है।",
+   "meaning_en": "His flute is sweet, the dust of his feet is sweet, his hands and feet are sweet. His dance is sweet and his friendship is sweet. Everything about the lord of sweetness is sweet."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "गीतं मधुरं पीतं मधुरं भुक्तं मधुरं सुप्तं मधुरम् ।",
+    "रूपं मधुरं तिलकं मधुरं मधुराधिपतेरखिलं मधुरम् ॥"
+   ],
+   "n": 4,
+   "meaning": "उनका गाना मीठा है, पीना मीठा है, खाना मीठा है, सोना भी मीठा है। उनका रूप मीठा है, माथे का तिलक मीठा है। मधुरता के राजा का सब कुछ मीठा है।",
+   "meaning_en": "His singing is sweet, his drinking, his eating and even his sleeping are sweet. His form is sweet and the tilak on his brow is sweet. Everything about the lord of sweetness is sweet."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "करणं मधुरं तरणं मधुरं हरणं मधुरं रमणं मधुरम् ।",
+    "वमितं मधुरं शमितं मधुरं मधुराधिपतेरखिलं मधुरम् ॥"
+   ],
+   "n": 5,
+   "meaning": "उनका काम करना मीठा है, पार लगाना मीठा है, मन चुराना मीठा है, खेलना मीठा है। उनका मन की बात कह देना मीठा है, उनकी शांति मीठी है। मधुरता के राजा का सब कुछ मीठा है।",
+   "meaning_en": "What he does is sweet, the way he carries us across is sweet, the way he steals hearts is sweet, his play is sweet. What he pours out is sweet and his calm is sweet. Everything about the lord of sweetness is sweet."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "गुञ्जा मधुरा माला मधुरा यमुना मधुरा वीची मधुरा ।",
+    "सलिलं मधुरं कमलं मधुरं मधुराधिपतेरखिलं मधुरम् ॥"
+   ],
+   "n": 6,
+   "meaning": "उनकी गुंजा की माला मीठी है, फूलों का हार मीठा है, यमुना मीठी है, यमुना की लहरें मीठी हैं। जल मीठा है, कमल मीठा है। मधुरता के राजा का सब कुछ मीठा है।",
+   "meaning_en": "His string of red gunja seeds is sweet, his garland is sweet, the Yamuna and her waves are sweet. The water is sweet and the lotus is sweet. Everything about the lord of sweetness is sweet."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "गोपी मधुरा लीला मधुरा युक्तं मधुरं मुक्तं मधुरम् ।",
+    "दृष्टं मधुरं शिष्टं मधुरं मधुराधिपतेरखिलं मधुरम् ॥"
+   ],
+   "n": 7,
+   "meaning": "गोपियाँ मीठी हैं, उनकी लीला मीठी है, उनका मिलना मीठा है, बिछड़ना भी मीठा है। उनका देखना मीठा है, उनका सिखाना मीठा है। मधुरता के राजा का सब कुछ मीठा है।",
+   "meaning_en": "The gopis are sweet, his play is sweet, his meeting is sweet and even his parting is sweet. His glance is sweet and what he teaches is sweet. Everything about the lord of sweetness is sweet."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "गोपा मधुरा गावो मधुरा यष्टिर्मधुरा सृष्टिर्मधुरा ।",
+    "दलितं मधुरं फलितं मधुरं मधुराधिपतेरखिलं मधुरम् ॥"
+   ],
+   "n": 8,
+   "meaning": "ग्वाल बाल मीठे हैं, गायें मीठी हैं, उनकी लाठी मीठी है, उनकी रची दुनिया मीठी है। दुष्टों को कुचलना मीठा है और फल देना भी मीठा है। मधुरता के राजा का सब कुछ मीठा है।",
+   "meaning_en": "The cowherd boys are sweet, the cows are sweet, his herding stick is sweet, the world he made is sweet. His crushing of evil is sweet and the fruit he gives is sweet. Everything about the lord of sweetness is sweet."
+  }
+ ],
+ "sources": [
+  {
+   "name": "स्तोत्रनिधि (stotranidhi.com)",
+   "url": "https://stotranidhi.com/hi/madhurashtakam-in-sanskrit/"
+  },
+  {
+   "name": "भक्तिभारत (bhaktibharat.com)",
+   "url": "https://www.bhaktibharat.com/mantra/madhurashtakam-adhram-madhuram-vadnam-madhuram"
+  },
+  {
+   "name": "स्तोत्रसङ्ग्रहः (stotrasamhita, GitHub)",
+   "url": "https://github.com/stotrasamhita/stotra-sangrahah/blob/master/stotras/krishna/Madhurashtakam.tex"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Verse 5: रमणं मधुरं (two sources, the widely sung form); the third source has स्मरणं. Verse 7: some books print सृष्टं for शिष्टं."
+}

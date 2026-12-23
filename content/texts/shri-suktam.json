@@ -1,0 +1,203 @@
+{
+ "id": "shri-suktam",
+ "kind": "stotra",
+ "god": "lakshmi",
+ "title": "श्रीसूक्तम्",
+ "title_en": "Shri Suktam",
+ "alt": [
+  "sri suktam",
+  "hiranyavarnam harinim",
+  "shree sukt",
+  "laxmi suktam"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "ऋग्वेद के साथ पढ़ा जाने वाला माँ लक्ष्मी का सबसे पुराना सूक्त। दीपावली और लक्ष्मी पूजन में इसका पाठ और हवन होता है।",
+ "about_en": "The oldest hymn to Mother Lakshmi, handed down with the Rig Veda. It is recited at Diwali and in every Lakshmi puja.",
+ "when": "शुक्रवार, दीपावली और लक्ष्मी पूजन में",
+ "days": [
+  5
+ ],
+ "festivals": [
+  "diwali",
+  "dhanteras"
+ ],
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "हिरण्यवर्णां हरिणीं सुवर्णरजतस्रजाम् ।",
+    "चन्द्रां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥"
+   ],
+   "n": 1,
+   "meaning": "हे अग्निदेव, सोने जैसे रंग वाली, हिरनी जैसी सुंदर, सोने चाँदी की माला पहनने वाली, चाँद जैसी शीतल, सोने से दमकती लक्ष्मी जी को मेरे यहाँ बुलाइए।",
+   "meaning_en": "O Agni, knower of all, bring Lakshmi to me: golden in colour, graceful as a doe, wearing garlands of gold and silver, cool as the moon and shining with gold."
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "तां म आवह जातवेदो लक्ष्मीमनपगामिनीम् ।",
+    "यस्यां हिरण्यं विन्देयं गामश्वं पुरुषानहम् ॥"
+   ],
+   "n": 2,
+   "meaning": "हे अग्निदेव, उन लक्ष्मी जी को मेरे यहाँ बुलाइए जो आकर फिर जाएँ नहीं। उनकी कृपा से मुझे सोना, गायें, घोड़े और सेवा करने वाले अपने लोग मिलें।",
+   "meaning_en": "O Agni, bring me the Lakshmi who does not leave again, by whose grace I may have gold, cows, horses and good people around me."
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "अश्वपूर्वां रथमध्यां हस्तिनादप्रबोधिनीम् ।",
+    "श्रियं देवीमुपह्वये श्रीर्मा देवी जुषताम् ॥"
+   ],
+   "n": 3,
+   "meaning": "जिनके आगे घोड़े चलते हैं, बीच में रथ है, जो हाथियों की आवाज़ से जागती हैं, उन श्री देवी को मैं पुकारता हूँ। माँ मुझ पर प्रसन्न हों।",
+   "meaning_en": "Horses go before her, chariots are in her midst, and elephants wake her with their call. I call that Goddess Shri. May she be pleased with me."
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "कां सोस्मितां हिरण्यप्राकारामार्द्रां ज्वलन्तीं तृप्तां तर्पयन्तीम् ।",
+    "पद्मे स्थितां पद्मवर्णां तामिहोपह्वये श्रियम् ॥"
+   ],
+   "n": 4,
+   "meaning": "जो मंद मंद मुस्काती हैं, सोने के घेरे में रहती हैं, दया से भीगी हैं, तेज से चमकती हैं, खुद तृप्त हैं और सबको तृप्त करती हैं, जो कमल पर बैठी हैं और कमल जैसे रंग की हैं, उन श्री को मैं यहाँ बुलाता हूँ।",
+   "meaning_en": "She smiles gently, lives within walls of gold, is tender with mercy and bright with light. She is content and makes others content. Seated on a lotus, lotus-coloured, I call that Shri here."
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "चन्द्रां प्रभासां यशसा ज्वलन्तीं श्रियं लोके देवजुष्टामुदाराम् ।",
+    "तां पद्मिनीमीं शरणमहं प्रपद्येऽलक्ष्मीर्मे नश्यतां त्वां वृणे ॥"
+   ],
+   "n": 5,
+   "meaning": "जो चाँद जैसी उजली हैं, जिनका यश जगमगाता है, देवता जिन्हें पूजते हैं, जो खूब देने वाली हैं, उन कमल वाली माँ की मैं शरण लेता हूँ। मेरी दरिद्रता मिट जाए, मैं आपको ही चुनता हूँ।",
+   "meaning_en": "Bright as the moon, glowing with fame, loved by the gods, generous, holder of the lotus: I take refuge in her. May my poverty end. I choose you."
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "आदित्यवर्णे तपसोऽधिजातो वनस्पतिस्तव वृक्षोऽथ बिल्वः ।",
+    "तस्य फलानि तपसा नुदन्तु मायान्तरायाश्च बाह्या अलक्ष्मीः ॥"
+   ],
+   "n": 6,
+   "meaning": "हे सूर्य जैसे रंग वाली माँ, आपके तप से बेल का पेड़ उपजा। उसके फल अपने तप से मेरे भीतर के अज्ञान और बाहर की दरिद्रता को दूर करें।",
+   "meaning_en": "O Goddess bright as the sun, from your penance the bilva tree was born. May its fruits drive away the ignorance within me and the poverty outside."
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "उपैतु मां देवसखः कीर्तिश्च मणिना सह ।",
+    "प्रादुर्भूतोऽस्मि राष्ट्रेऽस्मिन् कीर्तिमृद्धिं ददातु मे ॥"
+   ],
+   "n": 7,
+   "meaning": "देवताओं के मित्र कुबेर और यश मणि के साथ मेरे पास आएँ। मैं इस देश में जन्मा हूँ, वे मुझे यश और बढ़ती दें।",
+   "meaning_en": "May Kubera, friend of the gods, and fame come to me with jewels. I am born in this land. May they give me good name and growth."
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "क्षुत्पिपासामलां ज्येष्ठामलक्ष्मीं नाशयाम्यहम् ।",
+    "अभूतिमसमृद्धिं च सर्वां निर्णुद मे गृहात् ॥"
+   ],
+   "n": 8,
+   "meaning": "भूख और प्यास से मैली, लक्ष्मी से पहले जन्मी दरिद्रता को मैं दूर करता हूँ। हे माँ, मेरे घर से हर अभाव और तंगी निकाल दीजिए।",
+   "meaning_en": "I drive away Alakshmi, the elder one, thin with hunger and thirst. O Mother, remove all want and lack from my home."
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "गन्धद्वारां दुराधर्षां नित्यपुष्टां करीषिणीम् ।",
+    "ईश्वरीं सर्वभूतानां तामिहोपह्वये श्रियम् ॥"
+   ],
+   "n": 9,
+   "meaning": "जो सुगंध से पहचानी जाती हैं, जिन्हें कोई हरा नहीं सकता, जो सदा भरी पूरी हैं, गोधन वाली हैं और सब प्राणियों की स्वामिनी हैं, उन श्री को मैं यहाँ बुलाता हूँ।",
+   "meaning_en": "Known by her fragrance, beyond anyone's harm, always nourishing, rich in cattle, ruler of all beings: I call that Shri here."
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "मनसः काममाकूतिं वाचः सत्यमशीमहि ।",
+    "पशूनां रूपमन्नस्य मयि श्रीः श्रयतां यशः ॥"
+   ],
+   "n": 10,
+   "meaning": "मेरे मन की इच्छाएँ पूरी हों, मेरी वाणी सच्ची रहे, मुझे पशुधन और अन्न का सुख मिले। श्री और यश मेरे पास बसें।",
+   "meaning_en": "May my heart's wishes come true and my words stay true. May I have the good of cattle and food. May fortune and good name stay with me."
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "कर्दमेन प्रजाभूता मयि सम्भव कर्दम ।",
+    "श्रियं वासय मे कुले मातरं पद्ममालिनीम् ॥"
+   ],
+   "n": 11,
+   "meaning": "हे कर्दम ऋषि, लक्ष्मी जी आपकी बेटी बनीं। आप मेरे यहाँ रहिए और कमल की माला पहनने वाली माँ श्री को मेरे कुल में बसाइए।",
+   "meaning_en": "O sage Kardama, Lakshmi became your child. Stay with me, and settle Mother Shri, who wears a garland of lotuses, in my family."
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "आपः सृजन्तु स्निग्धानि चिक्लीत वस मे गृहे ।",
+    "नि च देवीं मातरं श्रियं वासय मे कुले ॥"
+   ],
+   "n": 12,
+   "meaning": "जल मीठी और चिकनी चीज़ें उपजाए। हे चिक्लीत, आप मेरे घर में रहिए और अपनी माता देवी श्री को मेरे कुल में बसाइए।",
+   "meaning_en": "May the waters bring forth all that is rich and good. O Chiklita, live in my house and make your mother, Goddess Shri, live in my family."
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "आर्द्रां पुष्करिणीं पुष्टिं पिङ्गलां पद्ममालिनीम् ।",
+    "चन्द्रां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥"
+   ],
+   "n": 13,
+   "meaning": "हे अग्निदेव, दया से भीगी, कमल के ताल में रहने वाली, सबको पोसने वाली, पीले रंग वाली, कमल की माला पहने, चाँद जैसी, सोने से दमकती लक्ष्मी जी को मेरे यहाँ बुलाइए।",
+   "meaning_en": "O Agni, bring Lakshmi to me: tender, dwelling among lotuses, nourishing, golden-hued, garlanded with lotuses, moon-like and shining with gold."
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "आर्द्रां यः करिणीं यष्टिं सुवर्णां हेममालिनीम् ।",
+    "सूर्यां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥"
+   ],
+   "n": 14,
+   "meaning": "हे अग्निदेव, दया से भीगी, सबको सहारा देने वाली छड़ी जैसी, सुंदर रंग वाली, सोने की माला पहने, सूर्य जैसी दमकती लक्ष्मी जी को मेरे यहाँ बुलाइए।",
+   "meaning_en": "O Agni, bring Lakshmi to me: tender, the staff that supports all, lovely in colour, wearing gold, shining like the sun."
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "तां म आवह जातवेदो लक्ष्मीमनपगामिनीम् ।",
+    "यस्यां हिरण्यं प्रभूतं गावो दास्योऽश्वान्विन्देयं पुरुषानहम् ॥"
+   ],
+   "n": 15,
+   "meaning": "हे अग्निदेव, उन लक्ष्मी जी को मेरे यहाँ बुलाइए जो फिर जाएँ नहीं, जिनकी कृपा से मुझे खूब सोना, गायें, सेवक, घोड़े और अपने लोग मिलें।",
+   "meaning_en": "O Agni, bring me the Lakshmi who never goes away, by whose grace I may have plenty of gold, cows, helpers, horses and good people."
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "यः शुचिः प्रयतो भूत्वा जुहुयादाज्यमन्वहम् ।",
+    "सूक्तं पञ्चदशर्चं च श्रीकामः सततं जपेत् ॥"
+   ],
+   "n": 16,
+   "meaning": "जो लक्ष्मी की कृपा चाहता है, वह साफ और संयमी होकर रोज़ घी से हवन करे और इन पंद्रह मंत्रों वाले सूक्त का सदा जप करे।",
+   "meaning_en": "One who wishes for Lakshmi's grace should be clean and steady, offer ghee in the fire each day, and always recite this hymn of fifteen verses."
+  }
+ ],
+ "sources": [
+  {
+   "name": "स्तोत्रनिधि (stotranidhi.com)",
+   "url": "https://stotranidhi.com/hi/sri-suktam-in-sanskrit/"
+  },
+  {
+   "name": "भक्तिभारत (bhaktibharat.com)",
+   "url": "https://www.bhaktibharat.com/mantra/sri-lakshmi-suktam-om-hiranya-varnam"
+  },
+  {
+   "name": "संस्कृत विकिस्रोतः (sa.wikisource.org)",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AE%E0%A5%8D"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "The fifteen mantras with the closing verse. Vedic accent marks are left out. Verse 3: श्रीर्मा देवी जुषताम् is the northern reading, श्रीर्मादेवीर्जुषताम् the southern. The verses added after it are kept as a separate text, Lakshmi Suktam."
+}

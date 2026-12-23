@@ -1,0 +1,113 @@
+{
+ "id": "shiv-mangalashtakam",
+ "kind": "stotra",
+ "god": "shiv",
+ "also": [],
+ "title": "श्री शिव मङ्गलाष्टकम्",
+ "title_en": "Shiv Mangalashtakam",
+ "alt": [
+  "bhavaya chandrachudaya"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "आठ श्लोकों में शिव जी का मंगल गान। पूजा पूरी होने पर सबके भले के लिए पढ़ा जाता है।",
+ "about_en": "Eight verses wishing auspiciousness to Shiv. Recited at the end of puja for everyone's good.",
+ "when": "पूजा के अंत में, सोमवार को",
+ "days": [
+  1
+ ],
+ "festivals": [
+  "mahashivratri",
+  "sawan"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "भवाय चन्द्रचूडाय निर्गुणाय गुणात्मने।",
+    "कालकालाय रुद्राय नीलग्रीवाय मङ्गलम्॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वृषारूढाय भीमाय व्याघ्रचर्माम्बराय च।",
+    "पशूनां पतये तुभ्यं गौरीकान्ताय मङ्गलम्॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भस्मोद्धूलितदेहाय व्यालयज्ञोपवीतिने।",
+    "रुद्राक्षमालाभूषाय व्योमकेशाय मङ्गलम्॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सूर्यचन्द्राग्निनेत्राय नमः कैलासवासिने।",
+    "सच्चिदानन्दरूपाय प्रमथेशाय मङ्गलम्॥"
+   ],
+   "n": 4
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "मृत्युञ्जयाय साम्बाय सृष्टिस्थित्यन्तकारिणे।",
+    "त्र्यम्बकाय सुशान्ताय त्रिलोकेशाय मङ्गलम्॥"
+   ],
+   "n": 5
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "गङ्गाधराय सोमाय नमो हरिहरात्मने।",
+    "उग्राय त्रिपुरघ्नाय वामदेवाय मङ्गलम्॥"
+   ],
+   "n": 6
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सद्योजाताय शर्वाय भव्यज्ञानप्रदायिने।",
+    "ईशानाय नमस्तुभ्यं पञ्चवक्त्राय मङ्गलम्॥"
+   ],
+   "n": 7
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सदाशिवस्वरूपाय नमस्तत्पुरुषाय च।",
+    "अघोराय च घोराय महादेवाय मङ्गलम्॥"
+   ],
+   "n": 8
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "श्रीचामुण्डाप्रेरितेन रचितं मङ्गलास्पदम्।",
+    "तस्याभीष्टप्रदं शम्भोः यः पठेन्मङ्गलाष्टकम्॥"
+   ],
+   "n": 9
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/shiva-mangalashtakam-in-sanskrit/"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shiv-mangalashtakam"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A4%BF%E0%A4%B5%E0%A4%AE%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B2%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%95%E0%A4%AE%E0%A5%8D"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "The pages agree except for small spelling differences."
+}

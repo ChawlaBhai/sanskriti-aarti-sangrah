@@ -1,0 +1,215 @@
+{
+ "id": "siddha-kunjika-stotra",
+ "kind": "stotra",
+ "god": "durga",
+ "also": [
+  "kali",
+  "shiv"
+ ],
+ "title": "सिद्धकुञ्जिका स्तोत्रम्",
+ "title_en": "Siddha Kunjika Stotra",
+ "alt": [
+  "kunjika stotram",
+  "siddh kunjika",
+  "sidh kunjika stotram",
+  "shrinu devi pravakshyami"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "शिवजी ने पार्वती जी को यह स्तोत्र बताया था। मान्यता है कि इसके पाठ से पूरी दुर्गा सप्तशती के पाठ का फल मिलता है।",
+ "about_en": "Shiv taught this hymn to Parvati. Tradition says that reading it gives the fruit of the whole Durga Saptashati.",
+ "when": "नवरात्रि में, और दुर्गा सप्तशती के पाठ के साथ",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "sections": [
+  {
+   "type": "para",
+   "label": "विनियोग",
+   "lines": [
+    "अस्य श्रीकुञ्जिकास्तोत्रमन्त्रस्य सदाशिव ऋषिः, अनुष्टुप् छन्दः, श्रीत्रिगुणात्मिका देवता, ॐ ऐं बीजं, ॐ ह्रीं शक्तिः, ॐ क्लीं कीलकं, मम सर्वाभीष्टसिद्ध्यर्थे जपे विनियोगः ।"
+   ]
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "शिव उवाच ।",
+    "शृणु देवि प्रवक्ष्यामि कुञ्जिकास्तोत्रमुत्तमम् ।",
+    "येन मन्त्रप्रभावेण चण्डीजापः शुभो भवेत् ॥"
+   ],
+   "n": 1,
+   "meaning": "शिवजी बोले: हे देवी, सुनो, मैं सबसे उत्तम कुंजिका स्तोत्र बताता हूँ, जिसके मंत्रों के प्रभाव से चंडी का पाठ शुभ फल देता है।",
+   "meaning_en": "Shiv said: Listen, O Goddess. I will tell you the excellent Kunjika hymn, by the power of whose mantra the reading of the Chandi bears good fruit."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "न कवचं नार्गलास्तोत्रं कीलकं न रहस्यकम् ।",
+    "न सूक्तं नापि ध्यानं च न न्यासो न च वार्चनम् ॥"
+   ],
+   "n": 2,
+   "meaning": "न कवच चाहिए, न अर्गला, न कीलक, न रहस्य। न सूक्त चाहिए, न ध्यान, न न्यास और न पूजा।",
+   "meaning_en": "No Kavach is needed, no Argala, no Keelak, no Rahasya. No Sukta, no meditation, no nyasa and no ritual worship."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कुञ्जिकापाठमात्रेण दुर्गापाठफलं लभेत् ।",
+    "अति गुह्यतरं देवि देवानामपि दुर्लभम् ॥"
+   ],
+   "n": 3,
+   "meaning": "केवल कुंजिका के पाठ से दुर्गा पाठ का फल मिल जाता है। हे देवी, यह बहुत गुप्त है और देवताओं को भी मुश्किल से मिलता है।",
+   "meaning_en": "By reading the Kunjika alone one gains the fruit of the Durga reading. O Goddess, it is deeply secret and hard for even the gods to find."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "गोपनीयं प्रयत्नेन स्वयोनिरिव पार्वति ।",
+    "मारणं मोहनं वश्यं स्तम्भनोच्चाटनादिकम् ।",
+    "पाठमात्रेण संसिद्ध्येत् कुञ्जिकास्तोत्रमुत्तमम् ॥"
+   ],
+   "n": 4,
+   "meaning": "हे पार्वती, इसे अपने सबसे निजी रहस्य की तरह सँभालकर छिपाए रखना। मारण, मोहन, वशीकरण, स्तंभन और उच्चाटन जैसे कठिन प्रयोग भी इस उत्तम स्तोत्र के पाठ से ही सिद्ध हो जाते हैं।",
+   "meaning_en": "O Parvati, keep it as carefully hidden as your own most private secret. Even the hard rites of overcoming, charming, winning over, stopping and driving away are fulfilled by simply reading this excellent hymn."
+  },
+  {
+   "type": "mantra",
+   "label": "मन्त्र",
+   "lines": [
+    "ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे ।",
+    "ॐ ग्लौं हुं क्लीं जूं सः ज्वालय ज्वालय ज्वल ज्वल प्रज्वल प्रज्वल",
+    "ऐं ह्रीं क्लीं चामुण्डायै विच्चे ज्वल हं सं लं क्षं फट् स्वाहा ॥"
+   ],
+   "meaning": "ये माँ के बीज मंत्र हैं। इनका अक्षर अक्षर अर्थ नहीं होता, ये माँ चामुंडा को पुकारने की ध्वनियाँ हैं। भाव यह है: हे माँ चामुंडा, हमारे भीतर अपना तेज जगाइए, जगमगाइए, और हर बाधा को जलाकर दूर कीजिए।",
+   "meaning_en": "These are the seed mantras of the Mother. The sounds are not words with plain meanings, they are calls to Mother Chamunda. The feeling is: O Chamunda, awaken your light within us, blaze up, and burn every obstacle away."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नमस्ते रुद्ररूपिण्यै नमस्ते मधुमर्दिनि ।",
+    "नमः कैटभहारिण्यै नमस्ते महिषार्दिनि ॥"
+   ],
+   "n": 5,
+   "meaning": "हे रुद्र रूप वाली, हे मधु दैत्य को कुचलने वाली, हे कैटभ को हरने वाली, हे महिषासुर को मारने वाली, आपको प्रणाम।",
+   "meaning_en": "Salutations to you in the form of Rudra, to you who crushed Madhu, to you who destroyed Kaitabh, to you who slew Mahishasur."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नमस्ते शुम्भहन्त्र्यै च निशुम्भासुरघातिनि ।",
+    "जाग्रतं हि महादेवि जपं सिद्धं कुरुष्व मे ॥"
+   ],
+   "n": 6,
+   "meaning": "हे शुंभ और निशुंभ को मारने वाली, आपको प्रणाम। हे महादेवी, मेरे जप को जगाइए और सफल कीजिए।",
+   "meaning_en": "Salutations to you who killed Shumbh and Nishumbh. O great Goddess, awaken my prayer and make it succeed."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ऐङ्कारी सृष्टिरूपायै ह्रीङ्कारी प्रतिपालिका ।",
+    "क्लीङ्कारी कामरूपिण्यै बीजरूपे नमोऽस्तु ते ॥"
+   ],
+   "n": 7,
+   "meaning": "ऐं के रूप में आप सृष्टि रचती हैं, ह्रीं के रूप में पालन करती हैं, क्लीं के रूप में सब इच्छाओं का रूप हैं। हे बीज मंत्रों के रूप वाली, आपको प्रणाम।",
+   "meaning_en": "As Aim you create the world, as Hrim you care for it, as Klim you are the form of all desire. O Goddess in the form of the seed sounds, I bow to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "चामुण्डा चण्डघाती च यैकारी वरदायिनी ।",
+    "विच्चे चाभयदा नित्यं नमस्ते मन्त्ररूपिणि ॥"
+   ],
+   "n": 8,
+   "meaning": "चामुंडा के रूप में आप चंड का नाश करती हैं, यै के रूप में वर देती हैं, विच्चे के रूप में सदा निडर करती हैं। हे मंत्र रूप वाली, आपको प्रणाम।",
+   "meaning_en": "As Chamunda you destroy Chand, as Yai you grant boons, as Vichche you always give freedom from fear. O Goddess who is the mantra itself, I bow to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "धां धीं धूं धूर्जटेः पत्नी वां वीं वूं वागधीश्वरी ।",
+    "क्रां क्रीं क्रूं कालिका देवि शां शीं शूं मे शुभं कुरु ॥"
+   ],
+   "n": 9,
+   "meaning": "धां धीं धूं के रूप में आप शिवजी की पत्नी हैं, वां वीं वूं के रूप में वाणी की स्वामिनी हैं, क्रां क्रीं क्रूं के रूप में कालिका हैं। शां शीं शूं के रूप में हे देवी, मेरा भला कीजिए।",
+   "meaning_en": "As Dham Dhim Dhum you are Shiv's wife, as Vam Vim Vum the ruler of speech, as Kram Krim Krum you are Kalika. As Sham Shim Shum, O Goddess, do me good."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "हुं हुं हुङ्काररूपिण्यै जं जं जं जम्भनादिनी ।",
+    "भ्रां भ्रीं भ्रूं भैरवी भद्रे भवान्यै ते नमो नमः ॥"
+   ],
+   "n": 10,
+   "meaning": "आप हुंकार का रूप हैं, जं की ध्वनि में गरजती हैं। भ्रां भ्रीं भ्रूं के रूप में हे भैरवी, हे भद्रा, हे भवानी, आपको बार बार प्रणाम।",
+   "meaning_en": "You are the form of the sound Hum, and you roar in the sound Jam. As Bhram Bhrim Bhrum, O Bhairavi, kind one, Bhavani, I bow to you again and again."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अं कं चं टं तं पं यं शं वीं दुं ऐं वीं हं क्षं ।",
+    "धिजाग्रं धिजाग्रं त्रोटय त्रोटय दीप्तं कुरु कुरु स्वाहा ॥"
+   ],
+   "n": 11,
+   "meaning": "ये भी बीज अक्षर हैं। भाव यह है: हे माँ, मेरे बंधन तोड़ दीजिए, मेरी साधना को जगमगा दीजिए।",
+   "meaning_en": "These too are seed sounds. The feeling is: O Mother, break my bonds, break them, and make my practice shine."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पां पीं पूं पार्वती पूर्णा खां खीं खूं खेचरी तथा ।",
+    "सां सीं सूं सप्तशती देव्या मन्त्रसिद्धिं कुरुष्व मे ॥"
+   ],
+   "n": 12,
+   "meaning": "पां पीं पूं के रूप में आप पूर्ण पार्वती हैं, खां खीं खूं के रूप में आकाश में चलने वाली हैं। सां सीं सूं के रूप में हे सप्तशती देवी, मेरा मंत्र सिद्ध कीजिए।",
+   "meaning_en": "As Pam Pim Pum you are Parvati the complete, as Kham Khim Khum you move in the sky. As Sam Sim Sum, O Goddess of the Saptashati, make my mantra succeed."
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "कुञ्जिकायै नमो नमः ।"
+   ],
+   "meaning": "कुंजिका देवी को बार बार प्रणाम।",
+   "meaning_en": "Salutations again and again to Kunjika."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "इदं तु कुञ्जिकास्तोत्रं मन्त्रजागर्तिहेतवे ।",
+    "अभक्ते नैव दातव्यं गोपितं रक्ष पार्वति ॥"
+   ],
+   "n": 13,
+   "meaning": "यह कुंजिका स्तोत्र मंत्र को जगाने के लिए है। हे पार्वती, जिसमें भक्ति न हो उसे यह मत देना, इसे छिपाकर रखना।",
+   "meaning_en": "This Kunjika hymn is for awakening the mantra. O Parvati, do not give it to one without devotion. Keep it guarded."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "यस्तु कुञ्जिकया देवि हीनां सप्तशतीं पठेत् ।",
+    "न तस्य जायते सिद्धिररण्ये रोदनं यथा ॥"
+   ],
+   "n": 14,
+   "meaning": "हे देवी, जो कुंजिका के बिना सप्तशती का पाठ करता है, उसे सफलता नहीं मिलती। वह वन में अकेले रोने जैसा है।",
+   "meaning_en": "O Goddess, one who reads the Saptashati without the Kunjika does not succeed. It is like weeping alone in a forest."
+  },
+  {
+   "type": "para",
+   "label": "समाप्ति",
+   "lines": [
+    "इति श्रीरुद्रयामले गौरीतन्त्रे शिवपार्वतीसंवादे कुञ्जिकास्तोत्रं सम्पूर्णम् ॥"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "स्तोत्रनिधि (stotranidhi.com)",
+   "url": "https://stotranidhi.com/hi/siddha-kunjika-stotram-in-sanskrit/"
+  },
+  {
+   "name": "भक्तिभारत (bhaktibharat.com)",
+   "url": "https://www.bhaktibharat.com/mantra/siddha-kunjika-stotram"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "From the Gauri Tantra of the Rudrayamala. The line कुञ्जिकायै नमो नमः is found in one of the two sources and is kept because it is commonly recited."
+}

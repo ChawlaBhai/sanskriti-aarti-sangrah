@@ -1,0 +1,112 @@
+{
+ "id": "runmochan-ganesh-stotra",
+ "kind": "stotra",
+ "god": "ganesh",
+ "also": [],
+ "title": "ऋणमोचन महागणपति स्तोत्रम्",
+ "title_en": "Rinmochan Mahaganapati Stotra",
+ "alt": [
+  "runmochan ganpati stotra",
+  "smarami devadevesham vakratundam",
+  "runa vimochana"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "कर्ज़ से मुक्ति के लिए महागणपति को प्रणाम। नौ छोटे श्लोक हैं, इसलिए रोज़ पढ़ना आसान है।",
+ "about_en": "Salutations to Mahaganapati for release from debt. Nine short verses, easy to recite daily.",
+ "when": "शाम को, चतुर्थी और मंगलवार को",
+ "days": [
+  2,
+  3
+ ],
+ "festivals": [
+  "ganesh-chaturthi",
+  "sankashti-chaturthi"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "स्मरामि देवदेवेशं वक्रतुण्डं महाबलम्।",
+    "षडक्षरं कृपासिन्धुं नमामि ऋणमुक्तये॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एकाक्षरं ह्येकदन्तमेकं ब्रह्म सनातनम्।",
+    "एकमेवाद्वितीयं च नमामि ऋणमुक्तये॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "महागणपतिं देवं महासत्त्वं महाबलम्।",
+    "महाविघ्नहरं शम्भोः नमामि ऋणमुक्तये॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कृष्णाम्बरं कृष्णवर्णं कृष्णगन्धानुलेपनम्।",
+    "कृष्णसर्पोपवीतं च नमामि ऋणमुक्तये॥"
+   ],
+   "n": 4
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रक्ताम्बरं रक्तवर्णं रक्तगन्धानुलेपनम्।",
+    "रक्तपुष्पप्रियं देवं नमामि ऋणमुक्तये॥"
+   ],
+   "n": 5
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पीताम्बरं पीतवर्णं पीतगन्धानुलेपनम्।",
+    "पीतपुष्पप्रियं देवं नमामि ऋणमुक्तये॥"
+   ],
+   "n": 6
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "धूम्राम्बरं धूम्रवर्णं धूम्रगन्धानुलेपनम्।",
+    "होमधूमप्रियं देवं नमामि ऋणमुक्तये॥"
+   ],
+   "n": 7
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भालनेत्रं भालचन्द्रं पाशाङ्कुशधरं विभुम्।",
+    "चामरालङ्कृतं देवं नमामि ऋणमुक्तये॥"
+   ],
+   "n": 8
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "इदं त्वृणहरं स्तोत्रं सन्ध्यायां यः पठेन्नरः।",
+    "षण्मासाभ्यन्तरेणैव ऋणमुक्तो भविष्यति॥"
+   ],
+   "n": 9
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/runa-vimochana-ganesha-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/rinmochan-mahaganapati-stotram-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "The nine verses agree. Hindu Nidhi also has a viniyog and a dhyan verse. Drik Panchang prints another version whose fourth verse starts \"शुक्लाम्बरं\"."
+}

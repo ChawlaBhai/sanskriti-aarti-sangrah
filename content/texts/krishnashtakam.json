@@ -1,0 +1,137 @@
+{
+ "id": "krishnashtakam",
+ "kind": "stotra",
+ "god": "krishna",
+ "title": "श्री कृष्णाष्टकम् (वसुदेवसुतं देवम्)",
+ "title_en": "Krishnashtakam (Vasudeva Sutam)",
+ "alt": [
+  "vasudeva sutam devam",
+  "vasudev sutam devam",
+  "krishnam vande jagadgurum",
+  "krishna ashtakam"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "जगत के गुरु श्रीकृष्ण को प्रणाम करने वाला सरल स्तोत्र। बच्चे भी इसे जल्दी याद कर लेते हैं।",
+ "about_en": "A simple hymn that bows to Krishna, teacher of the world. Children learn it easily.",
+ "when": "जन्माष्टमी पर, और सुबह की पूजा में",
+ "days": [],
+ "festivals": [
+  "janmashtami"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "वसुदेवसुतं देवं कंसचाणूरमर्दनम् ।",
+    "देवकीपरमानन्दं कृष्णं वन्दे जगद्गुरुम् ॥"
+   ],
+   "n": 1,
+   "meaning": "वसुदेव के पुत्र, कंस और चाणूर को मारने वाले, माता देवकी के सबसे बड़े आनंद, जगत के गुरु श्रीकृष्ण को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Krishna, teacher of the world, son of Vasudev, who crushed Kansa and Chanur, the greatest joy of mother Devaki."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अतसीपुष्पसङ्काशं हारनूपुरशोभितम् ।",
+    "रत्नकङ्कणकेयूरं कृष्णं वन्दे जगद्गुरुम् ॥"
+   ],
+   "n": 2,
+   "meaning": "जो अलसी के नीले फूल जैसे साँवले हैं, हार और पायल से सजे हैं, रत्न जड़े कंगन और बाजूबंद पहने हैं, उन जगद्गुरु श्रीकृष्ण को प्रणाम।",
+   "meaning_en": "I bow to Krishna, teacher of the world, dark blue like the flax flower, bright with necklace and anklets, wearing jewelled bangles and armlets."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कुटिलालकसंयुक्तं पूर्णचन्द्रनिभाननम् ।",
+    "विलसत्कुण्डलधरं कृष्णं वन्दे जगद्गुरुम् ॥"
+   ],
+   "n": 3,
+   "meaning": "जिनके बाल घुँघराले हैं, मुख पूनम के चाँद जैसा है और कानों में कुंडल चमकते हैं, उन जगद्गुरु श्रीकृष्ण को प्रणाम।",
+   "meaning_en": "I bow to Krishna, teacher of the world, with curling hair, a face like the full moon and shining earrings."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "मन्दारगन्धसंयुक्तं चारुहासं चतुर्भुजम् ।",
+    "बर्हिपिच्छावचूडाङ्गं कृष्णं वन्दे जगद्गुरुम् ॥"
+   ],
+   "n": 4,
+   "meaning": "जिनसे मंदार के फूलों की सुगंध आती है, जिनकी मुस्कान सुंदर है, जिनकी चार भुजाएँ हैं और सिर पर मोरपंख सजा है, उन जगद्गुरु श्रीकृष्ण को प्रणाम।",
+   "meaning_en": "I bow to Krishna, teacher of the world, fragrant with mandara flowers, sweetly smiling, four-armed, with a peacock feather on his head."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "उत्फुल्लपद्मपत्राक्षं नीलजीमूतसन्निभम् ।",
+    "यादवानां शिरोरत्नं कृष्णं वन्दे जगद्गुरुम् ॥"
+   ],
+   "n": 5,
+   "meaning": "जिनकी आँखें खिले कमल की पंखुड़ी जैसी हैं, जिनका रंग नीले बादल जैसा है, जो यादवों के सिरमौर हैं, उन जगद्गुरु श्रीकृष्ण को प्रणाम।",
+   "meaning_en": "I bow to Krishna, teacher of the world, with eyes like open lotus petals, dark as a blue cloud, the crown jewel of the Yadavs."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रुक्मिणीकेलिसंयुक्तं पीताम्बरसुशोभितम् ।",
+    "अवाप्ततुलसीगन्धं कृष्णं वन्दे जगद्गुरुम् ॥"
+   ],
+   "n": 6,
+   "meaning": "जो रुक्मिणी जी के साथ हँसते खेलते हैं, पीले वस्त्रों में सजते हैं और जिनसे तुलसी की सुगंध आती है, उन जगद्गुरु श्रीकृष्ण को प्रणाम।",
+   "meaning_en": "I bow to Krishna, teacher of the world, who delights in Rukmini's company, shines in yellow silk and carries the scent of tulsi."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "गोपिकानां कुचद्वन्द्वकुङ्कुमाङ्कितवक्षसम् ।",
+    "श्रीनिकेतं महेष्वासं कृष्णं वन्दे जगद्गुरुम् ॥"
+   ],
+   "n": 7,
+   "meaning": "जिनकी छाती पर गोपियों के प्रेम का कुंकुम लगा है, जिनमें लक्ष्मी जी बसती हैं, जो महान धनुर्धर हैं, उन जगद्गुरु श्रीकृष्ण को प्रणाम।",
+   "meaning_en": "I bow to Krishna, teacher of the world, whose chest bears the saffron of the gopis' love, in whom Lakshmi dwells, the great archer."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "श्रीवत्साङ्कं महोरस्कं वनमालाविराजितम् ।",
+    "शङ्खचक्रधरं देवं कृष्णं वन्दे जगद्गुरुम् ॥"
+   ],
+   "n": 8,
+   "meaning": "जिनकी चौड़ी छाती पर श्रीवत्स का चिह्न है, जो वनमाला से सजे हैं और शंख चक्र धारण करते हैं, उन जगद्गुरु श्रीकृष्ण को प्रणाम।",
+   "meaning_en": "I bow to Krishna, teacher of the world, with the Shrivatsa mark on his broad chest, bright with a forest garland, bearing conch and discus."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कृष्णाष्टकमिदं पुण्यं प्रातरुत्थाय यः पठेत् ।",
+    "कोटिजन्मकृतं पापं स्मरणेन विनश्यति ॥"
+   ],
+   "n": 9,
+   "meaning": "जो सुबह उठकर इस पवित्र कृष्णाष्टक को पढ़ता है, प्रभु को याद करने से उसके करोड़ों जन्मों के पाप मिट जाते हैं।",
+   "meaning_en": "Whoever rises in the morning and reads this holy Krishnashtakam finds that the sins of countless births fade away by remembering him."
+  },
+  {
+   "type": "para",
+   "label": "समाप्ति",
+   "lines": [
+    "इति श्री कृष्णाष्टकम् ॥"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "स्तोत्रनिधि (stotranidhi.com)",
+   "url": "https://stotranidhi.com/hi/krishnashtakam-in-sanskrit/"
+  },
+  {
+   "name": "भक्तिभारत (bhaktibharat.com)",
+   "url": "https://www.bhaktibharat.com/mantra/shri-krishnashtakam"
+  },
+  {
+   "name": "स्तोत्रसङ्ग्रहः (stotrasamhita, GitHub)",
+   "url": "https://github.com/stotrasamhita/stotra-sangrahah/blob/master/stotras/krishna/Krishnashtakam3.tex"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Traditional; no certain author. All three sources agree."
+}

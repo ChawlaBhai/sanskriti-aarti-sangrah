@@ -1,0 +1,102 @@
+{
+ "id": "mangal-kavach",
+ "kind": "stotra",
+ "god": "mangal",
+ "also": [],
+ "title": "श्री मङ्गल कवचम्",
+ "title_en": "Mangal Kavach",
+ "alt": [
+  "angaraka kavacham",
+  "mangal kavacham"
+ ],
+ "lang": "sa",
+ "author": "मार्कण्डेय पुराण",
+ "rank": 3,
+ "about": "मंगलदेव से शरीर के हर अंग की रक्षा माँगने वाला कवच।",
+ "about_en": "An armour prayer asking Mangal Dev to guard every part of the body.",
+ "when": "मंगलवार की सुबह",
+ "days": [
+  2
+ ],
+ "festivals": [],
+ "sections": [
+  {
+   "type": "para",
+   "lines": [
+    "अस्य श्री अङ्गारककवचस्तोत्रमन्त्रस्य कश्यप ऋषिः, अनुष्टुप् छन्दः, अङ्गारको देवता, भौमप्रीत्यर्थं जपे विनियोगः।"
+   ]
+  },
+  {
+   "type": "verse",
+   "label": "ध्यानम्",
+   "lines": [
+    "रक्ताम्बरो रक्तवपुः किरीटी",
+    "चतुर्भुजो मेषगमो गदाभृत्।",
+    "धरासुतः शक्तिधरश्च शूली",
+    "सदा मम स्याद्वरदः प्रशान्तः॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अङ्गारकः शिरो रक्षेन्मुखं वै धरणीसुतः।",
+    "श्रवौ रक्ताम्बरः पातु नेत्रे मे रक्तलोचनः॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नासां शक्तिधरः पातु मुखं मे रक्तलोचनः।",
+    "भुजौ मे रक्तमाली च हस्तौ शक्तिधरस्तथा॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वक्षः पातु वराङ्गश्च हृदयं पातु रोहितः।",
+    "कटिं मे ग्रहराजश्च मुखं चैव धरासुतः॥"
+   ],
+   "n": 4
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "जानुजङ्घे कुजः पातु पादौ भक्तप्रियः सदा।",
+    "सर्वाण्यन्यानि चाङ्गानि रक्षेन्मे मेषवाहनः॥"
+   ],
+   "n": 5
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "य इदं कवचं दिव्यं सर्वशत्रुनिवारणम्।",
+    "भूतप्रेतपिशाचानां नाशनं सर्वसिद्धिदम्॥"
+   ],
+   "n": 6
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सर्वरोगहरं चैव सर्वसम्पत्प्रदं शुभम्।",
+    "भुक्तिमुक्तिप्रदं नॄणां सर्वसौभाग्यवर्धनम्।",
+    "रोगबन्धविमोक्षं च सत्यमेतन्न संशयः॥"
+   ],
+   "n": 7
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/mangal-kavach-sanskrit/"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/sri-angaraka-mangal-kavacham-in-sanskrit/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "Stotra Nidhi has another version whose first and last verses match this one, but whose middle verses differ, so the middle part rests on one page. \"मुखं\" comes three times in this version."
+}

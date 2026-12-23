@@ -1,0 +1,83 @@
+{
+ "id": "dwadash-jyotirling-smaran",
+ "kind": "stotra",
+ "god": "shiv",
+ "also": [],
+ "title": "द्वादश ज्योतिर्लिङ्ग स्मरणम्",
+ "title_en": "Dwadash Jyotirling Smaran",
+ "alt": [
+  "saurashtre somnatham cha",
+  "12 jyotirlinga names shlok"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "बारह ज्योतिर्लिंगों के नाम और स्थान याद करने के चार श्लोक। घर बैठे सभी बारह धामों का स्मरण हो जाता है।",
+ "about_en": "Four short verses naming the twelve Jyotirlings and where they are, so all twelve can be remembered at home.",
+ "when": "रोज़ सुबह और शाम",
+ "days": [
+  1
+ ],
+ "festivals": [
+  "mahashivratri",
+  "sawan",
+  "pradosh"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "सौराष्ट्रे सोमनाथं च श्रीशैले मल्लिकार्जुनम्।",
+    "उज्जयिन्यां महाकालमोङ्कारममलेश्वरम्॥"
+   ],
+   "n": 1,
+   "meaning": "सौराष्ट्र में सोमनाथ, श्रीशैल पर मल्लिकार्जुन, उज्जैन में महाकाल और ओंकार में ममलेश्वर हैं।",
+   "meaning_en": "Somnath is in Saurashtra, Mallikarjun on Shrishail, Mahakal in Ujjain, and Omkar Mamleshwar."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "परल्यां वैद्यनाथं च डाकिन्यां भीमशङ्करम्।",
+    "सेतुबन्धे तु रामेशं नागेशं दारुकावने॥"
+   ],
+   "n": 2,
+   "meaning": "परली में वैद्यनाथ, डाकिनी में भीमशंकर, सेतुबंध में रामेश्वर और दारुकावन में नागेश्वर हैं।",
+   "meaning_en": "Vaidyanath is in Parli, Bhimashankar in Dakini, Rameshwar at Setubandh, and Nageshwar in the Daruka forest."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वाराणस्यां तु विश्वेशं त्र्यम्बकं गौतमीतटे।",
+    "हिमालये तु केदारं घुष्मेशं च शिवालये॥"
+   ],
+   "n": 3,
+   "meaning": "वाराणसी में विश्वनाथ, गौतमी (गोदावरी) के तट पर त्र्यंबकेश्वर, हिमालय में केदारनाथ और शिवालय में घुष्मेश्वर हैं।",
+   "meaning_en": "Vishwanath is in Varanasi, Tryambak on the bank of the Gautami (Godavari), Kedar in the Himalaya, and Ghushmeshwar at Shivalaya."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एतानि ज्योतिर्लिङ्गानि सायं प्रातः पठेन्नरः।",
+    "सप्तजन्मकृतं पापं स्मरणेन विनश्यति॥"
+   ],
+   "n": 4,
+   "meaning": "जो मनुष्य सुबह-शाम इन ज्योतिर्लिंगों के नाम पढ़ता है, उनके स्मरण से उसके सात जन्मों के पाप मिट जाते हैं।",
+   "meaning_en": "For one who recites these Jyotirlings morning and evening, the sins of seven births are wiped away by remembering them."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/dvadasa-jyothirlingani-in-sanskrit/"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/saurashtre-somanathan-dwadas-jyotirlingani"
+  },
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/dwadasa-jyotirlinga-stotra-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Stotra Nidhi adds a fifth verse (\"एतेषां दर्शनादेव\") that the other pages do not have; it is left out. \"घुष्मेशं\" is also spelled \"घुश्मेशं\"."
+}

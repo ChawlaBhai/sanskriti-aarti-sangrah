@@ -1,0 +1,366 @@
+{
+ "id": "aditya-hridayam",
+ "kind": "stotra",
+ "god": "surya",
+ "also": [
+  "ram"
+ ],
+ "title": "आदित्य हृदयम्",
+ "title_en": "Aditya Hridayam",
+ "alt": [
+  "aditya hridaya stotra",
+  "tato yuddha parishrantam"
+ ],
+ "lang": "sa",
+ "author": "महर्षि वाल्मीकि (अगस्त्य मुनि के वचन)",
+ "rank": 1,
+ "about": "लंका के युद्ध में थके हुए श्रीराम को अगस्त्य मुनि ने यह स्तोत्र दिया था। सूर्यदेव की यह स्तुति हिम्मत, सेहत और विजय के लिए पढ़ी जाती है।",
+ "about_en": "Sage Agastya gave this hymn to Shri Ram when he was tired on the battlefield of Lanka. This praise of the Sun is recited for courage, health and victory.",
+ "when": "सुबह सूर्य के सामने, रविवार को खास",
+ "days": [
+  0
+ ],
+ "festivals": [
+  "rath-saptami",
+  "makar-sankranti",
+  "chhath"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "ततो युद्धपरिश्रान्तं समरे चिन्तया स्थितम्।",
+    "रावणं चाग्रतो दृष्ट्वा युद्धाय समुपस्थितम्॥"
+   ],
+   "n": 1,
+   "meaning": "श्रीराम युद्ध से थककर, सोच में डूबे हुए रणभूमि में खड़े थे। सामने रावण युद्ध के लिए तैयार खड़ा था।",
+   "meaning_en": "Ram stood on the battlefield, tired by the fight and deep in thought, and saw Ravan before him, ready for battle."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "दैवतैश्च समागम्य द्रष्टुमभ्यागतो रणम्।",
+    "उपागम्याब्रवीद्राममगस्त्यो भगवानृषिः॥"
+   ],
+   "n": 2,
+   "meaning": "देवताओं के साथ युद्ध देखने आए भगवान अगस्त्य ऋषि तब श्रीराम के पास आकर बोले।",
+   "meaning_en": "The blessed sage Agastya, who had come with the gods to watch the battle, then went up to Ram and spoke."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "राम राम महाबाहो शृणु गुह्यं सनातनम्।",
+    "येन सर्वानरीन् वत्स समरे विजयिष्यसि॥"
+   ],
+   "n": 3,
+   "meaning": "हे महाबाहु राम, यह सनातन रहस्य सुनो, जिससे तुम युद्ध में सभी शत्रुओं को जीत लोगे, बेटा।",
+   "meaning_en": "Ram, mighty-armed Ram, hear this ancient secret by which, my child, you will defeat all enemies in battle."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आदित्यहृदयं पुण्यं सर्वशत्रुविनाशनम्।",
+    "जयावहं जपेन्नित्यमक्षय्यं परमं शिवम्॥"
+   ],
+   "n": 4,
+   "meaning": "इसका नाम आदित्य हृदय है। यह पवित्र है, सब शत्रुओं का नाश करता है, विजय देता है। इसका रोज़ जप करना चाहिए, यह अक्षय और परम कल्याणकारी है।",
+   "meaning_en": "It is the Heart of the Sun, holy, destroyer of all enemies, bringer of victory. Repeat it always; it never fails and is supremely good."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सर्वमङ्गलमाङ्गल्यं सर्वपापप्रणाशनम्।",
+    "चिन्ताशोकप्रशमनमायुर्वर्धनमुत्तमम्॥"
+   ],
+   "n": 5,
+   "meaning": "यह सब मंगलों का मंगल है, सब पाप मिटाता है, चिंता और शोक शांत करता है और आयु बढ़ाता है।",
+   "meaning_en": "It is the blessing of all blessings, it wipes away every sin, calms worry and grief, and lengthens life."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रश्मिमन्तं समुद्यन्तं देवासुरनमस्कृतम्।",
+    "पूजयस्व विवस्वन्तं भास्करं भुवनेश्वरम्॥"
+   ],
+   "n": 6,
+   "meaning": "किरणों से भरे, उगते हुए, देवता और असुर दोनों से पूजित, जगत को प्रकाश देने वाले भुवनेश्वर सूर्य की पूजा करो।",
+   "meaning_en": "Worship the Sun, full of rays, rising, honoured by gods and asurs alike, giver of light and Lord of the world."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सर्वदेवात्मको ह्येष तेजस्वी रश्मिभावनः।",
+    "एष देवासुरगणाँल्लोकान् पाति गभस्तिभिः॥"
+   ],
+   "n": 7,
+   "meaning": "ये सभी देवताओं के रूप हैं, तेजस्वी हैं और अपनी किरणों से जीवन देते हैं। देवता, असुर और सारे लोकों का पालन यही अपनी किरणों से करते हैं।",
+   "meaning_en": "All the gods are in him. Brilliant, he gives life with his rays, and with them he protects gods, asurs and all the worlds."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एष ब्रह्मा च विष्णुश्च शिवः स्कन्दः प्रजापतिः।",
+    "महेन्द्रो धनदः कालो यमः सोमो ह्यपां पतिः॥"
+   ],
+   "n": 8,
+   "meaning": "यही ब्रह्मा, विष्णु, शिव, स्कंद और प्रजापति हैं। यही इंद्र, कुबेर, काल, यम, चंद्रमा और वरुण हैं।",
+   "meaning_en": "He is Brahma, Vishnu, Shiv, Skanda and Prajapati. He is Indra, Kuber, Time, Yama, the Moon and Varuna, lord of the waters."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पितरो वसवः साध्या ह्यश्विनौ मरुतो मनुः।",
+    "वायुर्वह्निः प्रजाप्राण ऋतुकर्ता प्रभाकरः॥"
+   ],
+   "n": 9,
+   "meaning": "यही पितर, वसु, साध्य, अश्विनीकुमार, मरुद्गण, मनु, वायु और अग्नि हैं। यही प्रजा के प्राण, ऋतुओं को बनाने वाले और प्रकाश देने वाले हैं।",
+   "meaning_en": "He is the ancestors, the Vasus, the Sadhyas, the Ashwins, the Maruts, Manu, Wind and Fire. He is the breath of living beings, maker of seasons and giver of light."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आदित्यः सविता सूर्यः खगः पूषा गभस्तिमान्।",
+    "सुवर्णसदृशो भानुर्हिरण्यरेता दिवाकरः॥"
+   ],
+   "n": 10,
+   "meaning": "इनके नाम हैं: आदित्य, सविता, सूर्य, खग, पूषा, गभस्तिमान, सोने जैसे रंग वाले भानु, हिरण्यरेता और दिवाकर।",
+   "meaning_en": "His names are Aditya, Savita, Surya, Khaga who moves in the sky, Pusha who nourishes, Gabhastiman the many-rayed, golden Bhanu, Hiranyareta and Divakar, maker of the day."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "हरिदश्वः सहस्रार्चिः सप्तसप्तिर्मरीचिमान्।",
+    "तिमिरोन्मथनः शम्भुस्त्वष्टा मार्ताण्ड अंशुमान्॥"
+   ],
+   "n": 11,
+   "meaning": "हरे घोड़ों वाले, हज़ार किरणों वाले, सात घोड़ों वाले, मरीचिमान, अंधकार मिटाने वाले, शंभु, त्वष्टा, मार्तंड और अंशुमान।",
+   "meaning_en": "He has green horses, a thousand rays and seven steeds. He is Marichiman, destroyer of darkness, Shambhu, Tvashta, Martanda and Anshuman."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "हिरण्यगर्भः शिशिरस्तपनो भास्करो रविः।",
+    "अग्निगर्भोऽदितेः पुत्रः शङ्खः शिशिरनाशनः॥"
+   ],
+   "n": 12,
+   "meaning": "हिरण्यगर्भ, शिशिर, तपन, भास्कर, रवि, अग्निगर्भ, अदिति के पुत्र, शंख और जाड़ा दूर करने वाले।",
+   "meaning_en": "He is Hiranyagarbha, the cool one and the one who heats, Bhaskar, Ravi, he who holds fire within, son of Aditi, Shankha, and the one who ends the cold."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "व्योमनाथस्तमोभेदी ऋग्यजुःसामपारगः।",
+    "घनवृष्टिरपां मित्रो विन्ध्यवीथीप्लवङ्गमः॥"
+   ],
+   "n": 13,
+   "meaning": "आकाश के नाथ, अंधेरा भेदने वाले, ऋग्, यजु और साम वेद के पार पहुँचे हुए, घनी वर्षा कराने वाले, जल के मित्र और विंध्य के आकाश मार्ग से तेज़ चलने वाले।",
+   "meaning_en": "Lord of the sky, breaker of darkness, master of the Rig, Yajur and Sama Vedas, sender of heavy rain, friend of the waters, who swiftly crosses the path over the Vindhyas."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आतपी मण्डली मृत्युः पिङ्गलः सर्वतापनः।",
+    "कविर्विश्वो महातेजा रक्तः सर्वभवोद्भवः॥"
+   ],
+   "n": 14,
+   "meaning": "गर्मी देने वाले, गोल मंडल वाले, मृत्यु रूप, पिंगल, सबको तपाने वाले, कवि, विश्वरूप, महातेजस्वी, लाल रंग के और सबके जन्म का कारण।",
+   "meaning_en": "Giver of heat, round-orbed, death itself, golden brown, warmer of all, seer, the universe, of great radiance, red, the source from which all beings arise."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नक्षत्रग्रहताराणामधिपो विश्वभावनः।",
+    "तेजसामपि तेजस्वी द्वादशात्मन्नमोऽस्तु ते॥"
+   ],
+   "n": 15,
+   "meaning": "तारों, ग्रहों और नक्षत्रों के स्वामी, जगत के रक्षक, तेजस्वियों में भी तेजस्वी, बारह रूपों वाले, आपको नमस्कार।",
+   "meaning_en": "Lord of stars, planets and constellations, who sustains the world, brightest of the bright. Salutation to you, whose forms are twelve."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नमः पूर्वाय गिरये पश्चिमायाद्रये नमः।",
+    "ज्योतिर्गणानां पतये दिनाधिपतये नमः॥"
+   ],
+   "n": 16,
+   "meaning": "पूर्व के पर्वत पर उगने वाले और पश्चिम के पर्वत पर छिपने वाले को नमस्कार। ज्योतियों के स्वामी और दिन के स्वामी को नमस्कार।",
+   "meaning_en": "Salutation to the eastern mountain where he rises and the western mountain where he sets. Salutation to the Lord of the hosts of light, the Lord of the day."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "जयाय जयभद्राय हर्यश्वाय नमो नमः।",
+    "नमो नमः सहस्रांशो आदित्याय नमो नमः॥"
+   ],
+   "n": 17,
+   "meaning": "विजय रूप, विजय और कल्याण देने वाले, हरे घोड़ों वाले को बार-बार नमस्कार। हज़ार किरणों वाले आदित्य को बार-बार नमस्कार।",
+   "meaning_en": "Salutation again and again to him who is victory, who gives victory and good, whose horses are green. Salutation, salutation to thousand-rayed Aditya."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नम उग्राय वीराय सारङ्गाय नमो नमः।",
+    "नमः पद्मप्रबोधाय मार्ताण्डाय नमो नमः॥"
+   ],
+   "n": 18,
+   "meaning": "उग्र, वीर और तेज़ चलने वाले को नमस्कार। कमल खिलाने वाले मार्तंड को बार-बार नमस्कार।",
+   "meaning_en": "Salutation to the fierce one, the brave one, the swift one. Salutation to Martanda, who wakes the lotus."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ब्रह्मेशानाच्युतेशाय सूर्यायादित्यवर्चसे।",
+    "भास्वते सर्वभक्षाय रौद्राय वपुषे नमः॥"
+   ],
+   "n": 19,
+   "meaning": "ब्रह्मा, शिव और विष्णु के भी ईश्वर, आदित्य के तेज वाले सूर्य को, प्रकाशमान, सब कुछ ग्रहण करने वाले, रौद्र रूप वाले को नमस्कार।",
+   "meaning_en": "Salutation to Surya, Lord even of Brahma, Shiv and Vishnu, shining with the light of Aditya, radiant, who consumes all, whose form is fierce."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तमोघ्नाय हिमघ्नाय शत्रुघ्नायामितात्मने।",
+    "कृतघ्नघ्नाय देवाय ज्योतिषां पतये नमः॥"
+   ],
+   "n": 20,
+   "meaning": "अंधकार, बर्फ़ और शत्रु का नाश करने वाले, असीम आत्मा वाले, एहसान भूलने वालों को दंड देने वाले, ज्योतियों के स्वामी देव को नमस्कार।",
+   "meaning_en": "Salutation to him who destroys darkness, cold and enemies, whose self has no measure, who punishes the ungrateful, the divine Lord of lights."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तप्तचामीकराभाय वह्नये विश्वकर्मणे।",
+    "नमस्तमोऽभिनिघ्नाय रुचये लोकसाक्षिणे॥"
+   ],
+   "n": 21,
+   "meaning": "तपे हुए सोने जैसी चमक वाले, अग्नि रूप, विश्व को बनाने वाले, अंधकार का नाश करने वाले, प्रकाश रूप, जगत के साक्षी को नमस्कार।",
+   "meaning_en": "Salutation to him who glows like molten gold, who is fire, maker of the world, destroyer of darkness, light itself, witness of all people."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नाशयत्येष वै भूतं तदेव सृजति प्रभुः।",
+    "पायत्येष तपत्येष वर्षत्येष गभस्तिभिः॥"
+   ],
+   "n": 22,
+   "meaning": "यही प्रभु प्राणियों का अंत करते हैं और यही उन्हें रचते हैं। यही अपनी किरणों से पालते, तपाते और वर्षा करते हैं।",
+   "meaning_en": "This Lord ends what has come to be, and he creates it again. With his rays he nourishes, he heats and he sends the rain."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एष सुप्तेषु जागर्ति भूतेषु परिनिष्ठितः।",
+    "एष एवाग्निहोत्रं च फलं चैवाग्निहोत्रिणाम्॥"
+   ],
+   "n": 23,
+   "meaning": "जब सब सोते हैं तब भी ये सबके भीतर जागते रहते हैं। अग्निहोत्र यही हैं और अग्निहोत्र करने वालों को मिलने वाला फल भी यही हैं।",
+   "meaning_en": "When beings sleep he stays awake within them. He is the sacred fire offering, and he is the fruit won by those who make it."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वेदाश्च क्रतवश्चैव क्रतूनां फलमेव च।",
+    "यानि कृत्यानि लोकेषु सर्व एष रविः प्रभुः॥"
+   ],
+   "n": 24,
+   "meaning": "वेद, यज्ञ और यज्ञों का फल यही हैं। संसार में जितने भी काम होते हैं, उन सबके स्वामी यही सूर्य हैं।",
+   "meaning_en": "He is the Vedas, the sacrifices and the fruit of the sacrifices. Of every act done in the world, this Sun is the Lord."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एनमापत्सु कृच्छ्रेषु कान्तारेषु भयेषु च।",
+    "कीर्तयन् पुरुषः कश्चिन्नावसीदति राघव॥"
+   ],
+   "n": 25,
+   "meaning": "हे राघव, विपत्ति में, कष्ट में, जंगल में या भय के समय जो इनका नाम लेता है वह कभी दुखी नहीं होता।",
+   "meaning_en": "Raghav, one who praises him in danger, in hardship, in the wilderness or in fear never loses heart."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पूजयस्वैनमेकाग्रो देवदेवं जगत्पतिम्।",
+    "एतत्त्रिगुणितं जप्त्वा युद्धेषु विजयिष्यसि॥"
+   ],
+   "n": 26,
+   "meaning": "मन एकाग्र करके इन देवों के देव, जगत के स्वामी की पूजा करो। इसे तीन बार जपने से तुम युद्ध में विजय पाओगे।",
+   "meaning_en": "Worship this God of gods, Lord of the world, with a steady mind. Repeat this three times and you will win your battles."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अस्मिन् क्षणे महाबाहो रावणं त्वं वधिष्यसि।",
+    "एवमुक्त्वा तदाऽगस्त्यो जगाम च यथागतम्॥"
+   ],
+   "n": 27,
+   "meaning": "हे महाबाहु, इसी क्षण तुम रावण का वध कर दोगे। यह कहकर अगस्त्य जी जैसे आए थे वैसे ही चले गए।",
+   "meaning_en": "Mighty-armed one, this very moment you will slay Ravan. Having said this, Agastya went as he had come."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एतच्छ्रुत्वा महातेजा नष्टशोकोऽभवत्तदा।",
+    "धारयामास सुप्रीतो राघवः प्रयतात्मवान्॥"
+   ],
+   "n": 28,
+   "meaning": "यह सुनकर महातेजस्वी श्रीराम का शोक दूर हो गया। उन्होंने प्रसन्न होकर शुद्ध मन से इसे धारण किया।",
+   "meaning_en": "Hearing this, the radiant Ram was freed from sorrow. Glad and self-controlled, Raghav took it to heart."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आदित्यं प्रेक्ष्य जप्त्वा तु परं हर्षमवाप्तवान्।",
+    "त्रिराचम्य शुचिर्भूत्वा धनुरादाय वीर्यवान्॥"
+   ],
+   "n": 29,
+   "meaning": "सूर्य को देखते हुए इसका जप करके उन्हें बहुत हर्ष हुआ। तीन बार आचमन करके शुद्ध होकर उन वीर ने धनुष उठाया।",
+   "meaning_en": "Looking at the Sun he repeated it and felt great joy. He sipped water three times, became pure, and the hero took up his bow."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रावणं प्रेक्ष्य हृष्टात्मा युद्धाय समुपागमत्।",
+    "सर्वयत्नेन महता वधे तस्य धृतोऽभवत्॥"
+   ],
+   "n": 30,
+   "meaning": "रावण को देखकर वे उत्साह से युद्ध के लिए आगे बढ़े और पूरे प्रयत्न से उसके वध का निश्चय किया।",
+   "meaning_en": "Seeing Ravan, he went forward to fight with a joyful heart, and with all his effort resolved to slay him."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अथ रविरवदन्निरीक्ष्य रामं",
+    "मुदितमनाः परमं प्रहृष्यमाणः।",
+    "निशिचरपतिसङ्क्षयं विदित्वा",
+    "सुरगणमध्यगतो वचस्त्वरेति॥"
+   ],
+   "n": 31,
+   "meaning": "तब देवताओं के बीच खड़े सूर्यदेव ने श्रीराम को देखा। रावण का अंत निकट जानकर वे बहुत प्रसन्न हुए और बोले, अब जल्दी करो।",
+   "meaning_en": "Then the Sun, standing among the gods, looked at Ram. Knowing that the demon king's end was near, he was filled with delight and said: Make haste."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/aditya-hridayam-in-sanskrit/"
+  },
+  {
+   "name": "Drik Panchang",
+   "url": "https://www.drikpanchang.com/lyrics/stotram/lord-surya/aditya-hridaya-stotram.html"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%86%E0%A4%A6%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%B9%E0%A5%83%E0%A4%A6%E0%A4%AF%E0%A4%AE%E0%A5%8D_%28%E0%A4%AC%E0%A5%83%E0%A4%B9%E0%A4%A4%E0%A5%8D%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A4%BE%E0%A4%95%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A4%E0%A4%AE%E0%A5%8D%29"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%86%E0%A4%A6%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%B9%E0%A5%83%E0%A4%A6%E0%A4%AF%E0%A4%AE%E0%A5%8D"
+  },
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/aditya-hridaya-stotram-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "From Yuddhakand of Valmiki Ramayan. The five pages agree on the words. Verse 21 \"वह्नये विश्वकर्मणे\" is \"हरये विश्वकर्मणे\" in some editions."
+}

@@ -1,0 +1,92 @@
+{
+ "id": "pragya-vivardhan-stotra",
+ "kind": "stotra",
+ "god": "kartikeya",
+ "also": [],
+ "title": "प्रज्ञाविवर्धन कार्तिकेय स्तोत्रम्",
+ "title_en": "Pragya Vivardhan Kartikeya Stotra",
+ "alt": [
+  "pradnya vivardhan stotra",
+  "yogishwaro mahasenah",
+  "kartikeya 28 names"
+ ],
+ "lang": "sa",
+ "author": "रुद्रयामल तन्त्र",
+ "rank": 2,
+ "about": "कार्तिकेय जी के अट्ठाईस नाम। बच्चों की बुद्धि और याददाश्त के लिए सुबह पढ़ा जाता है।",
+ "about_en": "The twenty-eight names of Kartikeya, recited each morning for children's intelligence and memory.",
+ "when": "सुबह पढ़ाई शुरू करने से पहले",
+ "days": [
+  2
+ ],
+ "festivals": [
+  "skanda-shashthi"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "स्कन्द उवाच।",
+    "योगीश्वरो महासेनः कार्तिकेयोऽग्निनन्दनः।",
+    "स्कन्दः कुमारः सेनानीः स्वामी शङ्करसम्भवः॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "गाङ्गेयस्ताम्रचूडश्च ब्रह्मचारी शिखिध्वजः।",
+    "तारकारिरुमापुत्रः क्रौञ्चारिश्च षडाननः॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "शब्दब्रह्मसमुद्रश्च सिद्धः सारस्वतो गुहः।",
+    "सनत्कुमारो भगवान् भोगमोक्षफलप्रदः॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "शरजन्मा गणाधीशपूर्वजो मुक्तिमार्गकृत्।",
+    "सर्वागमप्रणेता च वाञ्छितार्थप्रदर्शनः॥"
+   ],
+   "n": 4
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अष्टाविंशतिनामानि मदीयानीति यः पठेत्।",
+    "प्रत्यूषं श्रद्धया युक्तो मूको वाचस्पतिर्भवेत्॥"
+   ],
+   "n": 5
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "महामन्त्रमयानीति मम नामानुकीर्तनम्।",
+    "महाप्रज्ञामवाप्नोति नात्र कार्या विचारणा॥"
+   ],
+   "n": 6
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/sri-pragnya-vivardhana-karthikeya-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Drik Panchang",
+   "url": "https://www.drikpanchang.com/lyrics/stotram/lord-kartikeya/pragya-vivardhana-kartikeya-stotram.html"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A5%87%E0%A4%AF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Verse 5 \"प्रत्यूषं\" follows the other pages; Stotra Nidhi reads \"प्रत्यूषे\". Both mean at dawn."
+}

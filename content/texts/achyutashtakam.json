@@ -1,0 +1,160 @@
+{
+ "id": "achyutashtakam",
+ "kind": "stotra",
+ "god": "krishna",
+ "also": [
+  "vishnu",
+  "ram"
+ ],
+ "title": "अच्युताष्टकम्",
+ "title_en": "Achyutashtakam",
+ "alt": [
+  "achyutam keshavam",
+  "achyutam keshavam ramanarayanam",
+  "achyuta ashtakam"
+ ],
+ "lang": "sa",
+ "author": "आदि शंकराचार्य",
+ "rank": 1,
+ "about": "भगवान विष्णु, राम और कृष्ण के प्यारे नामों की माला। घर में सुख शांति और भगवान की भक्ति के लिए इसे रोज़ पढ़ते हैं।",
+ "about_en": "A garland of the loved names of Vishnu, Ram and Krishna. Families read it daily for peace at home and for devotion.",
+ "when": "रोज़, एकादशी और जन्माष्टमी पर",
+ "days": [],
+ "festivals": [
+  "janmashtami",
+  "ekadashi"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अच्युतं केशवं रामनारायणं",
+    "कृष्णदामोदरं वासुदेवं हरिम् ।",
+    "श्रीधरं माधवं गोपिकावल्लभं",
+    "जानकीनायकं रामचन्द्रं भजे ॥"
+   ],
+   "n": 1,
+   "meaning": "जो कभी डिगते नहीं, उन अच्युत, केशव, राम, नारायण, कृष्ण, दामोदर, वासुदेव और हरि को मैं भजता हूँ। लक्ष्मी को धारण करने वाले श्रीधर, माधव, गोपियों के प्यारे और जानकी के स्वामी रामचन्द्र को मैं भजता हूँ।",
+   "meaning_en": "I worship Achyuta who never fails, Keshav, Ram, Narayan, Krishna, Damodar, Vasudev and Hari. I worship Shridhar, Madhav, the beloved of the gopis, and Ramchandra, the lord of Janaki."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अच्युतं केशवं सत्यभामाधवं",
+    "माधवं श्रीधरं राधिकाराधितम् ।",
+    "इन्दिरामन्दिरं चेतसा सुन्दरं",
+    "देवकीनन्दनं नन्दजं सन्दधे ॥"
+   ],
+   "n": 2,
+   "meaning": "अच्युत, केशव, सत्यभामा के पति माधव, श्रीधर और राधिका जिनकी पूजा करती हैं, उनको मैं मन में बसाता हूँ। वे लक्ष्मी के घर हैं, मन से सुंदर हैं, देवकी के लाल और नंद के पुत्र हैं।",
+   "meaning_en": "In my heart I hold Achyuta, Keshav, Madhav the husband of Satyabhama, Shridhar whom Radhika adores. He is the home of Lakshmi, beautiful of heart, the joy of Devaki and the son of Nand."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "विष्णवे जिष्णवे शङ्खिने चक्रिणे",
+    "रुक्मिणीरागिणे जानकीजानये ।",
+    "वल्लवीवल्लभायार्चितायात्मने",
+    "कंसविध्वंसिने वंशिने ते नमः ॥"
+   ],
+   "n": 3,
+   "meaning": "सब में बसे विष्णु, सदा जीतने वाले, शंख और चक्र धारण करने वाले, रुक्मिणी से प्रेम करने वाले और जानकी के पति को प्रणाम। गोपियों के प्यारे, सबके पूज्य, सबकी आत्मा, कंस को मारने वाले बाँसुरी वाले, आपको प्रणाम।",
+   "meaning_en": "I bow to Vishnu who is everywhere, the victorious one, bearer of conch and discus, who loves Rukmini and is the husband of Janaki. Beloved of the gopis, worshipped by all, the soul of all, slayer of Kansa, player of the flute, I bow to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कृष्ण गोविन्द हे राम नारायण",
+    "श्रीपते वासुदेवाजित श्रीनिधे ।",
+    "अच्युतानन्त हे माधवाधोक्षज",
+    "द्वारकानायक द्रौपदीरक्षक ॥"
+   ],
+   "n": 4,
+   "meaning": "हे कृष्ण, हे गोविंद, हे राम, हे नारायण, हे लक्ष्मी के पति वासुदेव, हे अजेय, हे शोभा के भंडार। हे अच्युत, हे अनंत, हे माधव, हे अधोक्षज, हे द्वारका के स्वामी, हे द्रौपदी की लाज बचाने वाले, मेरी सुनिए।",
+   "meaning_en": "O Krishna, Govind, Ram, Narayan, lord of Lakshmi, Vasudev, unconquered one, treasure of grace. O Achyuta, Anant, Madhav, Adhokshaj, lord of Dwarka, protector of Draupadi, hear me."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "राक्षसक्षोभितः सीतया शोभितो",
+    "दण्डकारण्यभूपुण्यताकारणम् ।",
+    "लक्ष्मणेनान्वितो वानरैः सेवितो-",
+    "ऽगस्त्यसम्पूजितो राघवः पातु माम् ॥"
+   ],
+   "n": 5,
+   "meaning": "जिन्होंने राक्षसों पर क्रोध किया, जो सीताजी के साथ शोभा पाते हैं, जिनके चरणों से दंडक वन की धरती पवित्र हुई। लक्ष्मण जिनके साथ हैं, वानर जिनकी सेवा करते हैं, अगस्त्य मुनि ने जिनकी पूजा की, वे राघव मेरी रक्षा करें।",
+   "meaning_en": "He whom the demons stirred to anger, who shines beside Sita, whose steps made the Dandaka forest holy. Lakshman walks with him, the vanaras serve him, sage Agastya honoured him. May that Raghav protect me."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "धेनुकारिष्टहाऽनिष्टकृद्द्वेषिणां",
+    "केशिहा कंसहृद्वंशिकावादकः ।",
+    "पूतनाकोपकः सूरजाखेलनो",
+    "बालगोपालकः पातु मां सर्वदा ॥"
+   ],
+   "n": 6,
+   "meaning": "धेनुक और अरिष्ट को मारने वाले, बैर रखने वालों का नाश करने वाले, केशी और कंस को मारने वाले, मीठी बाँसुरी बजाने वाले। पूतना पर क्रोध करने वाले, यमुना के तट पर खेलने वाले बाल गोपाल सदा मेरी रक्षा करें।",
+   "meaning_en": "Slayer of Dhenuk and Arishta, destroyer of those who hate, slayer of Keshi and Kansa, player of the flute. May little Gopal, who was angry with Putana and played by the Yamuna, always protect me."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "विद्युदुद्योतवत्प्रस्फुरद्वाससं",
+    "प्रावृडम्भोदवत्प्रोल्लसद्विग्रहम् ।",
+    "वन्यया मालया शोभितोरःस्थलं",
+    "लोहिताङ्घ्रिद्वयं वारिजाक्षं भजे ॥"
+   ],
+   "n": 7,
+   "meaning": "जिनके पीले वस्त्र बिजली की तरह चमकते हैं, जिनका शरीर बरसात के बादल जैसा साँवला है। जिनकी छाती पर वनमाला सजी है, जिनके चरण लाल हैं और आँखें कमल जैसी हैं, उन्हें मैं भजता हूँ।",
+   "meaning_en": "His clothes flash like lightning, his body glows dark like a monsoon cloud. A garland of forest flowers lies on his chest, his feet are rosy and his eyes are like the lotus. I worship him."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कुञ्चितैः कुन्तलैर्भ्राजमानाननं",
+    "रत्नमौलिं लसत्कुण्डलं गण्डयोः ।",
+    "हारकेयूरकं कङ्कणप्रोज्ज्वलं",
+    "किङ्किणीमञ्जुलं श्यामलं तं भजे ॥"
+   ],
+   "n": 8,
+   "meaning": "जिनके मुख पर घुँघराले बाल सजे हैं, सिर पर रत्नों का मुकुट है, गालों पर कुंडल झूमते हैं। जिनके गले में हार, बाँहों में बाजूबंद, हाथों में कंगन और कमर में रुनझुन करधनी है, उन साँवले को मैं भजता हूँ।",
+   "meaning_en": "Curly locks frame his bright face, a jewelled crown sits on his head, earrings gleam on his cheeks. With necklace, armlets, shining bangles and a softly ringing waistband, I worship that dark one."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अच्युतस्याष्टकं यः पठेदिष्टदं",
+    "प्रेमतः प्रत्यहं पूरुषः सस्पृहम् ।",
+    "वृत्ततः सुन्दरं वेद्यविश्वम्भरं",
+    "तस्य वश्यो हरिर्जायते सत्वरम् ॥"
+   ],
+   "n": 9,
+   "meaning": "जो व्यक्ति रोज़ प्रेम और चाह से मनचाहा फल देने वाले इस अच्युताष्टक को पढ़ता है, जिसके छंद सुंदर हैं और जो सारे जग को पालने वाले प्रभु का ज्ञान कराता है, श्रीहरि जल्दी ही उसके वश में हो जाते हैं।",
+   "meaning_en": "Whoever reads this Achyutashtakam each day with love and longing, this hymn of lovely metre that grants our wishes and tells of the One who holds up the world, soon wins Hari himself."
+  },
+  {
+   "type": "para",
+   "label": "समाप्ति",
+   "lines": [
+    "इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य श्रीमच्छङ्करभगवतः कृतौ श्री अच्युताष्टकम् ॥"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "स्तोत्रनिधि (stotranidhi.com)",
+   "url": "https://stotranidhi.com/hi/achyutashtakam-in-sanskrit/"
+  },
+  {
+   "name": "संस्कृत विकिस्रोतः (sa.wikisource.org)",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%85%E0%A4%9A%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%A4%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%95%E0%A4%AE%E0%A5%8D"
+  },
+  {
+   "name": "स्तोत्रसङ्ग्रहः (stotrasamhita, GitHub)",
+   "url": "https://github.com/stotrasamhita/stotra-sangrahah/blob/master/stotras/krishna/Achyutashtakam.tex"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Text follows the 1910 collected-works print on Wikisource, which agrees with Stotranidhi. Popular variants: verse 2 नन्दनं for नन्दजं; verse 5 कारणः for कारणम्; verse 9 कर्तृविश्वम्भरस्तस्य for वेद्यविश्वम्भरं तस्य."
+}

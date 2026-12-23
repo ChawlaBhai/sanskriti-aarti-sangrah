@@ -1,0 +1,160 @@
+{
+ "id": "rudrashtakam",
+ "kind": "stotra",
+ "god": "shiv",
+ "also": [
+  "ram"
+ ],
+ "title": "श्री रुद्राष्टकम्",
+ "title_en": "Rudrashtakam",
+ "alt": [
+  "namami shamishan nirvan roopam",
+  "shiv rudrashtak"
+ ],
+ "lang": "sa",
+ "author": "गोस्वामी तुलसीदास",
+ "rank": 1,
+ "about": "रामचरितमानस के उत्तरकांड की यह स्तुति तुलसीदास जी की रचना है। इसमें निराकार और साकार, दोनों रूपों में शिवजी को नमन किया गया है।",
+ "about_en": "Tulsidas's hymn to Shiv from the Uttarkand of Ramcharitmanas. It bows to Shiv both as formless and as the Lord with the moon and Ganga on his head.",
+ "when": "रोज़ की शिव पूजा में, सोमवार और शिवरात्रि पर",
+ "days": [
+  1
+ ],
+ "festivals": [
+  "mahashivratri",
+  "sawan",
+  "pradosh"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "नमामीशमीशान निर्वाणरूपं",
+    "विभुं व्यापकं ब्रह्मवेदस्वरूपम्।",
+    "निजं निर्गुणं निर्विकल्पं निरीहं",
+    "चिदाकाशमाकाशवासं भजेऽहम्॥"
+   ],
+   "n": 1,
+   "meaning": "हे ईशान, मैं आपको नमन करता हूँ। आप मोक्ष के रूप हैं, सब जगह व्याप्त हैं, ब्रह्म और वेद का स्वरूप हैं। आप अपने में स्थित हैं, गुणों, भेद और इच्छा से परे हैं, चेतना के आकाश हैं। मैं आपको भजता हूँ।",
+   "meaning_en": "I bow to you, Lord Ishan, whose very form is freedom, who is everywhere, who is Brahman and the Vedas. You rest in yourself, beyond qualities, beyond change and desire, the open sky of consciousness. I worship you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "निराकारमोंकारमूलं तुरीयं",
+    "गिरा ज्ञान गोतीतमीशं गिरीशम्।",
+    "करालं महाकाल कालं कृपालं",
+    "गुणागार संसारपारं नतोऽहम्॥"
+   ],
+   "n": 2,
+   "meaning": "आपका कोई आकार नहीं, आप ओंकार के मूल हैं, जागना-सोना-सपना तीनों से परे हैं, वाणी, ज्ञान और इंद्रियों की पहुँच से बाहर हैं। आप काल के भी काल हैं, फिर भी दयालु हैं। गुणों के भंडार और संसार से पार ले जाने वाले प्रभु को मैं नमन करता हूँ।",
+   "meaning_en": "You have no form, you are the root of Om, beyond waking, dream and sleep, beyond speech, thought and the senses. You are the Lord of Kailash, fearsome, the death of Death, and yet kind. Home of all virtues, beyond this world, I bow to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तुषाराद्रि संकाश गौरं गभीरं",
+    "मनोभूत कोटिप्रभा श्री शरीरम्।",
+    "स्फुरन्मौलि कल्लोलिनी चारु गङ्गा",
+    "लसद्भालबालेन्दु कण्ठे भुजङ्गा॥"
+   ],
+   "n": 3,
+   "meaning": "आपका शरीर बर्फ़ के पहाड़ जैसा गोरा और गंभीर है, उसमें करोड़ों कामदेवों की सुंदरता है। सिर पर लहराती सुंदर गंगा, माथे पर बाल चंद्रमा और गले में साँप शोभा देते हैं।",
+   "meaning_en": "You are fair as the snow mountain and deep, with the beauty of countless Kamdevs. The lovely Ganga ripples on your head, the young moon shines on your brow and serpents rest on your neck."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "चलत्कुण्डलं भ्रू सुनेत्रं विशालं",
+    "प्रसन्नाननं नीलकण्ठं दयालम्।",
+    "मृगाधीशचर्माम्बरं मुण्डमालं",
+    "प्रियं शंकरं सर्वनाथं भजामि॥"
+   ],
+   "n": 4,
+   "meaning": "आपके कानों में कुंडल हिल रहे हैं, सुंदर भौंहें और बड़ी आँखें हैं, मुख प्रसन्न है, कंठ नीला है और आप दयालु हैं। बाघ की खाल और मुंडमाला पहनने वाले, सबके प्यारे और सबके नाथ शंकर को मैं भजता हूँ।",
+   "meaning_en": "Earrings sway at your ears, your brows and wide eyes are beautiful, your face is glad, your throat is blue and you are kind. You wear a tiger skin and a garland of skulls. I worship you, dear Shankar, Lord of all."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "प्रचण्डं प्रकृष्टं प्रगल्भं परेशं",
+    "अखण्डं अजं भानुकोटिप्रकाशम्।",
+    "त्रयः शूल निर्मूलनं शूलपाणिं",
+    "भजेऽहं भवानीपतिं भावगम्यम्॥"
+   ],
+   "n": 5,
+   "meaning": "आप प्रचंड, श्रेष्ठ, निडर और परमेश्वर हैं, अखंड और अजन्मे हैं, करोड़ों सूर्यों जैसे तेजस्वी हैं। हाथ में त्रिशूल लेकर तीनों तरह के दुख जड़ से मिटाने वाले, भाव से मिलने वाले भवानीपति को मैं भजता हूँ।",
+   "meaning_en": "You are fierce, the best, bold, the highest Lord, undivided and unborn, bright as ten million suns. With the trident in hand you root out the three kinds of pain. I worship the husband of Bhavani, who is reached through love."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कलातीत कल्याण कल्पान्तकारी",
+    "सदा सज्जनानन्ददाता पुरारी।",
+    "चिदानन्द संदोह मोहापहारी",
+    "प्रसीद प्रसीद प्रभो मन्मथारी॥"
+   ],
+   "n": 6,
+   "meaning": "आप समय और कलाओं से परे हैं, कल्याण करने वाले हैं और कल्प का अंत भी करते हैं। सज्जनों को सदा आनंद देने वाले, त्रिपुर के शत्रु, मोह हरने वाले, कामदेव को जीतने वाले प्रभु, मुझ पर प्रसन्न हों, प्रसन्न हों।",
+   "meaning_en": "You are beyond all parts, you are goodness itself, and you bring the age to its close. You always give joy to good people. Destroyer of Tripura, mass of pure bliss, remover of delusion, conqueror of Kamdev, be pleased, Lord, be pleased."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "न यावत् उमानाथ पादारविन्दं",
+    "भजन्तीह लोके परे वा नराणाम्।",
+    "न तावत् सुखं शान्ति सन्तापनाशं",
+    "प्रसीद प्रभो सर्वभूताधिवासम्॥"
+   ],
+   "n": 7,
+   "meaning": "जब तक लोग उमानाथ के चरण कमलों को नहीं भजते, तब तक उन्हें न इस लोक में और न परलोक में सुख-शांति मिलती है और न उनका दुख मिटता है। सब प्राणियों में बसने वाले प्रभु, प्रसन्न हों।",
+   "meaning_en": "As long as people do not worship the lotus feet of Uma's Lord, they find no happiness, no peace and no end to pain, here or hereafter. Lord who lives in every being, be pleased."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "न जानामि योगं जपं नैव पूजां",
+    "नतोऽहं सदा सर्वदा शम्भु तुभ्यम्।",
+    "जरा जन्म दुःखौघ तातप्यमानं",
+    "प्रभो पाहि आपन्नमामीश शम्भो॥"
+   ],
+   "n": 8,
+   "meaning": "मैं न योग जानता हूँ, न जप, न पूजा। हे शंभु, मैं तो बस सदा आपको नमन करता हूँ। बुढ़ापे और जन्म के दुखों से जल रहे मुझ दुखी की रक्षा कीजिए, हे प्रभु।",
+   "meaning_en": "I know no yoga, no japa, no way of worship. I only bow to you, Shambhu, always and at all times. I am burning in the sorrows of old age and birth. Lord, protect me in my distress."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रुद्राष्टकमिदं प्रोक्तं विप्रेण हरतोषये।",
+    "ये पठन्ति नरा भक्त्या तेषां शम्भुः प्रसीदति॥"
+   ],
+   "n": 9,
+   "meaning": "शिवजी को प्रसन्न करने के लिए ब्राह्मण ने यह रुद्राष्टक कहा। जो लोग इसे भक्ति से पढ़ते हैं, उन पर शंभु प्रसन्न होते हैं।",
+   "meaning_en": "The Brahmin spoke this Rudrashtakam to please Lord Shiv. Shambhu is pleased with those who recite it with devotion."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-rudrashtakam-goswami-tulasidas-krat"
+  },
+  {
+   "name": "Drik Panchang",
+   "url": "https://www.drikpanchang.com/lyrics/ashtakam/gods/lord-shiva/rudra-ashtakam.html"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%95%E0%A4%AE%E0%A5%8D"
+  },
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/shri-rudrashtakam-hindi/"
+  },
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/shrirudrashtakam-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Spelling follows the Ramcharitmanas (\"त्रयः शूल\", \"दयालम्\"), which is not strict Sanskrit but is how Tulsidas wrote it. Verse 5 is also printed \"प्रगल्भं परेशमखण्डमजं\"."
+}

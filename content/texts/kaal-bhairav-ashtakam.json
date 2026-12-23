@@ -1,0 +1,161 @@
+{
+ "id": "kaal-bhairav-ashtakam",
+ "kind": "stotra",
+ "god": "bhairav",
+ "also": [
+  "shiv"
+ ],
+ "title": "कालभैरवाष्टकम्",
+ "title_en": "Kaal Bhairav Ashtakam",
+ "alt": [
+  "kalabhairava ashtakam",
+  "devaraj sevyaman"
+ ],
+ "lang": "sa",
+ "author": "आदि शंकराचार्य",
+ "rank": 1,
+ "about": "काशी के कोतवाल कालभैरव की स्तुति। भय, चिंता और बुरी आदतों से रक्षा के लिए इसका पाठ किया जाता है।",
+ "about_en": "Praise of Kaal Bhairav, the guardian of Kashi. Recited for courage and protection from fear and wrong ways.",
+ "when": "रविवार, मंगलवार और कालाष्टमी पर, शाम के समय",
+ "days": [
+  0,
+  2
+ ],
+ "festivals": [
+  "kaal-bhairav-jayanti"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "देवराजसेव्यमानपावनाङ्घ्रिपङ्कजं",
+    "व्यालयज्ञसूत्रमिन्दुशेखरं कृपाकरम्।",
+    "नारदादियोगिवृन्दवन्दितं दिगम्बरं",
+    "काशिकापुराधिनाथ कालभैरवं भजे॥"
+   ],
+   "n": 1,
+   "meaning": "देवराज इंद्र जिनके पवित्र चरण कमलों की सेवा करते हैं, जो साँप का जनेऊ और सिर पर चंद्रमा धारण करते हैं, जो कृपालु हैं और नारद जैसे योगी जिनकी वंदना करते हैं, काशी के उन स्वामी कालभैरव को मैं भजता हूँ।",
+   "meaning_en": "Indra serves his holy lotus feet; a serpent is his sacred thread and the moon his crest; he is merciful and praised by Narad and other yogis. I worship Kaal Bhairav, Lord of the city of Kashi."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भानुकोटिभास्वरं भवाब्धितारकं परं",
+    "नीलकण्ठमीप्सितार्थदायकं त्रिलोचनम्।",
+    "कालकालमम्बुजाक्षमक्षशूलमक्षरं",
+    "काशिकापुराधिनाथ कालभैरवं भजे॥"
+   ],
+   "n": 2,
+   "meaning": "जो करोड़ों सूर्यों जैसे चमकते हैं, संसार सागर से पार उतारते हैं, जिनका कंठ नीला है, जो मनचाहा फल देते हैं, तीन नेत्रों वाले हैं और काल के भी काल हैं, काशी के उन स्वामी कालभैरव को मैं भजता हूँ।",
+   "meaning_en": "Bright as ten million suns, he carries us across the ocean of life. Blue-throated, three-eyed, giver of what we wish for, lotus-eyed, imperishable, he is the death of Death. I worship Kaal Bhairav, Lord of Kashi."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "शूलटङ्कपाशदण्डपाणिमादिकारणं",
+    "श्यामकायमादिदेवमक्षरं निरामयम्।",
+    "भीमविक्रमं प्रभुं विचित्रताण्डवप्रियं",
+    "काशिकापुराधिनाथ कालभैरवं भजे॥"
+   ],
+   "n": 3,
+   "meaning": "जिनके हाथों में शूल, टंक, पाश और दंड हैं, जो सबके आदि कारण हैं, साँवले शरीर वाले आदिदेव हैं, रोग से परे हैं, महान पराक्रमी हैं और जिन्हें अद्भुत तांडव प्रिय है, काशी के उन स्वामी कालभैरव को मैं भजता हूँ।",
+   "meaning_en": "He holds a spear, an axe, a noose and a staff. He is the first cause, the dark-bodied first God, undying and free of illness, mighty, and fond of the wondrous Tandav. I worship Kaal Bhairav, Lord of Kashi."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भुक्तिमुक्तिदायकं प्रशस्तचारुविग्रहं",
+    "भक्तवत्सलं स्थितं समस्तलोकविग्रहम्।",
+    "निक्वणन्मनोज्ञहेमकिङ्किणीलसत्कटिं",
+    "काशिकापुराधिनाथ कालभैरवं भजे॥"
+   ],
+   "n": 4,
+   "meaning": "जो भोग और मोक्ष दोनों देते हैं, जिनका रूप सुंदर है, जो भक्तों से प्यार करते हैं, सारे लोक जिनका रूप हैं और जिनकी कमर पर सोने की घंटियाँ मधुर बजती हैं, काशी के उन स्वामी कालभैरव को मैं भजता हूँ।",
+   "meaning_en": "He gives both worldly joy and liberation. His form is fair and praised, he loves his devotees, all the worlds are his body, and golden bells ring sweetly at his waist. I worship Kaal Bhairav, Lord of Kashi."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "धर्मसेतुपालकं त्वधर्ममार्गनाशकं",
+    "कर्मपाशमोचकं सुशर्मदायकं विभुम्।",
+    "स्वर्णवर्णशेषपाशशोभिताङ्गमण्डलं",
+    "काशिकापुराधिनाथ कालभैरवं भजे॥"
+   ],
+   "n": 5,
+   "meaning": "जो धर्म की मर्यादा बचाते हैं और अधर्म का रास्ता मिटाते हैं, कर्म के बंधन खोलते हैं, सच्चा सुख देते हैं और जिनका शरीर सुनहरे साँपों से शोभायमान है, काशी के उन स्वामी कालभैरव को मैं भजता हूँ।",
+   "meaning_en": "He guards the bridge of dharma and destroys the path of wrong. He frees us from the noose of karma and gives true happiness. Golden serpents adorn his body. I worship Kaal Bhairav, Lord of Kashi."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रत्नपादुकाप्रभाभिरामपादयुग्मकं",
+    "नित्यमद्वितीयमिष्टदैवतं निरञ्जनम्।",
+    "मृत्युदर्पनाशनं करालदंष्ट्रमोक्षणं",
+    "काशिकापुराधिनाथ कालभैरवं भजे॥"
+   ],
+   "n": 6,
+   "meaning": "रत्नों की खड़ाऊँ की चमक से जिनके चरण सुंदर लगते हैं, जो नित्य, अद्वितीय, निर्मल इष्टदेव हैं, जो मृत्यु का घमंड तोड़ते हैं और उसकी भयानक दाढ़ों से छुड़ाते हैं, काशी के उन स्वामी कालभैरव को मैं भजता हूँ।",
+   "meaning_en": "His feet are lovely in the glow of jewelled sandals. He is eternal, without a second, our spotless chosen God. He crushes the pride of Death and frees us from its terrible jaws. I worship Kaal Bhairav, Lord of Kashi."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अट्टहासभिन्नपद्मजाण्डकोशसन्ततिं",
+    "दृष्टिपातनष्टपापजालमुग्रशासनम्।",
+    "अष्टसिद्धिदायकं कपालमालिकाधरं",
+    "काशिकापुराधिनाथ कालभैरवं भजे॥"
+   ],
+   "n": 7,
+   "meaning": "जिनके ज़ोर के हँसने से ब्रह्मांड काँप उठते हैं, जिनकी एक नज़र से पापों का जाल मिट जाता है, जिनका शासन कठोर है, जो आठों सिद्धियाँ देते हैं और मुंडमाला पहनते हैं, काशी के उन स्वामी कालभैरव को मैं भजता हूँ।",
+   "meaning_en": "His loud laughter shatters worlds, one look from him destroys the web of sins, and his rule is stern. He gives the eight siddhis and wears a garland of skulls. I worship Kaal Bhairav, Lord of Kashi."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भूतसङ्घनायकं विशालकीर्तिदायकं",
+    "काशिवासलोकपुण्यपापशोधकं विभुम्।",
+    "नीतिमार्गकोविदं पुरातनं जगत्पतिं",
+    "काशिकापुराधिनाथ कालभैरवं भजे॥"
+   ],
+   "n": 8,
+   "meaning": "जो भूतगणों के नायक हैं, बड़ा यश देते हैं, काशी में रहने वालों के पुण्य और पाप को शुद्ध करते हैं, नीति का रास्ता जानते हैं और जगत के पुराने स्वामी हैं, काशी के उन स्वामी कालभैरव को मैं भजता हूँ।",
+   "meaning_en": "He leads the hosts of spirits and gives wide fame. He cleanses the merits and sins of the people of Kashi. He knows the path of right conduct and is the ancient Lord of the world. I worship Kaal Bhairav, Lord of Kashi."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कालभैरवाष्टकं पठन्ति ये मनोहरं",
+    "ज्ञानमुक्तिसाधनं विचित्रपुण्यवर्धनम्।",
+    "शोकमोहदैन्यलोभकोपतापनाशनं",
+    "ते प्रयान्ति कालभैरवाङ्घ्रिसन्निधिं ध्रुवम्॥"
+   ],
+   "n": 9,
+   "meaning": "जो लोग इस सुंदर कालभैरवाष्टक को पढ़ते हैं, जो ज्ञान और मुक्ति का साधन है, पुण्य बढ़ाता है और शोक, मोह, दीनता, लोभ, क्रोध और ताप मिटाता है, वे निश्चय ही कालभैरव के चरणों के पास पहुँचते हैं।",
+   "meaning_en": "This lovely hymn leads to knowledge and freedom, increases merit, and destroys grief, delusion, misery, greed, anger and pain. Those who recite it surely reach the feet of Kaal Bhairav."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/kalabhairavashtakam-in-sanskrit/"
+  },
+  {
+   "name": "Drik Panchang",
+   "url": "https://www.drikpanchang.com/lyrics/ashtakam/gods/lord-bhairava/kala-bhairava-ashtakam.html"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A4%BE%E0%A4%B2%E0%A4%AD%E0%A5%88%E0%A4%B0%E0%A4%B5%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%95%E0%A4%AE%E0%A5%8D_%28%E0%A4%AC%E0%A5%83%E0%A4%B9%E0%A4%A4%E0%A5%8D%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A4%BE%E0%A4%95%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A4%E0%A4%AE%E0%A5%8D%29"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A4%BE%E0%A4%B2%E0%A4%AD%E0%A5%88%E0%A4%B0%E0%A4%B5%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%95%E0%A4%AE%E0%A5%8D"
+  },
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/kaalbhairav-astak-stotram-arth-sahit-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Readings chosen from the printed text on Wikisource. Other books have: \"भक्तवत्सलं स्थिरं\", \"स्वर्णवर्णकेशपाशशोभिताङ्गनिर्मलं\", \"करालदंष्ट्रभूषणं\", \"काशिवासिलोक\", \"ज्ञानमुक्तिसाधकं\"."
+}

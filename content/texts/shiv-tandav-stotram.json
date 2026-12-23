@@ -1,0 +1,230 @@
+{
+ "id": "shiv-tandav-stotram",
+ "kind": "stotra",
+ "god": "shiv",
+ "also": [],
+ "title": "शिव ताण्डव स्तोत्रम्",
+ "title_en": "Shiv Tandav Stotram",
+ "alt": [
+  "shiva tandava stotra",
+  "jatatavi galajjala",
+  "ravan krit shiv tandav"
+ ],
+ "lang": "sa",
+ "author": "रावण (परंपरा से)",
+ "rank": 1,
+ "about": "रावण का रचा माना जाने वाला यह स्तोत्र भगवान शिव के तांडव नृत्य का जोशीला वर्णन है। इसकी लय डमरू की थाप जैसी लगती है।",
+ "about_en": "A rhythmic hymn, traditionally by Ravan, that pictures Lord Shiv in his Tandav dance. Its beat sounds like the damaru itself.",
+ "when": "प्रदोष काल में, शिव पूजा के बाद; सोमवार और शिवरात्रि पर",
+ "days": [
+  1
+ ],
+ "festivals": [
+  "mahashivratri",
+  "sawan",
+  "pradosh"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "जटाटवी गलज्जल प्रवाह पावितस्थले",
+    "गलेऽवलम्ब्य लम्बितां भुजङ्गतुङ्गमालिकाम्।",
+    "डमड्डमड्डमड्डमन्निनादवड्डमर्वयं",
+    "चकार चण्डताण्डवं तनोतु नः शिवः शिवम्॥"
+   ],
+   "n": 1,
+   "meaning": "जटाओं के घने वन से बहती गंगा ने जिनका गला पवित्र कर दिया है, जिनके गले में बड़े-बड़े साँपों की लंबी माला है और जिन्होंने डम-डम बजते डमरू के साथ प्रचंड तांडव किया, वे शिवजी हमारा कल्याण करें।",
+   "meaning_en": "The Ganga flows from the forest of his locks and makes his neck holy; there hangs a long garland of great serpents; the damaru sounds damad-damad as he dances the fierce Tandav. May that Shiv bless us."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "जटाकटाहसम्भ्रमभ्रमन्निलिम्पनिर्झरी",
+    "विलोलवीचिवल्लरी विराजमानमूर्धनि।",
+    "धगद्धगद्धगज्ज्वलल्ललाट पट्टपावके",
+    "किशोरचन्द्रशेखरे रतिः प्रतिक्षणं मम॥"
+   ],
+   "n": 2,
+   "meaning": "जिनकी जटाओं के कड़ाह में गंगा की चंचल लहरें घूमती हैं, जिनके माथे पर धक-धक आग जलती है और जिनके सिर पर बाल चंद्रमा है, उन शिवजी में मेरा प्रेम हर पल बढ़ता रहे।",
+   "meaning_en": "The restless waves of Ganga swirl in the bowl of his matted hair, fire blazes on his forehead, and the young moon rests on his head. May my love for him grow every moment."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "धराधरेन्द्र नन्दिनी विलासबन्धु बन्धुर",
+    "स्फुरद्दिगन्त सन्तति प्रमोद मानमानसे।",
+    "कृपाकटाक्षधोरणी निरुद्ध दुर्धरापदि",
+    "क्वचिद्दिगम्बरे मनोविनोदमेतु वस्तुनि॥"
+   ],
+   "n": 3,
+   "meaning": "हिमालय की बेटी पार्वती के साथ से जिनका मन आनंदित रहता है, जिनकी कृपा भरी नज़र बड़ी से बड़ी विपत्ति रोक देती है, उन दिगंबर शिव में मेरा मन आनंद पाए।",
+   "meaning_en": "His heart is glad in the company of Parvati, daughter of the mountain. One stream of his kind glances holds back the hardest troubles. May my mind find joy in him, who wears the sky itself."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "जटाभुजङ्ग पिङ्गल स्फुरत्फणा मणिप्रभा",
+    "कदम्ब कुङ्कुम द्रव प्रलिप्त दिग्वधूमुखे।",
+    "मदान्ध सिन्धुर स्फुरत्त्वगुत्तरीयमेदुरे",
+    "मनो विनोदमद्भुतं बिभर्तु भूतभर्तरि॥"
+   ],
+   "n": 4,
+   "meaning": "जिनकी जटाओं के साँपों के फन की मणियों की पीली चमक दिशाओं के मुख पर केसर जैसी फैल जाती है और जो मतवाले हाथी की खाल ओढ़ते हैं, उन भूतनाथ में मेरा मन अद्भुत आनंद पाए।",
+   "meaning_en": "The golden glow of the jewels on his serpents spreads like saffron over the faces of the directions, and he wears the hide of a mighty elephant. May my mind find wonderful delight in the Lord of all beings."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सहस्रलोचन प्रभृत्यशेषलेख शेखर",
+    "प्रसूनधूलि धोरणी विधूसराङ्घ्रि पीठभूः।",
+    "भुजङ्गराजमालया निबद्ध जाटजूटकः",
+    "श्रियै चिराय जायतां चकोरबन्धु शेखरः॥"
+   ],
+   "n": 5,
+   "meaning": "इंद्र और सभी देवता जब सिर झुकाते हैं तो उनके मुकुट के फूलों की धूल से जिनकी चरण-चौकी भर जाती है, जिनकी जटा नागराज से बँधी है और जिनके सिर पर चंद्रमा है, वे हमें सदा की समृद्धि दें।",
+   "meaning_en": "When Indra and all the gods bow, pollen from the flowers on their heads covers his footstool. His hair is tied with the king of serpents and the moon is his crest. May he give us lasting well-being."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ललाट चत्वरज्वलद्धनञ्जय स्फुलिङ्गभा",
+    "निपीत पञ्चसायकं नमन्निलिम्पनायकम्।",
+    "सुधामयूखलेखया विराजमान शेखरं",
+    "महाकपालि सम्पदे शिरोजटालमस्तु नः॥"
+   ],
+   "n": 6,
+   "meaning": "जिनके माथे की आग की चिंगारी ने कामदेव को भस्म कर दिया, जिन्हें देवराज भी नमन करते हैं, जिनके सिर पर अमृत जैसी किरणों वाला चंद्रमा है, वे जटाधारी कपालधारी शिव हमें संपदा दें।",
+   "meaning_en": "A spark from the fire on his forehead burned up Kamdev, and the king of the gods bows to him. The moon with its nectar-like rays shines on his head. May that great skull-bearing Lord with matted hair bless us with fortune."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कराल भालपट्टिका धगद्धगद्धगज्ज्वलद्धनञ्जयाहुतीकृत प्रचण्ड पञ्चसायके।",
+    "धराधरेन्द्र नन्दिनी कुचाग्र चित्रपत्रक-",
+    "प्रकल्पनैकशिल्पिनि त्रिलोचने रतिर्मम॥"
+   ],
+   "n": 7,
+   "meaning": "जिनके माथे की धधकती आग में कामदेव की आहुति पड़ गई और जो पार्वती जी के अंगों पर सुंदर चित्र रचने वाले अकेले कलाकार हैं, उन तीन नेत्रों वाले शिव में मेरा प्रेम रहे।",
+   "meaning_en": "In the blazing fire of his brow the mighty god of desire became an offering, and he alone is the artist who paints designs on Parvati's body. May my love rest in the three-eyed Lord."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नवीनमेघमण्डली निरुद्ध दुर्धर स्फुरत्",
+    "कुहू निशीथिनी तमः प्रबन्ध बद्ध कन्धरः।",
+    "निलिम्प निर्झरीधरस्तनोतु कृत्तिसिन्धुरः",
+    "कलानिधान बन्धुरः श्रियं जगद्धुरन्धरः॥"
+   ],
+   "n": 8,
+   "meaning": "जिनका कंठ नए बादलों से घिरी अमावस की रात जैसा साँवला है, जो गंगा को धारण करते हैं, हाथी की खाल पहनते हैं, चंद्रकला से सुंदर हैं और सारे जगत का भार उठाते हैं, वे हमें सौभाग्य दें।",
+   "meaning_en": "His throat is dark like a moonless night thick with new clouds. He carries Ganga, wears the elephant hide, is lovely with the crescent moon and bears the weight of the world. May he bless us with good fortune."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "प्रफुल्ल नील पङ्कज प्रपञ्च कालिमप्रभा-",
+    "वलम्बि कण्ठ कन्दली रुचि प्रबद्ध कन्धरम्।",
+    "स्मरच्छिदं पुरच्छिदं भवच्छिदं मखच्छिदं",
+    "गजच्छिदान्धकच्छिदं तमन्तकच्छिदं भजे॥"
+   ],
+   "n": 9,
+   "meaning": "जिनका कंठ खिले हुए नीले कमल की साँवली आभा जैसा है, जिन्होंने कामदेव, त्रिपुर, दक्ष के यज्ञ, गजासुर, अंधकासुर और यमराज का अभिमान मिटाया और जो संसार का बंधन काटते हैं, उन्हें मैं भजता हूँ।",
+   "meaning_en": "His neck has the dark beauty of a blue lotus in full bloom. He ended Kamdev, Tripura, Daksha's sacrifice, the elephant demon, Andhak and even Death's power, and he cuts the bond of worldly life. I worship him."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अखर्व सर्वमङ्गला कलाकदम्बमञ्जरी",
+    "रसप्रवाह माधुरी विजृम्भणा मधुव्रतम्।",
+    "स्मरान्तकं पुरान्तकं भवान्तकं मखान्तकं",
+    "गजान्तकान्धकान्तकं तमन्तकान्तकं भजे॥"
+   ],
+   "n": 10,
+   "meaning": "जो पार्वती जी की सुंदर कलाओं के फूलों का रस लेने वाले भँवरे जैसे हैं और जिन्होंने कामदेव, त्रिपुर, संसार के बंधन, यज्ञ, गजासुर, अंधकासुर और यम का अंत किया, उन्हें मैं भजता हूँ।",
+   "meaning_en": "He is like a bee enjoying the honey of the blossoms of Parvati's many arts, and he put an end to Kamdev, Tripura, worldly bondage, Daksha's sacrifice, the elephant demon, Andhak and Yama. I worship him."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "जयत्वदभ्र विभ्रम भ्रमद्भुजङ्गमश्वसद्विनिर्गमत् क्रमस्फुरत् कराल भालहव्यवाट्।",
+    "धिमिद्धिमिद्धिमिध्वनन् मृदङ्ग तुङ्ग मङ्गल-",
+    "ध्वनिक्रम प्रवर्तित प्रचण्ड ताण्डवः शिवः॥"
+   ],
+   "n": 11,
+   "meaning": "तेज़ी से घूमते साँप की फुफकार से जिनके माथे की आग और भड़क रही है और मृदंग की धिमि-धिमि मंगल ध्वनि पर जो प्रचंड तांडव कर रहे हैं, उन शिवजी की जय हो।",
+   "meaning_en": "The hissing breath of the whirling serpent fans the fire on his brow, and he dances the mighty Tandav to the rising, auspicious dhimi-dhimi of the mridang. Victory to that Shiv."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "दृषद्विचित्र तल्पयोर्भुजङ्ग मौक्तिक स्रजोर्गरिष्ठ रत्नलोष्ठयोः सुहृद्विपक्ष पक्षयोः।",
+    "तृणारविन्द चक्षुषोः प्रजामही महेन्द्रयोः",
+    "समप्रवृत्तिकः कदा सदाशिवं भजाम्यहम्॥"
+   ],
+   "n": 12,
+   "meaning": "पत्थर और सुंदर बिछौना, साँप और मोतियों की माला, रत्न और मिट्टी का ढेला, मित्र और शत्रु, तिनका और कमल जैसी आँखें, प्रजा और राजा, इन सबको एक जैसा मानकर मैं सदाशिव को कब भजूँगा?",
+   "meaning_en": "A hard rock and a soft bed, a snake and a string of pearls, a gem and a lump of clay, friend and foe, a blade of grass and lotus eyes, the common man and the king: when will I see them all alike and worship Sadashiv?"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कदा निलिम्पनिर्झरी निकुञ्जकोटरे वसन्",
+    "विमुक्त दुर्मतिः सदा शिरःस्थमञ्जलिं वहन्।",
+    "विलोल लोललोचनो ललामभाललग्नकः",
+    "शिवेति मन्त्रमुच्चरन् कदा सुखी भवाम्यहम्॥"
+   ],
+   "n": 13,
+   "meaning": "मैं गंगा किनारे की कुटिया में रहते हुए, बुरे विचार छोड़कर, सिर पर हाथ जोड़े, भक्ति से छलकती आँखों के साथ सुंदर मस्तक वाले प्रभु में मन लगाए, शिव-शिव जपता हुआ कब सुखी होऊँगा?",
+   "meaning_en": "When will I live in a grove by the Ganga, free of wrong thoughts, hands joined above my head, my eyes brimming over, my mind fixed on the Lord of the lovely brow, repeating his name, and be happy?"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "इमं हि नित्यमेवमुक्तमुत्तमोत्तमं स्तवं",
+    "पठन् स्मरन् ब्रुवन्नरो विशुद्धिमेति सन्ततम्।",
+    "हरे गुरौ सुभक्तिमाशु याति नान्यथा गतिं",
+    "विमोहनं हि देहिनां सुशङ्करस्य चिन्तनम्॥"
+   ],
+   "n": 14,
+   "meaning": "जो मनुष्य इस उत्तम स्तोत्र को रोज़ पढ़ता, याद करता और बोलता है, वह सदा पवित्र रहता है और जल्दी ही शिवजी की सच्ची भक्ति पाता है। शिवजी का ध्यान ही जीवों का मोह दूर करता है, और कोई रास्ता नहीं।",
+   "meaning_en": "One who reads, remembers and speaks this best of hymns every day stays pure and soon gains true devotion to Shiv, the Guru. There is no other way; thinking of Shankar is what clears away the confusion of living beings."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पूजावसानसमये दशवक्त्रगीतं",
+    "यः शम्भुपूजनपरं पठति प्रदोषे।",
+    "तस्य स्थिरां रथगजेन्द्र तुरङ्गयुक्तां",
+    "लक्ष्मीं सदैव सुमुखीं प्रददाति शम्भुः॥"
+   ],
+   "n": 15,
+   "meaning": "जो शाम की पूजा के अंत में, प्रदोष के समय, रावण के गाए इस स्तोत्र को पढ़ता है, शिवजी उसे स्थिर लक्ष्मी और हाथी, घोड़े, रथ जैसा सारा वैभव देते हैं।",
+   "meaning_en": "Whoever recites this song of the ten-headed Ravan at dusk, when the worship ends, receives from Shambhu lasting, smiling fortune with chariots, elephants and horses."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/shiva-tandav-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Drik Panchang",
+   "url": "https://www.drikpanchang.com/lyrics/stotram/lord-shiva/shiva-tandav-stotram.html"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shiv-tandav-stotram"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A4%BF%E0%A4%B5%E0%A4%A4%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%B5%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D_%28%E0%A4%AC%E0%A5%83%E0%A4%B9%E0%A4%A4%E0%A5%8D%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A4%BE%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A4%E0%A4%AE%E0%A5%8D%29"
+  },
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/shiv-tandav-stotram-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "15 verses, the count four of the five pages agree on; some editions add two more (\"निलिम्पनाथनागरी\" and \"प्रचण्डवाडवानल\") before the closing. Other readings: verse 12 \"समं प्रवर्तयन्मनः कदा सदाशिवं भजे\"; verse 13 \"विमुक्तलोललोचनो\"."
+}

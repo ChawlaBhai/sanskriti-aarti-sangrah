@@ -1,0 +1,259 @@
+{
+ "id": "durga-saptashati-13",
+ "kind": "stotra",
+ "god": "durga",
+ "title": "श्री दुर्गा सप्तशती, तेरहवाँ अध्याय (सुरथ और वैश्य को वरदान)",
+ "title_en": "Durga Saptashati Chapter 13 (The boon to Suratha and the merchant)",
+ "alt": [
+  "durga saptashati adhyay 13",
+  "chandi path chapter 13",
+  "devi mahatmya",
+  "durga path"
+ ],
+ "lang": "sa",
+ "author": "महर्षि मार्कण्डेय",
+ "rank": 3,
+ "about": "राजा सुरथ और समाधि वैश्य नदी के किनारे माँ की पूजा करते हैं। माँ प्रकट होकर दोनों को वरदान देती हैं।",
+ "about_en": "King Suratha and the merchant worship the Mother by a river. She appears and grants each a boon.",
+ "when": "नवरात्रि में, और शुक्रवार या अष्टमी के पाठ में",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "ऋषिरुवाच ॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एतत्ते कथितं भूप देवीमाहात्म्यमुत्तमम् ।",
+    "एवं प्रभावा सा देवी ययेदं धार्यते जगत् ॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "विद्या तथैव क्रियते भगवद्विष्णुमायया ।",
+    "तया त्वमेष वैश्यश्च तथैवान्ये विवेकिनः ॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "मोह्यन्ते मोहिताश्चैव मोहमेष्यन्ति चापरे ।",
+    "तामुपैहि महाराज शरणं परमेश्वरीम् ॥"
+   ],
+   "n": 4
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आराधिता सैव नृणां भोगस्वर्गापवर्गदा ॥"
+   ],
+   "n": 5
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "मार्कण्डेय उवाच ॥"
+   ],
+   "n": 6
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "इति तस्य वचः श्रुत्वा सुरथः स नराधिपः ॥"
+   ],
+   "n": 7
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "प्रणिपत्य महाभागं तमृषिं संशितव्रतम् ।",
+    "निर्विण्णोऽतिममत्वेन राज्यापहरणेन च ॥"
+   ],
+   "n": 8
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "जगाम सद्यस्तपसे स च वैश्यो महामुने ।",
+    "सन्दर्शनार्थमम्बाया नदीपुलिनसंस्थितः ॥"
+   ],
+   "n": 9
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "स च वैश्यस्तपस्तेपे देवीसूक्तं परं जपन् ।",
+    "तौ तस्मिन् पुलिने देव्याः कृत्वा मूर्तिं महीमयीम् ॥"
+   ],
+   "n": 10
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अर्हणां चक्रतुस्तस्याः पुष्पधूपाग्नितर्पणैः ।",
+    "निराहारौ यतात्मानौ तन्मनस्कौ समाहितौ ॥"
+   ],
+   "n": 11
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ददतुस्तौ बलिं चैव निजगात्रासृगुक्षितम् ।",
+    "एवं समाराधयतोस्त्रिभिर्वर्षैर्यतात्मनोः ॥"
+   ],
+   "n": 12
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "परितुष्टा जगद्धात्री प्रत्यक्षं प्राह चण्डिका ॥"
+   ],
+   "n": 13
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "देव्युवाच ॥"
+   ],
+   "n": 14
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "यत्प्रार्थ्यते त्वया भूप त्वया च कुलनन्दन ।",
+    "मत्तस्तत्प्राप्यतां सर्वं परितुष्टा ददामि तत् ॥"
+   ],
+   "n": 15
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "मार्कण्डेय उवाच ॥"
+   ],
+   "n": 16
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ततो वव्रे नृपो राज्यमविभ्रंश्यन्यजन्मनि ।",
+    "अत्रैव च निजं राज्यं हतशत्रुबलं बलात् ॥"
+   ],
+   "n": 17
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सोऽपि वैश्यस्ततो ज्ञानं वव्रे निर्विण्णमानसः ।",
+    "ममेत्यहमिति प्राज्ञः सङ्गविच्युतिकारकम् ॥"
+   ],
+   "n": 18
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "देव्युवाच ॥"
+   ],
+   "n": 19
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "स्वल्पैरहोभिर्नृपते स्वं राज्यं प्राप्स्यते भवान् ॥"
+   ],
+   "n": 20
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "हत्वा रिपूनस्खलितं तव तत्र भविष्यति ॥"
+   ],
+   "n": 21
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "मृतश्च भूयः सम्प्राप्य जन्म देवाद्विवस्वतः ॥"
+   ],
+   "n": 22
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सावर्णिको मनुर्नाम भवान् भुवि भविष्यति ॥"
+   ],
+   "n": 23
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वैश्यवर्य त्वया यश्च वरोऽस्मत्तोऽभिवाञ्छितः ॥"
+   ],
+   "n": 24
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तं प्रयच्छामि संसिद्ध्यै तव ज्ञानं भविष्यति ॥"
+   ],
+   "n": 25
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "मार्कण्डेय उवाच ॥"
+   ],
+   "n": 26
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "इति दत्त्वा तयोर्देवी यथाभिलषितं वरम् ॥"
+   ],
+   "n": 27
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "बभूवान्तर्हिता सद्यो भक्त्या ताभ्यामभिष्टुता ।",
+    "एवं देव्या वरं लब्ध्वा सुरथः क्षत्रियर्षभः ॥"
+   ],
+   "n": 28
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सूर्याज्जन्म समासाद्य सावर्णिर्भविता मनुः ॥"
+   ],
+   "n": 29
+  },
+  {
+   "type": "para",
+   "label": "समाप्ति",
+   "lines": [
+    "इति श्रीमार्कण्डेयपुराणे सावर्णिके मन्वन्तरे देवीमाहात्म्ये सुरथवैश्ययोर्वरप्रदानं नाम त्रयोदशोऽध्यायः ॥"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "स्तोत्रनिधि (stotranidhi.com)",
+   "url": "https://stotranidhi.com/hi/durga-saptasati-chapter-13-suratha-vaisya-vara-pradanam-in-sanskrit/"
+  },
+  {
+   "name": "संस्कृत विकिस्रोतः (sa.wikisource.org)",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%95%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A5%87%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%AF%E0%A5%A7-%E0%A5%AF%E0%A5%A9"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Markandeya Purana, chapter 93. Mantra numbers follow the 700-mantra count. Compared with the Purana text on Wikisource, which has a few extra half-verses that the recited text leaves out. Where the base (a southern print) differs, these readings follow the Purana or the northern recitation: पुलिनसंस्थितः. The dhyana verse that many books print before this chapter is not included."
+}

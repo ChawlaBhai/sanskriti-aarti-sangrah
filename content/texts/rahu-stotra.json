@@ -1,0 +1,80 @@
+{
+ "id": "rahu-stotra",
+ "kind": "stotra",
+ "god": "rahu",
+ "also": [],
+ "title": "श्री राहु पञ्चविंशतिनाम स्तोत्रम्",
+ "title_en": "Rahu Stotra (25 names)",
+ "alt": [
+  "rahu stotram",
+  "rahur danavamantri cha"
+ ],
+ "lang": "sa",
+ "author": "स्कन्द पुराण",
+ "rank": 2,
+ "about": "राहु के पच्चीस नाम। राहु की पीड़ा कम होने के लिए पढ़े जाते हैं।",
+ "about_en": "The twenty-five names of Rahu, recited to ease Rahu's troubles.",
+ "when": "शनिवार की शाम",
+ "days": [
+  6
+ ],
+ "festivals": [],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "राहुर्दानवमन्त्री च सिंहिकाचित्तनन्दनः।",
+    "अर्धकायः सदा क्रोधी चन्द्रादित्यविमर्दनः॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रौद्रो रुद्रप्रियो दैत्यः स्वर्भानुर्भानुभीतिदः।",
+    "ग्रहराजः सुधापायी राकातिथ्यभिलाषकः॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कालदृष्टिः कालरूपः श्रीकण्ठहृदयाश्रयः।",
+    "विधुन्तुदः सैंहिकेयो घोररूपो महाबलः॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ग्रहपीडाकरो दंष्ट्री रक्तनेत्रो महोदरः।",
+    "पञ्चविंशतिनामानि स्मृत्वा राहुं सदा नरः॥"
+   ],
+   "n": 4
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "यः पठेन्महती पीडा तस्य नश्यति केवलम्।",
+    "आरोग्यं पुत्रमतुलां श्रियं धान्यं पशूंस्तथा॥"
+   ],
+   "n": 5
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ददाति राहुस्तस्मै तु यः पठेत् स्तोत्रमुत्तमम्।",
+    "सततं पठते यस्तु जीवेद्वर्षशतं नरः॥"
+   ],
+   "n": 6
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/sri-rahu-panchavimshati-nama-stotram-in-sanskrit/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "Found on one permitted page only."
+}

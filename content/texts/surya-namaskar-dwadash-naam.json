@@ -1,0 +1,56 @@
+{
+ "id": "surya-namaskar-dwadash-naam",
+ "kind": "stotra",
+ "god": "surya",
+ "also": [],
+ "title": "सूर्य नमस्कार के बारह मन्त्र",
+ "title_en": "Surya Namaskar Dwadash Naam Mantra",
+ "alt": [
+  "surya namaskar mantra",
+  "12 surya mantra",
+  "om mitraya namah",
+  "surya ke 12 naam"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "सूर्यदेव के बारह नामों के मन्त्र। सूर्य नमस्कार में हर बार एक नाम बोला जाता है।",
+ "about_en": "Mantras of the twelve names of the Sun. One is said with each round of Surya Namaskar.",
+ "when": "सुबह सूर्य को जल देते समय या सूर्य नमस्कार करते हुए",
+ "days": [
+  0
+ ],
+ "festivals": [
+  "rath-saptami",
+  "makar-sankranti",
+  "chhath"
+ ],
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ मित्राय नमः॥",
+    "ॐ रवये नमः॥",
+    "ॐ सूर्याय नमः॥",
+    "ॐ भानवे नमः॥",
+    "ॐ खगाय नमः॥",
+    "ॐ पूष्णे नमः॥",
+    "ॐ हिरण्यगर्भाय नमः॥",
+    "ॐ मरीचये नमः॥",
+    "ॐ आदित्याय नमः॥",
+    "ॐ सवित्रे नमः॥",
+    "ॐ अर्काय नमः॥",
+    "ॐ भास्कराय नमः॥"
+   ],
+   "meaning": "सबके मित्र, स्तुति के योग्य, सबको चलाने वाले, चमकने वाले, आकाश में चलने वाले, पालन करने वाले, सोने जैसे तेज को अपने में रखने वाले, किरणों वाले, अदिति के पुत्र, जगत को जन्म देने वाले, पूजा के योग्य और उजाला करने वाले, इन बारह रूपों में सूर्यदेव को नमस्कार।",
+   "meaning_en": "Salutations to the Sun in his twelve forms: friend of all, worthy of praise, mover of all, the shining one, traveller of the sky, nourisher, holder of golden light, lord of rays, son of Aditi, who gives birth to the world, worthy of worship, and maker of light."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/surya-dwadash-namavali"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "From Bhakti Bharat only, without the name labels printed before each mantra."
+}

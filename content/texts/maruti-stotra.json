@@ -1,0 +1,216 @@
+{
+ "id": "maruti-stotra",
+ "kind": "stotra",
+ "god": "hanuman",
+ "also": [
+  "ram"
+ ],
+ "title": "श्री मारुती स्तोत्र (भीमरूपी महारुद्रा)",
+ "title_en": "Maruti Stotra (Bhimrupi Maharudra)",
+ "alt": [
+  "bhimrupi stotra",
+  "bheemrupi maharudra",
+  "maruti stotra marathi"
+ ],
+ "lang": "mr",
+ "author": "समर्थ रामदास स्वामी",
+ "rank": 1,
+ "about": "समर्थ रामदास स्वामी का लिखा मराठी स्तोत्र। महाराष्ट्र के घरों में बच्चे इसे शाम की पूजा में हनुमान जी के बल का ध्यान करते हुए बोलते हैं।",
+ "about_en": "A Marathi hymn by Samarth Ramdas Swami. In Maharashtra, children and elders say it at evening prayer, remembering Hanuman's strength.",
+ "when": "रोज़ शाम को, मंगलवार और शनिवार को खास",
+ "days": [
+  2,
+  6
+ ],
+ "festivals": [
+  "hanuman-jayanti"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "भीमरूपी महारुद्रा वज्र हनुमान मारुती।",
+    "वनारी अंजनीसूता रामदूता प्रभंजना॥"
+   ],
+   "n": 1,
+   "meaning": "भीम जैसे विशाल रूप वाले, रुद्र के अवतार, वज्र जैसे शरीर वाले हनुमान, रावण के वन को उजाड़ने वाले, अंजनी के पुत्र, राम के दूत, पवनपुत्र।",
+   "meaning_en": "Vast in form, great Rudra himself, Hanuman with a body like the thunderbolt, destroyer of Ravan's grove, son of Anjani, messenger of Ram, child of the Wind."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "महाबळी प्राणदाता सकळां उठवी बळें।",
+    "सौख्यकारी दुःखहारी धूर्त वैष्णव गायका॥"
+   ],
+   "n": 2,
+   "meaning": "आप महाबली हैं, प्राण देने वाले हैं, अपने बल से सबको उठाते हैं। सुख देते हैं, दुख हरते हैं, चतुर हैं और विष्णु के भक्त बनकर गुण गाते हैं।",
+   "meaning_en": "Mighty one, giver of life, you raise everyone up by your strength. You bring happiness and take away sorrow, clever one, devotee and singer of Vishnu."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "दीनानाथा हरीरूपा सुंदरा जगदंतरा।",
+    "पाताळदेवताहंता भव्यसिंदूरलेपना॥"
+   ],
+   "n": 3,
+   "meaning": "दीनों के नाथ, वानर रूप, सुंदर, जगत के भीतर बसने वाले, पाताल की दुष्ट शक्ति को मारने वाले, सिंदूर से शोभायमान।",
+   "meaning_en": "Protector of the helpless, in monkey form, beautiful, living within the world, slayer of the evil power of the netherworld, splendid with sindoor."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "लोकनाथा जगन्नाथा प्राणनाथा पुरातना।",
+    "पुण्यवंता पुण्यशीला पावना परितोषका॥"
+   ],
+   "n": 4,
+   "meaning": "आप लोकों के नाथ, जगत के नाथ और प्राणों के नाथ हैं, बहुत पुराने हैं, पुण्यवान, पवित्र और संतोष देने वाले हैं।",
+   "meaning_en": "Lord of the people, Lord of the world, Lord of life, ancient one, full of merit, good by nature, pure and giver of contentment."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ध्वजांगे उचली बाहो आवेशें लोटला पुढें।",
+    "काळाग्नी काळरुद्राग्नी देखतां कांपती भयें॥"
+   ],
+   "n": 5,
+   "meaning": "हाथ में ध्वजा उठाए आप जोश से आगे बढ़े। आपको देखकर काल की अग्नि और रुद्र की अग्नि भी डर से काँपती है।",
+   "meaning_en": "Raising the flag in your arm you rushed forward with force. Seeing you, even the fires of Time and of Rudra tremble with fear."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ब्रह्मांडें माईली नेणों आवळे दंतपंगती।",
+    "नेत्राग्नी चालिल्या ज्वाळा भ्रुकुटी ताठिल्या बळें॥"
+   ],
+   "n": 6,
+   "meaning": "न जाने कितने ब्रह्मांड आपके मुख में समा जाएँ, आप दाँत भींचते हैं, आँखों से ज्वाला निकलती है और भौंहें ज़ोर से तन जाती हैं।",
+   "meaning_en": "Who knows how many universes would fit within your jaws. Your teeth are clenched, flames stream from your eyes and your brows are drawn tight."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पुच्छ ते मुरडिले माथा किरीटी कुंडले बरी।",
+    "सुवर्णकटी कासोटी घंटा किंकिणी नागरा॥"
+   ],
+   "n": 7,
+   "meaning": "आपने पूँछ माथे के ऊपर मोड़ रखी है, सिर पर मुकुट और कानों में सुंदर कुंडल हैं, सोने की करधनी और कसी हुई काछ है, घंटियाँ मधुर बजती हैं।",
+   "meaning_en": "Your tail is curled above your head, you wear a crown and fine earrings, a golden girdle and a tight loincloth, and little bells ring sweetly."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ठकारे पर्वता ऐसा नेटका सडपातळू।",
+    "चपळांग पाहतां मोठें महाविद्युल्लतेपरी॥"
+   ],
+   "n": 8,
+   "meaning": "आप पर्वत जैसे अडिग खड़े हैं, सुडौल और छरहरे हैं। आपका फुर्तीला शरीर बड़ी बिजली जैसा चमकता है।",
+   "meaning_en": "You stand firm like a mountain, well-knit and lean. Your quick body flashes like a great bolt of lightning."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कोटिच्या कोटि उड्डाणें झेपावे उत्तरेकडे।",
+    "मंद्राद्रीसारिखा द्रोणू क्रोधें उत्पाटिला बळें॥"
+   ],
+   "n": 9,
+   "meaning": "करोड़ों छलाँगें लगाते हुए आप उत्तर की ओर उड़े और मंदराचल जैसे द्रोण पर्वत को क्रोध से उखाड़ लिया।",
+   "meaning_en": "With leap upon leap you flew to the north, and in your fury uprooted Dron mountain, huge as Mandar."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आणिला मागुतीं नेला आला गेला मनोगती।",
+    "मनासी टाकिलें मागें गतीसी तुळणा नसे॥"
+   ],
+   "n": 10,
+   "meaning": "उसे लाए और फिर वापस रख आए। मन की गति से आए और गए, मन को भी पीछे छोड़ दिया। आपकी गति की कोई तुलना नहीं।",
+   "meaning_en": "You brought it and took it back again, coming and going at the speed of thought. You left even the mind behind. Nothing compares with your speed."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अणुपासोनि ब्रह्मांडाएवढा होत जातसे।",
+    "तयासी तुळणा कोठें मेरुमंदार धाकुटे॥"
+   ],
+   "n": 11,
+   "meaning": "आप अणु से लेकर ब्रह्मांड जितने बड़े हो जाते हैं। आपसे किसकी तुलना हो? मेरु और मंदार पर्वत भी छोटे हैं।",
+   "meaning_en": "From the size of an atom you grow as large as the universe. What can compare with you? Mount Meru and Mandar are small beside you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ब्रह्मांडाभोवते वेढे वज्रपुच्छें करूं शके।",
+    "तयासी तुळणा कैंची ब्रह्मांडीं पाहतां नसे॥"
+   ],
+   "n": 12,
+   "meaning": "आप अपनी वज्र जैसी पूँछ से ब्रह्मांड को लपेट सकते हैं। सारे ब्रह्मांड में देखें तो भी आप जैसा कोई नहीं मिलता।",
+   "meaning_en": "You can wind your mighty tail around the whole universe. Search the universe, and no one like you is found."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आरक्त देखिलें डोळां ग्रासिलें सूर्यमंडळा।",
+    "वाढतां वाढतां वाढे भेदिलें शून्यमंडळा॥"
+   ],
+   "n": 13,
+   "meaning": "आपने लाल सूर्य को देखा और उसके मंडल को निगल लिया। बढ़ते-बढ़ते आप इतने बढ़े कि आकाश के शून्य मंडल को भी भेद दिया।",
+   "meaning_en": "You saw the red sun and swallowed its orb. Growing and growing, you broke through even the empty sky."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "धनधान्य पशुवृद्धी पुत्रपौत्र समग्रही।",
+    "पावती रूपविद्यादी स्तोत्रपाठें करूनियां॥"
+   ],
+   "n": 14,
+   "meaning": "इस स्तोत्र का पाठ करने से धन-धान्य, पशुओं की वृद्धि, पुत्र-पौत्र, रूप और विद्या मिलती है।",
+   "meaning_en": "Those who recite this hymn gain wealth and grain, more cattle, children and grandchildren, beauty and learning."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भूतप्रेतसमंधादी रोगव्याधी समस्तही।",
+    "नासती तूटती चिंता आनंदें भीमदर्शनें॥"
+   ],
+   "n": 15,
+   "meaning": "भीम रूप हनुमान जी के दर्शन से भूत-प्रेत, रोग और सारी पीड़ा मिटती है, चिंता टूट जाती है और आनंद होता है।",
+   "meaning_en": "At the joyful sight of this mighty one, ghosts and spirits, sickness and all ailments vanish, and worries break away."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "हे धरा पंधरा श्लोकी लाभली शोभली बरी।",
+    "दृढदेहो निःसंदेहो संख्या चंद्रकळागुणें॥"
+   ],
+   "n": 16,
+   "meaning": "ये पंद्रह श्लोक मन में रखें, ये बहुत शुभ और सुंदर हैं। इनसे शरीर मज़बूत और मन संदेह से मुक्त होता है, और चंद्रमा की कलाओं की तरह गुण बढ़ते हैं।",
+   "meaning_en": "Hold these fifteen verses in your heart; they are a fine and lovely gain. The body grows strong, doubt leaves, and virtues increase like the phases of the moon."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रामदासीं अग्रगण्यू कपिकुळासि मंडणू।",
+    "रामरूपीं अंतरात्मा दर्शनें दोष नासती॥"
+   ],
+   "n": 17,
+   "meaning": "आप राम के सेवकों में सबसे आगे हैं, वानर कुल के गहने हैं। राम रूप आपके भीतर बसा है और आपके दर्शन से दोष मिट जाते हैं।",
+   "meaning_en": "You are first among the servants of Ram, the jewel of the monkey clan. Your inmost self is Ram, and the sight of you wipes away every fault."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Chinmaya International Foundation",
+   "url": "https://chinfo.org/maruti-stotra-bhimrupi-maharudra/"
+  },
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/bhimrupi-stotra/"
+  },
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/maruti-stotram-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Text from Chinmaya International Foundation compared with two pages on Hindu Nidhi. Readings vary in small ways between Marathi books: \"जगदंतरा / जगदांतरा\", \"शोभली बरी / शोभली भली\", \"सुवर्णकटी कासोटी / सुवर्णकटिकांसोटी\", \"देखतां / देखितां\", \"कोठें / कैसी\"."
+}

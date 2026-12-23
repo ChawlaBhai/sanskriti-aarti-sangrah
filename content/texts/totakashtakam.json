@@ -1,0 +1,121 @@
+{
+ "id": "totakashtakam",
+ "kind": "stotra",
+ "god": "guru",
+ "also": [
+  "shiv"
+ ],
+ "title": "तोटकाष्टकम्",
+ "title_en": "Totakashtakam",
+ "alt": [
+  "bhava shankara desika me sharanam",
+  "totaka ashtakam"
+ ],
+ "lang": "sa",
+ "author": "श्री तोटकाचार्य",
+ "rank": 3,
+ "about": "तोटकाचार्य ने अपने गुरु आदि शंकराचार्य के लिए यह स्तुति गाई थी। इसमें शिष्य गुरु से शरण माँगता है।",
+ "about_en": "Totakacharya sang this for his guru, Adi Shankaracharya. In it the disciple asks his guru for refuge.",
+ "when": "गुरुवार और गुरु पूर्णिमा पर",
+ "days": [
+  4
+ ],
+ "festivals": [
+  "guru-purnima",
+  "shankaracharya-jayanti"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "विदिताखिलशास्त्रसुधाजलधे",
+    "महितोपनिषत्कथितार्थनिधे।",
+    "हृदये कलये विमलं चरणं",
+    "भव शङ्कर देशिक मे शरणम्॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "करुणावरुणालय पालय मां",
+    "भवसागरदुःखविदूनहृदम्।",
+    "रचयाखिलदर्शनतत्त्वविदं",
+    "भव शङ्कर देशिक मे शरणम्॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भवता जनता सुहिता भविता",
+    "निजबोधविचारणचारुमते।",
+    "कलयेश्वरजीवविवेकविदं",
+    "भव शङ्कर देशिक मे शरणम्॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भव एव भवानिति मे नितरां",
+    "समजायत चेतसि कौतुकिता।",
+    "मम वारय मोहमहाजलधिं",
+    "भव शङ्कर देशिक मे शरणम्॥"
+   ],
+   "n": 4
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सुकृतेऽधिकृते बहुधा भवतो",
+    "भविता समदर्शनलालसता।",
+    "अतिदीनमिमं परिपालय मां",
+    "भव शङ्कर देशिक मे शरणम्॥"
+   ],
+   "n": 5
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "जगतीमवितुं कलिताकृतयो",
+    "विचरन्ति महामहसश्छलतः।",
+    "अहिमांशुरिवात्र विभासि गुरो",
+    "भव शङ्कर देशिक मे शरणम्॥"
+   ],
+   "n": 6
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "गुरुपुङ्गव पुङ्गवकेतन ते",
+    "समतामयतां नहि कोऽपि सुधीः।",
+    "शरणागतवत्सल तत्त्वनिधे",
+    "भव शङ्कर देशिक मे शरणम्॥"
+   ],
+   "n": 7
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "विदिता न मया विशदैककला",
+    "न च किञ्चन काञ्चनमस्ति गुरो।",
+    "द्रुतमेव विधेहि कृपां सहजां",
+    "भव शङ्कर देशिक मे शरणम्॥"
+   ],
+   "n": 8
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/totakashtakam-in-sanskrit/"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/totakaashtakam"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Only the line break in verse 3 was corrected; the two pages agree."
+}

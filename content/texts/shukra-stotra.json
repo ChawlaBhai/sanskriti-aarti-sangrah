@@ -1,0 +1,64 @@
+{
+ "id": "shukra-stotra",
+ "kind": "stotra",
+ "god": "shukra",
+ "also": [],
+ "title": "श्री शुक्र स्तोत्रम्",
+ "title_en": "Shukra Stotra",
+ "alt": [
+  "shukra stotram",
+  "shukrah kavyah shukrareta"
+ ],
+ "lang": "sa",
+ "author": "स्कन्द पुराण",
+ "rank": 2,
+ "about": "शुक्रदेव के नामों का चार श्लोक का छोटा पाठ। घर के सुख और धन के लिए पढ़ते हैं।",
+ "about_en": "A short four-verse prayer with the names of Shukra Dev, for happiness and plenty at home.",
+ "when": "शुक्रवार की सुबह",
+ "days": [
+  5
+ ],
+ "festivals": [],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "शुक्रः काव्यः शुक्ररेता शुक्लाम्बरधरः सुधीः।",
+    "हिमाभः कुन्दधवलः शुभ्रांशुः शुक्लभूषणः॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नीतिज्ञो नीतिकृन्नीतिमार्गगामी ग्रहाधिपः।",
+    "उशना वेदवेदाङ्गपारगः कविरात्मवित्॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भार्गवः करुणासिन्धुर्ज्ञानगम्यः सुतप्रदः।",
+    "शुक्रस्यैतानि नामानि शुक्रं स्मृत्वा तु यः पठेत्॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आयुर्धनं सुखं पुत्रं लक्ष्मीं वसतिमुत्तमाम्।",
+    "विद्यां चैव स्वयं तस्मै शुक्रस्तुष्टो ददाति च॥"
+   ],
+   "n": 4
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/sri-shukra-stotram-in-sanskrit/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "Found on one permitted page only. Three small slips were corrected by grammar."
+}

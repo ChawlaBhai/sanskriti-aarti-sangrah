@@ -1,0 +1,471 @@
+{
+ "id": "ram-raksha-stotra",
+ "kind": "stotra",
+ "god": "ram",
+ "also": [
+  "sita",
+  "hanuman"
+ ],
+ "title": "श्री रामरक्षा स्तोत्रम्",
+ "title_en": "Ram Raksha Stotra",
+ "alt": [
+  "ramraksha",
+  "rama raksha stotram",
+  "charitam raghunathasya",
+  "ram raksha stotram"
+ ],
+ "lang": "sa",
+ "author": "बुधकौशिक ऋषि",
+ "rank": 1,
+ "about": "बुधकौशिक ऋषि को शिवजी ने सपने में यह रक्षा स्तोत्र सुनाया था। रामजी सिर से पाँव तक हमारी रक्षा करें, यही इसकी प्रार्थना है।",
+ "about_en": "Lord Shiv gave this hymn of protection to the sage Budhakaushik in a dream. It asks Ram to guard us from head to foot.",
+ "when": "रोज़ सुबह या शाम, रामनवमी और नवरात्रि में",
+ "days": [],
+ "festivals": [
+  "ramnavami",
+  "navratri"
+ ],
+ "sections": [
+  {
+   "type": "para",
+   "label": "विनियोग",
+   "lines": [
+    "अस्य श्रीरामरक्षास्तोत्रमन्त्रस्य बुधकौशिक ऋषिः श्रीसीतारामचन्द्रो देवता अनुष्टुप् छन्दः सीता शक्तिः श्रीमान् हनुमान् कीलकं श्रीरामचन्द्रप्रीत्यर्थे रामरक्षास्तोत्रजपे विनियोगः ॥"
+   ]
+  },
+  {
+   "type": "verse",
+   "label": "ध्यान",
+   "lines": [
+    "ध्यायेदाजानुबाहुं धृतशरधनुषं बद्धपद्मासनस्थं",
+    "पीतं वासो वसानं नवकमलदलस्पर्धिनेत्रं प्रसन्नम् ।",
+    "वामाङ्कारूढसीतामुखकमलमिलल्लोचनं नीरदाभं",
+    "नानालङ्कारदीप्तं दधतमुरुजटामण्डलं रामचन्द्रम् ॥"
+   ],
+   "meaning": "उन रामचन्द्रजी का ध्यान करें जिनकी भुजाएँ घुटनों तक लंबी हैं, जो धनुष बाण लिए पद्मासन में बैठे हैं और पीले वस्त्र पहने हैं। उनकी प्रसन्न आँखें नए कमल की पंखुड़ी से होड़ करती हैं। बाईं गोद में बैठी सीताजी के मुखकमल को वे निहार रहे हैं। उनका रंग बादल जैसा साँवला है, वे गहनों से चमक रहे हैं और सिर पर बड़ी जटाएँ हैं।",
+   "meaning_en": "Picture Lord Ram, his arms reaching to his knees, holding bow and arrow, seated in the lotus posture in yellow robes. His calm eyes rival fresh lotus petals and rest on the lotus face of Sita, who sits on his left. He is dark as a cloud, bright with ornaments and crowned with thick matted locks."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अथ स्तोत्रम् ।",
+    "चरितं रघुनाथस्य शतकोटिप्रविस्तरम् ।",
+    "एकैकमक्षरं पुंसां महापातकनाशनम् ॥"
+   ],
+   "n": 1,
+   "meaning": "रघुनाथजी की कथा का विस्तार सौ करोड़ श्लोकों में है। उसका एक एक अक्षर भी मनुष्य के बड़े से बड़े पाप मिटा देता है।",
+   "meaning_en": "The story of Raghunath runs to a hundred crore verses, and every single letter of it destroys a person's great sins."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ध्यात्वा नीलोत्पलश्यामं रामं राजीवलोचनम् ।",
+    "जानकीलक्ष्मणोपेतं जटामुकुटमण्डितम् ॥"
+   ],
+   "n": 2,
+   "meaning": "नीले कमल जैसे साँवले, कमल जैसी आँखों वाले, जानकीजी और लक्ष्मणजी के साथ, जटाओं के मुकुट से सजे रामजी का ध्यान करके,",
+   "meaning_en": "Think of Ram, dark as the blue lotus, lotus-eyed, with Janaki and Lakshman beside him, crowned with matted hair,"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सासितूणधनुर्बाणपाणिं नक्तञ्चरान्तकम् ।",
+    "स्वलीलया जगत्त्रातुमाविर्भूतमजं विभुम् ॥"
+   ],
+   "n": 3,
+   "meaning": "जिनके हाथों में तलवार, तरकस, धनुष और बाण हैं, जो रात में घूमने वाले राक्षसों का अंत करते हैं, जो अजन्मे और सब जगह बसे हुए हैं, फिर भी जगत की रक्षा के लिए अपनी लीला से प्रकट हुए,",
+   "meaning_en": "who holds sword, quiver, bow and arrows and ends the demons who roam by night, who is unborn and all-pervading yet appeared by his own play to save the world."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रामरक्षां पठेत्प्राज्ञः पापघ्नीं सर्वकामदाम् ।",
+    "शिरो मे राघवः पातु भालं दशरथात्मजः ॥"
+   ],
+   "n": 4,
+   "meaning": "समझदार व्यक्ति सब पाप मिटाने वाली और सब इच्छाएँ पूरी करने वाली इस रामरक्षा का पाठ करे। रघु के वंशज राघव मेरे सिर की रक्षा करें, दशरथजी के पुत्र मेरे माथे की रक्षा करें।",
+   "meaning_en": "The wise should recite this Ram Raksha, which destroys sin and fulfils every wish. May Raghav guard my head, may the son of Dasharath guard my forehead."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कौसल्येयो दृशौ पातु विश्वामित्रप्रियः श्रुती ।",
+    "घ्राणं पातु मखत्राता मुखं सौमित्रिवत्सलः ॥"
+   ],
+   "n": 5,
+   "meaning": "कौसल्याजी के लाल मेरी आँखों की रक्षा करें, विश्वामित्रजी के प्यारे मेरे कानों की। यज्ञ की रक्षा करने वाले मेरी नाक की और लक्ष्मण पर स्नेह रखने वाले मेरे मुख की रक्षा करें।",
+   "meaning_en": "May Kausalya's son guard my eyes, and he whom Vishwamitra loves guard my ears. May the protector of the yajna guard my nose, and he who is tender to Lakshman guard my mouth."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "जिह्वां विद्यानिधिः पातु कण्ठं भरतवन्दितः ।",
+    "स्कन्धौ दिव्यायुधः पातु भुजौ भग्नेशकार्मुकः ॥"
+   ],
+   "n": 6,
+   "meaning": "विद्या के भंडार मेरी जीभ की रक्षा करें, भरतजी जिनकी वंदना करते हैं वे मेरे गले की। दिव्य अस्त्रों वाले मेरे कंधों की और शिवजी का धनुष तोड़ने वाले मेरी भुजाओं की रक्षा करें।",
+   "meaning_en": "May the treasure of learning guard my tongue, and he whom Bharat reveres guard my throat. May the bearer of divine weapons guard my shoulders, and the breaker of Shiv's bow guard my arms."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "करौ सीतापतिः पातु हृदयं जामदग्न्यजित् ।",
+    "मध्यं पातु खरध्वंसी नाभिं जाम्बवदाश्रयः ॥"
+   ],
+   "n": 7,
+   "meaning": "सीताजी के पति मेरे हाथों की रक्षा करें, परशुरामजी को जीतने वाले मेरे हृदय की। खर राक्षस को मारने वाले मेरे पेट की और जाम्बवान को सहारा देने वाले मेरी नाभि की रक्षा करें।",
+   "meaning_en": "May Sita's lord guard my hands, and he who won over Parashuram guard my heart. May the slayer of Khar guard my waist, and the shelter of Jambavan guard my navel."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सुग्रीवेशः कटी पातु सक्थिनी हनुमत्प्रभुः ।",
+    "ऊरू रघूत्तमः पातु रक्षःकुलविनाशकृत् ॥"
+   ],
+   "n": 8,
+   "meaning": "सुग्रीव के स्वामी मेरी कमर की रक्षा करें, हनुमानजी के प्रभु मेरे कूल्हों की। राक्षस कुल का नाश करने वाले, रघुकुल में सबसे श्रेष्ठ राम मेरी जाँघों की रक्षा करें।",
+   "meaning_en": "May Sugriv's lord guard my hips, and Hanuman's master guard my haunches. May the best of the Raghus, destroyer of the demon clan, guard my thighs."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "जानुनी सेतुकृत्पातु जङ्घे दशमुखान्तकः ।",
+    "पादौ विभीषणश्रीदः पातु रामोऽखिलं वपुः ॥"
+   ],
+   "n": 9,
+   "meaning": "समुद्र पर पुल बाँधने वाले मेरे घुटनों की रक्षा करें, रावण का अंत करने वाले मेरी पिंडलियों की। विभीषण को राज्य देने वाले मेरे पैरों की और श्रीराम मेरे पूरे शरीर की रक्षा करें।",
+   "meaning_en": "May the builder of the bridge guard my knees, and the slayer of ten-headed Ravan guard my shins. May he who gave Vibhishan his kingdom guard my feet, and may Ram guard my whole body."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एतां रामबलोपेतां रक्षां यः सुकृती पठेत् ।",
+    "स चिरायुः सुखी पुत्री विजयी विनयी भवेत् ॥"
+   ],
+   "n": 10,
+   "meaning": "जो पुण्यवान व्यक्ति रामजी के बल से भरी इस रक्षा को पढ़ता है, वह लंबी आयु, सुख, संतान, जीत और विनम्रता पाता है।",
+   "meaning_en": "The good person who recites this protection, full of Ram's strength, lives long and happily, blessed with children, victorious and humble."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पातालभूतलव्योमचारिणश्छद्मचारिणः ।",
+    "न द्रष्टुमपि शक्तास्ते रक्षितं रामनामभिः ॥"
+   ],
+   "n": 11,
+   "meaning": "पाताल, धरती और आकाश में घूमने वाले, छल से भेस बदलने वाले भी, राम नाम से रक्षित व्यक्ति की ओर देख तक नहीं सकते।",
+   "meaning_en": "Beings who roam below, on earth or in the sky, and those who move in disguise, cannot even look at one guarded by the names of Ram."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रामेति रामभद्रेति रामचन्द्रेति वा स्मरन् ।",
+    "नरो न लिप्यते पापैर्भुक्तिं मुक्तिं च विन्दति ॥"
+   ],
+   "n": 12,
+   "meaning": "राम, रामभद्र या रामचन्द्र, इन नामों को याद करने वाला मनुष्य पाप से नहीं लिपटता। वह सुख भी पाता है और मुक्ति भी।",
+   "meaning_en": "One who remembers Ram, Rambhadra or Ramchandra is not touched by sin. He gains both a good life and freedom."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "जगज्जैत्रैकमन्त्रेण रामनाम्नाभिरक्षितम् ।",
+    "यः कण्ठे धारयेत्तस्य करस्थाः सर्वसिद्धयः ॥"
+   ],
+   "n": 13,
+   "meaning": "राम नाम सारे जग को जीतने वाला एक ही मंत्र है। जो इससे रक्षित इस कवच को कंठ में बसा लेता है, सब सफलताएँ उसके हाथ में आ जाती हैं।",
+   "meaning_en": "The name of Ram is the one mantra that wins the world. Whoever keeps this protection in his throat, by heart, holds every success in his hand."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वज्रपञ्जरनामेदं यो रामकवचं स्मरेत् ।",
+    "अव्याहताज्ञः सर्वत्र लभते जयमङ्गलम् ॥"
+   ],
+   "n": 14,
+   "meaning": "इस रामकवच का नाम वज्रपंजर है, यानी वज्र का पिंजरा। जो इसे याद करता है, उसकी बात कहीं टलती नहीं और उसे हर जगह जीत और मंगल मिलता है।",
+   "meaning_en": "This armour of Ram is called the cage of diamond. Whoever remembers it finds his word honoured everywhere and meets with victory and good."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आदिष्टवान्यथा स्वप्ने रामरक्षामिमां हरः ।",
+    "तथा लिखितवान्प्रातः प्रबुद्धो बुधकौशिकः ॥"
+   ],
+   "n": 15,
+   "meaning": "भगवान शिव ने सपने में जैसी यह रामरक्षा बताई, बुधकौशिक ऋषि ने सुबह जागकर वैसी ही लिख दी।",
+   "meaning_en": "Just as Lord Shiv spoke this Ram Raksha in a dream, sage Budhakaushik wrote it down when he woke in the morning."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आरामः कल्पवृक्षाणां विरामः सकलापदाम् ।",
+    "अभिरामस्त्रिलोकानां रामः श्रीमान् स नः प्रभुः ॥"
+   ],
+   "n": 16,
+   "meaning": "जो कल्पवृक्षों के बगीचे जैसे हैं, सब आपत्तियों को रोक देने वाले हैं, तीनों लोकों में सबसे सुंदर हैं, वे श्रीराम हमारे प्रभु हैं।",
+   "meaning_en": "He is a garden of wish-giving trees, the end of every trouble, the delight of the three worlds. That Shri Ram is our Lord."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तरुणौ रूपसम्पन्नौ सुकुमारौ महाबलौ ।",
+    "पुण्डरीकविशालाक्षौ चीरकृष्णाजिनाम्बरौ ॥"
+   ],
+   "n": 17,
+   "meaning": "दोनों भाई जवान हैं, सुंदर हैं, कोमल हैं और बहुत बलवान हैं। उनकी आँखें कमल जैसी बड़ी हैं और वे वल्कल और काले मृग का चर्म पहने हैं।",
+   "meaning_en": "The two brothers are young and handsome, gentle yet very strong, with large lotus eyes, dressed in bark cloth and black deerskin."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "फलमूलाशिनौ दान्तौ तापसौ ब्रह्मचारिणौ ।",
+    "पुत्रौ दशरथस्यैतौ भ्रातरौ रामलक्ष्मणौ ॥"
+   ],
+   "n": 18,
+   "meaning": "वे फल और कंद खाते हैं, संयमी हैं, तपस्वी हैं, ब्रह्मचर्य का पालन करते हैं। ये दशरथजी के पुत्र, दोनों भाई राम और लक्ष्मण हैं।",
+   "meaning_en": "They live on fruits and roots, are self-controlled, live as ascetics and keep their vows. They are Dasharath's sons, the brothers Ram and Lakshman."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "शरण्यौ सर्वसत्त्वानां श्रेष्ठौ सर्वधनुष्मताम् ।",
+    "रक्षःकुलनिहन्तारौ त्रायेतां नो रघूत्तमौ ॥"
+   ],
+   "n": 19,
+   "meaning": "वे सब प्राणियों को शरण देते हैं, सब धनुष धारियों में श्रेष्ठ हैं और राक्षस कुल का नाश करते हैं। रघुकुल के वे दोनों श्रेष्ठ वीर हमारी रक्षा करें।",
+   "meaning_en": "They shelter all beings, are the best of all archers and destroy the demon clan. May these two best of the Raghus protect us."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आत्तसज्जधनुषाविषुस्पृशावक्षयाशुगनिषङ्गसङ्गिनौ ।",
+    "रक्षणाय मम रामलक्ष्मणावग्रतः पथि सदैव गच्छताम् ॥"
+   ],
+   "n": 20,
+   "meaning": "चढ़े हुए धनुष पर बाण छूते हुए, कभी खाली न होने वाले तरकस लिए, राम और लक्ष्मण मेरी रक्षा के लिए रास्ते में सदा मेरे आगे चलें।",
+   "meaning_en": "With bows strung, fingers on their arrows and quivers that never empty, may Ram and Lakshman always walk ahead of me on my road to protect me."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सन्नद्धः कवची खड्गी चापबाणधरो युवा ।",
+    "गच्छन्मनोरथान्नश्च रामः पातु सलक्ष्मणः ॥"
+   ],
+   "n": 21,
+   "meaning": "कवच पहने, तलवार और धनुष बाण लिए, सदा तैयार, युवा श्रीराम लक्ष्मणजी के साथ चलते हुए हमारी और हमारी मनोकामनाओं की रक्षा करें।",
+   "meaning_en": "Ready and armoured, with sword, bow and arrows, may young Ram, walking with Lakshman, guard us and our hopes."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रामो दाशरथिः शूरो लक्ष्मणानुचरो बली ।",
+    "काकुत्स्थः पुरुषः पूर्णः कौसल्येयो रघूत्तमः ॥"
+   ],
+   "n": 22,
+   "meaning": "(रामजी के नाम) राम, दशरथ के पुत्र, शूरवीर, लक्ष्मण जिनके पीछे चलते हैं, बलवान, ककुत्स्थ कुल के, परम पुरुष, पूर्ण, कौसल्या के पुत्र, रघुकुल में श्रेष्ठ,",
+   "meaning_en": "Names of Ram: Ram, son of Dasharath, the brave, he whom Lakshman follows, the strong, of the line of Kakutstha, the supreme person, the complete one, son of Kausalya, best of the Raghus,"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वेदान्तवेद्यो यज्ञेशः पुराणपुरुषोत्तमः ।",
+    "जानकीवल्लभः श्रीमानप्रमेयपराक्रमः ॥"
+   ],
+   "n": 23,
+   "meaning": "वेदान्त से जानने योग्य, यज्ञों के स्वामी, सबसे पुराने पुरुषोत्तम, जानकीजी के प्यारे, शोभा वाले और जिनके पराक्रम का कोई नाप नहीं।",
+   "meaning_en": "known through Vedanta, lord of the yajna, the ancient and highest person, beloved of Janaki, the glorious, whose valour has no measure."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "इत्येतानि जपेन्नित्यं मद्भक्तः श्रद्धयान्वितः ।",
+    "अश्वमेधाधिकं पुण्यं सम्प्राप्नोति न संशयः ॥"
+   ],
+   "n": 24,
+   "meaning": "शिवजी कहते हैं: मेरा जो भक्त श्रद्धा से रोज़ इन नामों का जप करता है, वह अश्वमेध यज्ञ से भी अधिक पुण्य पाता है, इसमें कोई शक नहीं।",
+   "meaning_en": "Shiv says: my devotee who repeats these names daily with faith gains more merit than an Ashvamedha yajna, without doubt."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रामं दूर्वादलश्यामं पद्माक्षं पीतवाससम् ।",
+    "स्तुवन्ति नामभिर्दिव्यैर्न ते संसारिणो नरः ॥"
+   ],
+   "n": 25,
+   "meaning": "दूब के पत्ते जैसे साँवले, कमल जैसी आँखों वाले, पीले वस्त्र पहनने वाले राम की जो इन दिव्य नामों से स्तुति करते हैं, वे संसार के चक्कर में नहीं फँसते।",
+   "meaning_en": "Those who praise Ram, dark as durva grass, lotus-eyed, robed in yellow, with these divine names are no longer caught in the round of worldly life."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रामं लक्ष्मणपूर्वजं रघुवरं सीतापतिं सुन्दरं",
+    "काकुत्स्थं करुणार्णवं गुणनिधिं विप्रप्रियं धार्मिकम् ।",
+    "राजेन्द्रं सत्यसन्धं दशरथतनयं श्यामलं शान्तमूर्तिं",
+    "वन्दे लोकाभिरामं रघुकुलतिलकं राघवं रावणारिम् ॥"
+   ],
+   "n": 26,
+   "meaning": "लक्ष्मण के बड़े भाई, रघुकुल में श्रेष्ठ, सीता के पति, सुंदर, करुणा के सागर, गुणों के भंडार, ब्राह्मणों के प्यारे, धर्म पर चलने वाले, राजाओं के राजा, सत्य पर टिके, दशरथ के पुत्र, साँवले, शांत, सबको प्रिय, रघुकुल के तिलक, रावण के शत्रु राघव को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Raghav: elder brother of Lakshman, best of the Raghus, husband of Sita, handsome, ocean of mercy, treasure of virtue, dear to the learned, righteous, king of kings, true to his word, son of Dasharath, dark and peaceful, delight of the world, ornament of his line and foe of Ravan."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रामाय रामभद्राय रामचन्द्राय वेधसे ।",
+    "रघुनाथाय नाथाय सीतायाः पतये नमः ॥"
+   ],
+   "n": 27,
+   "meaning": "राम को, रामभद्र को, रामचन्द्र को, सबके रचने वाले को, रघुनाथ को, सबके नाथ को, सीताजी के पति को प्रणाम।",
+   "meaning_en": "Salutations to Ram, to Rambhadra, to Ramchandra, to the maker of all, to Raghunath, the Lord, the husband of Sita."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "श्रीराम राम रघुनन्दन राम राम",
+    "श्रीराम राम भरताग्रज राम राम ।",
+    "श्रीराम राम रणकर्कश राम राम",
+    "श्रीराम राम शरणं भव राम राम ॥"
+   ],
+   "n": 28,
+   "meaning": "हे रघुनंदन श्रीराम, हे भरत के बड़े भाई श्रीराम, हे युद्ध में कठोर श्रीराम, मुझे अपनी शरण दीजिए, हे राम।",
+   "meaning_en": "O Shri Ram, joy of the Raghus. O Shri Ram, elder brother of Bharat. O Shri Ram, firm in battle. O Shri Ram, be my shelter."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "श्रीरामचन्द्रचरणौ मनसा स्मरामि",
+    "श्रीरामचन्द्रचरणौ वचसा गृणामि ।",
+    "श्रीरामचन्द्रचरणौ शिरसा नमामि",
+    "श्रीरामचन्द्रचरणौ शरणं प्रपद्ये ॥"
+   ],
+   "n": 29,
+   "meaning": "श्रीरामचन्द्र के चरणों को मैं मन से याद करता हूँ, वाणी से गाता हूँ, सिर से प्रणाम करता हूँ और उन्हीं चरणों की शरण लेता हूँ।",
+   "meaning_en": "I remember the feet of Shri Ramchandra with my mind, I sing of them with my voice, I bow to them with my head, I take shelter at them."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "माता रामो मत्पिता रामचन्द्रः",
+    "स्वामी रामो मत्सखा रामचन्द्रः ।",
+    "सर्वस्वं मे रामचन्द्रो दयालुः",
+    "नान्यं जाने नैव जाने न जाने ॥"
+   ],
+   "n": 30,
+   "meaning": "राम मेरी माता हैं, रामचन्द्र मेरे पिता हैं, राम मेरे स्वामी हैं, रामचन्द्र मेरे मित्र हैं। दयालु रामचन्द्र ही मेरा सब कुछ हैं। मैं किसी और को नहीं जानता, बिलकुल नहीं जानता।",
+   "meaning_en": "Ram is my mother, Ramchandra is my father, Ram is my master, Ramchandra is my friend. Kind Ramchandra is my everything. I know no other, truly I know no other."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "दक्षिणे लक्ष्मणो यस्य वामे तु जनकात्मजा ।",
+    "पुरतो मारुतिर्यस्य तं वन्दे रघुनन्दनम् ॥"
+   ],
+   "n": 31,
+   "meaning": "जिनके दाईं ओर लक्ष्मणजी हैं, बाईं ओर जानकीजी हैं और सामने हनुमानजी हैं, उन रघुनंदन को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Raghunandan, with Lakshman on his right, Janaki on his left and Hanuman before him."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "लोकाभिरामं रणरङ्गधीरं",
+    "राजीवनेत्रं रघुवंशनाथम् ।",
+    "कारुण्यरूपं करुणाकरं तं",
+    "श्रीरामचन्द्रं शरणं प्रपद्ये ॥"
+   ],
+   "n": 32,
+   "meaning": "सबको प्रिय लगने वाले, युद्ध में धीरज रखने वाले, कमल जैसी आँखों वाले, रघुवंश के स्वामी, दया के रूप और दया के भंडार श्रीरामचन्द्र की मैं शरण लेता हूँ।",
+   "meaning_en": "I take shelter in Shri Ramchandra, delight of the world, steady in battle, lotus-eyed, lord of the Raghu line, the very form and source of mercy."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "मनोजवं मारुततुल्यवेगं",
+    "जितेन्द्रियं बुद्धिमतां वरिष्ठम् ।",
+    "वातात्मजं वानरयूथमुख्यं",
+    "श्रीरामदूतं शरणं प्रपद्ये ॥"
+   ],
+   "n": 33,
+   "meaning": "मन जैसे तेज़, हवा जैसे वेग वाले, इंद्रियों को जीतने वाले, बुद्धिमानों में सबसे श्रेष्ठ, पवनपुत्र, वानर सेना के मुखिया, श्रीराम के दूत हनुमानजी की मैं शरण लेता हूँ।",
+   "meaning_en": "I take shelter in Shri Ram's messenger, swift as the mind, fast as the wind, master of his senses, wisest of the wise, son of the wind, chief of the vanara host."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कूजन्तं रामरामेति मधुरं मधुराक्षरम् ।",
+    "आरुह्य कविताशाखां वन्दे वाल्मीकिकोकिलम् ॥"
+   ],
+   "n": 34,
+   "meaning": "कविता की डाल पर बैठकर मीठे अक्षरों में राम राम की मीठी कूक लगाने वाले वाल्मीकि रूपी कोयल को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Valmiki, the cuckoo who sits on the branch of poetry and sweetly calls the sweet letters Ram, Ram."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आपदामपहर्तारं दातारं सर्वसम्पदाम् ।",
+    "लोकाभिरामं श्रीरामं भूयो भूयो नमाम्यहम् ॥"
+   ],
+   "n": 35,
+   "meaning": "जो सब आपत्तियाँ हर लेते हैं, सब संपत्ति देते हैं और सारे जग को प्यारे हैं, उन श्रीराम को मैं बार बार प्रणाम करता हूँ।",
+   "meaning_en": "Again and again I bow to Shri Ram, who takes away troubles, gives every blessing and is dear to the whole world."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भर्जनं भवबीजानामर्जनं सुखसम्पदाम् ।",
+    "तर्जनं यमदूतानां रामरामेति गर्जनम् ॥"
+   ],
+   "n": 36,
+   "meaning": "राम राम की गूँज जन्म मरण के बीजों को भून डालती है, सुख संपत्ति ले आती है और यमदूतों को डराकर भगा देती है।",
+   "meaning_en": "The loud call of Ram, Ram burns up the seeds of rebirth, brings joy and plenty, and frightens away the messengers of death."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रामो राजमणिः सदा विजयते रामं रमेशं भजे",
+    "रामेणाभिहता निशाचरचमू रामाय तस्मै नमः ।",
+    "रामान्नास्ति परायणं परतरं रामस्य दासोऽस्म्यहं",
+    "रामे चित्तलयः सदा भवतु मे भो राम मामुद्धर ॥"
+   ],
+   "n": 37,
+   "meaning": "राजाओं में रत्न राम की सदा जीत होती है, मैं लक्ष्मीपति राम को भजता हूँ। राम ने राक्षसों की सेना को मारा, उन राम को प्रणाम। राम से बड़ा कोई सहारा नहीं, मैं राम का दास हूँ। मेरा मन सदा राम में लगा रहे। हे राम, मेरा उद्धार कीजिए।",
+   "meaning_en": "Ram, jewel among kings, is ever victorious. I worship Ram, lord of Lakshmi. Ram destroyed the demon army, to that Ram I bow. There is no refuge higher than Ram, I am Ram's servant. May my mind always rest in Ram. O Ram, lift me up."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "राम रामेति रामेति रमे रामे मनोरमे ।",
+    "सहस्रनाम तत्तुल्यं रामनाम वरानने ॥"
+   ],
+   "n": 38,
+   "meaning": "शिवजी पार्वतीजी से कहते हैं: हे सुंदर मुख वाली, मैं राम राम कहकर मन को भाने वाले राम में ही रमता हूँ। राम का एक नाम विष्णु के हज़ार नामों के बराबर है।",
+   "meaning_en": "Shiv says to Parvati: O lovely one, I say Ram, Ram and delight in Ram who charms the heart. The one name Ram is equal to a thousand names."
+  },
+  {
+   "type": "para",
+   "label": "समाप्ति",
+   "lines": [
+    "इति श्रीबुधकौशिकमुनिविरचितं श्रीरामरक्षास्तोत्रं सम्पूर्णम् ।"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "स्तोत्रनिधि (stotranidhi.com)",
+   "url": "https://stotranidhi.com/hi/shri-rama-raksha-stotram-in-sanskrit/"
+  },
+  {
+   "name": "भक्तिभारत (bhaktibharat.com)",
+   "url": "https://www.bhaktibharat.com/mantra/shri-ram-raksha-stotram"
+  },
+  {
+   "name": "स्तोत्रसङ्ग्रहः (stotrasamhita, GitHub)",
+   "url": "https://github.com/stotrasamhita/stotra-sangrahah/blob/master/stotras/rama/RamarakshaStotram.tex"
+  },
+  {
+   "name": "संस्कृत विकिस्रोतः (sa.wikisource.org)",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Compared with three other sources. Verse 20: आत्तसज्ज as in most books, some print आत्तसज्य. Verse 25: नरः (the old plural of नृ) as in most books, some print नराः. Verse 21: some books print मनोरथोऽस्माकं for मनोरथान्नश्च. Verse 31: वामे तु / वामे च. Verse 38: राम रामेति रामेति / श्रीराम राम रामेति. Dhyan: जटामण्डलं / जटामण्डनं."
+}

@@ -1,0 +1,1850 @@
+{
+ "id": "vishnu-sahasranama",
+ "kind": "stotra",
+ "god": "vishnu",
+ "also": [
+  "krishna"
+ ],
+ "title": "श्री विष्णु सहस्रनाम स्तोत्रम्",
+ "title_en": "Vishnu Sahasranama",
+ "alt": [
+  "vishnu sahasranamam",
+  "vishnu sahasranam",
+  "1000 names of vishnu",
+  "vishwam vishnur vashatkaro",
+  "shuklambaradharam vishnum"
+ ],
+ "lang": "sa",
+ "author": "महर्षि वेदव्यास",
+ "rank": 1,
+ "about": "भीष्म पितामह ने शरशय्या पर युधिष्ठिर को भगवान विष्णु के हज़ार नाम सुनाए थे। इसमें आरंभ, नामों के एक सौ आठ श्लोक और फलश्रुति सब पूरी है।",
+ "about_en": "The thousand names of Lord Vishnu that Bhishma taught Yudhishthir from his bed of arrows. Given complete, with the opening part, the 108 verses and the closing fruits of recitation.",
+ "when": "रोज़ सुबह, गुरुवार और एकादशी को",
+ "days": [
+  4
+ ],
+ "festivals": [
+  "ekadashi",
+  "janmashtami"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "label": "पूर्वपीठिका",
+   "lines": [
+    "शुक्लाम्बरधरं विष्णुं शशिवर्णं चतुर्भुजम् ।",
+    "प्रसन्नवदनं ध्यायेत् सर्वविघ्नोपशान्तये ॥"
+   ],
+   "n": 1,
+   "meaning": "सफ़ेद वस्त्र पहनने वाले, सब जगह बसे, चाँद जैसे उजले, चार भुजाओं वाले, प्रसन्न मुख वाले प्रभु का ध्यान करें, ताकि सब विघ्न शांत हों।",
+   "meaning_en": "To calm every obstacle, think of the Lord robed in white, present everywhere, bright as the moon, four-armed, with a gracious face."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "यस्य द्विरदवक्त्राद्याः पारिषद्याः परःशतम् ।",
+    "विघ्नं निघ्नन्ति सततं विष्वक्सेनं तमाश्रये ॥"
+   ],
+   "n": 2,
+   "meaning": "हाथी के मुख वाले गणेश आदि सौ से भी अधिक गण जिनकी सेवा में हैं और जो सदा विघ्न मिटाते हैं, उन विष्वक्सेन की मैं शरण लेता हूँ।",
+   "meaning_en": "I take shelter in Vishvaksena, whose hundred and more attendants, led by the elephant-faced one, always destroy obstacles."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "व्यासं वसिष्ठनप्तारं शक्तेः पौत्रमकल्मषम् ।",
+    "पराशरात्मजं वन्दे शुकतातं तपोनिधिम् ॥"
+   ],
+   "n": 3,
+   "meaning": "वसिष्ठ के प्रपौत्र, शक्ति के पौत्र, पराशर के पुत्र और शुकदेव के पिता, तप के भंडार निर्मल व्यासजी को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Vyasa, great-grandson of Vasishtha, grandson of Shakti, son of Parashar and father of Shuka, spotless, a treasure of penance."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "व्यासाय विष्णुरूपाय व्यासरूपाय विष्णवे ।",
+    "नमो वै ब्रह्मनिधये वासिष्ठाय नमो नमः ॥"
+   ],
+   "n": 4,
+   "meaning": "विष्णु के रूप व्यासजी को और व्यास के रूप विष्णु को प्रणाम। वेद के भंडार, वसिष्ठ के कुल में जन्मे व्यासजी को बार बार प्रणाम।",
+   "meaning_en": "Salutations to Vyasa who is Vishnu and to Vishnu who is Vyasa. Again and again I bow to that treasure of the Vedas, born in Vasishtha's line."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अविकाराय शुद्धाय नित्याय परमात्मने ।",
+    "सदैकरूपरूपाय विष्णवे सर्वजिष्णवे ॥"
+   ],
+   "n": 5,
+   "meaning": "जो कभी बदलते नहीं, शुद्ध हैं, सदा रहते हैं, सदा एक ही रूप में हैं और सबको जीतते हैं, उन परमात्मा विष्णु को प्रणाम।",
+   "meaning_en": "Salutations to Vishnu, the supreme Self, unchanging, pure, eternal, always the same, victorious over all."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "यस्य स्मरणमात्रेण जन्मसंसारबन्धनात् ।",
+    "विमुच्यते नमस्तस्मै विष्णवे प्रभविष्णवे ॥"
+   ],
+   "n": 6,
+   "meaning": "जिनको याद करने भर से मनुष्य जन्म मरण के बंधन से छूट जाता है, उन समर्थ विष्णु को प्रणाम।",
+   "meaning_en": "Salutations to mighty Vishnu. Just by remembering him one is freed from the bond of birth and worldly life."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ॐ नमो विष्णवे प्रभविष्णवे ।"
+   ],
+   "meaning": "ॐ, सब जगह समर्थ रूप से बसे भगवान विष्णु को प्रणाम।",
+   "meaning_en": "Om, salutations to Vishnu, the all-powerful."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "श्रीवैशम्पायन उवाच ।",
+    "श्रुत्वा धर्मानशेषेण पावनानि च सर्वशः ।",
+    "युधिष्ठिरः शान्तनवं पुनरेवाभ्यभाषत ॥"
+   ],
+   "n": 7,
+   "meaning": "वैशंपायनजी बोले: सारे धर्म और सब पवित्र करने वाली बातें सुनकर युधिष्ठिर ने भीष्म पितामह से फिर पूछा।",
+   "meaning_en": "Vaishampayan said: Having heard all about dharma and all that purifies, Yudhishthir again spoke to Bhishma, son of Shantanu."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "युधिष्ठिर उवाच ।",
+    "किमेकं दैवतं लोके किं वाप्येकं परायणम् ।",
+    "स्तुवन्तः कं कमर्चन्तः प्राप्नुयुर्मानवाः शुभम् ॥"
+   ],
+   "n": 8,
+   "meaning": "युधिष्ठिर बोले: इस लोक में एक ही देवता कौन हैं? एक ही सहारा कौन है? किसकी स्तुति और किसकी पूजा से मनुष्य का भला होता है?",
+   "meaning_en": "Yudhishthir said: Who is the one God in the world? What is the one refuge? By praising whom, by worshipping whom, do people gain what is good?"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "को धर्मः सर्वधर्माणां भवतः परमो मतः ।",
+    "किं जपन्मुच्यते जन्तुर्जन्मसंसारबन्धनात् ॥"
+   ],
+   "n": 9,
+   "meaning": "आपके मन में सब धर्मों में सबसे बड़ा धर्म कौन सा है? किसका जप करके प्राणी जन्म और संसार के बंधन से छूटता है?",
+   "meaning_en": "Which dharma do you hold as the highest of all? By repeating whose name is a creature freed from the bond of birth and worldly life?"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "श्री भीष्म उवाच ।",
+    "जगत्प्रभुं देवदेवमनन्तं पुरुषोत्तमम् ।",
+    "स्तुवन्नामसहस्रेण पुरुषः सततोत्थितः ॥"
+   ],
+   "n": 10,
+   "meaning": "भीष्मजी बोले: जो मनुष्य सदा जागरूक रहकर जगत के स्वामी, देवों के देव, अनंत पुरुषोत्तम की हज़ार नामों से स्तुति करता है,",
+   "meaning_en": "Bhishma said: One who is ever alert and praises with a thousand names the Lord of the world, God of gods, the endless highest person,"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तमेव चार्चयन्नित्यं भक्त्या पुरुषमव्ययम् ।",
+    "ध्यायन् स्तुवन्नमस्यंश्च यजमानस्तमेव च ॥"
+   ],
+   "n": 11,
+   "meaning": "जो भक्ति से रोज़ उन्हीं अविनाशी प्रभु की पूजा, ध्यान, स्तुति और प्रणाम करता है,",
+   "meaning_en": "who worships that same undying Lord daily with devotion, meditating, praising and bowing to him,"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अनादिनिधनं विष्णुं सर्वलोकमहेश्वरम् ।",
+    "लोकाध्यक्षं स्तुवन्नित्यं सर्वदुःखातिगो भवेत् ॥"
+   ],
+   "n": 12,
+   "meaning": "जिनका न आदि है न अंत, जो सब लोकों के महान स्वामी और सबको देखने वाले विष्णु हैं, उनकी रोज़ स्तुति करने वाला सब दुखों से पार हो जाता है।",
+   "meaning_en": "who daily praises Vishnu, without beginning or end, great Lord of all worlds and watcher over them, goes beyond all sorrow."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ब्रह्मण्यं सर्वधर्मज्ञं लोकानां कीर्तिवर्धनम् ।",
+    "लोकनाथं महद्भूतं सर्वभूतभवोद्भवम् ॥"
+   ],
+   "n": 13,
+   "meaning": "जो ब्राह्मणों और वेदों के हितैषी, सब धर्म जानने वाले, लोगों का यश बढ़ाने वाले, लोकों के स्वामी, महान सत्य और सब प्राणियों के जन्म का कारण हैं,",
+   "meaning_en": "He is kind to the holy, knows all dharma, raises the good name of people, is Lord of the worlds, the great reality and the source from which all beings come."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एष मे सर्वधर्माणां धर्मोऽधिकतमो मतः ।",
+    "यद्भक्त्या पुण्डरीकाक्षं स्तवैरर्चेन्नरः सदा ॥"
+   ],
+   "n": 14,
+   "meaning": "कमल जैसी आँखों वाले उन प्रभु की भक्ति से, स्तुतियों द्वारा सदा पूजा करना, इसी को मैं सब धर्मों में सबसे बड़ा धर्म मानता हूँ।",
+   "meaning_en": "To worship the lotus-eyed Lord always with devotion and hymns of praise: this I hold to be the greatest of all dharmas."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "परमं यो महत्तेजः परमं यो महत्तपः ।",
+    "परमं यो महद्ब्रह्म परमं यः परायणम् ॥"
+   ],
+   "n": 15,
+   "meaning": "जो सबसे बड़ा तेज हैं, सबसे बड़ा तप हैं, सबसे बड़ा ब्रह्म हैं और सबसे बड़ा सहारा हैं,",
+   "meaning_en": "He is the highest great light, the highest great penance, the highest great Brahman, the highest refuge,"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पवित्राणां पवित्रं यो मङ्गलानां च मङ्गलम् ।",
+    "दैवतं दैवतानां च भूतानां योऽव्ययः पिता ॥"
+   ],
+   "n": 16,
+   "meaning": "जो पवित्र करने वालों को भी पवित्र करते हैं, मंगलों में भी मंगल हैं, देवताओं के भी देवता हैं और सब प्राणियों के अविनाशी पिता हैं,",
+   "meaning_en": "the purest of the pure, the good in all that is good, the God of the gods, the undying father of all beings,"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "यतः सर्वाणि भूतानि भवन्त्यादियुगागमे ।",
+    "यस्मिंश्च प्रलयं यान्ति पुनरेव युगक्षये ॥"
+   ],
+   "n": 17,
+   "meaning": "युग के आरंभ में सब प्राणी जिनसे जन्म लेते हैं और युग के अंत में फिर जिनमें समा जाते हैं,",
+   "meaning_en": "from whom all beings come at the dawn of an age, and into whom they return when the age ends."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तस्य लोकप्रधानस्य जगन्नाथस्य भूपते ।",
+    "विष्णोर्नामसहस्रं मे शृणु पापभयापहम् ॥"
+   ],
+   "n": 18,
+   "meaning": "हे राजन, उन लोकों में सबसे प्रधान, जगत के नाथ विष्णु के हज़ार नाम मुझसे सुनो, जो पाप और डर को हर लेते हैं।",
+   "meaning_en": "Hear from me, O king, the thousand names of Vishnu, chief of the world and Lord of the universe, which take away sin and fear."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "यानि नामानि गौणानि विख्यातानि महात्मनः ।",
+    "ऋषिभिः परिगीतानि तानि वक्ष्यामि भूतये ॥"
+   ],
+   "n": 19,
+   "meaning": "उन महात्मा के जो नाम उनके गुणों से बने हैं, प्रसिद्ध हैं और ऋषियों ने गाए हैं, वे सबके भले के लिए बताता हूँ।",
+   "meaning_en": "The names of that great One, drawn from his qualities, well known and sung by the sages, I will tell for the good of all."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ऋषिर्नाम्नां सहस्रस्य वेदव्यासो महामुनिः ।",
+    "छन्दोऽनुष्टुप् तथा देवो भगवान् देवकीसुतः ॥"
+   ],
+   "n": 20,
+   "meaning": "इन हज़ार नामों के ऋषि महामुनि वेदव्यास हैं, छंद अनुष्टुप् है और देवता देवकी के पुत्र भगवान कृष्ण हैं।",
+   "meaning_en": "The seer of these thousand names is the great sage Vedavyasa, the metre is Anushtup and the deity is the Lord, son of Devaki."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अमृतांशूद्भवो बीजं शक्तिर्देवकिनन्दनः ।",
+    "त्रिसामा हृदयं तस्य शान्त्यर्थे विनियुज्यते ॥"
+   ],
+   "n": 21,
+   "meaning": "अमृतांशूद्भव नाम इसका बीज है, देवकीनंदन नाम शक्ति है, त्रिसामा नाम हृदय है। शांति के लिए इसका पाठ किया जाता है।",
+   "meaning_en": "Amritanshudbhava is its seed, Devakinandan its power, Trisama its heart. It is recited for the sake of peace."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "विष्णुं जिष्णुं महाविष्णुं प्रभविष्णुं महेश्वरम् ।",
+    "अनेकरूपदैत्यान्तं नमामि पुरुषोत्तमम् ॥"
+   ],
+   "n": 22,
+   "meaning": "सब जगह बसे विष्णु, सदा जीतने वाले, महाविष्णु, समर्थ, महेश्वर, अनेक रूप धरकर दैत्यों का अंत करने वाले पुरुषोत्तम को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Vishnu, the victor, the great Vishnu, the mighty, the great Lord, who in many forms ends the demons, the highest person."
+  },
+  {
+   "type": "para",
+   "label": "विनियोग",
+   "lines": [
+    "अस्य श्रीविष्णोर्दिव्यसहस्रनामस्तोत्रमहामन्त्रस्य श्री वेदव्यासो भगवानृषिः अनुष्टुप् छन्दः, श्रीमहाविष्णुः परमात्मा श्रीमन्नारायणो देवता, अमृतांशूद्भवो भानुरिति बीजम्, देवकीनन्दनः स्रष्टेति शक्तिः, उद्भवः क्षोभणो देव इति परमो मन्त्रः, शङ्खभृन्नन्दकी चक्रीति कीलकम्, शार्ङ्गधन्वा गदाधर इत्यस्त्रम्, रथाङ्गपाणिरक्षोभ्य इति नेत्रम्, त्रिसामा सामगः सामेति कवचम्, आनन्दं परब्रह्मेति योनिः, ऋतुः सुदर्शनः काल इति दिग्बन्धः, श्री विश्वरूप इति ध्यानम्, श्रीमहाविष्णुप्रीत्यर्थे सहस्रनामजपे विनियोगः ॥"
+   ]
+  },
+  {
+   "type": "verse",
+   "label": "ध्यान",
+   "lines": [
+    "क्षीरोदन्वत्प्रदेशे शुचिमणिविलसत्सैकते मौक्तिकानां",
+    "मालाक्लुप्तासनस्थः स्फटिकमणिनिभैर्मौक्तिकैर्मण्डिताङ्गः ।",
+    "शुभ्रैरभ्रैरदभ्रैरुपरिविरचितैर्मुक्तपीयूषवर्षै-",
+    "रानन्दी नः पुनीयादरिनलिनगदाशङ्खपाणिर्मुकुन्दः ॥"
+   ],
+   "n": 1,
+   "meaning": "क्षीरसागर के तट पर, जहाँ उजली मणियाँ रेत में चमकती हैं, मोतियों के आसन पर, स्फटिक जैसे मोतियों से सजे, अमृत बरसाते उजले बादलों की छाया में बैठे, चक्र, कमल, गदा और शंख धारण करने वाले आनंदमय मुकुंद हमें पवित्र करें।",
+   "meaning_en": "On the shore of the ocean of milk, where bright gems shine in the sand, seated on a throne of pearls, decked with crystal-clear pearls, under white clouds that rain drops of nectar: may joyful Mukunda, with discus, lotus, mace and conch, make us pure."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भूः पादौ यस्य नाभिर्वियदसुरनिलश्चन्द्रसूर्यौ च नेत्रे",
+    "कर्णावाशाः शिरो द्यौर्मुखमपि दहनो यस्य वास्तेयमब्धिः ।",
+    "अन्तःस्थं यस्य विश्वं सुरनरखगगोभोगिगन्धर्वदैत्यैः",
+    "चित्रं रंरम्यते तं त्रिभुवनवपुषं विष्णुमीशं नमामि ॥"
+   ],
+   "n": 2,
+   "meaning": "धरती जिनके चरण हैं, आकाश नाभि है, हवा साँस है, चाँद और सूरज आँखें हैं, दिशाएँ कान हैं, स्वर्ग सिर है, आग मुख है और सागर पेट है। देवता, मनुष्य, पक्षी, पशु, साँप, गंधर्व और दैत्य, यह सारा अनोखा जगत जिनके भीतर खेलता है, तीनों लोक जिनका शरीर हैं, उन विष्णु भगवान को मैं प्रणाम करता हूँ।",
+   "meaning_en": "The earth is his feet, the sky his navel, the wind his breath, the moon and sun his eyes, the directions his ears, heaven his head, fire his mouth and the ocean his belly. Within him plays this whole wondrous world of gods, people, birds, cattle, serpents, gandharvas and demons. I bow to Lord Vishnu whose body is the three worlds."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "शान्ताकारं भुजगशयनं पद्मनाभं सुरेशं",
+    "विश्वाकारं गगनसदृशं मेघवर्णं शुभाङ्गम् ।",
+    "लक्ष्मीकान्तं कमलनयनं योगिहृद्ध्यानगम्यं",
+    "वन्दे विष्णुं भवभयहरं सर्वलोकैकनाथम् ॥"
+   ],
+   "n": 3,
+   "meaning": "जिनका रूप शांत है, जो शेषनाग पर सोते हैं, जिनकी नाभि में कमल है, जो देवताओं के स्वामी और जगत का आधार हैं, आकाश जैसे फैले हुए, बादल जैसे साँवले, सुंदर अंगों वाले हैं। जो लक्ष्मी के प्यारे हैं, कमल जैसी आँखों वाले हैं, योगी ध्यान में जिन्हें पाते हैं, जो संसार का डर हरते हैं, सब लोकों के एक ही स्वामी उन विष्णु को मैं प्रणाम करता हूँ।",
+   "meaning_en": "His form is peace itself. He rests on the serpent, a lotus at his navel, Lord of the gods, support of the world, wide as the sky, dark as a cloud, lovely in every limb. Beloved of Lakshmi, lotus-eyed, reached by yogis in the meditation of the heart: I bow to Vishnu who takes away the fear of worldly life, the one Lord of all worlds."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "मेघश्यामं पीतकौशेयवासं",
+    "श्रीवत्साङ्कं कौस्तुभोद्भासिताङ्गम् ।",
+    "पुण्योपेतं पुण्डरीकायताक्षं",
+    "विष्णुं वन्दे सर्वलोकैकनाथम् ॥"
+   ],
+   "n": 4,
+   "meaning": "बादल जैसे साँवले, पीले रेशमी वस्त्र वाले, श्रीवत्स के चिह्न और कौस्तुभ मणि से चमकते, पुण्यवान, कमल जैसी बड़ी आँखों वाले, सब लोकों के एक ही स्वामी विष्णु को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Vishnu, dark as a cloud, in yellow silk, marked with Shrivatsa, glowing with the Kaustubha gem, holy, with wide lotus eyes, the one Lord of all worlds."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नमः समस्तभूतानामादिभूताय भूभृते ।",
+    "अनेकरूपरूपाय विष्णवे प्रभविष्णवे ॥"
+   ],
+   "n": 5,
+   "meaning": "सब प्राणियों के आदि कारण, पृथ्वी को धारण करने वाले, अनेक रूपों वाले समर्थ विष्णु को प्रणाम।",
+   "meaning_en": "Salutations to mighty Vishnu, the first cause of all beings, who holds up the earth and has many forms."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सशङ्खचक्रं सकिरीटकुण्डलं",
+    "सपीतवस्त्रं सरसीरुहेक्षणम् ।",
+    "सहारवक्षःस्थलशोभिकौस्तुभं",
+    "नमामि विष्णुं शिरसा चतुर्भुजम् ॥"
+   ],
+   "n": 6,
+   "meaning": "शंख, चक्र, मुकुट और कुंडल वाले, पीले वस्त्र वाले, कमल जैसी आँखों वाले, छाती पर हार और कौस्तुभ मणि से शोभा पाने वाले, चार भुजाओं वाले विष्णु को मैं सिर झुकाकर प्रणाम करता हूँ।",
+   "meaning_en": "I bow my head to four-armed Vishnu, with conch and discus, crown and earrings, yellow robes and lotus eyes, a necklace and the Kaustubha gem shining on his chest."
+  },
+  {
+   "type": "verse",
+   "label": "सहस्रनाम",
+   "lines": [
+    "हरिः ॐ ।",
+    "विश्वं विष्णुर्वषट्कारो भूतभव्यभवत्प्रभुः ।",
+    "भूतकृद्भूतभृद्भावो भूतात्मा भूतभावनः ॥"
+   ],
+   "n": 1,
+   "meaning": "जो सारा जगत हैं, सब जगह बसे हैं, यज्ञ का मंत्र हैं, भूत, आज और आगे के स्वामी हैं। जो सब प्राणियों को बनाते और पालते हैं, जो अपने आप हैं, सबकी आत्मा हैं और सबको बढ़ाते हैं।",
+   "meaning_en": "He is the universe, he is everywhere, he is the sacred call of the offering, Lord of past, present and future. He makes and feeds all beings, he simply is, the soul of all, who makes all grow."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पूतात्मा परमात्मा च मुक्तानां परमा गतिः ।",
+    "अव्ययः पुरुषः साक्षी क्षेत्रज्ञोऽक्षर एव च ॥"
+   ],
+   "n": 2,
+   "meaning": "जिनकी आत्मा पवित्र है, जो परमात्मा हैं, मुक्त लोगों की सबसे ऊँची मंज़िल हैं। जो घटते नहीं, सबके भीतर रहते हैं, सबके साक्षी हैं, शरीर को जानने वाले और अविनाशी हैं।",
+   "meaning_en": "Pure in soul, the supreme Self, the highest goal of the free. Unfading, dwelling within, the witness, the knower of the body, the undying."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "योगो योगविदां नेता प्रधानपुरुषेश्वरः ।",
+    "नारसिंहवपुः श्रीमान् केशवः पुरुषोत्तमः ॥"
+   ],
+   "n": 3,
+   "meaning": "जो योग से मिलते हैं, योग जानने वालों के अगुआ हैं, प्रकृति और जीव दोनों के स्वामी हैं। जिनका रूप नर और सिंह का है, जिनमें लक्ष्मी बसती हैं, जो केशव हैं और सब पुरुषों में उत्तम हैं।",
+   "meaning_en": "Reached by yoga, leader of those who know yoga, Lord of nature and soul. The Man-lion, the abode of Lakshmi, Keshav, the highest person."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सर्वः शर्वः शिवः स्थाणुर्भूतादिर्निधिरव्ययः ।",
+    "सम्भवो भावनो भर्ता प्रभवः प्रभुरीश्वरः ॥"
+   ],
+   "n": 4,
+   "meaning": "जो सब कुछ हैं, पाप का नाश करने वाले शर्व हैं, कल्याण रूप शिव हैं, अचल हैं, सब प्राणियों का आदि और कभी न घटने वाला भंडार हैं। जो अपनी इच्छा से प्रकट होते हैं, फल देते हैं, पालते हैं, सबका मूल, समर्थ और ईश्वर हैं।",
+   "meaning_en": "He is all, Sharva the destroyer of sin, Shiva the good, the steady one, first of beings, the treasure that never lessens. He appears by his own will, gives the fruits, supports all, is the source, the powerful, the ruler."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "स्वयम्भूः शम्भुरादित्यः पुष्कराक्षो महास्वनः ।",
+    "अनादिनिधनो धाता विधाता धातुरुत्तमः ॥"
+   ],
+   "n": 5,
+   "meaning": "जो अपने आप हुए, सुख देने वाले, सूर्य में बसे, कमल जैसी आँखों वाले और महान ध्वनि वाले हैं। जिनका न आदि है न अंत, जो धारण करने वाले, फल का विधान करने वाले और सबसे उत्तम तत्व हैं।",
+   "meaning_en": "Self-born, giver of happiness, the one within the sun, lotus-eyed, of the great sound. Without beginning or end, the supporter, the giver of destiny, the best of all elements."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अप्रमेयो हृषीकेशः पद्मनाभोऽमरप्रभुः ।",
+    "विश्वकर्मा मनुस्त्वष्टा स्थविष्ठः स्थविरो ध्रुवः ॥"
+   ],
+   "n": 6,
+   "meaning": "जिनको नापा नहीं जा सकता, जो इंद्रियों के स्वामी हैं, जिनकी नाभि में कमल है, जो देवताओं के प्रभु हैं। जो जगत को रचते हैं, मनन करने वाले हैं, सबको रूप देते हैं, बहुत विशाल, सबसे पुराने और अटल हैं।",
+   "meaning_en": "Beyond measure, Lord of the senses, lotus-naveled, Lord of the immortals. Maker of the world, the thinker, the shaper, the very large, the ancient, the firm."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अग्राह्यः शाश्वतः कृष्णो लोहिताक्षः प्रतर्दनः ।",
+    "प्रभूतस्त्रिककुब्धाम पवित्रं मङ्गलं परम् ॥"
+   ],
+   "n": 7,
+   "meaning": "जो पकड़ में नहीं आते, सदा रहते हैं, सबको खींचने वाले साँवले कृष्ण हैं, जिनकी आँखें लाल हैं, जो प्रलय करते हैं। जो सब गुणों से भरे हैं, तीनों दिशाओं का धाम हैं, पवित्र करने वाले और सबसे बड़ा मंगल हैं।",
+   "meaning_en": "Beyond grasp, everlasting, dark Krishna who draws all, red-eyed, who brings the end. Full of greatness, abode of the three regions, the purifier, the highest good."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ईशानः प्राणदः प्राणो ज्येष्ठः श्रेष्ठः प्रजापतिः ।",
+    "हिरण्यगर्भो भूगर्भो माधवो मधुसूदनः ॥"
+   ],
+   "n": 8,
+   "meaning": "जो सबके शासक हैं, प्राण देने वाले और स्वयं प्राण हैं, सबसे बड़े, सबसे अच्छे और सब प्रजा के स्वामी हैं। जो सोने के गर्भ से प्रकट हुए, धरती जिनके भीतर है, जो लक्ष्मीपति माधव और मधु दैत्य को मारने वाले हैं।",
+   "meaning_en": "The ruler, giver of life and life itself, the eldest, the best, Lord of all creatures. He of the golden womb, who holds the earth within, Madhav, slayer of Madhu."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ईश्वरो विक्रमी धन्वी मेधावी विक्रमः क्रमः ।",
+    "अनुत्तमो दुराधर्षः कृतज्ञः कृतिरात्मवान् ॥"
+   ],
+   "n": 9,
+   "meaning": "जो ईश्वर हैं, पराक्रमी हैं, धनुष धारण करते हैं, बुद्धिमान हैं, जग को पग से नापने वाले और सब क्रम के आधार हैं। जिनसे बढ़कर कोई नहीं, जिन्हें कोई दबा नहीं सकता, जो किए को जानते हैं, स्वयं कर्म हैं और अपनी ही महिमा में रहते हैं।",
+   "meaning_en": "The Lord, the valiant, the archer, the wise, who strides across the world, the order in all. None is above him, none can overcome him. He knows all that is done, is action itself and rests in his own self."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सुरेशः शरणं शर्म विश्वरेताः प्रजाभवः ।",
+    "अहः संवत्सरो व्यालः प्रत्ययः सर्वदर्शनः ॥"
+   ],
+   "n": 10,
+   "meaning": "जो देवताओं के स्वामी, सबकी शरण और परम सुख हैं, जगत का बीज और सब प्रजा का जन्म स्थान हैं। जो दिन जैसे उजले, साल के रूप में समय, पकड़ में न आने वाले, ज्ञान रूप और सबको देखने वाले हैं।",
+   "meaning_en": "Lord of the gods, the refuge, the joy, seed of the universe, origin of all people. Bright as day, the year, hard to seize like a serpent, knowledge itself, who sees all."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अजः सर्वेश्वरः सिद्धः सिद्धिः सर्वादिरच्युतः ।",
+    "वृषाकपिरमेयात्मा सर्वयोगविनिःसृतः ॥"
+   ],
+   "n": 11,
+   "meaning": "जो अजन्मे हैं, सब ईश्वरों के ईश्वर हैं, सदा पूरे हैं, स्वयं सफलता हैं, सबका आरंभ हैं और कभी गिरते नहीं। जो धर्म और वराह रूप हैं, जिनका स्वरूप नापा नहीं जा सकता और जो सब मोह से अलग हैं।",
+   "meaning_en": "Unborn, Lord of all lords, ever complete, success itself, the beginning of all, never falling. He is dharma and the great boar, of measureless self, free from every bond."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वसुर्वसुमनाः सत्यः समात्मा सम्मितः समः ।",
+    "अमोघः पुण्डरीकाक्षो वृषकर्मा वृषाकृतिः ॥"
+   ],
+   "n": 12,
+   "meaning": "जो सबमें बसते हैं और सब जिनमें बसते हैं, जिनका मन महान है, जो सत्य हैं, सबमें समान हैं, सच्चे प्रमाण से जाने जाते हैं और सदा एक जैसे हैं। जिनकी पूजा कभी बेकार नहीं जाती, जो कमल जैसी आँखों वाले हैं, जिनके कर्म और रूप धर्म हैं।",
+   "meaning_en": "He dwells in all and all in him, noble in mind, true, the same in everyone, rightly known, ever even. His worship is never in vain. Lotus-eyed, his deeds and his form are dharma."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रुद्रो बहुशिरा बभ्रुर्विश्वयोनिः शुचिश्रवाः ।",
+    "अमृतः शाश्वतः स्थाणुर्वरारोहो महातपाः ॥"
+   ],
+   "n": 13,
+   "meaning": "जो दुख दूर करने वाले रुद्र हैं, अनेक सिर वाले हैं, सबको पालते हैं, जगत का मूल हैं और जिनके नाम पवित्र हैं। जो अमर, सदा रहने वाले और अटल हैं, जिनके पास पहुँचना सबसे अच्छा है और जिनका तप महान है।",
+   "meaning_en": "Rudra who drives away pain, many-headed, bearer of the worlds, source of the universe, of pure fame. Immortal, eternal and firm, the best place to reach, of great penance."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सर्वगः सर्वविद्भानुर्विष्वक्सेनो जनार्दनः ।",
+    "वेदो वेदविदव्यङ्गो वेदाङ्गो वेदवित्कविः ॥"
+   ],
+   "n": 14,
+   "meaning": "जो सब जगह जाते हैं, सब जानते हैं और चमकते हैं, जिनकी सेना सब ओर है, लोग जिनसे माँगते हैं। जो वेद हैं, वेद के जानने वाले हैं, पूरे अंगों वाले हैं, वेद जिनके अंग हैं, जो वेद का विचार करते हैं और सबको देखने वाले कवि हैं।",
+   "meaning_en": "He goes everywhere, knows all and shines, his host is on every side, people pray to him. He is the Veda and the knower of the Veda, complete, whose limbs are the Vedas, who reflects on them, the seer."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "लोकाध्यक्षः सुराध्यक्षो धर्माध्यक्षः कृताकृतः ।",
+    "चतुरात्मा चतुर्व्यूहश्चतुर्दंष्ट्रश्चतुर्भुजः ॥"
+   ],
+   "n": 15,
+   "meaning": "जो सब लोकों, देवताओं और धर्म की देखभाल करते हैं, जो कारण भी हैं और कार्य भी। जो चार रूपों वाले, चार व्यूह वाले, चार दाढ़ों वाले और चार भुजाओं वाले हैं।",
+   "meaning_en": "He watches over the worlds, the gods and dharma, and is both cause and effect. Fourfold in self, in his four forms, with four teeth and four arms."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भ्राजिष्णुर्भोजनं भोक्ता सहिष्णुर्जगदादिजः ।",
+    "अनघो विजयो जेता विश्वयोनिः पुनर्वसुः ॥"
+   ],
+   "n": 16,
+   "meaning": "जो प्रकाश हैं, भोग की वस्तु भी हैं और भोगने वाले भी, जो सहन करते हैं और जगत से पहले जन्मे हैं। जो पाप से अलग, जीत रूप और विजेता हैं, जगत का मूल हैं और बार बार शरीरों में बसते हैं।",
+   "meaning_en": "He is light, he is the food and the one who enjoys it, the forbearing, born before the world. Sinless, victory itself and the victor, source of the universe, who dwells again and again in bodies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "उपेन्द्रो वामनः प्रांशुरमोघः शुचिरूर्जितः ।",
+    "अतीन्द्रः सङ्ग्रहः सर्गो धृतात्मा नियमो यमः ॥"
+   ],
+   "n": 17,
+   "meaning": "जो इंद्र के छोटे भाई हैं, वामन हैं और बहुत ऊँचे भी हैं, जिनका काम कभी खाली नहीं जाता, जो पवित्र और बलवान हैं। जो इंद्र से भी आगे हैं, सबको समेटते और रचते हैं, अपने आप को धारण करते हैं, नियम हैं और सबको भीतर से चलाते हैं।",
+   "meaning_en": "Younger brother of Indra, the dwarf and the towering one, never failing, pure, mighty. Beyond Indra, he gathers in and sends forth, holds his own self, is the rule and the ruler within."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वेद्यो वैद्यः सदायोगी वीरहा माधवो मधुः ।",
+    "अतीन्द्रियो महामायो महोत्साहो महाबलः ॥"
+   ],
+   "n": 18,
+   "meaning": "जो जानने योग्य हैं, सब विद्या जानने वाले वैद्य हैं, सदा योग में हैं, दुष्ट वीरों को मारते हैं, विद्या के स्वामी और शहद जैसे मीठे हैं। जो इंद्रियों से परे हैं, बड़ी माया वाले, बड़े उत्साह वाले और बड़े बल वाले हैं।",
+   "meaning_en": "He is to be known, he is the healer who knows all learning, always in yoga, slayer of wicked heroes, Lord of knowledge, sweet as honey. Beyond the senses, of great maya, great zeal and great strength."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "महाबुद्धिर्महावीर्यो महाशक्तिर्महाद्युतिः ।",
+    "अनिर्देश्यवपुः श्रीमानमेयात्मा महाद्रिधृक् ॥"
+   ],
+   "n": 19,
+   "meaning": "जिनकी बुद्धि, वीरता, शक्ति और चमक महान हैं। जिनका रूप बताया नहीं जा सकता, जिनमें लक्ष्मी बसती हैं, जिनका मन नापा नहीं जा सकता और जिन्होंने बड़े पर्वत को उठाया।",
+   "meaning_en": "Great in wisdom, great in valour, great in power and great in light. His form cannot be described, fortune lives in him, his mind has no measure, he lifted the great mountain."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "महेष्वासो महीभर्ता श्रीनिवासः सतां गतिः ।",
+    "अनिरुद्धः सुरानन्दो गोविन्दो गोविदां पतिः ॥"
+   ],
+   "n": 20,
+   "meaning": "जिनका धनुष महान है, जो धरती को पालते हैं, जिनकी छाती में लक्ष्मी रहती हैं, जो सज्जनों का सहारा हैं। जिन्हें कोई रोक नहीं सकता, जो देवताओं को आनंद देते हैं, गोविंद हैं और वाणी जानने वालों के स्वामी हैं।",
+   "meaning_en": "Of the great bow, husband of the earth, home of Lakshmi, refuge of the good. Whom none can stop, joy of the gods, Govind, Lord of those who know the sacred word."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "मरीचिर्दमनो हंसः सुपर्णो भुजगोत्तमः ।",
+    "हिरण्यनाभः सुतपाः पद्मनाभः प्रजापतिः ॥"
+   ],
+   "n": 21,
+   "meaning": "जो तेज हैं, दुष्टों को दबाते हैं, हंस रूप हैं, सुंदर पंख वाले और साँपों में श्रेष्ठ शेष हैं। जिनकी नाभि सोने जैसी है, जिनका तप सुंदर है, जिनकी नाभि में कमल है और जो प्रजा के स्वामी हैं।",
+   "meaning_en": "He is radiance, the subduer, the swan, of lovely wings, best of serpents. Golden-naveled, of beautiful penance, lotus-naveled, Lord of all people."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अमृत्युः सर्वदृक्सिंहः सन्धाता सन्धिमान् स्थिरः ।",
+    "अजो दुर्मर्षणः शास्ता विश्रुतात्मा सुरारिहा ॥"
+   ],
+   "n": 22,
+   "meaning": "जिनकी मृत्यु नहीं, जो सबको देखते हैं, सिंह हैं, कर्म के फल से जोड़ते हैं, स्वयं फल भोगते हैं और सदा एक जैसे हैं। जो अजन्मे हैं, जिन्हें सहना कठिन है, जो सबको सिखाते हैं, जिनकी कीर्ति सुनी जाती है और जो देवताओं के शत्रुओं को मारते हैं।",
+   "meaning_en": "Deathless, all-seeing, the lion, who joins each to the fruit of action, who shares that fruit, ever steady. Unborn, whom foes cannot bear, the teacher, of famed self, slayer of the enemies of the gods."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "गुरुर्गुरुतमो धाम सत्यः सत्यपराक्रमः ।",
+    "निमिषोऽनिमिषः स्रग्वी वाचस्पतिरुदारधीः ॥"
+   ],
+   "n": 23,
+   "meaning": "जो गुरु हैं, सबसे बड़े गुरु हैं, सबका धाम हैं, सत्य हैं और जिनका पराक्रम सच्चा है। जो आँखें मूँदे योग में भी रहते हैं और सदा जागते भी हैं, माला पहनते हैं, वाणी के स्वामी और खुली बुद्धि वाले हैं।",
+   "meaning_en": "The teacher, greatest of teachers, the abode, truth itself, of true valour. With eyes closed in yoga yet ever awake, wearing a garland, Lord of speech, of generous mind."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अग्रणीर्ग्रामणीः श्रीमान्न्यायो नेता समीरणः ।",
+    "सहस्रमूर्धा विश्वात्मा सहस्राक्षः सहस्रपात् ॥"
+   ],
+   "n": 24,
+   "meaning": "जो सबको आगे ले जाते हैं, सबके मुखिया हैं, सबसे सुंदर हैं, न्याय हैं, जगत को चलाते हैं और साँस बनकर सबको चलाते हैं। जिनके हज़ारों सिर, हज़ारों आँखें और हज़ारों पैर हैं और जो जगत की आत्मा हैं।",
+   "meaning_en": "He leads ahead, is chief of all, glorious, justice itself, the guide, the breath that moves all. Soul of the universe, with a thousand heads, a thousand eyes and a thousand feet."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आवर्तनो निवृत्तात्मा संवृतः सम्प्रमर्दनः ।",
+    "अहः संवर्तको वह्निरनिलो धरणीधरः ॥"
+   ],
+   "n": 25,
+   "meaning": "जो संसार का चक्र घुमाते हैं, स्वयं उससे अलग हैं, माया से ढके हैं और दुष्टों को कुचलते हैं। जो दिन लाने वाले सूर्य, यज्ञ की आग, हवा और धरती को धारण करने वाले हैं।",
+   "meaning_en": "He turns the wheel of the world yet stands apart from it, veiled, crusher of the wicked. He is the sun that brings the day, the fire, the wind, the bearer of the earth."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सुप्रसादः प्रसन्नात्मा विश्वधृग्विश्वभुग्विभुः ।",
+    "सत्कर्ता सत्कृतः साधुर्जह्नुर्नारायणो नरः ॥"
+   ],
+   "n": 26,
+   "meaning": "जो बहुत कृपालु हैं, जिनका मन प्रसन्न है, जो जगत को धारण करते, पालते और सब जगह हैं। जो सबका आदर करते हैं, सबसे पूजे जाते हैं, सज्जन हैं, सबको समेटते हैं, नारायण हैं और सबको राह दिखाने वाले नर हैं।",
+   "meaning_en": "Most gracious, serene in heart, holder and nourisher of the world, everywhere. He honours the good and is honoured, he is righteous, he gathers all in, he is Narayan and Nara the guide."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "असङ्ख्येयोऽप्रमेयात्मा विशिष्टः शिष्टकृच्छुचिः ।",
+    "सिद्धार्थः सिद्धसङ्कल्पः सिद्धिदः सिद्धिसाधनः ॥"
+   ],
+   "n": 27,
+   "meaning": "जिनके नाम और रूप गिने नहीं जा सकते, जो सबसे बढ़कर हैं, सज्जनों को बनाते हैं और निर्मल हैं। जिनके सब काम पूरे हैं, जिनका संकल्प पूरा होता है, जो सफलता देते हैं और सफलता का साधन हैं।",
+   "meaning_en": "Beyond counting and beyond measure, the best of all, maker of the good, the pure. His every aim is fulfilled, his every wish comes true, he gives success and is the way to it."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वृषाही वृषभो विष्णुर्वृषपर्वा वृषोदरः ।",
+    "वर्धनो वर्धमानश्च विविक्तः श्रुतिसागरः ॥"
+   ],
+   "n": 28,
+   "meaning": "जो धर्म के दिन जैसे हैं, भक्तों पर कामनाएँ बरसाते हैं, सब जगह हैं, धर्म जिनकी सीढ़ी है और जिनका पेट धर्म का है। जो बढ़ाते हैं, स्वयं बढ़ते हैं, सबसे अलग हैं और वेदों के सागर हैं।",
+   "meaning_en": "He is the day of dharma, he showers his devotees with blessings, he is everywhere, dharma is his stair and fills him. He makes all grow, he grows as the world, yet stands apart, ocean of the scriptures."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सुभुजो दुर्धरो वाग्मी महेन्द्रो वसुदो वसुः ।",
+    "नैकरूपो बृहद्रूपः शिपिविष्टः प्रकाशनः ॥"
+   ],
+   "n": 29,
+   "meaning": "जिनकी भुजाएँ सुंदर हैं, जिन्हें धारण करना कठिन है, जिनसे वाणी निकली, जो बड़े इंद्र हैं, धन देते हैं और स्वयं धन हैं। जो अनेक और विशाल रूप वाले हैं, किरणों में बसते हैं और सबको प्रकाश देते हैं।",
+   "meaning_en": "Of beautiful arms, hard to contain, eloquent, the great Indra, giver of wealth and wealth itself. Of many forms and vast form, dwelling in the rays, he lights up all."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ओजस्तेजो द्युतिधरः प्रकाशात्मा प्रतापनः ।",
+    "ऋद्धः स्पष्टाक्षरो मन्त्रश्चन्द्रांशुर्भास्करद्युतिः ॥"
+   ],
+   "n": 30,
+   "meaning": "जिनमें बल, तेज और चमक है, जो प्रकाश रूप हैं और सूर्य बनकर तपते हैं। जो पूरे हैं, जिनका अक्षर ॐ साफ है, जो मंत्र हैं, चाँद की किरणों जैसे शीतल और सूर्य जैसे चमकीले हैं।",
+   "meaning_en": "He has strength, splendour and light, his very self is light, he warms the world. Full and rich, clear in the syllable Om, he is the mantra, cool as moonbeams and bright as the sun."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अमृतांशूद्भवो भानुः शशबिन्दुः सुरेश्वरः ।",
+    "औषधं जगतः सेतुः सत्यधर्मपराक्रमः ॥"
+   ],
+   "n": 31,
+   "meaning": "जिनसे चाँद निकला, जो चमकते हैं, चाँद की तरह सबको पोसते हैं और देवताओं के स्वामी हैं। जो संसार के रोग की दवा हैं, जगत के पुल हैं, जिनका धर्म और पराक्रम सच्चा है।",
+   "meaning_en": "From him the moon was born. He shines, he feeds all like the moon, Lord of the gods. He is the medicine, the bridge of the world, true in dharma and valour."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भूतभव्यभवन्नाथः पवनः पावनोऽनलः ।",
+    "कामहा कामकृत्कान्तः कामः कामप्रदः प्रभुः ॥"
+   ],
+   "n": 32,
+   "meaning": "जो भूत, आज और आगे सबके नाथ हैं, हवा की तरह पवित्र करते हैं और आग जैसे हैं। जो इच्छाओं को मिटाते भी हैं और पूरा भी करते हैं, सुंदर हैं, सबको प्रिय हैं, मनचाहा देते हैं और समर्थ हैं।",
+   "meaning_en": "Lord of past, future and present, he purifies like the wind and is the fire. He ends desire and also grants it, lovely, longed for, giver of wishes, the powerful."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "युगादिकृद्युगावर्तो नैकमायो महाशनः ।",
+    "अदृश्यो व्यक्तरूपश्च सहस्रजिदनन्तजित् ॥"
+   ],
+   "n": 33,
+   "meaning": "जो युग शुरू करते और बदलते हैं, जिनकी माया अनेक है और जो सब कुछ समेट लेते हैं। जो दिखते नहीं और जिनका रूप प्रकट भी है, जो हज़ारों को जीतते हैं और अनंत को जीतते हैं।",
+   "meaning_en": "He begins the ages and turns them, of many mayas, who swallows all. Unseen, yet of visible form, victor over thousands, victor without end."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "इष्टोऽविशिष्टः शिष्टेष्टः शिखण्डी नहुषो वृषः ।",
+    "क्रोधहा क्रोधकृत्कर्ता विश्वबाहुर्महीधरः ॥"
+   ],
+   "n": 34,
+   "meaning": "जो सबको प्रिय हैं, सबके भीतर हैं, सज्जनों के प्यारे हैं, मोरपंख वाले हैं, सबको माया से बाँधते हैं और धर्म हैं। जो क्रोध को मिटाते हैं, दुष्टों पर क्रोध करते हैं, सब करते हैं, जगत जिनकी भुजाएँ हैं और जो धरती को धारण करते हैं।",
+   "meaning_en": "Loved by all, within all, dear to the wise, with a peacock feather, who binds all by maya, who is dharma. He destroys anger, yet is angry with the wicked. He is the doer, the world is his arms, he holds the earth."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अच्युतः प्रथितः प्राणः प्राणदो वासवानुजः ।",
+    "अपां निधिरधिष्ठानमप्रमत्तः प्रतिष्ठितः ॥"
+   ],
+   "n": 35,
+   "meaning": "जो कभी नहीं गिरते, प्रसिद्ध हैं, प्राण हैं, प्राण देते हैं और इंद्र के छोटे भाई हैं। जो सागर हैं, सबका आधार हैं, कभी भूल नहीं करते और अपनी महिमा में टिके हैं।",
+   "meaning_en": "Never falling, renowned, life and the giver of life, younger brother of Indra. He is the ocean, the ground of all, never careless, established in his own glory."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "स्कन्दः स्कन्दधरो धुर्यो वरदो वायुवाहनः ।",
+    "वासुदेवो बृहद्भानुरादिदेवः पुरन्दरः ॥"
+   ],
+   "n": 36,
+   "meaning": "जो स्कंद रूप हैं, धर्म को धारण करते हैं, सबका भार उठाते हैं, वर देते हैं और हवा को चलाते हैं। जो वासुदेव हैं, बड़ी किरणों वाले सूर्य हैं, सबसे पहले देव हैं और दुष्टों के नगर तोड़ते हैं।",
+   "meaning_en": "He is Skanda, upholder of dharma, bearer of every burden, giver of boons, mover of the winds. He is Vasudev, the great sun, the first God, breaker of enemy cities."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अशोकस्तारणस्तारः शूरः शौरिर्जनेश्वरः ।",
+    "अनुकूलः शतावर्तः पद्मी पद्मनिभेक्षणः ॥"
+   ],
+   "n": 37,
+   "meaning": "जो शोक से दूर हैं, संसार से तारते हैं, डर से बचाते हैं, शूर हैं, शूर के कुल में जन्मे हैं और सब लोगों के स्वामी हैं। जो सब पर कृपालु हैं, सैकड़ों बार प्रकट होते हैं, हाथ में कमल लिए हैं और जिनकी आँखें कमल जैसी हैं।",
+   "meaning_en": "Free of sorrow, he carries us across and saves from fear, the brave, born in Shura's line, Lord of people. Kind to all, he comes again and again, lotus in hand, with lotus eyes."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पद्मनाभोऽरविन्दाक्षः पद्मगर्भः शरीरभृत् ।",
+    "महर्धिरृद्धो वृद्धात्मा महाक्षो गरुडध्वजः ॥"
+   ],
+   "n": 38,
+   "meaning": "जिनकी नाभि में कमल है, आँखें कमल जैसी हैं, जो हृदय के कमल में रहते हैं और सब शरीरों को पोसते हैं। जिनका ऐश्वर्य बड़ा है, जो जगत बनकर बढ़े हैं, सबसे पुराने हैं, बड़ी आँखों वाले हैं और जिनके झंडे पर गरुड़ हैं।",
+   "meaning_en": "Lotus-naveled, lotus-eyed, seated in the lotus of the heart, who feeds all bodies. Of great fortune, grown into the world, the ancient self, large-eyed, with Garuda on his banner."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अतुलः शरभो भीमः समयज्ञो हविर्हरिः ।",
+    "सर्वलक्षणलक्षण्यो लक्ष्मीवान् समितिञ्जयः ॥"
+   ],
+   "n": 39,
+   "meaning": "जिनकी बराबरी कोई नहीं कर सकता, जो शरीर में चमकते हैं, जिनसे दुष्ट डरते हैं, जो सही समय जानते हैं और यज्ञ का भाग लेते हैं। सब लक्षणों से जो जाने जाते हैं, जिनके साथ लक्ष्मी हैं और जो हर युद्ध जीतते हैं।",
+   "meaning_en": "Without equal, shining in the body, feared by the wicked, who knows the right time and accepts the offering. Known by every good mark, ever with Lakshmi, victor in every battle."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "विक्षरो रोहितो मार्गो हेतुर्दामोदरः सहः ।",
+    "महीधरो महाभागो वेगवानमिताशनः ॥"
+   ],
+   "n": 40,
+   "meaning": "जो कभी घटते नहीं, लाल मछली रूप धरने वाले, भक्तों की राह, सबका कारण, माँ के हाथों रस्सी से बँधे दामोदर और सब सहने वाले हैं। जो धरती को धारण करते हैं, बड़े भाग्य वाले, बड़े वेग वाले और सब कुछ समेट लेने वाले हैं।",
+   "meaning_en": "He never wastes away, took the form of the red fish, is the path, the cause, Damodar whom his mother tied with rope, the patient. He holds the earth, is most blessed, swift, and swallows all at the end."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "उद्भवः क्षोभणो देवः श्रीगर्भः परमेश्वरः ।",
+    "करणं कारणं कर्ता विकर्ता गहनो गुहः ॥"
+   ],
+   "n": 41,
+   "meaning": "जो जगत का जन्म हैं, सृष्टि में हलचल लाते हैं, देव हैं, जिनके भीतर सारी शोभा है और जो परमेश्वर हैं। जो साधन हैं, कारण हैं, करने वाले हैं, अनोखे जगत के रचने वाले, गहरे और माया में छिपे हैं।",
+   "meaning_en": "He is the birth of the world, he stirs creation, the shining one, with all glory within, the highest Lord. He is the means, the cause, the doer, the maker of many worlds, deep and hidden."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "व्यवसायो व्यवस्थानः संस्थानः स्थानदो ध्रुवः ।",
+    "परर्धिः परमस्पष्टस्तुष्टः पुष्टः शुभेक्षणः ॥"
+   ],
+   "n": 42,
+   "meaning": "जो दृढ़ निश्चय हैं, सबकी व्यवस्था करते हैं, सबका अंत और ठिकाना हैं, सबको सही स्थान देते हैं और अटल हैं। जिनका वैभव सबसे ऊँचा है, जो साफ दिखते हैं, संतुष्ट हैं, भरे पूरे हैं और जिनका दर्शन शुभ है।",
+   "meaning_en": "He is firm resolve, he orders all, is the final rest of all, gives each a place and is constant. Of highest glory, clearly known, content, full, whose glance brings good."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रामो विरामो विरजो मार्गो नेयो नयोऽनयः ।",
+    "वीरः शक्तिमतां श्रेष्ठो धर्मो धर्मविदुत्तमः ॥"
+   ],
+   "n": 43,
+   "meaning": "जो राम हैं, जिनमें सब विश्राम पाते हैं, जो मोह से दूर हैं, राह हैं, जिनकी ओर ले जाया जाता है, जो ले जाते हैं और जिन्हें कोई नहीं चलाता। जो वीर हैं, शक्तिशालियों में श्रेष्ठ हैं, धर्म हैं और धर्म जानने वालों में सबसे ऊँचे हैं।",
+   "meaning_en": "He is Ram, in whom all come to rest, free of passion, the way, the one we are led to, the one who leads, whom none leads. The hero, best of the strong, dharma itself, highest of those who know dharma."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वैकुण्ठः पुरुषः प्राणः प्राणदः प्रणवः पृथुः ।",
+    "हिरण्यगर्भः शत्रुघ्नो व्याप्तो वायुरधोक्षजः ॥"
+   ],
+   "n": 44,
+   "meaning": "जो वैकुंठ हैं, सबके भीतर के पुरुष हैं, प्राण और प्राण देने वाले हैं, ॐकार हैं और सब ओर फैले हैं। जो सोने के गर्भ वाले, शत्रुओं को मारने वाले, सबमें व्याप्त, हवा रूप और इंद्रियों से परे अधोक्षज हैं।",
+   "meaning_en": "He is Vaikuntha, the person within, life and giver of life, the sound Om, the vast. Of the golden womb, slayer of foes, filling all, the wind, Adhokshaj beyond the senses."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ऋतुः सुदर्शनः कालः परमेष्ठी परिग्रहः ।",
+    "उग्रः संवत्सरो दक्षो विश्रामो विश्वदक्षिणः ॥"
+   ],
+   "n": 45,
+   "meaning": "जो ऋतु हैं, जिनका दर्शन सुंदर है, जो काल हैं, सबसे ऊँचे स्थान पर हैं और सबको अपना लेते हैं। जो उग्र हैं, साल रूप हैं, हर काम में चतुर हैं, थके हुओं का विश्राम हैं और सब काम में कुशल हैं।",
+   "meaning_en": "He is the season, lovely to see, time itself, seated in the highest place, who accepts all. Fierce, the year, the able, rest for the weary, skilled in everything."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "विस्तारः स्थावरः स्थाणुः प्रमाणं बीजमव्ययम् ।",
+    "अर्थोऽनर्थो महाकोशो महाभोगो महाधनः ॥"
+   ],
+   "n": 46,
+   "meaning": "जिनमें सारा जगत फैला है, जो अचल और स्थिर हैं, प्रमाण हैं और कभी न घटने वाला बीज हैं। सब जिन्हें चाहते हैं पर जिन्हें कुछ नहीं चाहिए, जिनका भंडार, भोग और धन महान है।",
+   "meaning_en": "The whole world spreads out in him. He is unmoving and steady, the proof, the seed that never fails. All desire him, he desires nothing, great in treasure, joy and wealth."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अनिर्विण्णः स्थविष्ठो भूर्धर्मयूपो महामखः ।",
+    "नक्षत्रनेमिर्नक्षत्री क्षमः क्षामः समीहनः ॥"
+   ],
+   "n": 47,
+   "meaning": "जो कभी निराश नहीं होते, विशाल हैं, अजन्मे हैं, धर्म के खंभे हैं और महान यज्ञ हैं। जो तारों के चक्र का केंद्र हैं, चाँद हैं, सब करने योग्य हैं, अंत में बचे रहते हैं और सबका भला चाहते हैं।",
+   "meaning_en": "Never weary, immense, unborn, the pillar of dharma, the great offering. He is the hub of the stars, the moon among them, able, who remains when all is gone, who wishes well to all."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "यज्ञ इज्यो महेज्यश्च क्रतुः सत्रं सतां गतिः ।",
+    "सर्वदर्शी विमुक्तात्मा सर्वज्ञो ज्ञानमुत्तमम् ॥"
+   ],
+   "n": 48,
+   "meaning": "जो यज्ञ हैं, पूजा के योग्य हैं, सबसे अधिक पूज्य हैं, यज्ञ का रूप और सज्जनों की शरण हैं। जो सब देखते हैं, सदा मुक्त हैं, सब जानते हैं और सबसे ऊँचा ज्ञान हैं।",
+   "meaning_en": "He is the offering, worthy of worship, most worshipped, the rite, the long sacrifice, the refuge of the good. He sees all, is ever free, knows all, is the highest knowledge."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सुव्रतः सुमुखः सूक्ष्मः सुघोषः सुखदः सुहृत् ।",
+    "मनोहरो जितक्रोधो वीरबाहुर्विदारणः ॥"
+   ],
+   "n": 49,
+   "meaning": "जिनका व्रत सुंदर है, मुख सुंदर है, जो बहुत सूक्ष्म हैं, जिनकी ध्वनि मीठी है, जो सुख देते हैं और सबके सच्चे मित्र हैं। जो मन को हर लेते हैं, क्रोध को जीत चुके हैं, जिनकी भुजाएँ वीर हैं और जो पापियों को चीर देते हैं।",
+   "meaning_en": "Of good vows and lovely face, subtle, sweet of sound, giver of joy, true friend. He steals the heart, has conquered anger, is mighty of arm and tears apart the wicked."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "स्वापनः स्ववशो व्यापी नैकात्मा नैककर्मकृत् ।",
+    "वत्सरो वत्सलो वत्सी रत्नगर्भो धनेश्वरः ॥"
+   ],
+   "n": 50,
+   "meaning": "जो माया से सबको सुलाते हैं, स्वयं किसी के वश में नहीं, सब में फैले हैं, अनेक रूपों में हैं और अनेक काम करते हैं। जिनमें सब बसते हैं, जो स्नेही हैं, बछड़ों जैसे सबको पालते हैं, रत्नों के भंडार और धन के स्वामी हैं।",
+   "meaning_en": "By maya he puts all to sleep, himself free, spread everywhere, of many selves and many deeds. All dwell in him, he is loving, a father to his calves, a store of jewels, Lord of wealth."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "धर्मगुब्धर्मकृद्धर्मी सदसत्क्षरमक्षरम् ।",
+    "अविज्ञाता सहस्रांशुर्विधाता कृतलक्षणः ॥"
+   ],
+   "n": 51,
+   "meaning": "जो धर्म की रक्षा करते हैं, धर्म करते हैं और धर्म वाले हैं, जो सत्य हैं और संसार के रूप में बदलते भी हैं, नाशवान भी और अविनाशी भी। जो सब दोषों से अनजान हैं, हज़ार किरणों वाले हैं, सबको धारण करते हैं और जिनकी पहचान सदा से है।",
+   "meaning_en": "He guards dharma, does dharma and holds dharma. He is the real and the changing, the passing and the undying. Untouched by the knower's limits, thousand-rayed, he supports all and has made every sign."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "गभस्तिनेमिः सत्त्वस्थः सिंहो भूतमहेश्वरः ।",
+    "आदिदेवो महादेवो देवेशो देवभृद्गुरुः ॥"
+   ],
+   "n": 52,
+   "meaning": "जो किरणों के चक्र का केंद्र हैं, सबमें प्रकाश बनकर रहते हैं, सिंह जैसे वीर हैं और सब प्राणियों के महान ईश्वर हैं। जो सबसे पहले देव हैं, महादेव हैं, देवताओं के स्वामी हैं, देवताओं को पालते हैं और उनके गुरु हैं।",
+   "meaning_en": "The hub of the wheel of rays, seated in goodness, the lion, great Lord of beings. First of the gods, the great God, Lord of the gods, their nourisher and teacher."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "उत्तरो गोपतिर्गोप्ता ज्ञानगम्यः पुरातनः ।",
+    "शरीरभूतभृद्भोक्ता कपीन्द्रो भूरिदक्षिणः ॥"
+   ],
+   "n": 53,
+   "meaning": "जो संसार से पार उतारते हैं, गायों और वाणी के स्वामी हैं, रक्षक हैं, ज्ञान से मिलते हैं और बहुत पुराने हैं। जो शरीर के तत्वों को पालते हैं, आनंद लेते हैं, वानरों के स्वामी हैं और यज्ञ में खूब दक्षिणा देते हैं।",
+   "meaning_en": "He lifts us across, is Lord of cows and the word, protector, known by wisdom, ancient. He supports the elements of the body, enjoys all, is Lord of the monkeys and generous in gifts."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सोमपोऽमृतपः सोमः पुरुजित्पुरुसत्तमः ।",
+    "विनयो जयः सत्यसन्धो दाशार्हः सात्वतां पतिः ॥"
+   ],
+   "n": 54,
+   "meaning": "जो यज्ञ में सोम पीते हैं, अमृत पीते हैं, चाँद बनकर पौधों को पोसते हैं, बहुतों को जीतते हैं और पुरुषों में उत्तम हैं। जो दुष्टों को झुकाते हैं, जीतते हैं, जिनका वचन सच्चा है, जो दाशार्ह कुल के और यादवों के स्वामी हैं।",
+   "meaning_en": "He drinks the soma and the nectar, is the moon that feeds plants, victor over many, best among people. He humbles the wicked, he wins, his word is true, of Dasharha's line, Lord of the Yadavs."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "जीवो विनयिता साक्षी मुकुन्दोऽमितविक्रमः ।",
+    "अम्भोनिधिरनन्तात्मा महोदधिशयोऽन्तकः ॥"
+   ],
+   "n": 55,
+   "meaning": "जो जीव रूप में सबको धारण करते हैं, भक्तों की विनम्रता देखते हैं, मुक्ति देते हैं और जिनका पराक्रम नापा नहीं जा सकता। जो जल के भंडार हैं, अनंत आत्मा हैं, महासागर में सोते हैं और सबका अंत करते हैं।",
+   "meaning_en": "He is the living soul, witness of the humble, Mukunda who gives freedom, of measureless valour. Ocean of waters, endless self, asleep on the great ocean, who brings the end."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अजो महार्हः स्वाभाव्यो जितामित्रः प्रमोदनः ।",
+    "आनन्दो नन्दनो नन्दः सत्यधर्मा त्रिविक्रमः ॥"
+   ],
+   "n": 56,
+   "meaning": "जो अजन्मे हैं, सबसे अधिक पूज्य हैं, अपने आप सिद्ध हैं, शत्रुओं को जीत चुके हैं और ध्यान करने वालों को आनंद देते हैं। जो आनंद हैं, आनंद देते हैं, सब सुखों से भरे हैं, सच्चे धर्म वाले हैं और तीन पगों से तीनों लोक नापते हैं।",
+   "meaning_en": "Unborn, most worthy of worship, ever himself, conqueror of foes, who delights those who think of him. He is joy, gives joy and is full of joy, true in dharma, who crossed the worlds in three steps."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "महर्षिः कपिलाचार्यः कृतज्ञो मेदिनीपतिः ।",
+    "त्रिपदस्त्रिदशाध्यक्षो महाशृङ्गः कृतान्तकृत् ॥"
+   ],
+   "n": 57,
+   "meaning": "जो महान ऋषि कपिल आचार्य हैं, किए को जानते हैं और धरती के स्वामी हैं। जिनके तीन पग हैं, जो देवताओं के स्वामी हैं, मत्स्य रूप में जिनका बड़ा सींग था और जो मृत्यु का भी अंत करते हैं।",
+   "meaning_en": "The great sage Kapila, who knows all deeds, Lord of the earth. Of three steps, ruler of the gods, the fish with the great horn, who ends even death."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "महावराहो गोविन्दः सुषेणः कनकाङ्गदी ।",
+    "गुह्यो गभीरो गहनो गुप्तश्चक्रगदाधरः ॥"
+   ],
+   "n": 58,
+   "meaning": "जो महान वराह हैं, गोविंद हैं, जिनकी सेना सुंदर है और जो सोने के बाजूबंद पहनते हैं। जो रहस्य हैं, गहरे हैं, जिनमें पहुँचना कठिन है, जो छिपे हैं और चक्र और गदा धारण करते हैं।",
+   "meaning_en": "The great boar, Govind, of the fine army, with golden armlets. Secret, deep, hard to enter, hidden, holder of discus and mace."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वेधाः स्वाङ्गोऽजितः कृष्णो दृढः सङ्कर्षणोऽच्युतः ।",
+    "वरुणो वारुणो वृक्षः पुष्कराक्षो महामनाः ॥"
+   ],
+   "n": 59,
+   "meaning": "जो जगत रचते हैं, जिन्हें काम में किसी और की ज़रूरत नहीं, जिन्हें कोई जीत नहीं सका, जो कृष्ण हैं, दृढ़ हैं, सबको समेटते हैं और कभी नहीं गिरते। जो साँझ के सूर्य वरुण हैं, वरुण के पुत्र हैं, वृक्ष जैसे अचल हैं, हृदय कमल में दिखते हैं और जिनका मन महान है।",
+   "meaning_en": "The creator, his own helper, unconquered, Krishna, firm, who draws all in and never falls. He is Varuna, and Varuna's son, steady as a tree, seen in the lotus of the heart, great in mind."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भगवान् भगहाऽऽनन्दी वनमाली हलायुधः ।",
+    "आदित्यो ज्योतिरादित्यः सहिष्णुर्गतिसत्तमः ॥"
+   ],
+   "n": 60,
+   "meaning": "जो भगवान हैं, अंत में सारा वैभव समेट लेते हैं, आनंद रूप हैं, वनमाला पहनते हैं और हल धारण करते हैं। जो अदिति के पुत्र हैं, सूर्य का प्रकाश हैं, सब सहते हैं और सबसे अच्छी मंज़िल हैं।",
+   "meaning_en": "The Lord of all glory, who takes back that glory at the end, joyful, garlanded with forest flowers, bearer of the plough. Son of Aditi, light of the sun, enduring all, the best goal."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सुधन्वा खण्डपरशुर्दारुणो द्रविणप्रदः ।",
+    "दिविस्पृक्सर्वदृग्व्यासो वाचस्पतिरयोनिजः ॥"
+   ],
+   "n": 61,
+   "meaning": "जिनका धनुष सुंदर है, फरसा शत्रुओं को काटता है, जो दुष्टों के लिए कठोर हैं और भक्तों को धन देते हैं। जो आकाश को छूते हैं, सब देखने वाले व्यास हैं, वाणी के स्वामी हैं और किसी गर्भ से नहीं जन्मे।",
+   "meaning_en": "Of the fine bow and the cutting axe, hard on the wicked, giver of wealth. He touches the heavens, is all-seeing Vyasa, Lord of speech, born of no womb."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "त्रिसामा सामगः साम निर्वाणं भेषजं भिषक् ।",
+    "सन्न्यासकृच्छमः शान्तो निष्ठा शान्तिः परायणम् ॥"
+   ],
+   "n": 62,
+   "meaning": "तीनों साम जिनकी स्तुति हैं, जो साम गाते हैं और स्वयं साम हैं, जो परम शांति, दवा और वैद्य हैं। जो संन्यास का मार्ग देते हैं, मन की शांति सिखाते हैं, शांत हैं, सबका ठिकाना, शांति और परम सहारा हैं।",
+   "meaning_en": "Praised by the three Samans, singer of the Saman and the Saman itself, he is final peace, the medicine and the doctor. He made the way of renunciation and calm, he is tranquil, the ground, peace, the last refuge."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "शुभाङ्गः शान्तिदः स्रष्टा कुमुदः कुवलेशयः ।",
+    "गोहितो गोपतिर्गोप्ता वृषभाक्षो वृषप्रियः ॥"
+   ],
+   "n": 63,
+   "meaning": "जिनके अंग सुंदर हैं, जो शांति देते हैं, सृष्टि रचते हैं, धरती को प्रसन्न करते हैं और जल में सोते हैं। जो गायों का भला करते हैं, गायों के स्वामी और रक्षक हैं, जिनकी आँखें धर्म हैं और जिन्हें धर्म प्यारा है।",
+   "meaning_en": "Fair of limb, giver of peace, creator, joy of the earth, who rests on the waters. Good to the cows, their Lord and protector, whose eye is dharma, who loves dharma."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अनिवर्ती निवृत्तात्मा सङ्क्षेप्ता क्षेमकृच्छिवः ।",
+    "श्रीवत्सवक्षाः श्रीवासः श्रीपतिः श्रीमतां वरः ॥"
+   ],
+   "n": 64,
+   "meaning": "जो धर्म से पीछे नहीं हटते, विषयों से अलग रहते हैं, प्रलय में सबको समेटते हैं, भक्तों का भला करते हैं और कल्याण रूप हैं। जिनकी छाती पर श्रीवत्स है, जिनमें लक्ष्मी रहती हैं, जो लक्ष्मी के पति हैं और सब शोभा वालों में श्रेष्ठ हैं।",
+   "meaning_en": "He never turns back from dharma, his mind is withdrawn from the world, he draws all in, brings well-being and is the good. Shrivatsa marks his chest, Lakshmi dwells in him, husband of Lakshmi, best of the glorious."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "श्रीदः श्रीशः श्रीनिवासः श्रीनिधिः श्रीविभावनः ।",
+    "श्रीधरः श्रीकरः श्रेयः श्रीमान् लोकत्रयाश्रयः ॥"
+   ],
+   "n": 65,
+   "meaning": "जो शोभा देते हैं, लक्ष्मी के ईश हैं, लक्ष्मी के निवास हैं, लक्ष्मी के भंडार हैं और सबको उनके कर्म के अनुसार लक्ष्मी देते हैं। जो लक्ष्मी को हृदय में रखते हैं, भक्तों को शोभा देते हैं, कल्याण रूप हैं और तीनों लोकों का सहारा हैं।",
+   "meaning_en": "Giver of fortune, Lord of fortune, home of fortune, treasury of fortune, who shares fortune according to deeds. He holds Lakshmi close, brings fortune to devotees, is the highest good, the shelter of the three worlds."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "स्वक्षः स्वङ्गः शतानन्दो नन्दिर्ज्योतिर्गणेश्वरः ।",
+    "विजितात्मा विधेयात्मा सत्कीर्तिश्छिन्नसंशयः ॥"
+   ],
+   "n": 66,
+   "meaning": "जिनकी आँखें और अंग सुंदर हैं, जिनके आनंद के सैकड़ों रूप हैं, जो आनंद हैं और तारों के स्वामी हैं। जिन्होंने मन को जीता है, जिनका रूप किसी के वश में नहीं, जिनकी कीर्ति सच्ची है और जिनमें कोई शक नहीं बचा।",
+   "meaning_en": "Lovely of eye and limb, of a hundred joys, bliss itself, Lord of the lights of heaven. He has mastered the mind, his nature is ruled by none, his fame is true, his doubts are cut away."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "उदीर्णः सर्वतश्चक्षुरनीशः शाश्वतस्थिरः ।",
+    "भूशयो भूषणो भूतिर्विशोकः शोकनाशनः ॥"
+   ],
+   "n": 67,
+   "meaning": "जो सबसे ऊपर हैं, जिनकी आँखें सब ओर हैं, जिनका कोई स्वामी नहीं और जो सदा टिके रहते हैं। जो धरती पर सोए, अवतारों से धरती को सजाते हैं, सब ऐश्वर्य हैं, शोक से दूर हैं और भक्तों का शोक मिटाते हैं।",
+   "meaning_en": "Lifted above all, with eyes on every side, with no master, ever steady. He slept upon the earth, adorns it by his coming, is all prosperity, free of sorrow and the ender of sorrow."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अर्चिष्मानर्चितः कुम्भो विशुद्धात्मा विशोधनः ।",
+    "अनिरुद्धोऽप्रतिरथः प्रद्युम्नोऽमितविक्रमः ॥"
+   ],
+   "n": 68,
+   "meaning": "जो चमकते हैं, सबसे पूजे जाते हैं, जिनमें सब कुछ घड़े की तरह समाया है, जिनकी आत्मा शुद्ध है और जो सबको शुद्ध करते हैं। जिन्हें कोई रोक नहीं सकता, जिनके सामने कोई योद्धा नहीं टिकता, जिनका धन बहुत है और पराक्रम अपार है।",
+   "meaning_en": "Radiant, worshipped, the vessel that holds all, pure in soul, purifier. Unstoppable, without a rival in battle, rich in splendour, of measureless valour."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कालनेमिनिहा वीरः शौरिः शूरजनेश्वरः ।",
+    "त्रिलोकात्मा त्रिलोकेशः केशवः केशिहा हरिः ॥"
+   ],
+   "n": 69,
+   "meaning": "जो कालनेमि को मारने वाले, वीर, शूर के वंशज और शूरों के स्वामी हैं। जो तीनों लोकों की आत्मा और स्वामी हैं, केशव हैं, केशी को मारने वाले हैं और दुख हरने वाले हरि हैं।",
+   "meaning_en": "Slayer of Kalanemi, the hero, Shauri, Lord of the brave. Soul of the three worlds and their Lord, Keshav, slayer of Keshi, Hari who takes away sorrow."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कामदेवः कामपालः कामी कान्तः कृतागमः ।",
+    "अनिर्देश्यवपुर्विष्णुर्वीरोऽनन्तो धनञ्जयः ॥"
+   ],
+   "n": 70,
+   "meaning": "जो सबकी चाह के देवता हैं, इच्छाओं को पालते हैं, सब इच्छाओं से पूरे हैं, सुंदर हैं और शास्त्रों के रचने वाले हैं। जिनका रूप बताया नहीं जा सकता, जो सब जगह हैं, वीर हैं, अनंत हैं और धन को जीतने वाले हैं।",
+   "meaning_en": "The God whom all desire, guardian of wishes, whose wishes are fulfilled, the beautiful, maker of scripture. Of a form beyond words, everywhere, heroic, endless, winner of wealth."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ब्रह्मण्यो ब्रह्मकृद्ब्रह्मा ब्रह्म ब्रह्मविवर्धनः ।",
+    "ब्रह्मविद्ब्राह्मणो ब्रह्मी ब्रह्मज्ञो ब्राह्मणप्रियः ॥"
+   ],
+   "n": 71,
+   "meaning": "जो वेद, तप और ब्राह्मणों के हितैषी हैं, तप के रचने वाले, सृष्टि रचने वाले ब्रह्मा और सबसे बड़े ब्रह्म हैं, जो तप को बढ़ाते हैं। जो वेद जानते हैं, ज्ञान देते हैं, जिनमें सब ब्रह्म है और जिन्हें ब्राह्मण प्यारे हैं।",
+   "meaning_en": "Friend of the Veda, of penance and of the wise, maker of sacred things, creator, Brahman, who makes the sacred grow. He knows the Veda and teaches it, holds all that is sacred, and loves the wise."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "महाक्रमो महाकर्मा महातेजा महोरगः ।",
+    "महाक्रतुर्महायज्वा महायज्ञो महाहविः ॥"
+   ],
+   "n": 72,
+   "meaning": "जिनके पग, कर्म और तेज महान हैं और जो महान शेषनाग हैं। जो महान यज्ञ हैं, महान यज्ञ करने वाले हैं और यज्ञ की महान आहुति भी हैं।",
+   "meaning_en": "Great in stride, great in deed, great in light, the great serpent. He is the great rite, the great worshipper, the great sacrifice and the great offering."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "स्तव्यः स्तवप्रियः स्तोत्रं स्तुतिः स्तोता रणप्रियः ।",
+    "पूर्णः पूरयिता पुण्यः पुण्यकीर्तिरनामयः ॥"
+   ],
+   "n": 73,
+   "meaning": "जिनकी सब स्तुति करते हैं, जिन्हें स्तुति प्यारी है, जो स्वयं स्तोत्र हैं, स्तुति हैं और स्तुति करने वाले भी हैं, जिन्हें धर्म युद्ध प्रिय है। जो पूरे हैं, सबको पूरा करते हैं, पुण्य रूप हैं, जिनकी कीर्ति पवित्र करती है और जिन्हें कोई रोग नहीं।",
+   "meaning_en": "Worthy of praise and fond of praise, he is the hymn, the praising and the one who praises, who loves a righteous fight. Full, he fills all, holy, of holy fame, free of every illness."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "मनोजवस्तीर्थकरो वसुरेता वसुप्रदः ।",
+    "वसुप्रदो वासुदेवो वसुर्वसुमना हविः ॥"
+   ],
+   "n": 74,
+   "meaning": "जिनका वेग मन जैसा है, जो तीर्थ बनाते हैं, सोना जिनका तेज है और जो धन देते हैं। जो मोक्ष का धन देते हैं, वासुदेव हैं, सबमें बसते हैं, जिनका मन सब में बसा है और जो यज्ञ की आहुति हैं।",
+   "meaning_en": "Swift as thought, maker of holy places, golden in essence, giver of riches. Giver of the wealth of freedom, Vasudev, who dwells in all, whose mind is in all, who is the offering."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सद्गतिः सत्कृतिः सत्ता सद्भूतिः सत्परायणः ।",
+    "शूरसेनो यदुश्रेष्ठः सन्निवासः सुयामुनः ॥"
+   ],
+   "n": 75,
+   "meaning": "जो सज्जनों की मंज़िल हैं, जिनके काम अच्छे हैं, जो सत्य हैं, अनेक रूपों में हैं और सज्जनों का सहारा हैं। जिनकी सेना शूर है, जो यादवों में श्रेष्ठ हैं, संतों का घर हैं और जिनके साथ यमुना तट के सुंदर ग्वाल बाल हैं।",
+   "meaning_en": "Goal of the good, of good deeds, being itself, glorious, refuge of the good. Of the brave army, best of the Yadus, home of the holy, with the lovely people of the Yamuna around him."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भूतावासो वासुदेवः सर्वासुनिलयोऽनलः ।",
+    "दर्पहा दर्पदोऽदृप्तो दुर्धरोऽथापराजितः ॥"
+   ],
+   "n": 76,
+   "meaning": "जिनमें सब प्राणी रहते हैं, जो वासुदेव हैं, सब प्राणों का घर हैं और आग की तरह कभी कम नहीं होते। जो घमंड तोड़ते हैं, सज्जनों को गौरव देते हैं, अपने आनंद में मगन हैं, जिन्हें हृदय में रखना कठिन है और जिन्हें कोई हरा नहीं सकता।",
+   "meaning_en": "All beings live in him. Vasudev, home of every breath, never exhausted. He breaks pride, gives pride to the good, delights in his own joy, is hard to hold in the mind, never defeated."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "विश्वमूर्तिर्महामूर्तिर्दीप्तमूर्तिरमूर्तिमान् ।",
+    "अनेकमूर्तिरव्यक्तः शतमूर्तिः शताननः ॥"
+   ],
+   "n": 77,
+   "meaning": "जगत जिनका रूप है, जिनका रूप महान है, चमकता है और फिर भी जो बिना रूप के हैं। जिनके अनेक रूप हैं, जो छिपे हुए हैं, जिनके सैकड़ों रूप और सैकड़ों मुख हैं।",
+   "meaning_en": "The world is his form, his form is great and glowing, and yet he has no form. Of many forms, unseen, of a hundred forms and a hundred faces."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एको नैकः सवः कः किं यत्तत्पदमनुत्तमम् ।",
+    "लोकबन्धुर्लोकनाथो माधवो भक्तवत्सलः ॥"
+   ],
+   "n": 78,
+   "meaning": "जो एक हैं और अनेक भी हैं, यज्ञ रूप हैं, सुख हैं, जिनके बारे में सब पूछते हैं, जो वह परम पद हैं जिससे ऊँचा कुछ नहीं। जो सब लोकों के बंधु और नाथ हैं, माधव हैं और भक्तों से स्नेह रखते हैं।",
+   "meaning_en": "One and many, the sacrifice, joy, the one we ask about, the one who is, that highest place beyond which there is nothing. Friend of the world and its Lord, Madhav, tender to his devotees."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सुवर्णवर्णो हेमाङ्गो वराङ्गश्चन्दनाङ्गदी ।",
+    "वीरहा विषमः शून्यो घृताशीरचलश्चलः ॥"
+   ],
+   "n": 79,
+   "meaning": "जिनका रंग सोने जैसा है, अंग सोने जैसे हैं, जो सुंदर हैं और चंदन के बाजूबंद से सजे हैं। जो दुष्ट वीरों को मारते हैं, जिनके जैसा कोई नहीं, जो गुणों से परे हैं, जिन्हें कोई चाह नहीं, जो अचल भी हैं और हवा की तरह चलते भी हैं।",
+   "meaning_en": "Golden in colour, golden-limbed, fine of form, with armlets of sandal. Slayer of wicked heroes, unlike any other, beyond qualities, without want, unmoving and moving too."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अमानी मानदो मान्यो लोकस्वामी त्रिलोकधृत् ।",
+    "सुमेधा मेधजो धन्यः सत्यमेधा धराधरः ॥"
+   ],
+   "n": 80,
+   "meaning": "जिनमें घमंड नहीं, जो भक्तों को मान देते हैं, सबके माननीय हैं, लोकों के स्वामी हैं और तीनों लोकों को धारण करते हैं। जिनकी बुद्धि सुंदर है, जो यज्ञ से प्रकट हुए, धन्य हैं, जिनकी बुद्धि सच्ची है और जो धरती को धारण करते हैं।",
+   "meaning_en": "Free of pride, he gives honour and is honoured, Lord of the world, holder of the three worlds. Of fine mind, born from the sacrifice, blessed, true in thought, bearer of the earth."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तेजोवृषो द्युतिधरः सर्वशस्त्रभृतां वरः ।",
+    "प्रग्रहो निग्रहो व्यग्रो नैकशृङ्गो गदाग्रजः ॥"
+   ],
+   "n": 81,
+   "meaning": "जो सूर्य बनकर तेज और वर्षा देते हैं, चमक धारण करते हैं और सब शस्त्र वालों में श्रेष्ठ हैं। जो भक्तों की भेंट स्वीकार करते हैं, सबको वश में रखते हैं, भक्तों का मन पूरा करने में लगे रहते हैं, जिनके अनेक सींग हैं और जो गद के बड़े भाई हैं।",
+   "meaning_en": "He pours down light and rain, bears splendour, best of all who hold weapons. He accepts our gifts, holds all in check, is eager to help his devotees, of many horns, elder brother of Gada."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "चतुर्मूर्तिश्चतुर्बाहुश्चतुर्व्यूहश्चतुर्गतिः ।",
+    "चतुरात्मा चतुर्भावश्चतुर्वेदविदेकपात् ॥"
+   ],
+   "n": 82,
+   "meaning": "जिनके चार रूप, चार भुजाएँ, चार व्यूह हैं और जो चारों आश्रमों की मंज़िल हैं। जिनका मन चतुर है, जिनसे धर्म, धन, सुख और मोक्ष चारों मिलते हैं, जो चारों वेद जानते हैं और जिनका एक अंश ही यह जगत है।",
+   "meaning_en": "Of four forms, four arms, four orders, goal of the four paths. Keen of mind, source of the four aims of life, knower of the four Vedas, whose single part is this world."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "समावर्तोऽनिवृत्तात्मा दुर्जयो दुरतिक्रमः ।",
+    "दुर्लभो दुर्गमो दुर्गो दुरावासो दुरारिहा ॥"
+   ],
+   "n": 83,
+   "meaning": "जो संसार का चक्र अच्छी तरह घुमाते हैं, सब जगह से जुड़े हैं, जिन्हें जीतना और जिनकी आज्ञा लाँघना कठिन है। जो भक्ति से ही मिलते हैं, कठिनाई से जाने जाते हैं, जिन तक पहुँचना कठिन है, जिन्हें योगी मन में बसाते हैं और जो दुष्टों को मारते हैं।",
+   "meaning_en": "He turns the wheel well, is absent from nowhere, hard to conquer and impossible to disobey. Hard to gain, hard to know, hard to reach, hard to hold in the heart, slayer of the wicked."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "शुभाङ्गो लोकसारङ्गः सुतन्तुस्तन्तुवर्धनः ।",
+    "इन्द्रकर्मा महाकर्मा कृतकर्मा कृतागमः ॥"
+   ],
+   "n": 84,
+   "meaning": "जिनके अंग सुंदर हैं, जो लोकों का सार लेते हैं, जगत जिनका सुंदर ताना बाना है और जो इस ताने बाने को बढ़ाते हैं। जिनके काम इंद्र जैसे हैं, महान हैं, जो सब कुछ कर चुके हैं और शास्त्रों के रचने वाले हैं।",
+   "meaning_en": "Of lovely limbs, he takes the essence of the worlds, the world is his fine thread, and he makes that thread grow. His deeds are like Indra's, great and complete, and he made the scriptures."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "उद्भवः सुन्दरः सुन्दो रत्ननाभः सुलोचनः ।",
+    "अर्को वाजसनः शृङ्गी जयन्तः सर्वविज्जयी ॥"
+   ],
+   "n": 85,
+   "meaning": "जो अपनी इच्छा से जन्म लेते हैं, सबसे सुंदर हैं, दया से भीगे हैं, जिनकी नाभि रत्न जैसी और आँखें सुंदर हैं। जो पूजा के योग्य हैं, अन्न देते हैं, सींग वाले मत्स्य हैं, जीतते हैं, सब जानते हैं और सब जीत लेते हैं।",
+   "meaning_en": "Of exalted birth, beautiful, tender with mercy, jewel-naveled, lovely-eyed. Worthy of worship, giver of food, the horned one, victorious, all-knowing and all-conquering."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सुवर्णबिन्दुरक्षोभ्यः सर्ववागीश्वरेश्वरः ।",
+    "महाह्रदो महागर्तो महाभूतो महानिधिः ॥"
+   ],
+   "n": 86,
+   "meaning": "जिनके अंग सोने जैसे हैं, जिन्हें कोई हिला नहीं सकता, जो वाणी के सब स्वामियों के भी स्वामी हैं। जो आनंद के बड़े सरोवर हैं, जिनकी माया गहरी है, जो सबसे बड़ा तत्व और सबसे बड़ा भंडार हैं।",
+   "meaning_en": "Golden in every part, unshaken, Lord of all lords of speech. A great lake of joy, of deep maya, the great being, the great treasure."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कुमुदः कुन्दरः कुन्दः पर्जन्यः पावनोऽनिलः ।",
+    "अमृताशोऽमृतवपुः सर्वज्ञः सर्वतोमुखः ॥"
+   ],
+   "n": 87,
+   "meaning": "जो धरती को आनंद देते हैं, कुंद के फूल जैसे सुंदर फल देते हैं, बादल की तरह बरसते हैं, हवा की तरह पवित्र करते हैं और सदा जागते हैं। जो अमृत पीते हैं, जिनका शरीर अमर है, जो सब जानते हैं और जिनके मुख सब ओर हैं।",
+   "meaning_en": "Joy of the earth, giver of fruits pure as the kunda flower, the jasmine itself, the rain cloud, the purifier, the wind. Eater of nectar, of deathless body, all-knowing, facing every side."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सुलभः सुव्रतः सिद्धः शत्रुजिच्छत्रुतापनः ।",
+    "न्यग्रोधोदुम्बरोऽश्वत्थश्चाणूरान्ध्रनिषूदनः ॥"
+   ],
+   "n": 88,
+   "meaning": "जो भक्ति से आसानी से मिलते हैं, अच्छे व्रत वाले हैं, सदा पूरे हैं, शत्रुओं को जीतते और तपाते हैं। जो बरगद, गूलर और पीपल के पेड़ जैसे हैं और जिन्होंने चाणूर पहलवान को मारा।",
+   "meaning_en": "Easily won by devotion, of good vows, perfect, conqueror and scorcher of foes. He is the banyan, the udumbara and the peepal, slayer of the wrestler Chanur."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सहस्रार्चिः सप्तजिह्वः सप्तैधाः सप्तवाहनः ।",
+    "अमूर्तिरनघोऽचिन्त्यो भयकृद्भयनाशनः ॥"
+   ],
+   "n": 89,
+   "meaning": "जो हज़ार किरणों वाले हैं, सात जीभ वाली आग हैं, सात लपटों वाले हैं और सात घोड़ों के रथ वाले सूर्य हैं। जिनका रूप नहीं, पाप नहीं, जो सोच से परे हैं, दुष्टों को डराते हैं और भक्तों का डर मिटाते हैं।",
+   "meaning_en": "Of a thousand rays, the fire of seven tongues and seven flames, the sun drawn by seven horses. Formless, sinless, beyond thought, he frightens the wicked and ends the fear of the good."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अणुर्बृहत्कृशः स्थूलो गुणभृन्निर्गुणो महान् ।",
+    "अधृतः स्वधृतः स्वास्यः प्राग्वंशो वंशवर्धनः ॥"
+   ],
+   "n": 90,
+   "meaning": "जो छोटे से छोटे भी हैं और बड़े से बड़े भी, पतले भी और मोटे भी, गुण धारण करते हैं और गुणों से परे भी हैं, महान हैं। जिन्हें किसी ने नहीं धारण किया, जो अपने आप टिके हैं, जिनका मुख सुंदर है, जो सबसे पुराने वंश के हैं और वंश बढ़ाते हैं।",
+   "meaning_en": "Smaller than the small and vast, thin and stout, bearing qualities and beyond them, great. Held by none, resting in himself, fair of face, of the oldest line, who makes families grow."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भारभृत्कथितो योगी योगीशः सर्वकामदः ।",
+    "आश्रमः श्रमणः क्षामः सुपर्णो वायुवाहनः ॥"
+   ],
+   "n": 91,
+   "meaning": "जो जगत का भार उठाते हैं, वेदों में कहे गए हैं, योगी हैं, योगियों के स्वामी हैं और सब इच्छाएँ पूरी करते हैं। जो थके हुओं का आश्रम हैं, दुष्टों को थकाते हैं, अंत में सबको छोटा कर देते हैं, सुंदर पंख वाले हैं और हवा को चलाते हैं।",
+   "meaning_en": "He carries the burden of the world, is told of in the Vedas, the yogi, Lord of yogis, granter of all wishes. He is the resting place, he tires the wicked, wears all away at the end, of fine wings, mover of the wind."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "धनुर्धरो धनुर्वेदो दण्डो दमयिता दमः ।",
+    "अपराजितः सर्वसहो नियन्ता नियमो यमः ॥"
+   ],
+   "n": 92,
+   "meaning": "जो धनुष धारण करते हैं, धनुर्वेद जानते हैं, दंड हैं, सबको सही राह पर रखते हैं और संयम हैं। जिन्हें कोई नहीं हरा सकता, जो सब सह लेते हैं, सबको अपने काम में लगाते हैं, स्वयं नियम से परे हैं और जिनकी मृत्यु नहीं।",
+   "meaning_en": "Holder of the bow, knower of its science, the rod of justice, who disciplines, and discipline itself. Undefeated, bearing everything, setting each to his work, himself bound by no rule and by no death."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सत्त्ववान् सात्त्विकः सत्यः सत्यधर्मपरायणः ।",
+    "अभिप्रायः प्रियार्होऽर्हः प्रियकृत्प्रीतिवर्धनः ॥"
+   ],
+   "n": 93,
+   "meaning": "जो बल वाले हैं, सत्व गुण वाले हैं, सत्य हैं और सत्य धर्म पर टिके हैं। जिन्हें भक्त चाहते हैं, जो प्रिय वस्तु भेंट करने योग्य हैं, पूजा के योग्य हैं, भक्तों का प्रिय करते हैं और उनका प्रेम बढ़ाते हैं।",
+   "meaning_en": "Strong, full of goodness, true, devoted to truth and dharma. Sought by seekers, worthy of our dearest gifts, worthy of worship, who does what we love and makes love grow."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "विहायसगतिर्ज्योतिः सुरुचिर्हुतभुग्विभुः ।",
+    "रविर्विरोचनः सूर्यः सविता रविलोचनः ॥"
+   ],
+   "n": 94,
+   "meaning": "जो आकाश में चलते हैं, प्रकाश हैं, जिनकी शोभा सुंदर है, जो आहुति ग्रहण करते हैं और सब जगह हैं। जो सूर्य हैं, तरह तरह से चमकते हैं, सबको जन्म देते हैं और सूर्य जिनकी आँख है।",
+   "meaning_en": "He moves in the sky, is light, of lovely radiance, receives the offerings and is everywhere. He is the sun, shining in many ways, who brings all forth, whose eye is the sun."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अनन्तो हुतभुग्भोक्ता सुखदो नैकजोऽग्रजः ।",
+    "अनिर्विण्णः सदामर्षी लोकाधिष्ठानमद्भुतः ॥"
+   ],
+   "n": 95,
+   "meaning": "जो अनंत हैं, आहुति लेते हैं, सबका पालन करते हैं, भक्तों को सुख देते हैं, बार बार अवतार लेते हैं और सबसे पहले हुए। जो कभी निराश नहीं होते, सज्जनों की भूल सह लेते हैं, सब लोकों का आधार और अचरज रूप हैं।",
+   "meaning_en": "Endless, receiver of offerings, enjoyer, giver of joy, born many times, the first-born. Never despairing, forgiving to the good, the base of the worlds, a wonder."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सनात्सनातनतमः कपिलः कपिरव्ययः ।",
+    "स्वस्तिदः स्वस्तिकृत्स्वस्ति स्वस्तिभुक्स्वस्तिदक्षिणः ॥"
+   ],
+   "n": 96,
+   "meaning": "जो सदा से हैं, सबसे पुराने हैं, कपिल मुनि हैं, सूर्य हैं और जिनमें सब समा जाता है। जो भक्तों को मंगल देते हैं, मंगल करते हैं, स्वयं मंगल हैं, मंगल भोगते हैं और मंगल देने में कुशल हैं।",
+   "meaning_en": "From forever, most ancient, Kapila, the sun, in whom all is dissolved. He gives well-being, makes it, is it, enjoys it and is swift to bring it."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अरौद्रः कुण्डली चक्री विक्रम्यूर्जितशासनः ।",
+    "शब्दातिगः शब्दसहः शिशिरः शर्वरीकरः ॥"
+   ],
+   "n": 97,
+   "meaning": "जिनमें कठोरता नहीं, जो कुंडल पहनते हैं, चक्र धारण करते हैं, पराक्रमी हैं और जिनकी आज्ञा बलवान है। जो शब्दों से परे हैं, सब वेद शब्द जिन्हें बताते हैं, जो तपे हुओं के लिए ठंडक हैं और रात बनाते हैं।",
+   "meaning_en": "Free of harshness, wearing earrings, holding the discus, valiant, of mighty command. Beyond words, yet all sacred words speak of him, cool relief to the burning, maker of the night."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अक्रूरः पेशलो दक्षो दक्षिणः क्षमिणां वरः ।",
+    "विद्वत्तमो वीतभयः पुण्यश्रवणकीर्तनः ॥"
+   ],
+   "n": 98,
+   "meaning": "जिनमें क्रूरता नहीं, जो कोमल हैं, कुशल हैं, उदार हैं और क्षमा करने वालों में सबसे श्रेष्ठ हैं। जो विद्वानों में सबसे ऊँचे हैं, जिन्हें कोई डर नहीं और जिनका नाम सुनना और गाना पुण्य है।",
+   "meaning_en": "Without cruelty, gentle, skilful, generous, best of the forgiving. Wisest of the wise, free of fear, to hear and sing of him is holy."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "उत्तारणो दुष्कृतिहा पुण्यो दुःस्वप्ननाशनः ।",
+    "वीरहा रक्षणः सन्तो जीवनः पर्यवस्थितः ॥"
+   ],
+   "n": 99,
+   "meaning": "जो संसार से पार उतारते हैं, पाप मिटाते हैं, पुण्य हैं और बुरे सपने मिटाते हैं। जो जन्म मरण के चक्कर को काटते हैं, रक्षा करते हैं, संतों के रूप में हैं, सबका जीवन हैं और चारों ओर बसे हैं।",
+   "meaning_en": "He lifts us out, destroys sin, is holy and ends bad dreams. He cuts the round of rebirth, protects, is present as the good, is life itself and stands on every side."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अनन्तरूपोऽनन्तश्रीर्जितमन्युर्भयापहः ।",
+    "चतुरश्रो गभीरात्मा विदिशो व्यादिशो दिशः ॥"
+   ],
+   "n": 100,
+   "meaning": "जिनके रूप अनंत हैं, जिनकी शोभा अनंत है, जो क्रोध को जीत चुके हैं और डर हरते हैं। जो सबके साथ न्याय करते हैं, जिनका मन गहरा है, जो सबको उनका फल, काम और राह देते हैं।",
+   "meaning_en": "Endless in form, endless in glory, master of anger, remover of fear. Just to all, deep in soul, he gives each his reward, his duty and his direction."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अनादिर्भूर्भुवो लक्ष्मीः सुवीरो रुचिराङ्गदः ।",
+    "जननो जनजन्मादिर्भीमो भीमपराक्रमः ॥"
+   ],
+   "n": 101,
+   "meaning": "जिनका आदि नहीं, जो धरती और आकाश का आधार हैं, लक्ष्मी हैं, सुंदर वीर हैं और सुंदर बाजूबंद पहनते हैं। जो सबको जन्म देते हैं, सब जन्मों का मूल हैं, दुष्टों को डराते हैं और जिनका पराक्रम भयंकर है।",
+   "meaning_en": "Without beginning, support of earth and sky, fortune itself, fine hero, with beautiful armlets. He gives birth to all, is the first cause of every birth, fearsome, of terrible might."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आधारनिलयो धाता पुष्पहासः प्रजागरः ।",
+    "ऊर्ध्वगः सत्पथाचारः प्राणदः प्रणवः पणः ॥"
+   ],
+   "n": 102,
+   "meaning": "जो सब आधारों का आधार हैं, जिनका कोई और आधार नहीं, जिनकी हँसी खिलते फूल जैसी है और जो सदा जागते हैं। जो सबसे ऊपर हैं, सज्जनों की राह पर चलते हैं, प्राण देते हैं, ॐकार हैं और सब व्यवहार चलाते हैं।",
+   "meaning_en": "Support of all supports, held by none, whose smile is an opening flower, ever awake. Highest of all, walking the path of the good, giver of life, the sound Om, who orders all dealings."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "प्रमाणं प्राणनिलयः प्राणभृत्प्राणजीवनः ।",
+    "तत्त्वं तत्त्वविदेकात्मा जन्ममृत्युजरातिगः ॥"
+   ],
+   "n": 103,
+   "meaning": "जो प्रमाण हैं, जिनमें सब प्राण रहते हैं, जो प्राणों को पालते और जिलाते हैं। जो सत्य हैं, सत्य को जानते हैं, सबकी एक ही आत्मा हैं और जन्म, मृत्यु और बुढ़ापे से परे हैं।",
+   "meaning_en": "He is the proof, home of all breath, who feeds life and keeps it going. He is truth, knower of truth, the one self, beyond birth, death and old age."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भूर्भुवः स्वस्तरुस्तारः सविता प्रपितामहः ।",
+    "यज्ञो यज्ञपतिर्यज्वा यज्ञाङ्गो यज्ञवाहनः ॥"
+   ],
+   "n": 104,
+   "meaning": "जो तीनों लोकों के वृक्ष हैं, पार उतारते हैं, सबको जन्म देते हैं और ब्रह्मा के भी पिता हैं। जो यज्ञ हैं, यज्ञ के स्वामी हैं, यज्ञ करने वाले हैं, यज्ञ जिनके अंग हैं और जो यज्ञ का फल दिलाते हैं।",
+   "meaning_en": "The tree of the three worlds, who carries us across, father of all, father even of Brahma. He is the sacrifice, its Lord, its doer, its limbs, and he carries it to its fruit."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "यज्ञभृद्यज्ञकृद्यज्ञी यज्ञभुग्यज्ञसाधनः ।",
+    "यज्ञान्तकृद्यज्ञगुह्यमन्नमन्नाद एव च ॥"
+   ],
+   "n": 105,
+   "meaning": "जो यज्ञ की रक्षा करते हैं, यज्ञ रचते हैं, यज्ञ के स्वामी हैं, यज्ञ का भाग लेते हैं और यज्ञ से मिलते हैं। जो यज्ञ को पूरा करते हैं, यज्ञ का रहस्य हैं, अन्न हैं और अन्न खाने वाले भी हैं।",
+   "meaning_en": "He supports the sacrifice, made it, owns it, enjoys it and is reached by it. He completes the sacrifice, is its secret, is food and the eater of food."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आत्मयोनिः स्वयञ्जातो वैखानः सामगायनः ।",
+    "देवकीनन्दनः स्रष्टा क्षितीशः पापनाशनः ॥"
+   ],
+   "n": 106,
+   "meaning": "जो अपना कारण आप हैं, अपने आप प्रकट हुए, धरती को खोदने वाले वराह हैं और साम गाते हैं। जो देवकी के लाल हैं, सृष्टि रचते हैं, धरती के स्वामी हैं और पाप मिटाते हैं।",
+   "meaning_en": "He is his own source, self-born, the boar who dug up the earth, singer of the Saman. Joy of Devaki, creator, Lord of the earth, destroyer of sin."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "शङ्खभृन्नन्दकी चक्री शार्ङ्गधन्वा गदाधरः ।",
+    "रथाङ्गपाणिरक्षोभ्यः सर्वप्रहरणायुधः ॥"
+   ],
+   "n": 107,
+   "meaning": "जो पांचजन्य शंख, नंदक तलवार, सुदर्शन चक्र, शार्ङ्ग धनुष और कौमोदकी गदा धारण करते हैं। जिनके हाथ में रथ का पहिया है, जिन्हें कोई हिला नहीं सकता और जिनके पास हर अस्त्र है।",
+   "meaning_en": "He holds the conch, the sword Nandaka, the discus, the bow Sharnga and the mace. With the chariot wheel in his hand, unshaken, he is armed with every weapon."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सर्वप्रहरणायुध ॐ नम इति ।"
+   ],
+   "meaning": "सब अस्त्र धारण करने वाले प्रभु को ॐ, प्रणाम।",
+   "meaning_en": "Om, salutations to him who bears every weapon."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वनमाली गदी शार्ङ्गी शङ्खी चक्री च नन्दकी ।",
+    "श्रीमान्नारायणो विष्णुर्वासुदेवोऽभिरक्षतु ॥"
+   ],
+   "n": 108,
+   "meaning": "वनमाला, गदा, शार्ङ्ग धनुष, शंख, चक्र और नंदक तलवार वाले, लक्ष्मी के साथ रहने वाले नारायण, विष्णु, वासुदेव हमारी रक्षा करें।",
+   "meaning_en": "May Narayan, Vishnu, Vasudev, ever with Lakshmi, wearing the forest garland and bearing mace, bow, conch, discus and sword, protect us on every side."
+  },
+  {
+   "type": "verse",
+   "label": "फलश्रुति",
+   "lines": [
+    "श्री भीष्म उवाच ।",
+    "इतीदं कीर्तनीयस्य केशवस्य महात्मनः ।",
+    "नाम्नां सहस्रं दिव्यानामशेषेण प्रकीर्तितम् ॥"
+   ],
+   "n": 1,
+   "meaning": "भीष्मजी बोले: इस तरह कीर्तन करने योग्य महात्मा केशव के हज़ार दिव्य नाम पूरे बता दिए गए।",
+   "meaning_en": "Bhishma said: Thus the thousand divine names of the great Keshav, so worthy to be sung, have been told in full."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "य इदं शृणुयान्नित्यं यश्चापि परिकीर्तयेत् ।",
+    "नाशुभं प्राप्नुयात्किञ्चित्सोऽमुत्रेह च मानवः ॥"
+   ],
+   "n": 2,
+   "meaning": "जो इसे रोज़ सुनता है या गाता है, उस मनुष्य का इस लोक और परलोक में कुछ भी बुरा नहीं होता।",
+   "meaning_en": "One who hears this daily, or recites it, meets no evil either here or hereafter."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वेदान्तगो ब्राह्मणः स्यात् क्षत्रियो विजयी भवेत् ।",
+    "वैश्यो धनसमृद्धः स्याच्छूद्रः सुखमवाप्नुयात् ॥"
+   ],
+   "n": 3,
+   "meaning": "इसके पाठ से ब्राह्मण वेदान्त का ज्ञान पाता है, क्षत्रिय जीत पाता है, वैश्य धन पाता है और शूद्र सुख पाता है।",
+   "meaning_en": "By it the Brahmin reaches the end of the Veda, the Kshatriya gains victory, the Vaishya wealth and the Shudra happiness."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "धर्मार्थी प्राप्नुयाद्धर्ममर्थार्थी चार्थमाप्नुयात् ।",
+    "कामानवाप्नुयात्कामी प्रजार्थी चाप्नुयात्प्रजाः ॥"
+   ],
+   "n": 4,
+   "meaning": "धर्म चाहने वाला धर्म पाता है, धन चाहने वाला धन पाता है, कामना वाला अपनी कामना और संतान चाहने वाला संतान पाता है।",
+   "meaning_en": "One who seeks dharma gains dharma, one who seeks wealth gains wealth. Wishes come to those who wish, and children to those who want children."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भक्तिमान् यः सदोत्थाय शुचिस्तद्गतमानसः ।",
+    "सहस्रं वासुदेवस्य नाम्नामेतत्प्रकीर्तयेत् ॥"
+   ],
+   "n": 5,
+   "meaning": "जो भक्त रोज़ उठकर साफ होकर, प्रभु में मन लगाकर वासुदेव के इन हज़ार नामों का कीर्तन करता है,",
+   "meaning_en": "The devotee who rises daily, clean and with his mind on the Lord, and recites these thousand names of Vasudev,"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "यशः प्राप्नोति विपुलं याति प्राधान्यमेव च ।",
+    "अचलां श्रियमाप्नोति श्रेयः प्राप्नोत्यनुत्तमम् ॥"
+   ],
+   "n": 6,
+   "meaning": "वह बड़ा यश पाता है, अपने लोगों में आगे रहता है, ऐसी लक्ष्मी पाता है जो जाती नहीं और सबसे बड़ा कल्याण पाता है।",
+   "meaning_en": "gains wide fame and a leading place among his people, fortune that does not leave, and the highest good."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "न भयं क्वचिदाप्नोति वीर्यं तेजश्च विन्दति ।",
+    "भवत्यरोगो द्युतिमान्बलरूपगुणान्वितः ॥"
+   ],
+   "n": 7,
+   "meaning": "उसे कहीं डर नहीं लगता, वह बल और तेज पाता है। वह नीरोग रहता है, चमकता है और बल, रूप और गुणों वाला होता है।",
+   "meaning_en": "He meets no fear anywhere and gains courage and spirit. He is free of illness, bright, and has strength, beauty and virtue."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रोगार्तो मुच्यते रोगाद्बद्धो मुच्येत बन्धनात् ।",
+    "भयान्मुच्येत भीतस्तु मुच्येतापन्न आपदः ॥"
+   ],
+   "n": 8,
+   "meaning": "रोगी रोग से छूट जाता है, बँधा हुआ बंधन से छूट जाता है, डरा हुआ डर से और संकट में पड़ा संकट से छूट जाता है।",
+   "meaning_en": "The sick are freed from sickness, the bound from their bonds, the frightened from fear and the troubled from trouble."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "दुर्गाण्यतितरत्याशु पुरुषः पुरुषोत्तमम् ।",
+    "स्तुवन्नामसहस्रेण नित्यं भक्तिसमन्वितः ॥"
+   ],
+   "n": 9,
+   "meaning": "जो भक्ति से रोज़ हज़ार नामों द्वारा पुरुषोत्तम की स्तुति करता है, वह कठिनाइयों से जल्दी पार हो जाता है।",
+   "meaning_en": "One who with devotion daily praises the highest person with these thousand names quickly crosses all difficulties."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वासुदेवाश्रयो मर्त्यो वासुदेवपरायणः ।",
+    "सर्वपापविशुद्धात्मा याति ब्रह्म सनातनम् ॥"
+   ],
+   "n": 10,
+   "meaning": "जो वासुदेव की शरण में है और उन्हीं को अपना सब कुछ मानता है, वह सब पापों से शुद्ध होकर सनातन ब्रह्म को पाता है।",
+   "meaning_en": "One who shelters in Vasudev and holds him above all is cleansed of every sin and reaches the eternal Brahman."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "न वासुदेवभक्तानामशुभं विद्यते क्वचित् ।",
+    "जन्ममृत्युजराव्याधिभयं नैवोपजायते ॥"
+   ],
+   "n": 11,
+   "meaning": "वासुदेव के भक्तों का कहीं बुरा नहीं होता। उन्हें जन्म, मृत्यु, बुढ़ापे और रोग का डर नहीं सताता।",
+   "meaning_en": "Nothing bad ever comes to the devotees of Vasudev. The fear of birth, death, old age and illness does not arise in them."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "इमं स्तवमधीयानः श्रद्धाभक्तिसमन्वितः ।",
+    "युज्येतात्मसुखक्षान्तिश्रीधृतिस्मृतिकीर्तिभिः ॥"
+   ],
+   "n": 12,
+   "meaning": "जो श्रद्धा और भक्ति से इस स्तुति को पढ़ता है, उसे मन का सुख, क्षमा, धन, धीरज, याद और कीर्ति मिलती है।",
+   "meaning_en": "One who studies this hymn with faith and devotion gains inner happiness, patience, fortune, steadiness, memory and good name."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "न क्रोधो न च मात्सर्यं न लोभो नाशुभा मतिः ।",
+    "भवन्ति कृतपुण्यानां भक्तानां पुरुषोत्तमे ॥"
+   ],
+   "n": 13,
+   "meaning": "पुरुषोत्तम के पुण्यवान भक्तों में न क्रोध होता है, न जलन, न लालच और न बुरी सोच।",
+   "meaning_en": "In the blessed devotees of the highest person there is no anger, no envy, no greed and no bad thought."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "द्यौः सचन्द्रार्कनक्षत्रा खं दिशो भूर्महोदधिः ।",
+    "वासुदेवस्य वीर्येण विधृतानि महात्मनः ॥"
+   ],
+   "n": 14,
+   "meaning": "चाँद, सूरज और तारों वाला स्वर्ग, आकाश, दिशाएँ, धरती और महासागर, सब महात्मा वासुदेव की शक्ति से टिके हैं।",
+   "meaning_en": "Heaven with its moon, sun and stars, the sky, the directions, the earth and the great ocean are all held up by the power of great Vasudev."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ससुरासुरगन्धर्वं सयक्षोरगराक्षसम् ।",
+    "जगद्वशे वर्ततेदं कृष्णस्य सचराचरम् ॥"
+   ],
+   "n": 15,
+   "meaning": "देवता, असुर, गंधर्व, यक्ष, साँप और राक्षसों समेत यह सारा चर अचर जगत श्रीकृष्ण के वश में चलता है।",
+   "meaning_en": "This whole world, moving and still, with its gods, demons, gandharvas, yakshas, serpents and rakshasas, moves under Krishna's rule."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "इन्द्रियाणि मनो बुद्धिः सत्त्वं तेजो बलं धृतिः ।",
+    "वासुदेवात्मकान्याहुः क्षेत्रं क्षेत्रज्ञ एव च ॥"
+   ],
+   "n": 16,
+   "meaning": "इंद्रियाँ, मन, बुद्धि, जीवन, तेज, बल और धीरज, शरीर और उसे जानने वाला, सब वासुदेव का ही रूप कहे गए हैं।",
+   "meaning_en": "The senses, mind, understanding, vitality, spirit, strength and firmness, the body and the one who knows it, are all said to be Vasudev."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सर्वागमानामाचारः प्रथमं परिकल्पते ।",
+    "आचारप्रभवो धर्मो धर्मस्य प्रभुरच्युतः ॥"
+   ],
+   "n": 17,
+   "meaning": "सब शास्त्रों में अच्छे आचरण को पहला स्थान दिया गया है। आचरण से धर्म उपजता है और धर्म के स्वामी अच्युत भगवान हैं।",
+   "meaning_en": "All the scriptures place good conduct first. From good conduct comes dharma, and the Lord of dharma is Achyuta."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ऋषयः पितरो देवा महाभूतानि धातवः ।",
+    "जङ्गमाजङ्गमं चेदं जगन्नारायणोद्भवम् ॥"
+   ],
+   "n": 18,
+   "meaning": "ऋषि, पितर, देवता, पंच महाभूत, धातुएँ, चलने वाला और न चलने वाला यह सारा जगत नारायण से ही जन्मा है।",
+   "meaning_en": "Sages, ancestors, gods, the great elements, the minerals, all that moves and all that is still, this whole world is born of Narayan."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "योगो ज्ञानं तथा साङ्ख्यं विद्याः शिल्पादि कर्म च ।",
+    "वेदाः शास्त्राणि विज्ञानमेतत्सर्वं जनार्दनात् ॥"
+   ],
+   "n": 19,
+   "meaning": "योग, ज्ञान, सांख्य, सब विद्याएँ, शिल्प आदि काम, वेद, शास्त्र और विज्ञान, यह सब जनार्दन भगवान से ही आया है।",
+   "meaning_en": "Yoga, knowledge, Sankhya, all learning, arts and crafts, the Vedas, the scriptures and science, all have come from Janardan."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एको विष्णुर्महद्भूतं पृथग्भूतान्यनेकशः ।",
+    "त्रींल्लोकान्व्याप्य भूतात्मा भुङ्क्ते विश्वभुगव्ययः ॥"
+   ],
+   "n": 20,
+   "meaning": "एक विष्णु ही महान सत्य हैं जो अनेक अलग अलग रूपों में हैं। सबकी आत्मा वे अविनाशी प्रभु तीनों लोकों में फैलकर जगत का पालन और भोग करते हैं।",
+   "meaning_en": "Vishnu is the one great being who has become many separate beings. The soul of all, undying, he fills the three worlds and enjoys them as their protector."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "इमं स्तवं भगवतो विष्णोर्व्यासेन कीर्तितम् ।",
+    "पठेद्य इच्छेत्पुरुषः श्रेयः प्राप्तुं सुखानि च ॥"
+   ],
+   "n": 21,
+   "meaning": "जो मनुष्य भला और सुख पाना चाहता है, वह व्यासजी की कही हुई भगवान विष्णु की इस स्तुति को पढ़े।",
+   "meaning_en": "Whoever wishes for good and for happiness should read this hymn to Lord Vishnu, sung by Vyasa."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "विश्वेश्वरमजं देवं जगतः प्रभुमव्ययम् ।",
+    "भजन्ति ये पुष्कराक्षं न ते यान्ति पराभवम् ॥"
+   ],
+   "n": 22,
+   "meaning": "जो लोग जगत के स्वामी, अजन्मे, अविनाशी, कमल जैसी आँखों वाले प्रभु को भजते हैं, वे कभी हारते नहीं।",
+   "meaning_en": "Those who worship the lotus-eyed Lord of the universe, unborn and undying master of the world, never meet defeat."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "न ते यान्ति पराभवम् ॐ नम इति ।"
+   ],
+   "meaning": "वे कभी हारते नहीं। ॐ, प्रणाम।",
+   "meaning_en": "They never meet defeat. Om, salutations."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अर्जुन उवाच ।",
+    "पद्मपत्रविशालाक्ष पद्मनाभ सुरोत्तम ।",
+    "भक्तानामनुरक्तानां त्राता भव जनार्दन ॥"
+   ],
+   "n": 23,
+   "meaning": "अर्जुन बोले: हे कमल जैसी बड़ी आँखों वाले, हे पद्मनाभ, हे देवताओं में उत्तम, हे जनार्दन, अपने प्रेमी भक्तों की रक्षा कीजिए।",
+   "meaning_en": "Arjun said: O wide lotus-eyed one, Padmanabh, best of the gods, Janardan, be the protector of the devotees who love you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "श्री भगवानुवाच ।",
+    "यो मां नामसहस्रेण स्तोतुमिच्छति पाण्डव ।",
+    "सोऽहमेकेन श्लोकेन स्तुत एव न संशयः ॥"
+   ],
+   "n": 24,
+   "meaning": "श्रीभगवान बोले: हे अर्जुन, जो हज़ार नामों से मेरी स्तुति करना चाहता है, मैं उसके एक श्लोक से भी प्रसन्न हो जाता हूँ, इसमें शक नहीं।",
+   "meaning_en": "The Lord said: O son of Pandu, if one wishes to praise me with a thousand names, I am praised even by one single verse, have no doubt."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "स्तुत एव न संशय ॐ नम इति ।"
+   ],
+   "meaning": "एक श्लोक से भी स्तुति पूरी हो जाती है, इसमें शक नहीं। ॐ, प्रणाम।",
+   "meaning_en": "Praised indeed, without doubt. Om, salutations."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "व्यास उवाच ।",
+    "वासनाद्वासुदेवस्य वासितं भुवनत्रयम् ।",
+    "सर्वभूतनिवासोऽसि वासुदेव नमोऽस्तु ते ॥"
+   ],
+   "n": 25,
+   "meaning": "व्यासजी बोले: वासुदेव के बसने से ही तीनों लोक बसे हैं। हे वासुदेव, आप सब प्राणियों में रहते हैं, आपको प्रणाम।",
+   "meaning_en": "Vyasa said: The three worlds are lived in because Vasudev dwells in them. You live in all beings, O Vasudev, I bow to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "श्री वासुदेव नमोऽस्तु त ॐ नम इति ।"
+   ],
+   "meaning": "हे श्री वासुदेव, आपको ॐ, प्रणाम।",
+   "meaning_en": "O Vasudev, I bow to you. Om, salutations."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पार्वत्युवाच ।",
+    "केनोपायेन लघुना विष्णोर्नामसहस्रकम् ।",
+    "पठ्यते पण्डितैर्नित्यं श्रोतुमिच्छाम्यहं प्रभो ॥"
+   ],
+   "n": 26,
+   "meaning": "पार्वतीजी बोलीं: हे प्रभु, पंडित लोग किस आसान उपाय से रोज़ विष्णु के हज़ार नामों का पाठ कर लेते हैं, यह मैं सुनना चाहती हूँ।",
+   "meaning_en": "Parvati said: Lord, by what easy way do the wise recite the thousand names of Vishnu every day? I wish to hear it."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ईश्वर उवाच ।",
+    "श्रीराम राम रामेति रमे रामे मनोरमे ।",
+    "सहस्रनाम तत्तुल्यं रामनाम वरानने ॥"
+   ],
+   "n": 27,
+   "meaning": "शिवजी बोले: हे सुंदर मुख वाली, मैं राम राम कहकर मन को भाने वाले राम में रमता हूँ। राम का एक नाम हज़ार नामों के बराबर है।",
+   "meaning_en": "Shiv said: O lovely one, saying Ram, Ram, I delight in Ram who charms the heart. The one name Ram equals the thousand names."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "श्रीरामनाम वरानन ॐ नम इति ।"
+   ],
+   "meaning": "श्रीराम का नाम हज़ार नामों के बराबर है। ॐ, प्रणाम।",
+   "meaning_en": "The name of Shri Ram, O lovely one. Om, salutations."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ब्रह्मोवाच ।",
+    "नमोऽस्त्वनन्ताय सहस्रमूर्तये",
+    "सहस्रपादाक्षिशिरोरुबाहवे ।",
+    "सहस्रनाम्ने पुरुषाय शाश्वते",
+    "सहस्रकोटीयुगधारिणे नमः ॥"
+   ],
+   "n": 28,
+   "meaning": "ब्रह्माजी बोले: जिनके हज़ारों रूप, हज़ारों पैर, आँखें, सिर, जाँघें और भुजाएँ हैं, जिनके हज़ारों नाम हैं, जो करोड़ों युगों को धारण करते हैं, उन अनंत सनातन पुरुष को प्रणाम।",
+   "meaning_en": "Brahma said: Salutations to the endless one of a thousand forms, with a thousand feet, eyes, heads, thighs and arms, the eternal person of a thousand names, who holds thousands of crores of ages."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सहस्रकोटीयुगधारिणे ॐ नम इति ।"
+   ],
+   "meaning": "करोड़ों युगों को धारण करने वाले प्रभु को ॐ, प्रणाम।",
+   "meaning_en": "To him who holds thousands of crores of ages, Om, salutations."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सञ्जय उवाच ।",
+    "यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः ।",
+    "तत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम ॥"
+   ],
+   "n": 29,
+   "meaning": "संजय बोले: जहाँ योगेश्वर श्रीकृष्ण हैं और जहाँ धनुष धारण किए अर्जुन हैं, वहीं लक्ष्मी, जीत, वैभव और अटल नीति है, ऐसा मेरा मत है।",
+   "meaning_en": "Sanjay said: Where Krishna, Lord of yoga, is, and where Arjun with his bow is, there are fortune, victory, prosperity and firm justice. This I believe."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "श्री भगवानुवाच ।",
+    "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते ।",
+    "तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम् ॥"
+   ],
+   "n": 30,
+   "meaning": "श्रीभगवान बोले: जो लोग और किसी का विचार किए बिना मेरा ही ध्यान और पूजा करते हैं, सदा मुझसे जुड़े उन भक्तों की ज़रूरतें और रक्षा मैं स्वयं सँभालता हूँ।",
+   "meaning_en": "The Lord said: Those who think of me alone and worship me, always joined to me, I myself carry what they need and guard what they have."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "परित्राणाय साधूनां विनाशाय च दुष्कृताम् ।",
+    "धर्मसंस्थापनार्थाय सम्भवामि युगे युगे ॥"
+   ],
+   "n": 31,
+   "meaning": "सज्जनों की रक्षा के लिए, दुष्टों के नाश के लिए और धर्म को फिर से टिकाने के लिए मैं हर युग में प्रकट होता हूँ।",
+   "meaning_en": "To protect the good, to destroy the wicked and to set dharma firm again, I come in age after age."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आर्ता विषण्णाः शिथिलाश्च भीताः",
+    "घोरेषु च व्याधिषु वर्तमानाः ।",
+    "सङ्कीर्त्य नारायणशब्दमात्रं",
+    "विमुक्तदुःखाः सुखिनो भवन्ति ॥"
+   ],
+   "n": 32,
+   "meaning": "जो दुखी हैं, निराश हैं, टूट चुके हैं, डरे हुए हैं या भयानक रोगों से घिरे हैं, वे नारायण का नाम लेने भर से दुख से छूटकर सुखी हो जाते हैं।",
+   "meaning_en": "Those in pain, in despair, broken, afraid or caught in terrible illness are freed from sorrow and become happy just by saying the word Narayan."
+  },
+  {
+   "type": "verse",
+   "label": "क्षमा प्रार्थना",
+   "lines": [
+    "यदक्षरपदभ्रष्टं मात्राहीनं तु यद्भवेत् ।",
+    "तत्सर्वं क्षम्यतां देव नारायण नमोऽस्तु ते ॥"
+   ],
+   "meaning": "हे प्रभु, पाठ में जो अक्षर, शब्द या मात्रा मुझसे छूट गई हो, वह सब क्षमा कीजिए। हे नारायण, आपको प्रणाम।",
+   "meaning_en": "Lord, whatever letter, word or vowel I have missed in this reading, please forgive it all. O Narayan, I bow to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कायेन वाचा मनसेन्द्रियैर्वा",
+    "बुद्ध्यात्मना वा प्रकृतेः स्वभावात् ।",
+    "करोमि यद्यत्सकलं परस्मै",
+    "नारायणायेति समर्पयामि ॥"
+   ],
+   "meaning": "शरीर से, वाणी से, मन से, इंद्रियों से, बुद्धि से, आत्मा से या स्वभाव से मैं जो कुछ भी करता हूँ, वह सब परम प्रभु नारायण को सौंपता हूँ।",
+   "meaning_en": "Whatever I do with body, speech, mind, senses, understanding or soul, or simply by nature, I offer it all to the supreme Narayan."
+  },
+  {
+   "type": "para",
+   "label": "समाप्ति",
+   "lines": [
+    "इति श्रीमहाभारते शतसाहस्र्यां संहितायां वैयासिक्यामानुशासनिके पर्वणि भीष्मयुधिष्ठिरसंवादे श्रीविष्णोर्दिव्यसहस्रनामस्तोत्रं सम्पूर्णम् ॥"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "स्तोत्रनिधि (stotranidhi.com)",
+   "url": "https://stotranidhi.com/hi/sri-vishnu-sahasranama-stotram-in-sanskrit/"
+  },
+  {
+   "name": "स्तोत्रसङ्ग्रहः (stotrasamhita, GitHub)",
+   "url": "https://github.com/stotrasamhita/stotra-sangrahah/blob/master/stotras/big/VishnuSahasranamaStotram.tex"
+  },
+  {
+   "name": "भक्तिभारत (bhaktibharat.com)",
+   "url": "https://www.bhaktibharat.com/mantra/shri-vishnu-sahasranam-path"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Built from one complete text and compared with a second complete text. The sandhi of that text (पुरुषस्साक्षी) is written open here (पुरुषः साक्षी). Readings chosen where the two differ or the base has a slip: महाद्रिधृक्, विश्वधृग्विश्वभुक्, विरजो (other book विरतो), अमृताशो (अमृतांशो), स्वास्यः, विरोचनः, जीवनः, सवः (one book prints स्तवः). The closing part includes the verses commonly recited after the Mahabharata text."
+}

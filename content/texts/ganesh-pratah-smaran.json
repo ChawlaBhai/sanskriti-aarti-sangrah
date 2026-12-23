@@ -1,0 +1,72 @@
+{
+ "id": "ganesh-pratah-smaran",
+ "kind": "stotra",
+ "god": "ganesh",
+ "also": [],
+ "title": "श्री गणेश प्रातः स्मरणम्",
+ "title_en": "Ganesh Pratah Smaran",
+ "alt": [
+  "pratah smarami gananatham"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "सुबह आँख खुलते ही गणेश जी को याद करने के तीन श्लोक।",
+ "about_en": "Three verses to remember Ganesh as soon as you wake up.",
+ "when": "सुबह उठते ही",
+ "days": [
+  2,
+  3
+ ],
+ "festivals": [
+  "ganesh-chaturthi",
+  "sankashti-chaturthi"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "प्रातः स्मरामि गणनाथमनाथबन्धुं",
+    "सिन्दूरपूरपरिशोभितगण्डयुग्मम्।",
+    "उद्दण्डविघ्नपरिखण्डनचण्डदण्ड-",
+    "माखण्डलादिसुरनायकवृन्दवन्द्यम्॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "प्रातर्नमामि चतुराननवन्द्यमान-",
+    "मिच्छानुकूलमखिलं च वरं ददानम्।",
+    "तं तुन्दिलं द्विरसनाधिपयज्ञसूत्रं",
+    "पुत्रं विलासचतुरं शिवयोः शिवाय॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "प्रातर्भजाम्यभयदं खलु भक्तशोक-",
+    "दावानलं गणविभुं वरकुञ्जरास्यम्।",
+    "अज्ञानकाननविनाशनहव्यवाह-",
+    "मुत्साहवर्धनमहं सुतमीश्वरस्य॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "श्लोकत्रयमिदं पुण्यं सदा साम्राज्यदायकम्।",
+    "प्रातरुत्थाय सततं यः पठेत्प्रयतः पुमान्॥"
+   ],
+   "n": 4
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/ganesha-pratah-smarana-stotram-in-sanskrit/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "Found on one permitted page only. Words were joined by the rules of sandhi where the page prints them apart."
+}

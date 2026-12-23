@@ -1,0 +1,294 @@
+{
+ "id": "ganesh-atharvashirsha",
+ "kind": "stotra",
+ "god": "ganesh",
+ "also": [],
+ "title": "श्री गणपति अथर्वशीर्षम्",
+ "title_en": "Ganesh Atharvashirsha",
+ "alt": [
+  "ganapati atharvashirsha",
+  "om namaste ganapataye",
+  "ganapati upanishad"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "गणपति को ही साक्षात ब्रह्म बताने वाला उपनिषद। गणेश पूजा और अभिषेक में इसका पाठ सबसे खास माना जाता है।",
+ "about_en": "An Upanishad that sees Ganapati as Brahman itself. It is the main recitation in Ganesh puja and abhishek.",
+ "when": "रोज़ सुबह, चतुर्थी और गणेशोत्सव में",
+ "days": [
+  2,
+  3
+ ],
+ "festivals": [
+  "ganesh-chaturthi",
+  "sankashti-chaturthi"
+ ],
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ भद्रं कर्णेभिः शृणुयाम देवाः।",
+    "भद्रं पश्येमाक्षभिर्यजत्राः।",
+    "स्थिरैरङ्गैस्तुष्टुवां सस्तनूभिः।",
+    "व्यशेम देवहितं यदायुः।",
+    "स्वस्ति न इन्द्रो वृद्धश्रवाः।",
+    "स्वस्ति नः पूषा विश्ववेदाः।",
+    "स्वस्ति नस्तार्क्ष्यो अरिष्टनेमिः।",
+    "स्वस्ति नो बृहस्पतिर्दधातु॥"
+   ],
+   "label": "शान्ति पाठः",
+   "meaning": "हे देवताओं, हम कानों से शुभ सुनें और आँखों से शुभ देखें। मज़बूत शरीर से आपकी स्तुति करते हुए पूरी आयु जिएँ। इंद्र, पूषा, गरुड़ और बृहस्पति हमारा कल्याण करें।",
+   "meaning_en": "O gods, may we hear what is good with our ears and see what is good with our eyes. With strong bodies, praising you, may we live our full span of life. May Indra, Pushan, Garuda and Brihaspati keep us well."
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ शान्तिः शान्तिः शान्तिः॥"
+   ],
+   "meaning": "ॐ, मन, जगत और दैवी बाधा, तीनों तरफ़ से शांति हो।",
+   "meaning_en": "Om. Peace within, peace around, peace from above."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ॐ नमस्ते गणपतये।",
+    "त्वमेव प्रत्यक्षं तत्त्वमसि।",
+    "त्वमेव केवलं कर्ताऽसि।",
+    "त्वमेव केवलं धर्ताऽसि।",
+    "त्वमेव केवलं हर्ताऽसि।",
+    "त्वमेव सर्वं खल्विदं ब्रह्मासि।",
+    "त्वं साक्षादात्माऽसि नित्यम्॥"
+   ],
+   "n": 1,
+   "meaning": "ॐ, गणपति को नमस्कार। आप ही प्रत्यक्ष तत्व हैं। आप ही सृष्टि करने वाले, पालने वाले और समेटने वाले हैं। यह सब कुछ सचमुच ब्रह्म है और वह आप ही हैं। आप साक्षात नित्य आत्मा हैं।",
+   "meaning_en": "Om, salutation to Ganapati. You alone are the truth we can see. You alone create, uphold and withdraw the world. All this is Brahman, and you are that. You are the eternal Self itself."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ऋतं वच्मि। सत्यं वच्मि॥"
+   ],
+   "n": 2,
+   "meaning": "मैं ठीक बात कहता हूँ, मैं सच कहता हूँ।",
+   "meaning_en": "I speak what is right. I speak what is true."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अव त्वं माम्। अव वक्तारम्।",
+    "अव श्रोतारम्। अव दातारम्।",
+    "अव धातारम्। अवानूचानमव शिष्यम्।",
+    "अव पश्चात्तात्। अव पुरस्तात्।",
+    "अवोत्तरात्तात्। अव दक्षिणात्तात्।",
+    "अव चोर्ध्वात्तात्। अवाधरात्तात्।",
+    "सर्वतो मां पाहि पाहि समन्तात्॥"
+   ],
+   "n": 3,
+   "meaning": "आप मेरी रक्षा करें। बोलने वाले, सुनने वाले, देने वाले, धारण करने वाले, गुरु और शिष्य की रक्षा करें। पीछे, आगे, उत्तर, दक्षिण, ऊपर और नीचे से रक्षा करें। हर तरफ़ से मुझे बचाएँ।",
+   "meaning_en": "Protect me. Protect the one who speaks, the one who listens, the giver, the one who holds this teaching, the teacher and the pupil. Protect from behind and in front, from north and south, above and below. Guard me on every side."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "त्वं वाङ्मयस्त्वं चिन्मयः।",
+    "त्वमानन्दमयस्त्वं ब्रह्ममयः।",
+    "त्वं सच्चिदानन्दाद्वितीयोऽसि।",
+    "त्वं प्रत्यक्षं ब्रह्मासि।",
+    "त्वं ज्ञानमयो विज्ञानमयोऽसि॥"
+   ],
+   "n": 4,
+   "meaning": "आप वाणी हैं, चेतना हैं, आनंद हैं, ब्रह्म हैं। आप सच्चिदानंद हैं, आपके जैसा दूसरा कोई नहीं। आप प्रत्यक्ष ब्रह्म हैं, ज्ञान और विज्ञान आप ही हैं।",
+   "meaning_en": "You are speech, you are consciousness, you are joy, you are Brahman. You are being, awareness and bliss without a second. You are Brahman before our eyes. You are knowledge and wisdom."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सर्वं जगदिदं त्वत्तो जायते।",
+    "सर्वं जगदिदं त्वत्तस्तिष्ठति।",
+    "सर्वं जगदिदं त्वयि लयमेष्यति।",
+    "सर्वं जगदिदं त्वयि प्रत्येति।",
+    "त्वं भूमिरापोऽनलोऽनिलो नभः।",
+    "त्वं चत्वारि वाक्पदानि॥"
+   ],
+   "n": 5,
+   "meaning": "यह सारा जगत आपसे पैदा होता है, आपसे टिका है, आप में लीन होता है और आप में ही दिखता है। आप धरती, जल, अग्नि, वायु और आकाश हैं। वाणी के चारों रूप आप ही हैं।",
+   "meaning_en": "The whole world is born from you, stands because of you, dissolves into you and appears in you. You are earth, water, fire, air and sky. You are the four levels of speech."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "त्वं गुणत्रयातीतः।",
+    "त्वमवस्थात्रयातीतः।",
+    "त्वं देहत्रयातीतः।",
+    "त्वं कालत्रयातीतः।",
+    "त्वं मूलाधारस्थितोऽसि नित्यम्।",
+    "त्वं शक्तित्रयात्मकः।",
+    "त्वां योगिनो ध्यायन्ति नित्यम्।",
+    "त्वं ब्रह्मा त्वं विष्णुस्त्वं रुद्रस्त्वमिन्द्रस्त्वमग्निस्त्वं",
+    "वायुस्त्वं सूर्यस्त्वं चन्द्रमास्त्वं ब्रह्म भूर्भुवः स्वरोम्॥"
+   ],
+   "n": 6,
+   "meaning": "आप तीन गुणों, तीन अवस्थाओं, तीन शरीरों और तीन कालों से परे हैं। आप मूलाधार में सदा रहते हैं। इच्छा, ज्ञान और क्रिया की शक्ति आप हैं। योगी सदा आपका ध्यान करते हैं। ब्रह्मा, विष्णु, रुद्र, इंद्र, अग्नि, वायु, सूर्य, चंद्रमा और ब्रह्म, सब आप ही हैं।",
+   "meaning_en": "You are beyond the three gunas, the three states, the three bodies and the three times. You dwell always in the Muladhar. You are the three powers. Yogis meditate on you always. You are Brahma, Vishnu, Rudra, Indra, Agni, Vayu, Surya, the Moon and Brahman, all the worlds and Om."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "गणादिं पूर्वमुच्चार्य वर्णादींस्तदनन्तरम्।",
+    "अनुस्वारः परतरः। अर्धेन्दुलसितम्।",
+    "तारेण ऋद्धम्। एतत्तव मनुस्वरूपम्।",
+    "गकारः पूर्वरूपम्। अकारो मध्यमरूपम्।",
+    "अनुस्वारश्चान्त्यरूपम्। बिन्दुरुत्तररूपम्।",
+    "नादः सन्धानम्। संहिता सन्धिः।",
+    "सैषा गणेशविद्या। गणक ऋषिः।",
+    "निचृद्गायत्री छन्दः।",
+    "गणपतिर्देवता। ॐ गं गणपतये नमः॥"
+   ],
+   "n": 7,
+   "meaning": "पहले ‘ग’, फिर ‘अ’, फिर अर्धचंद्र वाला अनुस्वार, और ॐ के साथ, यह आपके मंत्र ‘गं’ का रूप है। यही गणेश विद्या है। इसके ऋषि गणक, छंद निचृद् गायत्री और देवता गणपति हैं। ॐ गं गणपतये नमः।",
+   "meaning_en": "First the sound G, then A, then the nasal marked with the half moon, joined with Om: this is the form of your mantra Gam. This is the knowledge of Ganesh. Its seer is Ganaka, its metre Nichrid Gayatri, its deity Ganapati. Om Gam Ganapataye Namah."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एकदन्ताय विद्महे वक्रतुण्डाय धीमहि।",
+    "तन्नो दन्तिः प्रचोदयात्॥"
+   ],
+   "n": 8,
+   "meaning": "हम एकदंत को जानें, वक्रतुंड का ध्यान करें। वे दंती हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know Ekadanta, may we meditate on Vakratunda. May the tusked Lord guide our minds."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एकदन्तं चतुर्हस्तं पाशमङ्कुशधारिणम्।",
+    "रदं च वरदं हस्तैर्बिभ्राणं मूषकध्वजम्।",
+    "रक्तं लम्बोदरं शूर्पकर्णकं रक्तवाससम्।",
+    "रक्तगन्धानुलिप्ताङ्गं रक्तपुष्पैः सुपूजितम्।",
+    "भक्तानुकम्पिनं देवं जगत्कारणमच्युतम्।",
+    "आविर्भूतं च सृष्ट्यादौ प्रकृतेः पुरुषात्परम्।",
+    "एवं ध्यायति यो नित्यं स योगी योगिनां वरः॥"
+   ],
+   "n": 9,
+   "meaning": "एक दाँत और चार हाथ वाले, पाश, अंकुश, दाँत और वरदान की मुद्रा धारण करने वाले, जिनकी ध्वजा पर मूषक है, लाल रंग, बड़ा पेट, सूप जैसे कान, लाल वस्त्र, लाल चंदन और लाल फूलों से पूजित, भक्तों पर दया करने वाले, जगत के कारण। जो इनका ऐसा ध्यान रोज़ करता है, वह योगियों में श्रेष्ठ है।",
+   "meaning_en": "One tusk, four hands holding noose, goad, tusk and the gesture of giving, a mouse on his flag; red in colour, big-bellied, with ears like winnowing fans, dressed in red, smeared with red sandal and worshipped with red flowers; kind to devotees, cause of the world, unfailing, present at the start of creation, beyond nature and spirit. One who meditates on him so each day is the best of yogis."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नमो व्रातपतये। नमो गणपतये। नमः प्रमथपतये। नमस्तेऽस्तु लम्बोदरायैकदन्ताय विघ्ननाशिने शिवसुताय वरदमूर्तये नमः॥"
+   ],
+   "n": 10,
+   "meaning": "व्रातपति को, गणपति को, प्रमथपति को नमस्कार। लंबोदर, एकदंत, विघ्न मिटाने वाले, शिवपुत्र, वरदमूर्ति को नमस्कार।",
+   "meaning_en": "Salutation to the lord of hosts, to Ganapati, to the leader of Shiv's attendants. Salutation to the big-bellied, one-tusked remover of obstacles, son of Shiv, the giver of boons."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एतदथर्वशीर्षं योऽधीते।",
+    "स ब्रह्मभूयाय कल्पते।",
+    "स सर्वविघ्नैर्न बाध्यते।",
+    "स सर्वत्र सुखमेधते।",
+    "स पञ्चमहापापात् प्रमुच्यते।",
+    "सायमधीयानो दिवसकृतं पापं नाशयति।",
+    "प्रातरधीयानो रात्रिकृतं पापं नाशयति।",
+    "सायं प्रातः प्रयुञ्जानः पापोऽपापो भवति।",
+    "सर्वत्राधीयानोऽपविघ्नो भवति।",
+    "धर्मार्थकाममोक्षं च विन्दति।",
+    "इदमथर्वशीर्षमशिष्याय न देयम्।",
+    "यो यदि मोहाद्दास्यति। स पापीयान् भवति।",
+    "सहस्रावर्तनाद्यं यं काममधीते।",
+    "तं तमनेन साधयेत्॥"
+   ],
+   "n": 11,
+   "meaning": "जो यह अथर्वशीर्ष पढ़ता है वह ब्रह्म को पाने योग्य होता है, विघ्नों से नहीं रुकता और सब जगह सुख पाता है। शाम का पाठ दिन के और सुबह का पाठ रात के पाप मिटाता है। उसे धर्म, अर्थ, काम और मोक्ष मिलते हैं। यह उसे न सिखाएँ जिसे श्रद्धा न हो; जो लालच में देता है वह पाप का भागी होता है। हज़ार बार पाठ से जो चाहें वह पूरा होता है।",
+   "meaning_en": "One who studies this Atharvashirsha becomes fit for Brahman, is not stopped by any obstacle and finds happiness everywhere. Reciting it in the evening clears the wrongs of the day, and in the morning those of the night. It brings dharma, wealth, desire and liberation. It should not be given to one who is not a sincere pupil; one who gives it away out of greed earns sin. A thousand recitations fulfil whatever is wished."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अनेन गणपतिमभिषिञ्चति। स वाग्मी भवति।",
+    "चतुर्थ्यामनश्नन् जपति स विद्यावान् भवति।",
+    "इत्यथर्वणवाक्यम्।",
+    "ब्रह्माद्यावरणं विद्यान्न बिभेति कदाचनेति॥"
+   ],
+   "n": 12,
+   "meaning": "जो इससे गणपति का अभिषेक करता है वह अच्छा बोलने वाला बनता है। जो चतुर्थी को उपवास रखकर जपता है वह विद्वान होता है। यह अथर्वण ऋषि का वचन है। जो ब्रह्म के आवरण को जान लेता है वह कभी नहीं डरता।",
+   "meaning_en": "One who bathes Ganapati while chanting this becomes a good speaker. One who fasts on Chaturthi and chants it gains learning. So says Atharvan. One who knows the veil over Brahman never fears."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "यो दूर्वाङ्कुरैर्यजति स वैश्रवणोपमो भवति।",
+    "यो लाजैर्यजति स यशोवान् भवति। स मेधावान् भवति।",
+    "यो मोदकसहस्रेण यजति स वाञ्छितफलमवाप्नोति।",
+    "यः साज्यसमिद्भिर्यजति स सर्वं लभते स सर्वं लभते॥"
+   ],
+   "n": 13,
+   "meaning": "जो दूर्वा से पूजा करता है वह कुबेर जैसा धनी होता है। जो लाजा (खील) से पूजा करता है उसे यश और बुद्धि मिलती है। जो हज़ार मोदक चढ़ाता है उसे मनचाहा फल मिलता है। जो घी और समिधा से हवन करता है उसे सब कुछ मिलता है।",
+   "meaning_en": "One who worships with durva grass becomes rich like Kuber. One who worships with puffed rice gains fame and a sharp mind. One who offers a thousand modaks receives the wished-for fruit. One who offers ghee and sacred wood in the fire receives everything."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अष्टौ ब्राह्मणान् सम्यग् ग्राहयित्वा सूर्यवर्चस्वी भवति।",
+    "सूर्यग्रहे महानद्यां प्रतिमासन्निधौ वा जप्त्वा सिद्धमन्त्रो भवति।",
+    "महाविघ्नात् प्रमुच्यते। महादोषात् प्रमुच्यते।",
+    "महाप्रत्यवायात् प्रमुच्यते।",
+    "स सर्वविद्भवति स सर्वविद्भवति।",
+    "य एवं वेद। इत्युपनिषत्॥"
+   ],
+   "n": 14,
+   "meaning": "जो आठ ब्राह्मणों को यह ठीक से सिखाता है वह सूर्य जैसा तेजस्वी होता है। सूर्यग्रहण में बड़ी नदी के किनारे या मूर्ति के पास जपने से मंत्र सिद्ध होता है। वह बड़े विघ्न, दोष और हानि से छूट जाता है और सब कुछ जानने वाला बनता है। यही उपनिषद है।",
+   "meaning_en": "One who teaches it well to eight Brahmins shines like the sun. Chanted at a solar eclipse by a great river or near the image, the mantra bears fruit. He is freed from great obstacles, great faults and great harm, and comes to know all. This is the Upanishad."
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ शान्तिः शान्तिः शान्तिः॥"
+   ],
+   "meaning": "ॐ, मन, जगत और दैवी बाधा, तीनों तरफ़ से शांति हो।",
+   "meaning_en": "Om. Peace within, peace around, peace from above."
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ भद्रं कर्णेभिः शृणुयाम देवाः।",
+    "भद्रं पश्येमाक्षभिर्यजत्राः।",
+    "स्थिरैरङ्गैस्तुष्टुवां सस्तनूभिः।",
+    "व्यशेम देवहितं यदायुः।",
+    "स्वस्ति न इन्द्रो वृद्धश्रवाः।",
+    "स्वस्ति नः पूषा विश्ववेदाः।",
+    "स्वस्ति नस्तार्क्ष्यो अरिष्टनेमिः।",
+    "स्वस्ति नो बृहस्पतिर्दधातु॥"
+   ],
+   "label": "शान्ति पाठः",
+   "meaning": "हे देवताओं, हम कानों से शुभ सुनें और आँखों से शुभ देखें। मज़बूत शरीर से आपकी स्तुति करते हुए पूरी आयु जिएँ। इंद्र, पूषा, गरुड़ और बृहस्पति हमारा कल्याण करें।",
+   "meaning_en": "O gods, may we hear what is good with our ears and see what is good with our eyes. With strong bodies, praising you, may we live our full span of life. May Indra, Pushan, Garuda and Brihaspati keep us well."
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ शान्तिः शान्तिः शान्तिः॥"
+   ],
+   "meaning": "ॐ, मन, जगत और दैवी बाधा, तीनों तरफ़ से शांति हो।",
+   "meaning_en": "Om. Peace within, peace around, peace from above."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/sri-ganapathi-atharva-seershopanishat-in-sanskrit/"
+  },
+  {
+   "name": "Drik Panchang",
+   "url": "https://www.drikpanchang.com/lyrics/stotram/lord-ganesha/ganapati-atharvashirsha-stotram.html"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%97%E0%A4%A3%E0%A5%87%E0%A4%B6%E0%A4%BE%E0%A4%A5%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B6%E0%A5%80%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%AE%E0%A5%8D"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Vedic accent marks are left out for easy reading. \"ब्रह्माद्यावरणं\" (Stotra Nidhi) is printed \"ब्रह्माद्याचरणं\" on Drik Panchang and Wikisource. \"सर्वत्राधीयानोऽपविघ्नो भवति\" is missing on Drik Panchang, which adds \"महापापात् प्रमुच्यते\". The nasal in \"तुष्टुवां सस्तनूभिः\" is chanted \"तुष्टुवाग्ं\"."
+}

@@ -1,0 +1,123 @@
+{
+ "id": "kshama-prarthana",
+ "kind": "stotra",
+ "god": "durga",
+ "title": "क्षमा प्रार्थना",
+ "title_en": "Kshama Prarthana",
+ "alt": [
+  "aparadha sahasrani",
+  "kshama prarthna",
+  "aparadh sahasrani kriyante"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "पूजा या पाठ के अंत में माँ से भूल चूक की माफ़ी माँगने के आठ सरल श्लोक।",
+ "about_en": "Eight simple verses that ask the Mother's pardon at the end of puja for anything left out or done wrong.",
+ "when": "हर पूजा और सप्तशती पाठ के अंत में",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अपराधसहस्राणि क्रियन्तेऽहर्निशं मया ।",
+    "दासोऽयमिति मां मत्वा क्षमस्व परमेश्वरि ॥"
+   ],
+   "n": 1,
+   "meaning": "हे परमेश्वरी, मुझसे दिन रात हज़ारों भूलें होती हैं। यह मेरा दास है, ऐसा मानकर मुझे क्षमा कीजिए।",
+   "meaning_en": "O highest Goddess, day and night I make thousands of mistakes. Think of me as your servant and forgive me."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आवाहनं न जानामि न जानामि विसर्जनम् ।",
+    "पूजां चैव न जानामि क्षम्यतां परमेश्वरि ॥"
+   ],
+   "n": 2,
+   "meaning": "मुझे न बुलाना आता है, न विदा करना आता है, न पूजा की विधि आती है। हे परमेश्वरी, मुझे क्षमा कीजिए।",
+   "meaning_en": "I do not know how to invite you, nor how to bid you farewell, nor how to worship you. Forgive me, O highest Goddess."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "मन्त्रहीनं क्रियाहीनं भक्तिहीनं सुरेश्वरि ।",
+    "यत्पूजितं मया देवि परिपूर्णं तदस्तु मे ॥"
+   ],
+   "n": 3,
+   "meaning": "हे देवताओं की स्वामिनी, मेरी पूजा में मंत्र की कमी रही हो, विधि की कमी रही हो, भक्ति की कमी रही हो, तो भी आप उसे पूरा मान लीजिए।",
+   "meaning_en": "O queen of the gods, my worship may lack the right words, the right acts or enough devotion. Please let it be complete."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अपराधशतं कृत्वा जगदम्बेति चोच्चरेत् ।",
+    "यां गतिं समवाप्नोति न तां ब्रह्मादयः सुराः ॥"
+   ],
+   "n": 4,
+   "meaning": "सैकड़ों भूलें करके भी जो एक बार जगदंबा पुकार ले, उसे वह गति मिलती है जो ब्रह्मा आदि देवताओं को भी नहीं मिलती।",
+   "meaning_en": "Even after a hundred mistakes, one who calls out \"Mother of the world\" reaches a place that even Brahma and the gods do not."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सापराधोऽस्मि शरणं प्राप्तस्त्वां जगदम्बिके ।",
+    "इदानीमनुकम्प्योऽहं यथेच्छसि तथा कुरु ॥"
+   ],
+   "n": 5,
+   "meaning": "हे जगदंबा, मैं दोषी हूँ और आपकी शरण में आया हूँ। अब मैं आपकी दया का पात्र हूँ, जैसा आप चाहें वैसा कीजिए।",
+   "meaning_en": "O Mother of the world, I am at fault and I have come to you for shelter. Now I need your mercy. Do as you wish."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अज्ञानाद्विस्मृतेर्भ्रान्त्या यन्न्यूनमधिकं कृतम् ।",
+    "तत्सर्वं क्षम्यतां देवि प्रसीद परमेश्वरि ॥"
+   ],
+   "n": 6,
+   "meaning": "अनजाने में, भूल से या भटकने से मुझसे जो कम या ज़्यादा हो गया, हे देवी, वह सब क्षमा कीजिए और प्रसन्न होइए।",
+   "meaning_en": "Whatever I did too little or too much, by ignorance, forgetting or confusion, forgive it all, O Goddess, and be pleased."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कामेश्वरि जगन्मातः सच्चिदानन्दविग्रहे ।",
+    "गृहाणार्चामिमां प्रीत्या प्रसीद परमेश्वरि ॥"
+   ],
+   "n": 7,
+   "meaning": "हे कामेश्वरी, हे जगत की माता, आप सत्य, चेतना और आनंद का रूप हैं। प्रेम से मेरी यह पूजा स्वीकार कीजिए और प्रसन्न होइए।",
+   "meaning_en": "O Kameshwari, mother of the world, whose form is truth, awareness and bliss, accept this worship with love and be pleased."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "गुह्यातिगुह्यगोप्त्री त्वं गृहाणास्मत्कृतं जपम् ।",
+    "सिद्धिर्भवतु मे देवि त्वत्प्रसादात्सुरेश्वरि ॥"
+   ],
+   "n": 8,
+   "meaning": "हे देवी, आप गुप्त से गुप्त बातों की रक्षा करने वाली हैं। मेरा किया हुआ जप स्वीकार कीजिए। आपकी कृपा से मुझे सफलता मिले।",
+   "meaning_en": "O Goddess, guardian of the deepest secrets, accept the prayer I have said. By your grace may I have success."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "॥ श्रीदुर्गार्पणमस्तु ॥"
+   ],
+   "meaning": "यह सब श्री दुर्गा माता को अर्पण हो।",
+   "meaning_en": "May all this be an offering to Mother Durga."
+  }
+ ],
+ "sources": [
+  {
+   "name": "संस्कृत विकिस्रोतः (sa.wikisource.org)",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%AE%E0%A4%BE%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%A8%E0%A4%BE"
+  },
+  {
+   "name": "स्तोत्रनिधि (stotranidhi.com)",
+   "url": "https://stotranidhi.com/hi/durga-saptasati-aparadha-kshamapana-stotram-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "The eight-verse form printed with the Durga Saptashati in north India. The southern form has two more verses and slightly different words in verse 6 (विपरीतं च)."
+}

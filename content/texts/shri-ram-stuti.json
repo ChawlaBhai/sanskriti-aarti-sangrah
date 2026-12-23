@@ -1,0 +1,107 @@
+{
+ "id": "shri-ram-stuti",
+ "kind": "stotra",
+ "god": "ram",
+ "also": [
+  "sita",
+  "hanuman"
+ ],
+ "title": "श्री राम स्तुति",
+ "title_en": "Shri Ram Stuti (Shri Ramchandra Kripalu Bhajman)",
+ "alt": [
+  "shri ramchandra kripalu bhajman",
+  "ram stuti",
+  "ramachandra kripalu",
+  "ram aarti"
+ ],
+ "lang": "awa",
+ "author": "गोस्वामी तुलसीदास",
+ "rank": 1,
+ "about": "तुलसीदास जी की यह स्तुति श्री राम के सुंदर रूप और दया का वर्णन करती है। आरती और रामचरितमानस पाठ के साथ घर-घर में गाई जाती है।",
+ "about_en": "Tulsidas describes the beauty and mercy of Shri Ram. Sung in homes with the aarti and with readings of the Ramcharitmanas.",
+ "when": "रोज़ की आरती में, रामनवमी और मानस पाठ के बाद",
+ "days": [],
+ "festivals": [
+  "ram-navami",
+  "diwali",
+  "vivah-panchami"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "श्री रामचन्द्र कृपालु भजु मन हरण भवभय दारुणं।",
+    "नव कंज लोचन कंज मुख, कर कंज पद कंजारुणं॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कन्दर्प अगणित अमित छवि नव नील नीरद सुन्दरं।",
+    "पट पीत मानहुँ तड़ित रुचि शुचि नौमि जनक सुतावरं॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भजु दीनबन्धु दिनेश दानव दैत्य वंश निकन्दनं।",
+    "रघुनन्द आनन्द कन्द कोशल चन्द दशरथ नन्दनं॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "शिर मुकुट कुंडल तिलक चारु उदारु अंग विभूषणं।",
+    "आजानु भुज शर चाप धर संग्राम जित खरदूषणं॥"
+   ],
+   "n": 4
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "इति वदति तुलसीदास शंकर शेष मुनि मन रंजनं।",
+    "मम हृदय कंज निवास कुरु कामादि खल दल गंजनं॥"
+   ],
+   "n": 5
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "मन जाहि राच्यो मिलहि सो वर सहज सुन्दर सांवरो।",
+    "करुणा निधान सुजान शील स्नेह जानत रावरो॥"
+   ],
+   "n": 6
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एहि भांति गौरी असीस सुनि सिय सहित हिय हरषीं अली।",
+    "तुलसी भवानिहि पूजि पुनि-पुनि मुदित मन मन्दिर चली॥"
+   ],
+   "n": 7
+  },
+  {
+   "type": "sortha",
+   "label": "सोरठा",
+   "lines": [
+    "जानि गौरि अनुकूल सिय हिय हरषु न जाइ कहि।",
+    "मंजुल मंगल मूल बाम अंग फरकन लगे॥"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/aarti/shri-ram-stuti"
+  },
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/shri-ram-stuti-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Verses 1 to 5 are from the Vinay Patrika; the last two and the sortha are from the Balkand of the Ramcharitmanas, as commonly sung. \"भवभय दारुणं\" and \"हरषीं/हरषित\" vary between pages."
+}

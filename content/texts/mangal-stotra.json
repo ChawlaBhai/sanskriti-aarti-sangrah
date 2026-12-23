@@ -1,0 +1,85 @@
+{
+ "id": "mangal-stotra",
+ "kind": "stotra",
+ "god": "mangal",
+ "also": [],
+ "title": "श्री मङ्गल स्तोत्रम् (अङ्गारक स्तोत्रम्)",
+ "title_en": "Mangal Stotra (Angarak Stotra)",
+ "alt": [
+  "angaraka stotram",
+  "angarakah shaktidharo"
+ ],
+ "lang": "sa",
+ "author": "स्कन्द पुराण",
+ "rank": 2,
+ "about": "मंगलदेव के इक्कीस नामों का छोटा स्तोत्र। कर्ज़ और परेशानी दूर होने की प्रार्थना है।",
+ "about_en": "A short hymn of the names of Mangal Dev, praying for relief from debt and trouble.",
+ "when": "मंगलवार की सुबह",
+ "days": [
+  2
+ ],
+ "festivals": [],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अङ्गारकः शक्तिधरो लोहिताङ्गो धरासुतः।",
+    "कुमारो मङ्गलो भौमो महाकायो धनप्रदः॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ऋणहर्ता दृष्टिकर्ता रोगकृद्रोगनाशनः।",
+    "विद्युत्प्रभो व्रणकरः कामदो धनहृत् कुजः॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सामगानप्रियो रक्तवस्त्रो रक्तायतेक्षणः।",
+    "लोहितो रक्तवर्णश्च सर्वकर्मावरोधकः॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रक्तमाल्यधरो हेमकुण्डली ग्रहनायकः।",
+    "नामान्येतानि भौमस्य यः पठेत्सततं नरः॥"
+   ],
+   "n": 4
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ऋणं तस्य च दौर्भाग्यं दारिद्र्यं च विनश्यति।",
+    "धनं प्राप्नोति विपुलं स्त्रियं चैव मनोरमाम्॥"
+   ],
+   "n": 5
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वंशोद्योतकरं पुत्रं लभते नात्र संशयः।",
+    "योऽर्चयेदह्नि भौमस्य मङ्गलं बहुपुष्पकैः।",
+    "सर्वा नश्यति पीडा च तस्य ग्रहकृता ध्रुवम्॥"
+   ],
+   "n": 6
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/sri-angaraka-mangal-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%85%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%BE%E0%A4%B0%E0%A4%95%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Wikisource reads \"सर्वकर्मावबोधकः\" for \"सर्वकर्मावरोधकः\" and also gives a viniyog."
+}

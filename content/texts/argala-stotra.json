@@ -1,0 +1,311 @@
+{
+ "id": "argala-stotra",
+ "kind": "stotra",
+ "god": "durga",
+ "title": "अर्गला स्तोत्रम्",
+ "title_en": "Argala Stotra",
+ "alt": [
+  "argala stotram",
+  "rupam dehi jayam dehi",
+  "jayanti mangala kali",
+  "jayanti mangala kali bhadrakali kapalini"
+ ],
+ "lang": "sa",
+ "author": "मार्कण्डेय ऋषि",
+ "rank": 1,
+ "about": "हर श्लोक के अंत में माँ से रूप, जय और यश माँगा जाता है। यह दुर्गा सप्तशती के पाठ से पहले पढ़ा जाता है।",
+ "about_en": "Each verse ends by asking the Mother for grace of form, victory and good name. It is read before the Durga Saptashati.",
+ "when": "नवरात्रि में रोज़, देवी कवच के बाद",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "sections": [
+  {
+   "type": "para",
+   "label": "विनियोग",
+   "lines": [
+    "ॐ अस्य श्रीअर्गलास्तोत्रमन्त्रस्य विष्णुर्ऋषिः, अनुष्टुप् छन्दः,",
+    "श्रीमहालक्ष्मीर्देवता, श्रीजगदम्बाप्रीतये सप्तशतीपाठाङ्गत्वेन जपे विनियोगः ॥"
+   ]
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ नमश्चण्डिकायै ॥"
+   ],
+   "meaning": "ॐ, चंडिका माता को प्रणाम।",
+   "meaning_en": "Om, salutations to Mother Chandika."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "मार्कण्डेय उवाच",
+    "ॐ जयन्ती मङ्गला काली भद्रकाली कपालिनी ।",
+    "दुर्गा क्षमा शिवा धात्री स्वाहा स्वधा नमोऽस्तु ते ॥"
+   ],
+   "n": 1,
+   "meaning": "मार्कण्डेय जी बोले: सबको जीतने वाली जयंती, मंगला, काली, भद्रकाली, खप्पर वाली, दुर्गा, क्षमा करने वाली, कल्याण करने वाली, सबको धारण करने वाली, स्वाहा और स्वधा, हे माँ, इन सब नामों से आपको प्रणाम।",
+   "meaning_en": "Markandeya said: Jayanti who conquers all, Mangala, Kali, Bhadrakali, Kapalini, Durga, the forgiving one, the kind one, the one who holds all, Svaha and Svadha: O Mother, by all these names I bow to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "जय त्वं देवि चामुण्डे जय भूतार्तिहारिणि ।",
+    "जय सर्वगते देवि कालरात्रि नमोऽस्तु ते ॥"
+   ],
+   "n": 2,
+   "meaning": "हे देवी चामुंडा, आपकी जय हो। सब प्राणियों का दुख हरने वाली, आपकी जय हो। सब जगह बसने वाली देवी, आपकी जय हो। हे कालरात्रि, आपको प्रणाम।",
+   "meaning_en": "Victory to you, Goddess Chamunda. Victory to you who remove the pain of all beings. Victory to you who are everywhere. O Kalaratri, I bow to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "मधुकैटभविद्राविविधातृवरदे नमः ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 3,
+   "meaning": "मधु और कैटभ को मिटाने वाली, ब्रह्माजी को वर देने वाली माँ, आपको प्रणाम। मुझे अच्छा रूप दीजिए, जीत दीजिए, यश दीजिए और मेरे मन के बैरियों को मिटाइए।",
+   "meaning_en": "You routed Madhu and Kaitabh and gave a boon to Brahma. I bow to you. Give me grace of form, give me victory, give me good name, and destroy the enemies, within and without."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "महिषासुरनिर्णाशि भक्तानां सुखदे नमः ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 4,
+   "meaning": "महिषासुर का नाश करने वाली, भक्तों को सुख देने वाली माँ, आपको प्रणाम। मुझे रूप, जीत और यश दीजिए, बैरियों को मिटाइए।",
+   "meaning_en": "You destroyed Mahishasur and give joy to your devotees. I bow to you. Give me form, victory and good name, and destroy my enemies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रक्तबीजवधे देवि चण्डमुण्डविनाशिनि ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 5,
+   "meaning": "रक्तबीज को मारने वाली, चंड और मुंड का नाश करने वाली देवी, मुझे रूप, जीत और यश दीजिए, बैरियों को मिटाइए।",
+   "meaning_en": "You killed Raktabij and destroyed Chand and Mund. Give me form, victory and good name, and destroy my enemies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "शुम्भस्यैव निशुम्भस्य धूम्राक्षस्य च मर्दिनि ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 6,
+   "meaning": "शुंभ, निशुंभ और धूम्राक्ष को कुचलने वाली माँ, मुझे रूप, जीत और यश दीजिए, बैरियों को मिटाइए।",
+   "meaning_en": "You crushed Shumbh, Nishumbh and Dhumraksh. Give me form, victory and good name, and destroy my enemies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वन्दिताङ्घ्रियुगे देवि सर्वसौभाग्यदायिनि ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 7,
+   "meaning": "जिनके दोनों चरणों की सब वंदना करते हैं, जो हर सौभाग्य देती हैं, वे देवी मुझे रूप, जीत और यश दें, बैरियों को मिटाएँ।",
+   "meaning_en": "Everyone bows at your two feet and you give every good fortune. Give me form, victory and good name, and destroy my enemies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अचिन्त्यरूपचरिते सर्वशत्रुविनाशिनि ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 8,
+   "meaning": "आपका रूप और आपके काम सोच से परे हैं, आप सब शत्रुओं का नाश करती हैं। मुझे रूप, जीत और यश दीजिए, बैरियों को मिटाइए।",
+   "meaning_en": "Your form and deeds are beyond thought, and you destroy every foe. Give me form, victory and good name, and destroy my enemies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नतेभ्यः सर्वदा भक्त्या चण्डिके दुरितापहे ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 9,
+   "meaning": "हे पाप हरने वाली चंडिका, जो सदा भक्ति से आपके आगे झुकते हैं, उन्हें रूप, जीत और यश दीजिए, उनके बैरियों को मिटाइए।",
+   "meaning_en": "O Chandika, remover of sin, to those who always bow to you with love give form, victory and good name, and destroy their enemies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "स्तुवद्भ्यो भक्तिपूर्वं त्वां चण्डिके व्याधिनाशिनि ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 10,
+   "meaning": "हे रोग मिटाने वाली चंडिका, जो भक्ति से आपकी स्तुति करते हैं, उन्हें रूप, जीत और यश दीजिए, उनके बैरियों को मिटाइए।",
+   "meaning_en": "O Chandika, healer of illness, to those who praise you with devotion give form, victory and good name, and destroy their enemies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "चण्डिके सततं ये त्वामर्चयन्तीह भक्तितः ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 11,
+   "meaning": "हे चंडिका, जो यहाँ सदा भक्ति से आपकी पूजा करते हैं, उन्हें रूप, जीत और यश दीजिए, उनके बैरियों को मिटाइए।",
+   "meaning_en": "O Chandika, to those who always worship you here with devotion give form, victory and good name, and destroy their enemies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "देहि सौभाग्यमारोग्यं देहि मे परमं सुखम् ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 12,
+   "meaning": "मुझे सौभाग्य दीजिए, अच्छी सेहत दीजिए, सबसे बड़ा सुख दीजिए। रूप, जीत और यश दीजिए, बैरियों को मिटाइए।",
+   "meaning_en": "Give me good fortune, give me health, give me the highest happiness. Give me form, victory and good name, and destroy my enemies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "विधेहि द्विषतां नाशं विधेहि बलमुच्चकैः ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 13,
+   "meaning": "जो मुझसे बैर रखते हैं उनका नाश कीजिए, मुझे खूब बल दीजिए। रूप, जीत और यश दीजिए, बैरियों को मिटाइए।",
+   "meaning_en": "End those who hate me and give me great strength. Give me form, victory and good name, and destroy my enemies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "विधेहि देवि कल्याणं विधेहि परमां श्रियम् ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 14,
+   "meaning": "हे देवी, मेरा भला कीजिए, मुझे सबसे अच्छी संपत्ति दीजिए। रूप, जीत और यश दीजिए, बैरियों को मिटाइए।",
+   "meaning_en": "O Goddess, bring me well-being and the best of wealth. Give me form, victory and good name, and destroy my enemies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सुरासुरशिरोरत्ननिघृष्टचरणेऽम्बिके ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 15,
+   "meaning": "हे अंबिका, देवता और असुर दोनों अपने मुकुट के रत्न आपके चरणों पर रगड़ते हैं। मुझे रूप, जीत और यश दीजिए, बैरियों को मिटाइए।",
+   "meaning_en": "O Ambika, gods and demons alike bow until their crown jewels touch your feet. Give me form, victory and good name, and destroy my enemies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "विद्यावन्तं यशस्वन्तं लक्ष्मीवन्तं जनं कुरु ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 16,
+   "meaning": "अपने इस भक्त को विद्या वाला, यश वाला और धन वाला बनाइए। रूप, जीत और यश दीजिए, बैरियों को मिटाइए।",
+   "meaning_en": "Make your devotee learned, well known and prosperous. Give me form, victory and good name, and destroy my enemies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "प्रचण्डदैत्यदर्पघ्ने चण्डिके प्रणताय मे ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 17,
+   "meaning": "भयानक दैत्यों का घमंड तोड़ने वाली चंडिका, मैं आपके आगे झुका हूँ। मुझे रूप, जीत और यश दीजिए, बैरियों को मिटाइए।",
+   "meaning_en": "O Chandika who breaks the pride of fierce demons, I bow before you. Give me form, victory and good name, and destroy my enemies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "चतुर्भुजे चतुर्वक्त्रसंस्तुते परमेश्वरि ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 18,
+   "meaning": "चार भुजाओं वाली, चार मुख वाले ब्रह्माजी जिनकी स्तुति करते हैं, हे परमेश्वरी, मुझे रूप, जीत और यश दीजिए, बैरियों को मिटाइए।",
+   "meaning_en": "Four-armed one, praised by four-faced Brahma, highest Goddess, give me form, victory and good name, and destroy my enemies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कृष्णेन संस्तुते देवि शश्वद्भक्त्या सदाम्बिके ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 19,
+   "meaning": "हे देवी अंबिका, भगवान विष्णु भक्ति से सदा आपकी स्तुति करते हैं। मुझे रूप, जीत और यश दीजिए, बैरियों को मिटाइए।",
+   "meaning_en": "O Goddess Ambika, Vishnu praises you always with devotion. Give me form, victory and good name, and destroy my enemies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "हिमाचलसुतानाथसंस्तुते परमेश्वरि ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 20,
+   "meaning": "हिमालय की बेटी के पति शिवजी जिनकी स्तुति करते हैं, हे परमेश्वरी, मुझे रूप, जीत और यश दीजिए, बैरियों को मिटाइए।",
+   "meaning_en": "O highest Goddess, praised by Shiv, the lord of Himalaya's daughter, give me form, victory and good name, and destroy my enemies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "इन्द्राणीपतिसद्भावपूजिते परमेश्वरि ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 21,
+   "meaning": "इंद्राणी के पति इंद्र सच्चे मन से जिनकी पूजा करते हैं, हे परमेश्वरी, मुझे रूप, जीत और यश दीजिए, बैरियों को मिटाइए।",
+   "meaning_en": "O highest Goddess, worshipped with a true heart by Indra, give me form, victory and good name, and destroy my enemies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "देवि प्रचण्डदोर्दण्डदैत्यदर्पविनाशिनि ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 22,
+   "meaning": "अपनी प्रचंड भुजाओं से दैत्यों का घमंड मिटाने वाली देवी, मुझे रूप, जीत और यश दीजिए, बैरियों को मिटाइए।",
+   "meaning_en": "O Goddess whose mighty arms end the pride of demons, give me form, victory and good name, and destroy my enemies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "देवि भक्तजनोद्दामदत्तानन्दोदयेऽम्बिके ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "n": 23,
+   "meaning": "अपने भक्तों को अपार आनंद देने वाली देवी अंबिका, मुझे रूप, जीत और यश दीजिए, बैरियों को मिटाइए।",
+   "meaning_en": "O Goddess Ambika who gives your devotees boundless joy, give me form, victory and good name, and destroy my enemies."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पत्नीं मनोरमां देहि मनोवृत्तानुसारिणीम् ।",
+    "तारिणीं दुर्गसंसारसागरस्य कुलोद्भवाम् ॥"
+   ],
+   "n": 24,
+   "meaning": "मुझे मन को भाने वाली जीवनसाथी दीजिए, जो मेरे मन के साथ चले, अच्छे कुल की हो और इस कठिन संसार सागर से पार ले जाने में साथ दे।",
+   "meaning_en": "Give me a loving partner in life, one in heart with me, from a good family, who helps me cross the hard ocean of this world."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "इदं स्तोत्रं पठित्वा तु महास्तोत्रं पठेन्नरः ।",
+    "स तु सप्तशतीसंख्यावरमाप्नोति सम्पदाम् ॥"
+   ],
+   "n": 25,
+   "meaning": "इस स्तोत्र को पढ़कर ही मनुष्य महास्तोत्र यानी दुर्गा सप्तशती का पाठ करे। ऐसा करने वाला सप्तशती के जप जितना श्रेष्ठ फल और संपत्ति पाता है।",
+   "meaning_en": "One should read this hymn first and then the great hymn, the Durga Saptashati. Such a person gains the full reward of the Saptashati and prosperity."
+  },
+  {
+   "type": "para",
+   "label": "समाप्ति",
+   "lines": [
+    "॥ इति देव्या अर्गलास्तोत्रं सम्पूर्णम् ॥"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "भक्तिभारत (bhaktibharat.com)",
+   "url": "https://www.bhaktibharat.com/mantra/argala-stotram"
+  },
+  {
+   "name": "स्तोत्रनिधि (stotranidhi.com)",
+   "url": "https://stotranidhi.com/hi/durga-saptasati-argala-stotram-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Text as printed with the Durga Saptashati in north India: जयन्ती मङ्गला काली is verse 1. The southern text puts जय त्वं देवि चामुण्डे first."
+}

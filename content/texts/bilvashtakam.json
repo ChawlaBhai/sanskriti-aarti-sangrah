@@ -1,0 +1,119 @@
+{
+ "id": "bilvashtakam",
+ "kind": "stotra",
+ "god": "shiv",
+ "also": [],
+ "title": "बिल्वाष्टकम्",
+ "title_en": "Bilvashtakam",
+ "alt": [
+  "bilvashtak",
+  "tridalam trigunakaram"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "शिवजी को बेलपत्र चढ़ाने की महिमा। हर श्लोक के अंत में एक बेलपत्र शिवजी को अर्पित किया जाता है।",
+ "about_en": "On the merit of offering bel leaves to Shiv. Each verse ends with the offering of one leaf.",
+ "when": "शिवजी को बेलपत्र चढ़ाते समय",
+ "days": [
+  1
+ ],
+ "festivals": [
+  "mahashivratri",
+  "sawan",
+  "pradosh"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "त्रिदलं त्रिगुणाकारं त्रिनेत्रं च त्रियायुधम्।",
+    "त्रिजन्मपापसंहारं एकबिल्वं शिवार्पणम्॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "त्रिशाखैर्बिल्वपत्रैश्च ह्यच्छिद्रैः कोमलैः शुभैः।",
+    "शिवपूजां करिष्यामि ह्येकबिल्वं शिवार्पणम्॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अखण्डबिल्वपत्रेण पूजिते नन्दिकेश्वरे।",
+    "शुद्ध्यन्ति सर्वपापेभ्यो ह्येकबिल्वं शिवार्पणम्॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "शालिग्रामशिलामेकां विप्राणां जातु चार्पयेत्।",
+    "सोमयज्ञमहापुण्यं एकबिल्वं शिवार्पणम्॥"
+   ],
+   "n": 4
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "दन्तिकोटिसहस्राणि वाजपेयशतानि च।",
+    "कोटिकन्यामहादानं एकबिल्वं शिवार्पणम्॥"
+   ],
+   "n": 5
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "लक्ष्म्यास्तनुत उत्पन्नं महादेवस्य च प्रियम्।",
+    "बिल्ववृक्षं प्रयच्छामि ह्येकबिल्वं शिवार्पणम्॥"
+   ],
+   "n": 6
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "दर्शनं बिल्ववृक्षस्य स्पर्शनं पापनाशनम्।",
+    "अघोरपापसंहारं एकबिल्वं शिवार्पणम्॥"
+   ],
+   "n": 7
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "काशीक्षेत्रनिवासं च कालभैरवदर्शनम्।",
+    "प्रयागमाधवं दृष्ट्वा ह्येकबिल्वं शिवार्पणम्॥"
+   ],
+   "n": 8
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "मूलतो ब्रह्मरूपाय मध्यतो विष्णुरूपिणे।",
+    "अग्रतः शिवरूपाय ह्येकबिल्वं शिवार्पणम्॥"
+   ],
+   "n": 9
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "बिल्वाष्टकमिदं पुण्यं यः पठेच्छिवसन्निधौ।",
+    "सर्वपापविनिर्मुक्तः शिवलोकमवाप्नुयात्॥"
+   ],
+   "n": 10
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/bilva-ashtakam-sanskrit/"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/bilvashtakam-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Books differ widely on this text. This is the form most common in north India (10 verses with \"काशीक्षेत्रनिवासं च\"). Stotra Nidhi has the same verses except that one, and reads \"पार्वत्याः स्वेदसञ्जातं\" for \"लक्ष्म्यास्तनुत उत्पन्नं\", \"जातु विप्राय योऽर्पयेत्\" and \"बिल्ववृक्षं नमस्यामि\". Wikisource has two shorter southern versions."
+}

@@ -1,0 +1,85 @@
+{
+ "id": "chandra-stotra",
+ "kind": "stotra",
+ "god": "chandra",
+ "also": [
+  "shiv"
+ ],
+ "title": "श्री चन्द्र अष्टाविंशतिनाम स्तोत्रम्",
+ "title_en": "Chandra Stotra (28 names)",
+ "alt": [
+  "chandra stotram",
+  "chandrasya shrinu namani",
+  "chandrama ke 28 naam"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "चन्द्रदेव के अट्ठाईस नाम। मन की शांति के लिए सोमवार और पूर्णिमा को पढ़ते हैं।",
+ "about_en": "The twenty-eight names of Chandra Dev, recited on Mondays and full-moon nights for peace of mind.",
+ "when": "सोमवार और पूर्णिमा की शाम",
+ "days": [
+  1
+ ],
+ "festivals": [
+  "sharad-purnima",
+  "karwa-chauth"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "चन्द्रस्य शृणु नामानि शुभदानि महीपते।",
+    "यानि श्रुत्वा नरो दुःखान्मुच्यते नात्र संशयः॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सुधाकरो विधुः सोमो ग्लौरब्जः कुमुदप्रियः।",
+    "लोकप्रियः शुभ्रभानुश्चन्द्रमा रोहिणीपतिः॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "शशी हिमकरो राजा द्विजराजो निशाकरः।",
+    "आत्रेय इन्दुः शीतांशुरोषधीशः कलानिधिः॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "जैवातृको रमाभ्राता क्षीरोदार्णवसम्भवः।",
+    "नक्षत्रनायकः शम्भुशिरश्चूडामणिर्विभुः॥"
+   ],
+   "n": 4
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तापहर्ता नभोदीपो नामान्येतानि यः पठेत्।",
+    "प्रत्यहं भक्तिसंयुक्तस्तस्य पीडा विनश्यति॥"
+   ],
+   "n": 5
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तद्दिने च पठेद्यस्तु लभेत्सर्वं समीहितम्।",
+    "ग्रहादीनां च सर्वेषां भवेच्चन्द्रबलं सदा॥"
+   ],
+   "n": 6
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/sri-chandra-ashtavimsathi-nama-stotram-in-sanskrit/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "Found on one permitted page only. Two spelling slips were corrected."
+}

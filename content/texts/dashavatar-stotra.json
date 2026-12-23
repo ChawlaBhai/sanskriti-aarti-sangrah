@@ -1,0 +1,161 @@
+{
+ "id": "dashavatar-stotra",
+ "kind": "stotra",
+ "god": "vishnu",
+ "also": [
+  "krishna",
+  "ram",
+  "narasimha",
+  "jagannath"
+ ],
+ "title": "दशावतार स्तोत्रम् (जयदेव)",
+ "title_en": "Dashavatar Stotra",
+ "alt": [
+  "pralaya payodhi jale",
+  "jaya jagadisha hare",
+  "dashavatara stotram jayadeva",
+  "geet govind dashavatar"
+ ],
+ "lang": "sa",
+ "author": "जयदेव",
+ "rank": 2,
+ "about": "कवि जयदेव के गीतगोविंद से। भगवान के दसों अवतारों का गान और हर बार जय जगदीश हरे।",
+ "about_en": "From the poet Jayadeva's Gita Govinda. It sings of the ten avatars, each time with Jaya Jagadisha Hare.",
+ "when": "एकादशी, रथयात्रा और जन्माष्टमी पर",
+ "days": [],
+ "festivals": [
+  "ekadashi",
+  "rath-yatra",
+  "janmashtami"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "प्रलयपयोधिजले धृतवानसि वेदम् ।",
+    "विहितवहित्रचरित्रमखेदम् ॥",
+    "केशव धृतमीनशरीर जय जगदीश हरे ॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "क्षितिरतिविपुलतरे तव तिष्ठति पृष्ठे ।",
+    "धरणिधरणकिणचक्रगरिष्ठे ॥",
+    "केशव धृतकच्छपरूप जय जगदीश हरे ॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वसति दशनशिखरे धरणी तव लग्ना ।",
+    "शशिनि कलङ्ककलेव निमग्ना ॥",
+    "केशव धृतसूकररूप जय जगदीश हरे ॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तव करकमलवरे नखमद्भुतशृङ्गम् ।",
+    "दलितहिरण्यकशिपुतनुभृङ्गम् ॥",
+    "केशव धृतनरहरिरूप जय जगदीश हरे ॥"
+   ],
+   "n": 4
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "छलयसि विक्रमणे बलिमद्भुतवामन ।",
+    "पदनखनीरजनितजनपावन ॥",
+    "केशव धृतवामनरूप जय जगदीश हरे ॥"
+   ],
+   "n": 5
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "क्षत्रियरुधिरमये जगदपगतपापम् ।",
+    "स्नपयसि पयसि शमितभवतापम् ॥",
+    "केशव धृतभृगुपतिरूप जय जगदीश हरे ॥"
+   ],
+   "n": 6
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वितरसि दिक्षु रणे दिक्पतिकमनीयम् ।",
+    "दशमुखमौलिबलिं रमणीयम् ॥",
+    "केशव धृतरामशरीर जय जगदीश हरे ॥"
+   ],
+   "n": 7
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वहसि वपुषि विशदे वसनं जलदाभम् ।",
+    "हलहतिभीतिमिलितयमुनाभम् ॥",
+    "केशव धृतहलधररूप जय जगदीश हरे ॥"
+   ],
+   "n": 8
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "निन्दसि यज्ञविधेरहह श्रुतिजातम् ।",
+    "सदयहृदयदर्शितपशुघातम् ॥",
+    "केशव धृतबुद्धशरीर जय जगदीश हरे ॥"
+   ],
+   "n": 9
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "म्लेच्छनिवहनिधने कलयसि करवालम् ।",
+    "धूमकेतुमिव किमपि करालम् ॥",
+    "केशव धृतकल्किशरीर जय जगदीश हरे ॥"
+   ],
+   "n": 10
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "श्रीजयदेवकवेरिदमुदितमुदारम् ।",
+    "शृणु सुखदं शुभदं भवसारम् ॥",
+    "केशव धृतदशविधरूप जय जगदीश हरे ॥"
+   ],
+   "n": 11
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वेदानुद्धरते जगन्ति वहते भूगोलमुद्बिभ्रते",
+    "दैत्यं दारयते बलिं छलयते क्षत्रक्षयं कुर्वते ।",
+    "पौलस्त्यं जयते हलं कलयते कारुण्यमातन्वते",
+    "म्लेच्छान्मूर्च्छयते दशाकृतिकृते कृष्णाय तुभ्यं नमः ॥"
+   ],
+   "n": 12
+  },
+  {
+   "type": "para",
+   "label": "समाप्ति",
+   "lines": [
+    "इति श्रीजयदेवविरचितं दशावतारस्तोत्रं सम्पूर्णम् ॥"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "स्तोत्रसङ्ग्रहः (stotrasamhita, GitHub)",
+   "url": "https://github.com/stotrasamhita/stotra-sangrahah/blob/master/stotras/krishna/GitaGovindam.tex"
+  },
+  {
+   "name": "भक्तिभारत (bhaktibharat.com)",
+   "url": "https://www.bhaktibharat.com/mantra/dashavtar-stotram-pralay-payodhi-jale"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Sung with or without an extra केशव inside the first line of each verse; here it is left out, as most people recite it, following the second source. Verse 11: सुखदं शुभदं, one source has them the other way round."
+}

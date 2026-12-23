@@ -1,0 +1,104 @@
+{
+ "id": "shiv-manas-puja",
+ "kind": "stotra",
+ "god": "shiv",
+ "also": [],
+ "title": "शिव मानस पूजा",
+ "title_en": "Shiv Manas Puja",
+ "alt": [
+  "ratnaih kalpitamasanam",
+  "manas pooja"
+ ],
+ "lang": "sa",
+ "author": "आदि शंकराचार्य",
+ "rank": 2,
+ "about": "मन ही मन शिवजी की पूरी पूजा। रत्नों का आसन, फूल, भोग और आरती सब मन से अर्पित करते हैं और अंत में भूल-चूक की क्षमा माँगते हैं।",
+ "about_en": "A complete worship of Shiv done in the mind. Throne, flowers, food and lamp are offered in thought, and at the end one asks pardon for every mistake.",
+ "when": "रोज़ की पूजा में, खासकर जब सामग्री न हो",
+ "days": [
+  1
+ ],
+ "festivals": [
+  "mahashivratri",
+  "sawan",
+  "pradosh"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "रत्नैः कल्पितमासनं हिमजलैः स्नानं च दिव्याम्बरं",
+    "नानारत्नविभूषितं मृगमदामोदाङ्कितं चन्दनम्।",
+    "जातीचम्पकबिल्वपत्ररचितं पुष्पं च धूपं तथा",
+    "दीपं देव दयानिधे पशुपते हृत्कल्पितं गृह्यताम्॥"
+   ],
+   "n": 1,
+   "meaning": "हे दया के सागर पशुपति, मैंने मन में ही रत्नों का आसन, ठंडे जल का स्नान, सुंदर वस्त्र, रत्नों के गहने, कस्तूरी वाला चंदन, चमेली, चंपा और बेलपत्र के फूल, धूप और दीप सजाए हैं। इन्हें स्वीकार कीजिए।",
+   "meaning_en": "O Pashupati, ocean of mercy, in my heart I have prepared a jewelled seat, a cool bath, fine clothes, gems, musk-scented sandal, jasmine, champa and bel leaves, incense and lamp. Please accept them."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सौवर्णे नवरत्नखण्डरचिते पात्रे घृतं पायसं",
+    "भक्ष्यं पञ्चविधं पयोदधियुतं रम्भाफलं पानकम्।",
+    "शाकानामयुतं जलं रुचिकरं कर्पूरखण्डोज्ज्वलं",
+    "ताम्बूलं मनसा मया विरचितं भक्त्या प्रभो स्वीकुरु॥"
+   ],
+   "n": 2,
+   "meaning": "नौ रत्न जड़े सोने के पात्र में घी और खीर, पाँच तरह के भोजन, दूध और दही, केला, शरबत, बहुत सी सब्ज़ियाँ, कपूर से महकता मीठा जल और पान, यह सब मैंने भक्ति से मन में बनाया है। प्रभु, स्वीकार कीजिए।",
+   "meaning_en": "Ghee and kheer in a golden bowl set with nine gems, five kinds of food, milk and curd, bananas, drinks, countless vegetables, sweet water scented with camphor, and betel leaf: I have made them all in my mind with devotion. Lord, please accept them."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "छत्रं चामरयोर्युगं व्यजनकं चादर्शकं निर्मलं",
+    "वीणाभेरिमृदङ्गकाहलकला गीतं च नृत्यं तथा।",
+    "साष्टाङ्गं प्रणतिः स्तुतिर्बहुविधा ह्येतत्समस्तं मया",
+    "सङ्कल्पेन समर्पितं तव विभो पूजां गृहाण प्रभो॥"
+   ],
+   "n": 3,
+   "meaning": "छत्र, दो चँवर, पंखा, साफ़ दर्पण, वीणा, नगाड़े, मृदंग और ढोल, गीत और नृत्य, साष्टांग प्रणाम और तरह-तरह की स्तुति, यह सब मैं मन के संकल्प से आपको अर्पित करता हूँ। प्रभु, मेरी पूजा ग्रहण कीजिए।",
+   "meaning_en": "A royal umbrella, two whisks, a fan, a spotless mirror, veena, drums and mridang, song and dance, full prostration and many praises: all this I offer you in my mind. Lord, please accept my worship."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आत्मा त्वं गिरिजा मतिः सहचराः प्राणाः शरीरं गृहं",
+    "पूजा ते विषयोपभोगरचना निद्रा समाधिस्थितिः।",
+    "सञ्चारः पदयोः प्रदक्षिणविधिः स्तोत्राणि सर्वा गिरो",
+    "यद्यत्कर्म करोमि तत्तदखिलं शम्भो तवाराधनम्॥"
+   ],
+   "n": 4,
+   "meaning": "मेरी आत्मा आप हैं, मेरी बुद्धि पार्वती हैं, मेरे प्राण आपके साथी हैं और यह शरीर आपका घर है। मेरा रोज़ का जीवन आपकी पूजा है, नींद समाधि है, चलना आपकी परिक्रमा है और मेरी हर बात आपकी स्तुति है। हे शम्भु, मैं जो भी करूँ, वह सब आपकी आराधना है।",
+   "meaning_en": "You are my soul, Parvati is my mind, my breaths are your companions and this body is your home. My daily life is your worship, my sleep is meditation, my walking is going round you, and all my words are your praise. O Shambhu, whatever I do is worship of you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "करचरणकृतं वाक्कायजं कर्मजं वा",
+    "श्रवणनयनजं वा मानसं वापराधम्।",
+    "विहितमविहितं वा सर्वमेतत् क्षमस्व",
+    "जय जय करुणाब्धे श्रीमहादेव शम्भो॥"
+   ],
+   "n": 5,
+   "meaning": "हाथ, पैर, वाणी, शरीर, काम, कान, आँख या मन से जो भी अपराध मुझसे हुआ हो, जाने में या अनजाने में, वह सब क्षमा कीजिए। करुणा के सागर श्रीमहादेव शम्भु, आपकी जय हो।",
+   "meaning_en": "Whatever wrong I have done with hands or feet, speech or body, by my deeds, ears, eyes or mind, knowingly or unknowingly, please forgive it all. Glory to you, ocean of compassion, Shri Mahadev Shambhu."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/shiva-manasa-puja-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Drik Panchang",
+   "url": "https://www.drikpanchang.com/lyrics/stotram/lord-shiva/shiva-manasa-puja-stotram.html"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A4%BF%E0%A4%B5%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%B8%E0%A4%AA%E0%A5%82%E0%A4%9C%E0%A4%BE"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Last verse: \"विहितमविहितं\" is also printed \"विदितमविदितं\"."
+}

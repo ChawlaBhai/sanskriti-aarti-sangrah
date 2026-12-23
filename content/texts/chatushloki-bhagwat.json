@@ -1,0 +1,93 @@
+{
+ "id": "chatushloki-bhagwat",
+ "kind": "stotra",
+ "god": "vishnu",
+ "title": "चतुःश्लोकी भागवतम्",
+ "title_en": "Chatushloki Bhagavat",
+ "alt": [
+  "chatushloki bhagavatam",
+  "ahamevasamevagre",
+  "aham evasam evagre"
+ ],
+ "lang": "sa",
+ "author": "महर्षि वेदव्यास",
+ "rank": 2,
+ "about": "श्रीमद्भागवत का सार, जो भगवान ने ब्रह्माजी को चार श्लोकों में सुनाया था।",
+ "about_en": "The heart of the Shrimad Bhagavat in four verses, as the Lord himself told them to Brahma.",
+ "when": "एकादशी, और भागवत पाठ से पहले",
+ "days": [],
+ "festivals": [
+  "ekadashi"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "श्री भगवानुवाच ।",
+    "ज्ञानं परमगुह्यं मे यद्विज्ञानसमन्वितम् ।",
+    "सरहस्यं तदङ्गं च गृहाण गदितं मया ॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "यावानहं यथाभावो यद्रूपगुणकर्मकः ।",
+    "तथैव तत्त्वविज्ञानमस्तु ते मदनुग्रहात् ॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अहमेवासमेवाग्रे नान्यद्यत्सदसत्परम् ।",
+    "पश्चादहं यदेतच्च योऽवशिष्येत सोऽस्म्यहम् ॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ऋतेऽर्थं यत्प्रतीयेत न प्रतीयेत चात्मनि ।",
+    "तद्विद्यादात्मनो मायां यथाऽऽभासो यथा तमः ॥"
+   ],
+   "n": 4
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "यथा महान्ति भूतानि भूतेषूच्चावचेष्वनु ।",
+    "प्रविष्टान्यप्रविष्टानि तथा तेषु न तेष्वहम् ॥"
+   ],
+   "n": 5
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एतावदेव जिज्ञास्यं तत्त्वजिज्ञासुनाऽऽत्मनः ।",
+    "अन्वयव्यतिरेकाभ्यां यत्स्यात्सर्वत्र सर्वदा ॥"
+   ],
+   "n": 6
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एतन्मतं समातिष्ठ परमेण समाधिना ।",
+    "भवान्कल्पविकल्पेषु न विमुह्यति कर्हिचित् ॥"
+   ],
+   "n": 7
+  }
+ ],
+ "sources": [
+  {
+   "name": "स्तोत्रनिधि (stotranidhi.com)",
+   "url": "https://stotranidhi.com/hi/chatusloki-bhagavatam-in-sanskrit/"
+  },
+  {
+   "name": "संस्कृत विकिस्रोतः (sa.wikisource.org)",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83_%E0%A5%A8/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%AF"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Shrimad Bhagavat 2.9, with the opening and closing verses that are usually read along with the four."
+}

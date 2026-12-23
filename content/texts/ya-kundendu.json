@@ -1,0 +1,96 @@
+{
+ "id": "ya-kundendu",
+ "kind": "stotra",
+ "god": "saraswati",
+ "title": "या कुन्देन्दु तुषारहारधवला (सरस्वती वन्दना)",
+ "title_en": "Ya Kundendu Tusharahara Dhavala",
+ "alt": [
+  "ya kundendu",
+  "saraswati vandana",
+  "saraswati namastubhyam varade kamarupini",
+  "shuklam brahma vichara"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "माँ सरस्वती की सबसे प्यारी वंदना। बच्चे पढ़ाई शुरू करने से पहले और स्कूल की प्रार्थना में इसे बोलते हैं।",
+ "about_en": "The best loved prayer to Mother Saraswati. Children say it before lessons and in school assembly.",
+ "when": "रोज़ पढ़ाई से पहले, वसंत पंचमी पर",
+ "days": [],
+ "festivals": [
+  "vasant-panchami"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "या कुन्देन्दुतुषारहारधवला या शुभ्रवस्त्रावृता",
+    "या वीणावरदण्डमण्डितकरा या श्वेतपद्मासना ।",
+    "या ब्रह्माच्युतशङ्करप्रभृतिभिर्देवैः सदा पूजिता",
+    "सा मां पातु सरस्वती भगवती निःशेषजाड्यापहा ॥"
+   ],
+   "n": 1,
+   "meaning": "जो कुंद के फूल, चाँद और बर्फ की माला जैसी उजली हैं, जो सफ़ेद वस्त्र पहनती हैं, जिनके हाथ सुंदर वीणा से सजे हैं और जो सफ़ेद कमल पर बैठी हैं, ब्रह्मा, विष्णु, शिव और सब देवता जिनकी सदा पूजा करते हैं, वे भगवती सरस्वती मेरी रक्षा करें और मेरा सारा अज्ञान मिटा दें।",
+   "meaning_en": "White as the kunda flower, the moon and a string of snow, dressed in pure white, her hands graced by the fine veena, seated on a white lotus, always worshipped by Brahma, Vishnu, Shiv and all the gods: may that Goddess Saraswati protect me and take away all dullness of mind."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "दोर्भिर्युक्ता चतुर्भिः स्फटिकमणिनिभैरक्षमालां दधाना",
+    "हस्तेनैकेन पद्मं सितमपि च शुकं पुस्तकं चापरेण ।",
+    "भासा कुन्देन्दुशङ्खस्फटिकमणिनिभा भासमानाऽसमाना",
+    "सा मे वाग्देवतेयं निवसतु वदने सर्वदा सुप्रसन्ना ॥"
+   ],
+   "n": 2,
+   "meaning": "जिनके चार हाथ हैं, जो एक में स्फटिक की माला, एक में सफ़ेद कमल, एक में तोता और एक में पुस्तक लिए हैं, जो कुंद, चाँद, शंख और स्फटिक जैसी दमकती हैं और जिनके जैसी कोई नहीं, वे वाणी की देवी प्रसन्न होकर सदा मेरे मुख में बसें।",
+   "meaning_en": "She has four arms, and holds a crystal rosary, a white lotus, a parrot and a book. She glows like the kunda flower, the moon, a conch and crystal, and has no equal. May this Goddess of speech be pleased and always live on my tongue."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "शुक्लां ब्रह्मविचारसारपरमामाद्यां जगद्व्यापिनीं",
+    "वीणापुस्तकधारिणीमभयदां जाड्यान्धकारापहाम् ।",
+    "हस्ते स्फाटिकमालिकां विदधतीं पद्मासने संस्थितां",
+    "वन्दे तां परमेश्वरीं भगवतीं बुद्धिप्रदां शारदाम् ॥"
+   ],
+   "n": 3,
+   "meaning": "जो उजले रंग की हैं, ब्रह्म के विचार का सबसे ऊँचा सार हैं, सबसे पहली हैं और सारे जगत में फैली हैं। जो वीणा और पुस्तक लिए हैं, निडर करती हैं और मूर्खता का अँधेरा दूर करती हैं। जो हाथ में स्फटिक की माला लिए कमल पर बैठी हैं, उन बुद्धि देने वाली भगवती शारदा को मैं प्रणाम करता हूँ।",
+   "meaning_en": "She is white, the highest essence of thought on the Supreme, the first one, spread through the whole world. She holds veena and book, frees us from fear and clears the darkness of ignorance. With a crystal rosary in hand, seated on a lotus: I bow to that great Goddess Sharada who gives wisdom."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सरस्वति नमस्तुभ्यं वरदे कामरूपिणि ।",
+    "विद्यारम्भं करिष्यामि सिद्धिर्भवतु मे सदा ॥"
+   ],
+   "n": 4,
+   "meaning": "हे सरस्वती माँ, वर देने वाली, मनचाहा रूप धरने वाली, आपको प्रणाम। मैं पढ़ाई शुरू कर रहा हूँ, मुझे सदा सफलता मिले।",
+   "meaning_en": "Mother Saraswati, giver of boons, who take any form you wish, I bow to you. I am beginning my studies. May I always succeed."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पद्मपत्रविशालाक्षी पद्मकेसरवर्णिनी ।",
+    "नित्यं पद्मालया देवी सा मां पातु सरस्वती ॥"
+   ],
+   "n": 5,
+   "meaning": "जिनकी आँखें कमल की पंखुड़ी जैसी बड़ी हैं, जिनका रंग कमल के केसर जैसा है और जो सदा कमल में रहती हैं, वे देवी सरस्वती मेरी रक्षा करें।",
+   "meaning_en": "Her eyes are wide as lotus petals, her colour is that of the lotus heart, and she always lives in the lotus. May that Goddess Saraswati protect me."
+  }
+ ],
+ "sources": [
+  {
+   "name": "स्तोत्रनिधि (stotranidhi.com)",
+   "url": "https://stotranidhi.com/hi/sri-saraswati-stotram-in-sanskrit/"
+  },
+  {
+   "name": "स्तोत्रसङ्ग्रहः (stotrasamhita, GitHub)",
+   "url": "https://github.com/stotrasamhita/stotra-sangrahah/blob/master/stotras/dhyanam/SaraswatiPrarthana.tex"
+  },
+  {
+   "name": "स्तोत्रसङ्ग्रहः (stotrasamhita, GitHub)",
+   "url": "https://github.com/stotrasamhita/stotra-sangrahah/blob/master/stotras/saraswati/SaraswatiStotram%28Brahma%29.tex"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "A set of five well-known verses. Verses 1, 2, 4 were compared in two sources. Verse 3 (शुक्लां ब्रह्मविचार) and verse 5 were found in one source each."
+}

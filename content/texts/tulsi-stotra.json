@@ -1,0 +1,197 @@
+{
+ "id": "tulsi-stotra",
+ "kind": "stotra",
+ "god": "tulsi",
+ "also": [
+  "vishnu"
+ ],
+ "title": "श्री तुलसी स्तोत्रम्",
+ "title_en": "Tulsi Stotra",
+ "alt": [
+  "tulasi stotram",
+  "jagaddhatri namastubhyam",
+  "tulsi stotram pundarik"
+ ],
+ "lang": "sa",
+ "author": "भक्त पुंडरीक",
+ "rank": 1,
+ "about": "भक्त पुंडरीक का गाया तुलसी मैया का स्तोत्र। तुलसी को जल चढ़ाते और दीया जलाते समय इसे पढ़ते हैं।",
+ "about_en": "The devotee Pundarik's hymn to Mother Tulsi. It is read while watering the plant and lighting her evening lamp.",
+ "when": "रोज़ तुलसी पूजा में, तुलसी विवाह पर",
+ "days": [],
+ "festivals": [
+  "tulsi-vivah",
+  "kartik"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "जगद्धात्रि नमस्तुभ्यं विष्णोश्च प्रियवल्लभे ।",
+    "यतो ब्रह्मादयो देवाः सृष्टिस्थित्यन्तकारिणः ॥"
+   ],
+   "n": 1,
+   "meaning": "हे जगत को सँभालने वाली, हे विष्णु भगवान की प्यारी तुलसी माँ, आपको प्रणाम। आपसे ही ब्रह्मा आदि देवता सृष्टि रचने, पालने और समेटने की शक्ति पाते हैं।",
+   "meaning_en": "O mother who holds the world, dearly loved by Vishnu, I bow to you. From you Brahma and the other gods get the power to create, sustain and end the world."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नमस्तुलसि कल्याणि नमो विष्णुप्रिये शुभे ।",
+    "नमो मोक्षप्रदे देवि नमः सम्पत्प्रदायिके ॥"
+   ],
+   "n": 2,
+   "meaning": "हे कल्याणी तुलसी, हे विष्णुप्रिया, हे शुभ देवी, आपको प्रणाम। मोक्ष देने वाली देवी, सुख संपत्ति देने वाली माँ, आपको प्रणाम।",
+   "meaning_en": "Salutations, kind Tulsi, beloved of Vishnu, auspicious one. Salutations, Goddess who gives freedom, giver of prosperity."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तुलसी पातु मां नित्यं सर्वापद्भ्योऽपि सर्वदा ।",
+    "कीर्तितापि स्मृता वापि पवित्रयति मानवम् ॥"
+   ],
+   "n": 3,
+   "meaning": "तुलसी माँ सब विपत्तियों से सदा मेरी रक्षा करें। उनका नाम लेने से या उन्हें याद करने से ही मनुष्य पवित्र हो जाता है।",
+   "meaning_en": "May Tulsi always protect me from every trouble. To say her name, or only to remember her, makes a person pure."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नमामि शिरसा देवीं तुलसीं विलसत्तनुम् ।",
+    "यां दृष्ट्वा पापिनो मर्त्या मुच्यन्ते सर्वकिल्बिषात् ॥"
+   ],
+   "n": 4,
+   "meaning": "सुंदर शोभा वाली देवी तुलसी को मैं सिर झुकाकर प्रणाम करता हूँ। उनके दर्शन से पापी मनुष्य भी सब पापों से छूट जाते हैं।",
+   "meaning_en": "I bow my head to the lovely Goddess Tulsi. Just by seeing her even sinful people are freed from all their sins."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तुलस्या रक्षितं सर्वं जगदेतच्चराचरम् ।",
+    "या विनिहन्ति पापानि दृष्ट्वा वा पापिभिर्नरैः ॥"
+   ],
+   "n": 5,
+   "meaning": "यह सारा चर अचर जगत तुलसी से ही रक्षित है। पापी लोग भी उनके दर्शन कर लें तो वे उनके पाप मिटा देती हैं।",
+   "meaning_en": "This whole world, moving and still, is protected by Tulsi. When even sinners look at her, she destroys their sins."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नमस्तुलस्यतितरां यस्यै बद्धाञ्जलिं कलौ ।",
+    "कलयन्ति सुखं सर्वं स्त्रियो वैश्यास्तथाऽपरे ॥"
+   ],
+   "n": 6,
+   "meaning": "तुलसी माँ को बहुत बहुत प्रणाम, जिन्हें कलियुग में हाथ जोड़ने भर से स्त्रियाँ, वैश्य और सब लोग हर सुख पा लेते हैं।",
+   "meaning_en": "Deep salutations to Tulsi. In this age of Kali, women, traders and all others gain every happiness just by folding their hands to her."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तुलस्या नापरं किञ्चिद्दैवतं जगतीतले ।",
+    "यथा पवित्रितो लोको विष्णुसङ्गेन वैष्णवः ॥"
+   ],
+   "n": 7,
+   "meaning": "इस धरती पर तुलसी से बढ़कर कोई देवता नहीं। वे लोगों को वैसे ही पवित्र करती हैं जैसे भगवान विष्णु का साथ भक्त को पवित्र करता है।",
+   "meaning_en": "On this earth there is no deity greater than Tulsi. She makes people pure, just as the company of Vishnu makes his devotee pure."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तुलस्याः पल्लवं विष्णोः शिरस्यारोपितं कलौ ।",
+    "आरोपयति सर्वाणि श्रेयांसि वरमस्तके ॥"
+   ],
+   "n": 8,
+   "meaning": "कलियुग में जो भगवान विष्णु के सिर पर तुलसी का पत्ता चढ़ाता है, वह मानो अपने सिर पर सारे कल्याण रख लेता है।",
+   "meaning_en": "In this age, one who places a tulsi leaf on Vishnu's head places every blessing on his own."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तुलस्यां सकला देवा वसन्ति सततं यतः ।",
+    "अतस्तामर्चयेल्लोके सर्वान् देवान् समर्चयन् ॥"
+   ],
+   "n": 9,
+   "meaning": "तुलसी में सब देवता सदा रहते हैं, इसलिए तुलसी की पूजा करने से सब देवताओं की पूजा हो जाती है।",
+   "meaning_en": "All the gods always live in Tulsi. So one who worships her in this world worships all the gods."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नमस्तुलसि सर्वज्ञे पुरुषोत्तमवल्लभे ।",
+    "पाहि मां सर्वपापेभ्यः सर्वसम्पत्प्रदायिके ॥"
+   ],
+   "n": 10,
+   "meaning": "हे सब जानने वाली, हे पुरुषोत्तम भगवान की प्यारी तुलसी, आपको प्रणाम। हे सब संपत्ति देने वाली, सब पापों से मेरी रक्षा कीजिए।",
+   "meaning_en": "Salutations, all-knowing Tulsi, beloved of the highest Lord. Giver of every kind of wealth, protect me from all sins."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "इति स्तोत्रं पुरा गीतं पुण्डरीकेण धीमता ।",
+    "विष्णुमर्चयता नित्यं शोभनैस्तुलसीदलैः ॥"
+   ],
+   "n": 11,
+   "meaning": "पुराने समय में बुद्धिमान पुंडरीक ने, जो सुंदर तुलसी के पत्तों से रोज़ भगवान विष्णु की पूजा करते थे, यह स्तोत्र गाया था।",
+   "meaning_en": "Long ago the wise Pundarik, who worshipped Vishnu every day with fine tulsi leaves, sang this hymn."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तुलसी श्रीर्महालक्ष्मीर्विद्याविद्या यशस्विनी ।",
+    "धर्म्या धर्मानना देवी देवदेवमनःप्रिया ॥"
+   ],
+   "n": 12,
+   "meaning": "(तुलसी के नाम) तुलसी, श्री, महालक्ष्मी, विद्या, अविद्या, यशस्विनी, धर्म्या, धर्मानना, देवी, देवताओं के देव के मन की प्यारी,",
+   "meaning_en": "Names of Tulsi: Tulsi, Shri, Mahalakshmi, Vidya, Avidya, Yashasvini, Dharmya, Dharmanana, Devi, dear to the heart of the God of gods,"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "लक्ष्मीप्रियसखी देवी द्यौर्भूमिरचला चला ।",
+    "षोडशैतानि नामानि तुलस्याः कीर्तयन्नरः ॥"
+   ],
+   "n": 13,
+   "meaning": "लक्ष्मी की प्यारी सखी, देवी, आकाश, भूमि, अचला और चला। तुलसी के इन सोलह नामों को जो मनुष्य बोलता है,",
+   "meaning_en": "dear friend of Lakshmi, Devi, sky, earth, the still one and the moving one. One who recites these sixteen names of Tulsi"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "लभते सुतरां भक्तिमन्ते विष्णुपदं लभेत् ।",
+    "तुलसी भूर्महालक्ष्मीः पद्मिनी श्रीर्हरिप्रिया ॥"
+   ],
+   "n": 14,
+   "meaning": "उसे सच्ची भक्ति मिलती है और अंत में वह विष्णु भगवान के धाम जाता है। तुलसी, भू, महालक्ष्मी, पद्मिनी, श्री और हरिप्रिया भी उनके नाम हैं।",
+   "meaning_en": "easily gains devotion and in the end reaches Vishnu's home. She is also Tulsi, the earth, Mahalakshmi, Padmini, Shri and Haripriya."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तुलसि श्रीसखि शुभे पापहारिणि पुण्यदे ।",
+    "नमस्ते नारदनुते नारायणमनःप्रिये ॥"
+   ],
+   "n": 15,
+   "meaning": "हे तुलसी, हे लक्ष्मी की सखी, हे शुभ, पाप हरने वाली, पुण्य देने वाली, नारद मुनि जिनकी स्तुति करते हैं और जो नारायण के मन को प्यारी हैं, आपको प्रणाम।",
+   "meaning_en": "O Tulsi, friend of Lakshmi, auspicious one, remover of sin, giver of merit, praised by Narad and dear to Narayan's heart, I bow to you."
+  },
+  {
+   "type": "para",
+   "label": "समाप्ति",
+   "lines": [
+    "इति श्रीपुण्डरीककृतं तुलसीस्तोत्रं सम्पूर्णम् ॥"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "स्तोत्रनिधि (stotranidhi.com)",
+   "url": "https://stotranidhi.com/hi/sri-tulasi-stotram-in-hindi/"
+  },
+  {
+   "name": "भक्तिभारत (bhaktibharat.com)",
+   "url": "https://www.bhaktibharat.com/mantra/tulsi-stotram"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Verse 5: विनिहन्ति follows the sense and the second source. Verse 3: कीर्तितापि as in the second source, which the metre needs."
+}

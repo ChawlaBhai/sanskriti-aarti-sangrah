@@ -1,0 +1,158 @@
+{
+ "id": "lingashtakam",
+ "kind": "stotra",
+ "god": "shiv",
+ "also": [],
+ "title": "लिङ्गाष्टकम्",
+ "title_en": "Lingashtakam",
+ "alt": [
+  "linga ashtakam",
+  "brahma murari surarchita lingam",
+  "ling ashtak"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "शिवलिंग की महिमा के आठ श्लोक। हर श्लोक में हम सदाशिव के लिंग को प्रणाम करते हैं।",
+ "about_en": "Eight verses in praise of the Shivling. Each one ends with a bow to the ever-kind Shiv.",
+ "when": "सोमवार, प्रदोष, सावन और शिवरात्रि पर, जल चढ़ाते समय",
+ "days": [
+  1
+ ],
+ "festivals": [
+  "mahashivratri",
+  "sawan",
+  "pradosh"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "ब्रह्ममुरारिसुरार्चितलिङ्गं",
+    "निर्मलभासितशोभितलिङ्गम्।",
+    "जन्मजदुःखविनाशकलिङ्गं",
+    "तत्प्रणमामि सदाशिवलिङ्गम्॥"
+   ],
+   "n": 1,
+   "meaning": "ब्रह्मा, विष्णु और सभी देवता जिस लिंग की पूजा करते हैं, जो निर्मल तेज से शोभायमान है और जो जन्म-मरण के दुख मिटा देता है, उस सदाशिव के लिंग को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to the Ling of the ever-kind Shiv, worshipped by Brahma, Vishnu and all the gods, glowing with pure light, which ends the sorrows that come with being born."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "देवमुनिप्रवरार्चितलिङ्गं",
+    "कामदहं करुणाकरलिङ्गम्।",
+    "रावणदर्पविनाशनलिङ्गं",
+    "तत्प्रणमामि सदाशिवलिङ्गम्॥"
+   ],
+   "n": 2,
+   "meaning": "देवता और बड़े-बड़े मुनि जिसकी पूजा करते हैं, जिसने कामदेव को भस्म किया, जो करुणा का भंडार है और जिसने रावण का घमंड तोड़ा, उस सदाशिव के लिंग को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to the Ling of Sadashiv, worshipped by gods and great sages, who burned Kamdev, who is full of mercy, and who broke Ravan's pride."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सर्वसुगन्धिसुलेपितलिङ्गं",
+    "बुद्धिविवर्धनकारणलिङ्गम्।",
+    "सिद्धसुरासुरवन्दितलिङ्गं",
+    "तत्प्रणमामि सदाशिवलिङ्गम्॥"
+   ],
+   "n": 3,
+   "meaning": "जिस पर हर तरह की सुगंध का लेप है, जो बुद्धि को बढ़ाता है और जिसे सिद्ध, देवता और असुर सभी नमन करते हैं, उस सदाशिव के लिंग को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to the Ling of Sadashiv, anointed with every fragrance, which makes the mind grow in wisdom, and which siddhas, gods and asurs all revere."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कनकमहामणिभूषितलिङ्गं",
+    "फणिपतिवेष्टितशोभितलिङ्गम्।",
+    "दक्षसुयज्ञविनाशनलिङ्गं",
+    "तत्प्रणमामि सदाशिवलिङ्गम्॥"
+   ],
+   "n": 4,
+   "meaning": "जो सोने और बड़े-बड़े रत्नों से सजा है, जिस पर नागराज लिपटे हुए शोभा देते हैं और जिसने दक्ष के यज्ञ का नाश किया, उस सदाशिव के लिंग को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to the Ling of Sadashiv, adorned with gold and great gems, beautiful with the king of serpents coiled around it, which destroyed Daksha's sacrifice."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कुङ्कुमचन्दनलेपितलिङ्गं",
+    "पङ्कजहारसुशोभितलिङ्गम्।",
+    "सञ्चितपापविनाशनलिङ्गं",
+    "तत्प्रणमामि सदाशिवलिङ्गम्॥"
+   ],
+   "n": 5,
+   "meaning": "जिस पर कुमकुम और चंदन लगा है, जो कमल के हार से सुंदर लगता है और जो इकट्ठा हुए पापों को मिटा देता है, उस सदाशिव के लिंग को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to the Ling of Sadashiv, smeared with kumkum and sandal, lovely with garlands of lotus, which wipes away the sins gathered over time."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "देवगणार्चितसेवितलिङ्गं",
+    "भावैर्भक्तिभिरेव च लिङ्गम्।",
+    "दिनकरकोटिप्रभाकरलिङ्गं",
+    "तत्प्रणमामि सदाशिवलिङ्गम्॥"
+   ],
+   "n": 6,
+   "meaning": "देवताओं के समूह जिसकी भाव और भक्ति से पूजा और सेवा करते हैं और जिसका तेज करोड़ों सूर्यों जैसा है, उस सदाशिव के लिंग को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to the Ling of Sadashiv, worshipped and served by the hosts of gods with feeling and devotion, shining like ten million suns."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अष्टदलोपरिवेष्टितलिङ्गं",
+    "सर्वसमुद्भवकारणलिङ्गम्।",
+    "अष्टदरिद्रविनाशनलिङ्गं",
+    "तत्प्रणमामि सदाशिवलिङ्गम्॥"
+   ],
+   "n": 7,
+   "meaning": "जो आठ पंखुड़ियों वाले कमल से घिरा है, जिससे सारी सृष्टि उपजती है और जो आठ तरह की दरिद्रता दूर करता है, उस सदाशिव के लिंग को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to the Ling of Sadashiv, set within an eight-petalled lotus, the source from which everything arises, which removes the eight kinds of poverty."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सुरगुरुसुरवरपूजितलिङ्गं",
+    "सुरवनपुष्पसदार्चितलिङ्गम्।",
+    "परात्परं परमात्मकलिङ्गं",
+    "तत्प्रणमामि सदाशिवलिङ्गम्॥"
+   ],
+   "n": 8,
+   "meaning": "देवगुरु बृहस्पति और श्रेष्ठ देवता जिसकी पूजा करते हैं, स्वर्ग के वन के फूल जिस पर सदा चढ़ते हैं, जो सबसे परे परमात्मा का रूप है, उस सदाशिव के लिंग को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to the Ling of Sadashiv, worshipped by the teacher of the gods and the best of the gods, always offered flowers from heaven's garden, higher than the highest, the Supreme Self."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "लिङ्गाष्टकमिदं पुण्यं यः पठेच्छिवसन्निधौ।",
+    "शिवलोकमवाप्नोति शिवेन सह मोदते॥"
+   ],
+   "n": 9,
+   "meaning": "जो इस पवित्र लिंगाष्टक को शिवजी के पास बैठकर पढ़ता है, वह शिवलोक पाता है और शिवजी के साथ आनंद से रहता है।",
+   "meaning_en": "Whoever recites this holy Lingashtakam in the presence of Shiv reaches his abode and lives there happily with him."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/lingashtakam-in-hindi/"
+  },
+  {
+   "name": "Drik Panchang",
+   "url": "https://www.drikpanchang.com/lyrics/ashtakam/gods/lord-shiva/shri-lingashtakam.html"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/lingashtakam"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B2%E0%A4%BF%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%95%E0%A4%AE%E0%A5%8D"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A4%BF%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%95%E0%A4%AE%E0%A5%8D"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "\"सर्वसुगन्धिसुलेपितलिङ्गं\" (Drik Panchang, Bhakti Bharat, the usual sung form) is printed \"सर्वसुगन्धसुलेपितलिङ्गं\" on Stotra Nidhi and Wikisource; both are correct Sanskrit. \"अष्टदरिद्रविनाशन\" is printed \"अष्टदरिद्रविनाशित\" in some books."
+}

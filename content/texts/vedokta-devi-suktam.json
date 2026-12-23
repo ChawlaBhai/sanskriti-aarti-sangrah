@@ -1,0 +1,101 @@
+{
+ "id": "vedokta-devi-suktam",
+ "kind": "stotra",
+ "god": "durga",
+ "title": "ऋग्वेदोक्तं देवीसूक्तम्",
+ "title_en": "Rigvedokta Devi Suktam",
+ "alt": [
+  "vak suktam",
+  "aham rudrebhir vasubhish charami",
+  "devi suktam rigveda",
+  "vagambhrini suktam"
+ ],
+ "lang": "sa",
+ "author": "वागाम्भृणी",
+ "rank": 3,
+ "about": "ऋग्वेद में देवी स्वयं कहती हैं कि मैं ही सब देवताओं में और सारे जगत में बसी हूँ। सप्तशती के पाठ के बाद इसे पढ़ते हैं।",
+ "about_en": "In this Rig Veda hymn the Goddess herself says that she lives in all the gods and in the whole world. It is read after the Durga Saptashati.",
+ "when": "नवरात्रि में, सप्तशती के पाठ के बाद",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "अहं रुद्रेभिर्वसुभिश्चराम्यहमादित्यैरुत विश्वदेवैः ।",
+    "अहं मित्रावरुणोभा बिभर्म्यहमिन्द्राग्नी अहमश्विनोभा ॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "अहं सोममाहनसं बिभर्म्यहं त्वष्टारमुत पूषणं भगम् ।",
+    "अहं दधामि द्रविणं हविष्मते सुप्राव्ये यजमानाय सुन्वते ॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "अहं राष्ट्री संगमनी वसूनां चिकितुषी प्रथमा यज्ञियानाम् ।",
+    "तां मा देवा व्यदधुः पुरुत्रा भूरिस्थात्रां भूर्यावेशयन्तीम् ॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "मया सो अन्नमत्ति यो विपश्यति यः प्राणिति य ईं शृणोत्युक्तम् ।",
+    "अमन्तवो मां त उप क्षियन्ति श्रुधि श्रुत श्रद्धिवं ते वदामि ॥"
+   ],
+   "n": 4
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "अहमेव स्वयमिदं वदामि जुष्टं देवेभिरुत मानुषेभिः ।",
+    "यं कामये तं तमुग्रं कृणोमि तं ब्रह्माणं तमृषिं तं सुमेधाम् ॥"
+   ],
+   "n": 5
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "अहं रुद्राय धनुरा तनोमि ब्रह्मद्विषे शरवे हन्तवा उ ।",
+    "अहं जनाय समदं कृणोम्यहं द्यावापृथिवी आ विवेश ॥"
+   ],
+   "n": 6
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "अहं सुवे पितरमस्य मूर्धन्मम योनिरप्स्वन्तः समुद्रे ।",
+    "ततो वि तिष्ठे भुवनानु विश्वोतामूं द्यां वर्ष्मणोप स्पृशामि ॥"
+   ],
+   "n": 7
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "अहमेव वात इव प्र वाम्यारभमाणा भुवनानि विश्वा ।",
+    "परो दिवा पर एना पृथिव्यैतावती महिना सं बभूव ॥"
+   ],
+   "n": 8
+  }
+ ],
+ "sources": [
+  {
+   "name": "संस्कृत विकिस्रोतः (sa.wikisource.org)",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7%E0%A5%A6.%E0%A5%A7%E0%A5%A8%E0%A5%AB"
+  },
+  {
+   "name": "भक्तिभारत (bhaktibharat.com)",
+   "url": "https://www.bhaktibharat.com/mantra/rigvedoktam-devisuktam"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Rig Veda 10.125. Vedic accent marks are left out."
+}

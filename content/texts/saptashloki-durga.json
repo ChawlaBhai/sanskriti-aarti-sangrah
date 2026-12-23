@@ -1,0 +1,144 @@
+{
+ "id": "saptashloki-durga",
+ "kind": "stotra",
+ "god": "durga",
+ "title": "सप्तश्लोकी दुर्गा",
+ "title_en": "Saptashloki Durga",
+ "alt": [
+  "sapt shloki durga",
+  "durga saptashloki",
+  "gyaninamapi chetansi",
+  "jnaninamapi chetamsi"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "दुर्गा सप्तशती के सात सबसे प्यारे श्लोक। जिनके पास समय कम हो, वे रोज़ यही सात श्लोक पढ़ते हैं।",
+ "about_en": "The seven best loved verses of the Durga Saptashati. Those with little time read just these seven each day.",
+ "when": "रोज़, और नवरात्रि में",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "शिव उवाच ।",
+    "देवि त्वं भक्तसुलभे सर्वकार्यविधायिनि ।",
+    "कलौ हि कार्यसिद्ध्यर्थमुपायं ब्रूहि यत्नतः ॥"
+   ],
+   "meaning": "शिवजी बोले: हे देवी, आप भक्तों को सहज ही मिल जाती हैं और सब काम बनाती हैं। कलियुग में काम सफल हों, इसका कोई उपाय बताइए।",
+   "meaning_en": "Shiv said: O Goddess, you come easily to your devotees and set every task right. Tell me a way for people to succeed in the age of Kali."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "देव्युवाच ।",
+    "शृणु देव प्रवक्ष्यामि कलौ सर्वेष्टसाधनम् ।",
+    "मया तवैव स्नेहेनाप्यम्बास्तुतिः प्रकाश्यते ॥"
+   ],
+   "meaning": "देवी बोलीं: हे देव, सुनिए। कलियुग में सब इच्छाएँ पूरी करने वाला उपाय बताती हूँ। आपके स्नेह के कारण मैं यह अंबा स्तुति प्रकट करती हूँ।",
+   "meaning_en": "The Goddess said: Listen, O Lord. I will tell you what fulfils every wish in this age. Out of love for you I reveal this praise of the Mother."
+  },
+  {
+   "type": "para",
+   "label": "विनियोग",
+   "lines": [
+    "अस्य श्री दुर्गा सप्तश्लोकी स्तोत्रमन्त्रस्य नारायण ऋषिः, अनुष्टुप् छन्दः, श्री महाकाली महालक्ष्मी महासरस्वत्यो देवताः, श्री दुर्गा प्रीत्यर्थं सप्तश्लोकी दुर्गापाठे विनियोगः ।"
+   ]
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ॐ ज्ञानिनामपि चेतांसि देवी भगवती हि सा ।",
+    "बलादाकृष्य मोहाय महामाया प्रयच्छति ॥"
+   ],
+   "n": 1,
+   "meaning": "वे भगवती महामाया ज्ञानियों के मन को भी ज़ोर से खींचकर मोह में डाल देती हैं।",
+   "meaning_en": "That Goddess, the great Maya, draws even the minds of the wise by force and puts them under her spell."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "दुर्गे स्मृता हरसि भीतिमशेषजन्तोः",
+    "स्वस्थैः स्मृता मतिमतीव शुभां ददासि ।",
+    "दारिद्र्यदुःखभयहारिणि का त्वदन्या",
+    "सर्वोपकारकरणाय सदार्द्रचित्ता ॥"
+   ],
+   "n": 2,
+   "meaning": "हे दुर्गा, याद करते ही आप सब प्राणियों का डर हर लेती हैं। जो शांत मन से आपको याद करते हैं, उन्हें बहुत अच्छी बुद्धि देती हैं। गरीबी, दुख और डर हरने वाली, आपके सिवा कौन है जिसका मन सबका भला करने के लिए सदा पिघला रहता है।",
+   "meaning_en": "O Durga, remembered in fear you take the fear of every being away. Remembered in calm you give a very good mind. Remover of poverty, sorrow and fear, who but you has a heart always melting to help everyone?"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके ।",
+    "शरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते ॥"
+   ],
+   "n": 3,
+   "meaning": "सब मंगलों का भी मंगल करने वाली, कल्याण करने वाली, सब काम पूरे करने वाली, शरण देने वाली, तीन आँखों वाली गौरी, हे नारायणी, आपको प्रणाम।",
+   "meaning_en": "You are the good in all that is good, the kind one, who fulfils every aim. Giver of shelter, three-eyed Gauri, O Narayani, I bow to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "शरणागतदीनार्तपरित्राणपरायणे ।",
+    "सर्वस्यार्तिहरे देवि नारायणि नमोऽस्तु ते ॥"
+   ],
+   "n": 4,
+   "meaning": "शरण में आए दीन दुखियों को बचाने में सदा लगी रहने वाली, सबका दुख हरने वाली देवी नारायणी, आपको प्रणाम।",
+   "meaning_en": "You are always busy saving the poor and suffering who come to you. Remover of everyone's pain, Goddess Narayani, I bow to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सर्वस्वरूपे सर्वेशे सर्वशक्तिसमन्विते ।",
+    "भयेभ्यस्त्राहि नो देवि दुर्गे देवि नमोऽस्तु ते ॥"
+   ],
+   "n": 5,
+   "meaning": "आप सब रूपों में हैं, सबकी स्वामिनी हैं, सारी शक्तियाँ आप में हैं। हे देवी, हमें हर डर से बचाइए। हे दुर्गा देवी, आपको प्रणाम।",
+   "meaning_en": "You are in every form, ruler of all, holding every power. Goddess, save us from all fears. Goddess Durga, I bow to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रोगानशेषानपहंसि तुष्टा",
+    "रुष्टा तु कामान् सकलानभीष्टान् ।",
+    "त्वामाश्रितानां न विपन्नराणां",
+    "त्वामाश्रिता ह्याश्रयतां प्रयान्ति ॥"
+   ],
+   "n": 6,
+   "meaning": "आप प्रसन्न हों तो सब रोग मिटा देती हैं, रूठ जाएँ तो सब मनचाही चीज़ें छीन लेती हैं। जो आपकी शरण में हैं उन पर विपत्ति नहीं आती, वे तो दूसरों को भी सहारा देने लायक हो जाते हैं।",
+   "meaning_en": "When pleased you destroy every illness. When displeased you take away all we long for. No harm comes to those who shelter in you. They become a shelter for others."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सर्वाबाधाप्रशमनं त्रैलोक्यस्याखिलेश्वरि ।",
+    "एवमेव त्वया कार्यमस्मद्वैरिविनाशनम् ॥"
+   ],
+   "n": 7,
+   "meaning": "हे सबकी स्वामिनी, तीनों लोकों की सारी बाधाओं को शांत कीजिए और इसी तरह हमारे बैरियों का नाश करती रहिए।",
+   "meaning_en": "O ruler of all, calm every trouble of the three worlds, and in the same way keep destroying our enemies."
+  },
+  {
+   "type": "para",
+   "label": "समाप्ति",
+   "lines": [
+    "इति श्री दुर्गा सप्तश्लोकी सम्पूर्णा ॥"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "स्तोत्रनिधि (stotranidhi.com)",
+   "url": "https://stotranidhi.com/hi/sri-durga-sapta-shloki-in-sanskrit/"
+  },
+  {
+   "name": "भक्तिभारत (bhaktibharat.com)",
+   "url": "https://www.bhaktibharat.com/mantra/saptashloki-durga-stotra"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Verse 7: सर्वाबाधा is the northern reading, सर्वबाधा the southern. Verse 3: गौरि is a vocative, both sources agree on the sense."
+}

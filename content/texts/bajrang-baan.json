@@ -1,0 +1,421 @@
+{
+ "id": "bajrang-baan",
+ "kind": "stotra",
+ "god": "hanuman",
+ "also": [
+  "ram"
+ ],
+ "title": "श्री बजरंग बाण",
+ "title_en": "Bajrang Baan",
+ "alt": [
+  "bajrang ban",
+  "nishchay prem pratiti te",
+  "jai hanumant sant hitkari",
+  "hanuman ji ka baan"
+ ],
+ "lang": "awa",
+ "author": "गोस्वामी तुलसीदास (परंपरा से)",
+ "rank": 1,
+ "about": "हनुमान जी से तुरंत सहायता की विनती, जो बाण की तरह संकट पर चलती है। बड़े संकट, डर या बाधा के समय भक्त इसे पूरे विश्वास से पढ़ते हैं।",
+ "about_en": "An urgent appeal to Hanuman, meant to strike trouble like an arrow. Devotees recite it with full faith in times of danger, fear or serious difficulty.",
+ "when": "मंगलवार और शनिवार, और संकट के समय",
+ "days": [
+  2,
+  6
+ ],
+ "festivals": [
+  "hanuman-jayanti"
+ ],
+ "sections": [
+  {
+   "type": "doha",
+   "label": "दोहा",
+   "lines": [
+    "निश्चय प्रेम प्रतीति ते, बिनय करैं सनमान।",
+    "तेहि के कारज सकल शुभ, सिद्ध करैं हनुमान॥"
+   ],
+   "meaning": "जो पक्के प्रेम और विश्वास के साथ आदर से विनती करता है, हनुमान जी उसके सब शुभ काम पूरे करते हैं।",
+   "meaning_en": "Hanuman fulfils every good task of the one who prays to him with firm love, trust and respect."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "जय हनुमंत संत हितकारी।",
+    "सुन लीजै प्रभु अरज हमारी॥"
+   ],
+   "n": 1,
+   "meaning": "हे संतों का भला करने वाले हनुमान जी, आपकी जय हो। हे प्रभु, मेरी विनती सुन लीजिए।",
+   "meaning_en": "Victory to you, Hanuman, friend of the saintly. Lord, please hear my prayer."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "जन के काज बिलंब न कीजै।",
+    "आतुर दौरि महा सुख दीजै॥"
+   ],
+   "n": 2,
+   "meaning": "भक्त के काम में देर न कीजिए। जल्दी दौड़कर आइए और बड़ा सुख दीजिए।",
+   "meaning_en": "Do not delay in helping your servant. Come running quickly and give great happiness."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "जैसे कूदि सिंधु महिपारा।",
+    "सुरसा बदन पैठि बिस्तारा॥"
+   ],
+   "n": 3,
+   "meaning": "जैसे आप कूदकर समुद्र के पार गए और सुरसा के मुँह में घुसकर अपना रूप बढ़ाया, वैसे ही अब आइए।",
+   "meaning_en": "Come as you did when you leapt across the ocean, and entered Sursa's mouth and grew in size."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "आगे जाय लंकिनी रोका।",
+    "मारेहु लात गई सुरलोका॥"
+   ],
+   "n": 4,
+   "meaning": "आगे लंकिनी ने आपको रोका तो आपकी मार से वह देवलोक चली गई।",
+   "meaning_en": "When Lankini stopped you, one blow from you sent her to the world of the gods."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "जाय बिभीषन को सुख दीन्हा।",
+    "सीता निरखि परमपद लीन्हा॥"
+   ],
+   "n": 5,
+   "meaning": "आपने जाकर विभीषण को सुख दिया और सीता माता के दर्शन करके परम पद पाया।",
+   "meaning_en": "You went and gave joy to Vibhishan, and by seeing Sita you gained the highest state."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "बाग उजारि सिंधु महँ बोरा।",
+    "अति आतुर जमकातर तोरा॥"
+   ],
+   "n": 6,
+   "meaning": "आपने अशोक वाटिका उजाड़कर समुद्र में डुबो दी और यमराज जैसे घातक शस्त्रों को भी तोड़ डाला।",
+   "meaning_en": "You tore up the garden and threw it in the sea, and swiftly broke even deadly weapons like those of Yama."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "अक्षय कुमार मारि संहारा।",
+    "लूम लपेटि लंक को जारा॥"
+   ],
+   "n": 7,
+   "meaning": "आपने अक्षय कुमार को मारा और पूँछ में आग लपेटकर लंका को जला दिया।",
+   "meaning_en": "You killed Akshay Kumar, and with your blazing tail you set Lanka on fire."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "लाह समान लंक जरि गई।",
+    "जय जय धुनि सुरपुर नभ भई॥"
+   ],
+   "n": 8,
+   "meaning": "लंका लाख की तरह जल गई और देवलोक तक जय-जय की ध्वनि गूँज उठी।",
+   "meaning_en": "Lanka burned like lac, and cries of victory rang out as far as heaven."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "अब बिलंब केहि कारन स्वामी।",
+    "कृपा करहु उर अन्तर्यामी॥"
+   ],
+   "n": 9,
+   "meaning": "हे स्वामी, अब देर किस कारण से है। हे सबके मन की जानने वाले, कृपा कीजिए।",
+   "meaning_en": "Why this delay now, Master? You who know every heart, be merciful."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "जय जय लखन प्राण के दाता।",
+    "आतुर ह्वै दुःख करहु निपाता॥"
+   ],
+   "n": 10,
+   "meaning": "लक्ष्मण जी को जीवन देने वाले, आपकी जय हो। जल्दी आकर मेरे दुख मिटा दीजिए।",
+   "meaning_en": "Victory to you who gave Lakshman his life. Come quickly and put an end to my sorrows."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "जय हनुमान जयति बल सागर।",
+    "सुर-समूह-समरथ भटनागर॥"
+   ],
+   "n": 11,
+   "meaning": "हे बल के सागर हनुमान जी, आपकी जय हो। आप देवताओं के समूह जितने समर्थ महान योद्धा हैं।",
+   "meaning_en": "Victory to Hanuman, ocean of strength, great warrior with the might of all the gods."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "ॐ हनु हनु हनु हनुमंत हठीले।",
+    "बैरिहि मारु बज्र की कीले॥"
+   ],
+   "n": 12,
+   "meaning": "हे हठीले हनुमंत, प्रहार कीजिए और वज्र की कील से बैरी को मारिए।",
+   "meaning_en": "Strike, strike, unyielding Hanuman. Hit the enemy with your nail of thunderbolt."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "गदा बज्र लै बैरिहिं मारो।",
+    "महाराज प्रभु दास उबारो॥"
+   ],
+   "n": 13,
+   "meaning": "गदा और वज्र लेकर बैरियों को मारिए। हे महाराज प्रभु, अपने दास को बचाइए।",
+   "meaning_en": "Take up the mace and the thunderbolt against the enemy. Great king and Lord, save your servant."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "ॐकार हुंकार महाप्रभु धावो।",
+    "बज्र गदा हनु विलम्ब न लावो॥"
+   ],
+   "n": 14,
+   "meaning": "ॐ की हुंकार करते हुए हे महाप्रभु, दौड़कर आइए। वज्र और गदा चलाने में देर न कीजिए।",
+   "meaning_en": "With the roar of Om come running, great Lord. Do not delay in striking with thunderbolt and mace."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "ॐ ह्रीं ह्रीं ह्रीं हनुमंत कपीशा।",
+    "ॐ हुं हुं हुं हनु अरि उर शीशा॥"
+   ],
+   "n": 15,
+   "meaning": "हे वानरराज हनुमंत, इन बीज मंत्रों की शक्ति से शत्रु की छाती और सिर पर प्रहार कीजिए।",
+   "meaning_en": "Hanuman, lord of the monkeys, with the power of these sacred syllables strike the enemy's chest and head."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "सत्य होहु हरि शपथ पाय के।",
+    "राम दूत धरु मारु धाय के॥"
+   ],
+   "n": 16,
+   "meaning": "हरि की शपथ लेकर यह बात सच कीजिए। हे राम दूत, दौड़कर पकड़िए और मारिए।",
+   "meaning_en": "Make this come true on the oath of Hari. Messenger of Ram, run, seize the enemy and strike."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "जय जय जय हनुमंत अगाधा।",
+    "दुःख पावत जन केहि अपराधा॥"
+   ],
+   "n": 17,
+   "meaning": "हे अथाह शक्ति वाले हनुमंत, आपकी जय हो। आपका भक्त किस अपराध से दुख पा रहा है।",
+   "meaning_en": "Victory to Hanuman, whose depths cannot be measured. For what fault is your servant suffering?"
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "पूजा जप तप नेम अचारा।",
+    "नहिं जानत हौं दास तुम्हारा॥"
+   ],
+   "n": 18,
+   "meaning": "आपका यह दास पूजा, जप, तप, नियम और आचार कुछ नहीं जानता।",
+   "meaning_en": "This servant of yours knows nothing of worship, chanting, penance, rules or ritual."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "वन उपवन मग गिरि गृह माहीं।",
+    "तुम्हरे बल हम डरपत नाहीं॥"
+   ],
+   "n": 19,
+   "meaning": "वन, बगीचे, रास्ते, पहाड़ या घर, कहीं भी हम आपके बल के भरोसे डरते नहीं।",
+   "meaning_en": "In forest or garden, on the road, on the mountain or at home, trusting your strength we are not afraid."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "पांय परौं कर जोरि मनावौं।",
+    "यहि अवसर अब केहि गोहरावौं॥"
+   ],
+   "n": 20,
+   "meaning": "मैं पाँव पड़कर और हाथ जोड़कर मनाता हूँ। इस समय मैं और किसे पुकारूँ।",
+   "meaning_en": "I fall at your feet and plead with folded hands. At such a time, whom else can I call?"
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "जय अंजनि कुमार बलवंता।",
+    "शंकर सुवन वीर हनुमंता॥"
+   ],
+   "n": 21,
+   "meaning": "हे अंजनी के बलवान पुत्र, हे शंकर जी के अंश वीर हनुमंत, आपकी जय हो।",
+   "meaning_en": "Victory to the mighty son of Anjani, to brave Hanuman, born of Shankar."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "बदन कराल काल कुल घालक।",
+    "राम सहाय सदा प्रतिपालक॥"
+   ],
+   "n": 22,
+   "meaning": "आपका मुख विकराल है और आप काल के कुल का भी नाश करते हैं। आप सदा राम जी के सहायक और भक्तों के पालक हैं।",
+   "meaning_en": "Your face is terrible and you destroy even the clan of Death. You are always Ram's helper and our protector."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "भूत प्रेत पिशाच निशाचर।",
+    "अग्नि बेताल काल मारी मर॥"
+   ],
+   "n": 23,
+   "meaning": "भूत, प्रेत, पिशाच, रात में घूमने वाले राक्षस, अग्नि, बेताल, काल और महामारी,",
+   "meaning_en": "Ghosts, spirits, goblins and demons of the night, fire, vampires, death and plague:"
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "इन्हें मारु, तोहि शपथ राम की।",
+    "राखु नाथ मरजाद नाम की॥"
+   ],
+   "n": 24,
+   "meaning": "इन सबको मारिए, आपको राम जी की शपथ है। हे नाथ, अपने नाम की मर्यादा रखिए।",
+   "meaning_en": "strike them all down, on the oath of Ram. Lord, keep the honour of your name."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "जनकसुता हरि दास कहावौ।",
+    "ताकी शपथ बिलंब न लावौ॥"
+   ],
+   "n": 25,
+   "meaning": "आप सीता माता और श्री हरि के दास कहलाते हैं। उनकी शपथ है, देर न कीजिए।",
+   "meaning_en": "You are called the servant of Sita and of Hari. On their oath, do not delay."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "जै जै जै धुनि होत अकासा।",
+    "सुमिरत होय दुसह दुःख नाशा॥"
+   ],
+   "n": 26,
+   "meaning": "आकाश में जय-जय की ध्वनि हो रही है। आपके स्मरण से असहनीय दुख भी मिट जाते हैं।",
+   "meaning_en": "The sky rings with cries of victory. Remembering you ends even unbearable sorrow."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "चरण शरण कर जोरि मनावौं।",
+    "यहि अवसर अब केहि गोहरावौं॥"
+   ],
+   "n": 27,
+   "meaning": "मैं आपके चरणों की शरण में हाथ जोड़कर मनाता हूँ। इस समय मैं और किसे पुकारूँ।",
+   "meaning_en": "In the shelter of your feet I plead with folded hands. At such a time, whom else can I call?"
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "उठु, उठु, चलु, तोहि राम दुहाई।",
+    "पाँय परौं, कर जोरि मनाई॥"
+   ],
+   "n": 28,
+   "meaning": "उठिए, चलिए, आपको राम जी की दुहाई है। मैं पाँव पड़ता हूँ और हाथ जोड़कर मनाता हूँ।",
+   "meaning_en": "Arise and come, I call on you in Ram's name. I fall at your feet and plead with folded hands."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "ॐ चं चं चं चं चपल चलंता।",
+    "ॐ हनु हनु हनु हनु हनुमंता॥"
+   ],
+   "n": 29,
+   "meaning": "हे हवा जैसे तेज़ चलने वाले हनुमंत, इन बीज मंत्रों के साथ शत्रु पर प्रहार कीजिए।",
+   "meaning_en": "Hanuman, swift and always moving, with these sacred syllables strike the enemy."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "ॐ हं हं हाँक देत कपि चंचल।",
+    "ॐ सं सं सहमि पराने खल दल॥"
+   ],
+   "n": 30,
+   "meaning": "हे चंचल कपि, आपकी हाँक सुनकर दुष्टों का दल सहमकर भाग जाता है।",
+   "meaning_en": "When you give your shout, lively monkey hero, the army of the wicked runs away in fear."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "अपने जन को तुरत उबारो।",
+    "सुमिरत होय आनंद हमारो॥"
+   ],
+   "n": 31,
+   "meaning": "अपने भक्त को तुरंत बचाइए। आपके स्मरण से हमें आनंद मिलता है।",
+   "meaning_en": "Save your own servant at once. Remembering you gives us joy."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "यह बजरंग बाण जेहि मारै।",
+    "ताहि कहो फिरि कौन उबारै॥"
+   ],
+   "n": 32,
+   "meaning": "यह बजरंग बाण जिसे लगे, बताइए उसे फिर कौन बचा सकता है।",
+   "meaning_en": "Tell me, who can save the one whom this arrow of Bajrang strikes?"
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "पाठ करै बजरंग बाण की।",
+    "हनुमत रक्षा करै प्रान की॥"
+   ],
+   "n": 33,
+   "meaning": "जो बजरंग बाण का पाठ करता है, हनुमान जी उसके प्राणों की रक्षा करते हैं।",
+   "meaning_en": "Hanuman protects the life of the one who recites the Bajrang Baan."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "यह बजरंग बाण जो जापै।",
+    "तासों भूत-प्रेत सब काँपैं॥"
+   ],
+   "n": 34,
+   "meaning": "जो यह बजरंग बाण जपता है, उससे सब भूत-प्रेत काँपते हैं।",
+   "meaning_en": "All ghosts and spirits tremble before one who repeats this Bajrang Baan."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "धूप देय जो जपै हमेशा।",
+    "ताके तन नहिं रहै कलेशा॥"
+   ],
+   "n": 35,
+   "meaning": "जो सदा धूप देकर इसका जप करता है, उसके शरीर में कोई कष्ट नहीं रहता।",
+   "meaning_en": "No suffering stays in the body of one who always offers incense and recites it."
+  },
+  {
+   "type": "doha",
+   "label": "दोहा",
+   "lines": [
+    "प्रेम प्रतीतिहि कपि भजै, सदा धरै उर ध्यान।",
+    "तेहि के कारज सकल शुभ, सिद्ध करैं हनुमान॥"
+   ],
+   "meaning": "जो प्रेम और विश्वास से हनुमान जी को भजता है और सदा हृदय में उनका ध्यान रखता है, हनुमान जी उसके सब शुभ काम पूरे करते हैं।",
+   "meaning_en": "Hanuman fulfils every good task of the one who worships him with love and trust and always keeps him in the heart."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/vandana/bajrang-baan-paath"
+  },
+  {
+   "name": "Bhajan Ganga",
+   "url": "https://bhajanganga.com/bhajan/lyrics/id/8787/title/bajrang-baaan"
+  },
+  {
+   "name": "Webdunia Hindi",
+   "url": "https://hindi.webdunia.com/hindu-religion/bajrang-baan-112041400010_1.html"
+  },
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/bajrang-baan-bhajan-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Printed versions of this text differ more than those of the Hanuman Chalisa. \"जय हनुमान जयति बल सागर\" is \"जै गिरिधर जै जै सुख सागर\" on the base page and in some books. \"धाय के\" is \"जाय के\" on the base page. \"तासों ... काँपैं\" is \"ताते ... कापैं\". The three lines on \"ॐकार हुंकार\" and \"ॐ ह्रीं\" are missing in some short versions. Traditionally credited to Tulsidas; scholars do not all agree."
+}

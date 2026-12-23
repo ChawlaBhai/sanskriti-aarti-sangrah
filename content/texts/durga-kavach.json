@@ -1,0 +1,615 @@
+{
+ "id": "durga-kavach",
+ "kind": "stotra",
+ "god": "durga",
+ "title": "देवी कवचम् (दुर्गा कवच)",
+ "title_en": "Durga Kavach",
+ "alt": [
+  "devi kavach",
+  "durga kavacham",
+  "om yadguhyam paramam loke",
+  "chandi kavach"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "दुर्गा सप्तशती के पाठ से पहले पढ़ा जाने वाला रक्षा कवच। माँ के अलग अलग रूप सिर से पाँव तक शरीर की रक्षा करते हैं।",
+ "about_en": "The protective armour read before the Durga Saptashati. The many forms of the Mother guard the body from head to foot.",
+ "when": "नवरात्रि में रोज़, और किसी भी मंगलवार या शुक्रवार को",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "sections": [
+  {
+   "type": "para",
+   "label": "विनियोग",
+   "lines": [
+    "ॐ अस्य श्रीचण्डीकवचस्य ब्रह्मा ऋषिः, अनुष्टुप् छन्दः,",
+    "चामुण्डा देवता, अङ्गन्यासोक्तमातरो बीजम्, दिग्बन्धदेवतास्तत्त्वम्,",
+    "श्रीजगदम्बाप्रीत्यर्थे सप्तशतीपाठाङ्गत्वेन जपे विनियोगः ।",
+    "ॐ नमश्चण्डिकायै ॥"
+   ]
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "मार्कण्डेय उवाच",
+    "ॐ यद्गुह्यं परमं लोके सर्वरक्षाकरं नृणाम् ।",
+    "यन्न कस्यचिदाख्यातं तन्मे ब्रूहि पितामह ॥"
+   ],
+   "n": 1,
+   "meaning": "मार्कण्डेय जी बोले: हे पितामह, जो इस लोक में सबसे गुप्त है, मनुष्यों की हर तरह से रक्षा करता है और जो आपने किसी को नहीं बताया, वह मुझे बताइए।",
+   "meaning_en": "Markandeya said: O Grandfather Brahma, tell me that deepest secret of the world which protects people in every way and which you have told no one."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ब्रह्मोवाच",
+    "अस्ति गुह्यतमं विप्र सर्वभूतोपकारकम् ।",
+    "देव्यास्तु कवचं पुण्यं तच्छृणुष्व महामुने ॥"
+   ],
+   "n": 2,
+   "meaning": "ब्रह्माजी बोले: हे महामुनि, देवी का एक पवित्र कवच है, जो बहुत गुप्त है और सब प्राणियों का भला करता है। उसे सुनिए।",
+   "meaning_en": "Brahma said: O great sage, there is the holy armour of the Goddess, most secret and helpful to all beings. Listen to it."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "प्रथमं शैलपुत्री च द्वितीयं ब्रह्मचारिणी ।",
+    "तृतीयं चन्द्रघण्टेति कूष्माण्डेति चतुर्थकम् ॥"
+   ],
+   "n": 3,
+   "meaning": "पहली शैलपुत्री, दूसरी ब्रह्मचारिणी, तीसरी चंद्रघंटा, चौथी कूष्मांडा,",
+   "meaning_en": "First is Shailaputri, second Brahmacharini, third Chandraghanta, fourth Kushmanda,"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पञ्चमं स्कन्दमातेति षष्ठं कात्यायनीति च ।",
+    "सप्तमं कालरात्रीति महागौरीति चाष्टमम् ॥"
+   ],
+   "n": 4,
+   "meaning": "पाँचवीं स्कंदमाता, छठी कात्यायनी, सातवीं कालरात्रि, आठवीं महागौरी,",
+   "meaning_en": "fifth Skandamata, sixth Katyayani, seventh Kalaratri, eighth Mahagauri,"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नवमं सिद्धिदात्री च नवदुर्गाः प्रकीर्तिताः ।",
+    "उक्तान्येतानि नामानि ब्रह्मणैव महात्मना ॥"
+   ],
+   "n": 5,
+   "meaning": "और नौवीं सिद्धिदात्री। ये नवदुर्गा कही गई हैं। ये नाम स्वयं महात्मा ब्रह्माजी ने बताए हैं।",
+   "meaning_en": "and ninth Siddhidatri. These are the nine Durgas. These names were spoken by great Brahma himself."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अग्निना दह्यमानस्तु शत्रुमध्ये गतो रणे ।",
+    "विषमे दुर्गमे चैव भयार्ताः शरणं गताः ॥"
+   ],
+   "n": 6,
+   "meaning": "जो आग में घिर जाए, युद्ध में शत्रुओं के बीच फँस जाए या किसी कठिन संकट में डरा हुआ हो, वह यदि माँ की शरण में आ जाए,",
+   "meaning_en": "One who is surrounded by fire, caught among enemies in battle, or frightened in some terrible difficulty, if he comes to the Mother for shelter,"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "न तेषां जायते किंचिदशुभं रणसंकटे ।",
+    "नापदं तस्य पश्यामि शोकदुःखभयं न हि ॥"
+   ],
+   "n": 7,
+   "meaning": "तो युद्ध के संकट में भी उसका कुछ बुरा नहीं होता। मुझे उस पर कोई विपत्ति, शोक, दुख या डर नहीं दिखता।",
+   "meaning_en": "no harm comes to him even in the danger of battle. I see for him no trouble, no grief, no sorrow and no fear."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "यैस्तु भक्त्या स्मृता नूनं तेषां वृद्धिः प्रजायते ।",
+    "ये त्वां स्मरन्ति देवेशि रक्षसे तान्न संशयः ॥"
+   ],
+   "n": 8,
+   "meaning": "जो भक्ति से माँ को याद करते हैं, उनकी बढ़ती होती है। हे देवेश्वरी, जो आपको याद करते हैं, आप उनकी रक्षा ज़रूर करती हैं।",
+   "meaning_en": "Those who remember the Mother with devotion surely prosper. O queen of the gods, you protect all who remember you, there is no doubt."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "प्रेतसंस्था तु चामुण्डा वाराही महिषासना ।",
+    "ऐन्द्री गजसमारूढा वैष्णवी गरुडासना ॥"
+   ],
+   "n": 9,
+   "meaning": "चामुंडा प्रेत पर बैठी हैं, वाराही भैंसे पर, ऐंद्री हाथी पर और वैष्णवी गरुड़ पर।",
+   "meaning_en": "Chamunda sits on a corpse, Varahi on a buffalo, Aindri rides an elephant and Vaishnavi rides Garuda."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "माहेश्वरी वृषारूढा कौमारी शिखिवाहना ।",
+    "लक्ष्मीः पद्मासना देवी पद्महस्ता हरिप्रिया ॥"
+   ],
+   "n": 10,
+   "meaning": "माहेश्वरी बैल पर बैठी हैं, कौमारी मोर पर। भगवान विष्णु की प्यारी लक्ष्मी कमल पर बैठी हैं और हाथ में कमल लिए हैं।",
+   "meaning_en": "Maheshwari rides a bull and Kaumari a peacock. Lakshmi, dear to Hari, sits on a lotus with a lotus in her hand."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "श्वेतरूपधरा देवी ईश्वरी वृषवाहना ।",
+    "ब्राह्मी हंससमारूढा सर्वाभरणभूषिता ॥"
+   ],
+   "n": 11,
+   "meaning": "सफ़ेद रूप वाली ईश्वरी देवी बैल पर हैं और ब्राह्मी हंस पर बैठी हैं, सब गहनों से सजी हुई।",
+   "meaning_en": "Ishwari, white in form, rides a bull, and Brahmi sits on a swan, decked with every ornament."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "इत्येता मातरः सर्वाः सर्वयोगसमन्विताः ।",
+    "नानाभरणशोभाढ्या नानारत्नोपशोभिताः ॥"
+   ],
+   "n": 12,
+   "meaning": "ये सब माताएँ योग की सारी शक्तियों वाली हैं। वे तरह तरह के गहनों और रत्नों से शोभा पाती हैं।",
+   "meaning_en": "All these Mothers hold every power of yoga. They shine with many ornaments and many jewels."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "दृश्यन्ते रथमारूढा देव्यः क्रोधसमाकुलाः ।",
+    "शङ्खं चक्रं गदां शक्तिं हलं च मुसलायुधम् ॥"
+   ],
+   "n": 13,
+   "meaning": "ये देवियाँ क्रोध से भरी हुई रथ पर सवार दिखती हैं। शंख, चक्र, गदा, शक्ति, हल और मूसल,",
+   "meaning_en": "These Goddesses are seen on chariots, filled with anger, holding conch, discus, mace, spear, plough and pestle,"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "खेटकं तोमरं चैव परशुं पाशमेव च ।",
+    "कुन्तायुधं त्रिशूलं च शार्ङ्गमायुधमुत्तमम् ॥"
+   ],
+   "n": 14,
+   "meaning": "ढाल, तोमर, फरसा, पाश, भाला, त्रिशूल और सबसे अच्छा शार्ङ्ग धनुष,",
+   "meaning_en": "shield, javelin, axe, noose, lance, trident and the excellent Sharnga bow."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "दैत्यानां देहनाशाय भक्तानामभयाय च ।",
+    "धारयन्त्यायुधानीत्थं देवानां च हिताय वै ॥"
+   ],
+   "n": 15,
+   "meaning": "ये अस्त्र वे दैत्यों को मारने के लिए, भक्तों को निडर करने के लिए और देवताओं के भले के लिए उठाती हैं।",
+   "meaning_en": "They carry these weapons to destroy the demons, to free devotees from fear and for the good of the gods."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नमस्तेऽस्तु महारौद्रे महाघोरपराक्रमे ।",
+    "महाबले महोत्साहे महाभयविनाशिनि ॥"
+   ],
+   "n": 16,
+   "meaning": "हे महा उग्र रूप वाली, महान पराक्रम, महान बल और महान उत्साह वाली, बड़े से बड़ा डर मिटाने वाली माँ, आपको प्रणाम।",
+   "meaning_en": "Salutations to you, most fierce one, of terrible might, great strength and great spirit, who ends the greatest fear."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "त्राहि मां देवि दुष्प्रेक्ष्ये शत्रूणां भयवर्धिनि ।",
+    "प्राच्यां रक्षतु मामैन्द्री आग्नेय्यामग्निदेवता ॥"
+   ],
+   "n": 17,
+   "meaning": "हे देवी, आपकी ओर देखना भी कठिन है, आप शत्रुओं का डर बढ़ाती हैं, मेरी रक्षा कीजिए। पूर्व में ऐंद्री और अग्नि कोण में अग्नि देवी मेरी रक्षा करें।",
+   "meaning_en": "O Goddess, hard even to look at, who fill enemies with fear, save me. May Aindri guard me in the east and the fire Goddess in the south-east."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "दक्षिणेऽवतु वाराही नैर्ऋत्यां खड्गधारिणी ।",
+    "प्रतीच्यां वारुणी रक्षेद् वायव्यां मृगवाहिनी ॥"
+   ],
+   "n": 18,
+   "meaning": "दक्षिण में वाराही, नैर्ऋत्य कोण में खड्गधारिणी, पश्चिम में वारुणी और वायव्य कोण में मृगवाहिनी रक्षा करें।",
+   "meaning_en": "May Varahi guard me in the south, Khadgadharini in the south-west, Varuni in the west and Mrigavahini in the north-west."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "उदीच्यां पातु कौमारी ऐशान्यां शूलधारिणी ।",
+    "ऊर्ध्वं ब्रह्माणि मे रक्षेदधस्ताद् वैष्णवी तथा ॥"
+   ],
+   "n": 19,
+   "meaning": "उत्तर में कौमारी, ईशान कोण में शूलधारिणी, ऊपर ब्रह्माणी और नीचे वैष्णवी मेरी रक्षा करें।",
+   "meaning_en": "May Kaumari guard me in the north, Shuladharini in the north-east, Brahmani above and Vaishnavi below."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एवं दश दिशो रक्षेच्चामुण्डा शववाहना ।",
+    "जया मे चाग्रतः पातु विजया पातु पृष्ठतः ॥"
+   ],
+   "n": 20,
+   "meaning": "शव पर सवार चामुंडा दसों दिशाओं में रक्षा करें। जया मेरे आगे और विजया मेरे पीछे रक्षा करें।",
+   "meaning_en": "May Chamunda, who rides a corpse, guard all ten directions. May Jaya guard me in front and Vijaya behind."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अजिता वामपार्श्वे तु दक्षिणे चापराजिता ।",
+    "शिखामुद्योतिनी रक्षेदुमा मूर्ध्नि व्यवस्थिता ॥"
+   ],
+   "n": 21,
+   "meaning": "बाईं ओर अजिता, दाईं ओर अपराजिता, चोटी की उद्योतिनी और सिर पर बैठी उमा रक्षा करें।",
+   "meaning_en": "May Ajita guard my left side, Aparajita my right, Udyotini my topknot, and Uma, seated on my head, guard it."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "मालाधरी ललाटे च भ्रुवौ रक्षेद् यशस्विनी ।",
+    "त्रिनेत्रा च भ्रुवोर्मध्ये यमघण्टा च नासिके ॥"
+   ],
+   "n": 22,
+   "meaning": "माथे की मालाधरी, भौंहों की यशस्विनी, भौंहों के बीच की त्रिनेत्रा और नाक की यमघंटा रक्षा करें।",
+   "meaning_en": "May Maladhari guard my forehead, Yashasvini my eyebrows, Trinetra the space between them and Yamaghanta my nose."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "शङ्खिनी चक्षुषोर्मध्ये श्रोत्रयोर्द्वारवासिनी ।",
+    "कपोलौ कालिका रक्षेत्कर्णमूले तु शांकरी ॥"
+   ],
+   "n": 23,
+   "meaning": "आँखों के बीच की शंखिनी, कानों की द्वारवासिनी, गालों की कालिका और कान के मूल की शांकरी रक्षा करें।",
+   "meaning_en": "May Shankhini guard between my eyes, Dvaravasini my ears, Kalika my cheeks and Shankari the roots of my ears."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नासिकायां सुगन्धा च उत्तरोष्ठे च चर्चिका ।",
+    "अधरे चामृतकला जिह्वायां च सरस्वती ॥"
+   ],
+   "n": 24,
+   "meaning": "नाक की सुगंधा, ऊपर के होंठ की चर्चिका, नीचे के होंठ की अमृतकला और जीभ की सरस्वती रक्षा करें।",
+   "meaning_en": "May Sugandha guard my nostrils, Charchika my upper lip, Amritakala my lower lip and Saraswati my tongue."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "दन्तान् रक्षतु कौमारी कण्ठदेशे तु चण्डिका ।",
+    "घण्टिकां चित्रघण्टा च महामाया च तालुके ॥"
+   ],
+   "n": 25,
+   "meaning": "दाँतों की कौमारी, गले की चंडिका, गले की घंटी की चित्रघंटा और तालु की महामाया रक्षा करें।",
+   "meaning_en": "May Kaumari guard my teeth, Chandika my throat, Chitraghanta the small bell of the throat and Mahamaya my palate."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कामाक्षी चिबुकं रक्षेद् वाचं मे सर्वमङ्गला ।",
+    "ग्रीवायां भद्रकाली च पृष्ठवंशे धनुर्धरी ॥"
+   ],
+   "n": 26,
+   "meaning": "ठोड़ी की कामाक्षी, वाणी की सर्वमंगला, गर्दन की भद्रकाली और रीढ़ की धनुर्धरी रक्षा करें।",
+   "meaning_en": "May Kamakshi guard my chin, Sarvamangala my speech, Bhadrakali my neck and Dhanurdhari my spine."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नीलग्रीवा बहिःकण्ठे नलिकां नलकूबरी ।",
+    "स्कन्धयोः खड्गिनी रक्षेद् बाहू मे वज्रधारिणी ॥"
+   ],
+   "n": 27,
+   "meaning": "गले के बाहरी भाग की नीलग्रीवा, कंठ की नली की नलकूबरी, कंधों की खड्गिनी और बाँहों की वज्रधारिणी रक्षा करें।",
+   "meaning_en": "May Nilagriva guard the outside of my throat, Nalakubari my windpipe, Khadgini my shoulders and Vajradharini my arms."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "हस्तयोर्दण्डिनी रक्षेदम्बिका चाङ्गुलीषु च ।",
+    "नखाञ्छूलेश्वरी रक्षेत्कुक्षौ रक्षेत्कुलेश्वरी ॥"
+   ],
+   "n": 28,
+   "meaning": "हाथों की दंडिनी, उँगलियों की अंबिका, नाखूनों की शूलेश्वरी और कोख की कुलेश्वरी रक्षा करें।",
+   "meaning_en": "May Dandini guard my hands, Ambika my fingers, Shuleshwari my nails and Kuleshwari my sides."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "स्तनौ रक्षेन्महादेवी मनः शोकविनाशिनी ।",
+    "हृदये ललिता देवी उदरे शूलधारिणी ॥"
+   ],
+   "n": 29,
+   "meaning": "छाती की महादेवी, मन की शोक मिटाने वाली देवी, हृदय की ललिता और पेट की शूलधारिणी रक्षा करें।",
+   "meaning_en": "May Mahadevi guard my breast, the destroyer of grief my mind, Lalita my heart and Shuladharini my belly."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नाभौ च कामिनी रक्षेद् गुह्यं गुह्येश्वरी तथा ।",
+    "पूतना कामिका मेढ्रं गुदे महिषवाहिनी ॥"
+   ],
+   "n": 30,
+   "meaning": "नाभि की कामिनी, गुप्त अंगों की गुह्येश्वरी, पूतना और कामिका, और गुदा की महिषवाहिनी रक्षा करें।",
+   "meaning_en": "May Kamini guard my navel, Guhyeshwari, Putana and Kamika my private parts, and Mahishavahini the seat of my body."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "कट्यां भगवती रक्षेज्जानुनी विन्ध्यवासिनी ।",
+    "जङ्घे महाबला रक्षेत्सर्वकामप्रदायिनी ॥"
+   ],
+   "n": 31,
+   "meaning": "कमर की भगवती, घुटनों की विंध्यवासिनी और पिंडलियों की सब इच्छाएँ पूरी करने वाली महाबला रक्षा करें।",
+   "meaning_en": "May Bhagavati guard my waist, Vindhyavasini my knees, and Mahabala, who grants all wishes, my shins."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "गुल्फयोर्नारसिंही च पादपृष्ठे तु तैजसी ।",
+    "पादाङ्गुलीषु श्री रक्षेत्पादाधस्तलवासिनी ॥"
+   ],
+   "n": 32,
+   "meaning": "टखनों की नारसिंही, पैरों के ऊपरी भाग की तैजसी, पैर की उँगलियों की श्रीदेवी और तलवों की तलवासिनी रक्षा करें।",
+   "meaning_en": "May Narasimhi guard my ankles, Taijasi the top of my feet, Shri my toes and Talavasini my soles."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नखान् दंष्ट्राकराली च केशांश्चैवोर्ध्वकेशिनी ।",
+    "रोमकूपेषु कौबेरी त्वचं वागीश्वरी तथा ॥"
+   ],
+   "n": 33,
+   "meaning": "नाखूनों की दंष्ट्राकराली, बालों की ऊर्ध्वकेशिनी, रोम छिद्रों की कौबेरी और त्वचा की वागीश्वरी रक्षा करें।",
+   "meaning_en": "May Damshtrakarali guard my nails, Urdhvakeshini my hair, Kauberi my pores and Vagishwari my skin."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रक्तमज्जावसामांसान्यस्थिमेदांसि पार्वती ।",
+    "अन्त्राणि कालरात्रिश्च पित्तं च मुकुटेश्वरी ॥"
+   ],
+   "n": 34,
+   "meaning": "खून, मज्जा, चर्बी, मांस, हड्डी और मेद की पार्वती, आँतों की कालरात्रि और पित्त की मुकुटेश्वरी रक्षा करें।",
+   "meaning_en": "May Parvati guard my blood, marrow, fat, flesh and bones, Kalaratri my bowels and Mukuteshwari my bile."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पद्मावती पद्मकोशे कफे चूडामणिस्तथा ।",
+    "ज्वालामुखी नखज्वालामभेद्या सर्वसंधिषु ॥"
+   ],
+   "n": 35,
+   "meaning": "शरीर के कमल चक्रों की पद्मावती, कफ की चूड़ामणि, नाखूनों के तेज की ज्वालामुखी और सब जोड़ों की अभेद्या रक्षा करें।",
+   "meaning_en": "May Padmavati guard the lotus centres of the body, Chudamani my phlegm, Jwalamukhi the glow of my nails and Abhedya all my joints."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "शुक्रं ब्रह्माणि मे रक्षेच्छायां छत्रेश्वरी तथा ।",
+    "अहंकारं मनो बुद्धिं रक्षेन्मे धर्मधारिणी ॥"
+   ],
+   "n": 36,
+   "meaning": "हे ब्रह्माणी, मेरे वीर्य की रक्षा कीजिए। छाया की छत्रेश्वरी और अहंकार, मन और बुद्धि की धर्मधारिणी रक्षा करें।",
+   "meaning_en": "O Brahmani, guard my vital seed. May Chhatreshwari guard my shadow, and Dharmadharini my sense of self, my mind and my understanding."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "प्राणापानौ तथा व्यानमुदानं च समानकम् ।",
+    "वज्रहस्ता च मे रक्षेत्प्राणं कल्याणशोभना ॥"
+   ],
+   "n": 37,
+   "meaning": "प्राण, अपान, व्यान, उदान और समान, इन पाँचों साँसों की वज्रहस्ता रक्षा करें। कल्याण से शोभा पाने वाली देवी मेरे प्राणों की रक्षा करें।",
+   "meaning_en": "May Vajrahasta guard my five breaths: prana, apana, vyana, udana and samana. May Kalyanashobhana guard my life."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रसे रूपे च गन्धे च शब्दे स्पर्शे च योगिनी ।",
+    "सत्त्वं रजस्तमश्चैव रक्षेन्नारायणी सदा ॥"
+   ],
+   "n": 38,
+   "meaning": "स्वाद, रूप, गंध, शब्द और छूने की शक्ति की योगिनी रक्षा करें। सत्त्व, रज और तम गुणों की नारायणी सदा रक्षा करें।",
+   "meaning_en": "May Yogini guard my taste, sight, smell, hearing and touch. May Narayani always guard sattva, rajas and tamas in me."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आयू रक्षतु वाराही धर्मं रक्षतु वैष्णवी ।",
+    "यशः कीर्तिं च लक्ष्मीं च धनं विद्यां च चक्रिणी ॥"
+   ],
+   "n": 39,
+   "meaning": "आयु की वाराही, धर्म की वैष्णवी, और यश, कीर्ति, लक्ष्मी, धन और विद्या की चक्रिणी रक्षा करें।",
+   "meaning_en": "May Varahi guard my life span, Vaishnavi my dharma, and Chakrini my fame, name, fortune, wealth and learning."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "गोत्रमिन्द्राणि मे रक्षेत्पशून्मे रक्ष चण्डिके ।",
+    "पुत्रान् रक्षेन्महालक्ष्मीर्भार्यां रक्षतु भैरवी ॥"
+   ],
+   "n": 40,
+   "meaning": "हे इंद्राणी, मेरे वंश की रक्षा कीजिए। हे चंडिका, मेरे पशुओं की रक्षा कीजिए। महालक्ष्मी मेरी संतान की और भैरवी मेरी पत्नी की रक्षा करें।",
+   "meaning_en": "O Indrani, guard my family line. O Chandika, guard my cattle. May Mahalakshmi guard my children and Bhairavi my wife."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पन्थानं सुपथा रक्षेन्मार्गं क्षेमकरी तथा ।",
+    "राजद्वारे महालक्ष्मीर्विजया सर्वतः स्थिता ॥"
+   ],
+   "n": 41,
+   "meaning": "राह की सुपथा और मार्ग की क्षेमकरी रक्षा करें। राजद्वार में महालक्ष्मी और हर ओर बसी विजया मेरी रक्षा करें।",
+   "meaning_en": "May Supatha guard my journey and Kshemakari my road. May Mahalakshmi guard me at the ruler's court, and Vijaya, who is everywhere, on all sides."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रक्षाहीनं तु यत्स्थानं वर्जितं कवचेन तु ।",
+    "तत्सर्वं रक्ष मे देवि जयन्ती पापनाशिनी ॥"
+   ],
+   "n": 42,
+   "meaning": "जिस जगह का नाम इस कवच में नहीं आया और जो रक्षा से छूट गई, हे पाप मिटाने वाली जयंती देवी, उन सबकी भी रक्षा कीजिए।",
+   "meaning_en": "Whatever place this armour has not named and left unguarded, O Goddess Jayanti, destroyer of sin, guard that too."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पदमेकं न गच्छेत्तु यदीच्छेच्छुभमात्मनः ।",
+    "कवचेनावृतो नित्यं यत्र यत्रैव गच्छति ॥"
+   ],
+   "n": 43,
+   "meaning": "जो अपना भला चाहता है, वह कवच के बिना एक कदम भी न चले। कवच से ढका हुआ वह जहाँ जहाँ जाता है,",
+   "meaning_en": "One who wants his own good should not take a single step without this armour. Covered by it, wherever he goes,"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तत्र तत्रार्थलाभश्च विजयः सार्वकामिकः ।",
+    "यं यं चिन्तयते कामं तं तं प्राप्नोति निश्चितम् ।",
+    "परमैश्वर्यमतुलं प्राप्स्यते भूतले पुमान् ॥"
+   ],
+   "n": 44,
+   "meaning": "वहाँ वहाँ उसे धन मिलता है और हर काम में जीत मिलती है। वह जो जो सोचता है, वह ज़रूर पाता है। वह इस धरती पर बहुत बड़ा ऐश्वर्य पाता है।",
+   "meaning_en": "there he finds wealth and success in all his wishes. Whatever he desires he surely gains. He gains great fortune on this earth beyond compare."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "निर्भयो जायते मर्त्यः संग्रामेष्वपराजितः ।",
+    "त्रैलोक्ये तु भवेत्पूज्यः कवचेनावृतः पुमान् ॥"
+   ],
+   "n": 45,
+   "meaning": "कवच से ढका मनुष्य निडर हो जाता है, युद्ध में नहीं हारता और तीनों लोकों में आदर पाता है।",
+   "meaning_en": "A person covered by this armour becomes fearless, is never beaten in battle and is honoured in the three worlds."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "इदं तु देव्याः कवचं देवानामपि दुर्लभम् ।",
+    "यः पठेत्प्रयतो नित्यं त्रिसन्ध्यं श्रद्धयान्वितः ॥"
+   ],
+   "n": 46,
+   "meaning": "देवी का यह कवच देवताओं को भी मुश्किल से मिलता है। जो रोज़ साफ मन से, श्रद्धा के साथ सुबह, दोपहर और शाम इसका पाठ करता है,",
+   "meaning_en": "This armour of the Goddess is hard for even the gods to gain. Whoever recites it daily, pure and full of faith, morning, noon and evening,"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "दैवी कला भवेत्तस्य त्रैलोक्येष्वपराजितः ।",
+    "जीवेद् वर्षशतं साग्रमपमृत्युविवर्जितः ॥"
+   ],
+   "n": 47,
+   "meaning": "उसमें माँ का अंश आ जाता है, वह तीनों लोकों में नहीं हारता और अकाल मृत्यु से बचकर सौ साल से भी ज़्यादा जीता है।",
+   "meaning_en": "receives a share of the divine, is unbeaten in the three worlds, and lives over a hundred years, safe from untimely death."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नश्यन्ति व्याधयः सर्वे लूताविस्फोटकादयः ।",
+    "स्थावरं जङ्गमं चैव कृत्रिमं चापि यद्विषम् ॥"
+   ],
+   "n": 48,
+   "meaning": "मकड़ी के फोड़े और चेचक जैसे सब रोग मिट जाते हैं। पेड़ पौधों का, जीव जंतुओं का और बनाया हुआ, हर तरह का विष,",
+   "meaning_en": "All diseases go away, such as skin eruptions and pox. Every poison, whether of plants, of creatures or made by hand,"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अभिचाराणि सर्वाणि मन्त्रयन्त्राणि भूतले ।",
+    "भूचराः खेचराश्चैव जलजाश्चोपदेशिकाः ॥"
+   ],
+   "n": 49,
+   "meaning": "धरती पर के सब टोने टोटके और मंत्र यंत्र, धरती पर, आकाश में और जल में घूमने वाले और उपदेश से वश में होने वाले प्राणी,",
+   "meaning_en": "all black magic, spells and charms on earth, the spirits who move on land, in the sky and in water, and those called up by teaching,"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सहजा कुलजा माला डाकिनी शाकिनी तथा ।",
+    "अन्तरिक्षचरा घोरा डाकिन्यश्च महाबलाः ॥"
+   ],
+   "n": 50,
+   "meaning": "जन्म के साथ लगने वाले, कुल में चले आने वाले, माला, डाकिनी, शाकिनी, आकाश में घूमने वाली भयानक और बलवान डाकिनियाँ,",
+   "meaning_en": "those that come with birth or run in families, Mala, Dakini and Shakini, and the terrible and mighty Dakinis of the air,"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ग्रहभूतपिशाचाश्च यक्षगन्धर्वराक्षसाः ।",
+    "ब्रह्मराक्षसवेतालाः कूष्माण्डा भैरवादयः ॥"
+   ],
+   "n": 51,
+   "meaning": "ग्रह, भूत, पिशाच, यक्ष, गंधर्व, राक्षस, ब्रह्मराक्षस, वेताल, कूष्मांड और भैरव आदि,",
+   "meaning_en": "the seizing spirits, ghosts, goblins, yakshas, gandharvas, demons, Brahma-rakshasas, vetalas, Kushmandas and Bhairavas,"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नश्यन्ति दर्शनात्तस्य कवचे हृदि संस्थिते ।",
+    "मानोन्नतिर्भवेद् राज्ञस्तेजोवृद्धिकरं परम् ॥"
+   ],
+   "n": 52,
+   "meaning": "जिसके हृदय में यह कवच बसा हो, उसे देखते ही ये सब भाग जाते हैं। राजा से उसका मान बढ़ता है और उसका तेज बढ़ता है।",
+   "meaning_en": "all flee at the very sight of one who holds this armour in the heart. His honour rises with the ruler and his radiance grows."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "यशसा वर्धते सोऽपि कीर्तिमण्डितभूतले ।",
+    "जपेत्सप्तशतीं चण्डीं कृत्वा तु कवचं पुरा ॥"
+   ],
+   "n": 53,
+   "meaning": "उसका यश और कीर्ति सारी धरती पर फैलती है। पहले कवच का पाठ करके फिर सप्तशती चंडी का पाठ करना चाहिए।",
+   "meaning_en": "His good name spreads and adorns the earth. One should first recite this armour and then the Saptashati of Chandi."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "यावद्भूमण्डलं धत्ते सशैलवनकाननम् ।",
+    "तावत्तिष्ठति मेदिन्यां संततिः पुत्रपौत्रिकी ॥"
+   ],
+   "n": 54,
+   "meaning": "जब तक पहाड़ों और वनों वाली यह धरती टिकी है, तब तक उसके पुत्र पौत्रों का वंश बना रहता है।",
+   "meaning_en": "As long as this earth stands with its mountains and forests, so long does his line of children and grandchildren last."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "देहान्ते परमं स्थानं यत्सुरैरपि दुर्लभम् ।",
+    "प्राप्नोति पुरुषो नित्यं महामायाप्रसादतः ॥"
+   ],
+   "n": 55,
+   "meaning": "शरीर छूटने पर महामाया की कृपा से वह उस सबसे ऊँचे स्थान को पाता है जो देवताओं को भी कठिन है।",
+   "meaning_en": "When the body ends, by the grace of Mahamaya he reaches the highest place, hard for even the gods to gain."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "लभते परमं रूपं शिवेन सह मोदते ॥ ॐ ॥"
+   ],
+   "n": 56,
+   "meaning": "वह सबसे सुंदर दिव्य रूप पाता है और भगवान शिव के साथ आनंद में रहता है।",
+   "meaning_en": "He receives the highest form and lives in joy with Lord Shiv."
+  },
+  {
+   "type": "para",
+   "label": "समाप्ति",
+   "lines": [
+    "इति देव्याः कवचं सम्पूर्णम् ।"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "भक्तिभारत (bhaktibharat.com)",
+   "url": "https://www.bhaktibharat.com/mantra/durga-kavach"
+  },
+  {
+   "name": "स्तोत्रनिधि (stotranidhi.com)",
+   "url": "https://stotranidhi.com/hi/durga-saptasati-devi-kavacham-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Text as printed with the Durga Saptashati in north India. The southern text differs in a few places, for example verse 19 उदीच्यां रक्ष कौबेरी and verse 30 भूतनाथा च मेढ्रं मे."
+}

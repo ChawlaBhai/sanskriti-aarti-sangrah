@@ -1,0 +1,159 @@
+{
+ "id": "surya-ashtakam",
+ "kind": "stotra",
+ "god": "surya",
+ "also": [],
+ "title": "श्री सूर्याष्टकम्",
+ "title_en": "Surya Ashtakam",
+ "alt": [
+  "adidev namastubhyam",
+  "suryashtakam"
+ ],
+ "lang": "sa",
+ "author": "साम्ब",
+ "rank": 1,
+ "about": "श्रीकृष्ण के पुत्र साम्ब की रची सूर्यदेव की सरल स्तुति। सुबह अर्घ्य देते समय और रविवार को पढ़ी जाती है।",
+ "about_en": "A simple hymn to the Sun by Samba, the son of Shri Krishna. Recited while offering water at sunrise, especially on Sundays.",
+ "when": "सुबह सूर्य को जल देते समय, रविवार को खास",
+ "days": [
+  0
+ ],
+ "festivals": [
+  "rath-saptami",
+  "makar-sankranti",
+  "chhath"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "साम्ब उवाच।",
+    "आदिदेव नमस्तुभ्यं प्रसीद मम भास्कर।",
+    "दिवाकर नमस्तुभ्यं प्रभाकर नमोऽस्तु ते॥"
+   ],
+   "n": 1,
+   "meaning": "साम्ब बोले, हे आदिदेव, आपको नमस्कार है। हे भास्कर, मुझ पर प्रसन्न हों। दिन बनाने वाले और उजाला देने वाले प्रभु, आपको बार-बार नमस्कार।",
+   "meaning_en": "Samba said: O first of the gods, I bow to you. O Bhaskar, be pleased with me. Maker of the day and giver of light, I bow to you again and again."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सप्ताश्वरथमारूढं प्रचण्डं कश्यपात्मजम्।",
+    "श्वेतपद्मधरं देवं तं सूर्यं प्रणमाम्यहम्॥"
+   ],
+   "n": 2,
+   "meaning": "जो सात घोड़ों के रथ पर बैठे हैं, जिनका तेज प्रचंड है, जो कश्यप के पुत्र हैं और हाथ में सफ़ेद कमल लिए हैं, उन सूर्यदेव को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to the Sun who rides a chariot of seven horses, fierce in splendour, son of Kashyap, holding a white lotus."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "लोहितं रथमारूढं सर्वलोकपितामहम्।",
+    "महापापहरं देवं तं सूर्यं प्रणमाम्यहम्॥"
+   ],
+   "n": 3,
+   "meaning": "लाल रथ पर बैठे, सारे लोकों के पितामह, बड़े-बड़े पाप दूर करने वाले सूर्यदेव को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to the Sun in his red chariot, grandfather of all the worlds, who takes away even great sins."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "त्रैगुण्यं च महाशूरं ब्रह्मविष्णुमहेश्वरम्।",
+    "महापापहरं देवं तं सूर्यं प्रणमाम्यहम्॥"
+   ],
+   "n": 4,
+   "meaning": "जिनमें तीनों गुण हैं, जो महान वीर हैं और ब्रह्मा, विष्णु, महेश के रूप हैं, पाप हरने वाले उन सूर्यदेव को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to the Sun who holds the three qualities, the great hero who is Brahma, Vishnu and Mahesh, and who removes great sins."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "बृंहितं तेजसां पुञ्जं वायुमाकाशमेव च।",
+    "प्रभुं च सर्वलोकानां तं सूर्यं प्रणमाम्यहम्॥"
+   ],
+   "n": 5,
+   "meaning": "जो तेज का बढ़ता हुआ भंडार हैं, जो वायु और आकाश के रूप हैं और सब लोकों के स्वामी हैं, उन सूर्यदेव को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to the Sun, a swelling mass of light, who is the wind and the sky and the Lord of all worlds."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "बन्धूकपुष्पसङ्काशं हारकुण्डलभूषितम्।",
+    "एकचक्ररथं देवं तं सूर्यं प्रणमाम्यहम्॥"
+   ],
+   "n": 6,
+   "meaning": "जिनका रंग लाल दुपहरिया के फूल जैसा है, जो हार और कुंडल से सजे हैं और एक पहिए के रथ वाले हैं, उन सूर्यदेव को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to the Sun, red as the bandhuka flower, adorned with necklace and earrings, whose chariot has a single wheel."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तं सूर्यं जगत्कर्तारं महातेजःप्रदीपनम्।",
+    "महापापहरं देवं तं सूर्यं प्रणमाम्यहम्॥"
+   ],
+   "n": 7,
+   "meaning": "जो इस जगत को बनाने वाले हैं, बड़ा तेज जगाने वाले हैं और बड़े पाप दूर करते हैं, उन सूर्यदेव को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to the Sun, maker of the world, who kindles great light and removes great sins."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तं सूर्यं जगतां नाथं ज्ञानविज्ञानमोक्षदम्।",
+    "महापापहरं देवं तं सूर्यं प्रणमाम्यहम्॥"
+   ],
+   "n": 8,
+   "meaning": "जो सारे जगत के नाथ हैं, ज्ञान, समझ और मोक्ष देने वाले हैं और बड़े पाप दूर करते हैं, उन सूर्यदेव को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to the Sun, Lord of the worlds, giver of knowledge, understanding and liberation, who removes great sins."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सूर्याष्टकं पठेन्नित्यं ग्रहपीडाप्रणाशनम्।",
+    "अपुत्रो लभते पुत्रं दरिद्रो धनवान्भवेत्॥"
+   ],
+   "n": 9,
+   "meaning": "जो रोज़ यह सूर्याष्टक पढ़ता है उसकी ग्रहों की पीड़ा मिटती है। जिसे संतान नहीं है उसे संतान मिलती है और गरीब धनवान हो जाता है।",
+   "meaning_en": "For one who recites this hymn daily, the troubles of the planets end. The childless gain a child and the poor become wealthy."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आमिषं मधुपानं च यः करोति रवेर्दिने।",
+    "सप्तजन्म भवेद्रोगी जन्मजन्म दरिद्रता॥"
+   ],
+   "n": 10,
+   "meaning": "जो रविवार को मांस और शराब लेता है, वह सात जन्म तक रोगी और हर जन्म में गरीब रहता है, ऐसा कहा गया है।",
+   "meaning_en": "It is said that one who takes meat and liquor on a Sunday stays ill for seven births and poor in every birth."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "स्त्रीतैलमधुमांसानि ये त्यजन्ति रवेर्दिने।",
+    "न व्याधिः शोकदारिद्र्यं सूर्यलोकं स गच्छति॥"
+   ],
+   "n": 11,
+   "meaning": "जो रविवार को भोग, तेल, शराब और मांस छोड़ते हैं, उन्हें रोग, दुख और गरीबी नहीं होती और वे सूर्यलोक जाते हैं।",
+   "meaning_en": "Those who give up sensual pleasure, oil, liquor and meat on Sundays have no illness, grief or poverty, and go to the world of the Sun."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/surya-ashtakam-in-sanskrit/"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B8%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%95%E0%A4%AE%E0%A5%8D"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%B8%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%95%E0%A4%AE%E0%A5%8D"
+  },
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/surya-ashtakam-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "The eight main verses agree on all pages. \"महातेजःप्रदीपनम्\" is printed \"महातेजप्रदीपनम्\" on some."
+}

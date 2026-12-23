@@ -1,0 +1,101 @@
+{
+ "id": "vindhyeshwari-stotra",
+ "kind": "stotra",
+ "god": "durga",
+ "also": [],
+ "title": "श्री विन्ध्येश्वरी स्तोत्र",
+ "title_en": "Vindhyeshwari Stotra",
+ "alt": [
+  "vindhyavasini stotra",
+  "bhajami vindhyavasini",
+  "nishumbh shumbh garjani",
+  "vindhyachal"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "आठ छोटे श्लोकों में विन्ध्याचल की माँ विन्ध्यवासिनी की वंदना। नवरात्रि में चालीसा और आरती के साथ पढ़ते हैं।",
+ "about_en": "Eight short verses in honour of Maa Vindhyavasini of Vindhyachal. Recited in Navratri with her chalisa and aarti.",
+ "when": "नवरात्रि और अष्टमी",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "निशुम्भशुम्भमर्दिनीं प्रचण्डमुण्डखण्डिनीम्।",
+    "वने रणे प्रकाशिनीं भजामि विन्ध्यवासिनीम्॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "त्रिशूलरत्नधारिणीं धराविद्यातहारिणीम्।",
+    "गृहे गृहे निवासिनीं भजामि विन्ध्यवासिनीम्॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "दरिद्रदुःखहारिणीं सतां विभूतिकारिणीम्।",
+    "वियोगशोकहारिणीं भजामि विन्ध्यवासिनीम्॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "लसत्सुलोललोचनां लतां सदावरप्रदाम्।",
+    "कपालशूलधारिणीं भजामि विन्ध्यवासिनीम्॥"
+   ],
+   "n": 4
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "करे मुदा गदाधरां शिवां शिवप्रदायिनीम्।",
+    "वरावराननां शुभां भजामि विन्ध्यवासिनीम्॥"
+   ],
+   "n": 5
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ऋषीन्द्रजामिनप्रदां त्रिधास्यरूपधारिणीम्।",
+    "जले स्थले निवासिनीं भजामि विन्ध्यवासिनीम्॥"
+   ],
+   "n": 6
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "विशिष्टसृष्टिकारिणीं विशालरूपधारिणीम्।",
+    "महोदरां विशालिनीं भजामि विन्ध्यवासिनीम्॥"
+   ],
+   "n": 7
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पुरन्दरादिसेवितां मुरादिवंशखण्डिनीम्।",
+    "विशुद्धबुद्धिकारिणीं भजामि विन्ध्यवासिनीम्॥"
+   ],
+   "n": 8
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/vindhyeshwari-mata-stotram-hindi/"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/vindhyeshwari-stotram"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "The words are Sanskrit. A loosely Hindi-ised form (\"निशुम्भ शुम्भ गर्जनी, प्रचण्ड मुण्ड खण्डिनी\") is widely sung, but the copy found has broken words (such as \"कपीन्द्न\", \"पुंरदरादि\"), so the grammatical form was used. The two pages differ mainly in endings and in \"मर्दिनीं/गर्जनी\", \"रत्नधारिणीं/मुण्ड धारिणी\" and \"ऋषीन्द्र/कपीन्द्र\"."
+}

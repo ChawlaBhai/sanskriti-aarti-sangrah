@@ -1,0 +1,91 @@
+{
+ "id": "brihaspati-stotra",
+ "kind": "stotra",
+ "god": "brihaspati",
+ "also": [],
+ "title": "श्री बृहस्पति स्तोत्रम्",
+ "title_en": "Brihaspati Stotra",
+ "alt": [
+  "guru stotra",
+  "guru brihaspatir jeevah",
+  "brihaspati stotram"
+ ],
+ "lang": "sa",
+ "author": "स्कन्द पुराण",
+ "rank": 2,
+ "about": "देवताओं के गुरु बृहस्पति जी के नामों का पाठ। गुरुवार को पीले फूल चढ़ाकर पढ़ते हैं।",
+ "about_en": "The names of Brihaspati, guru of the gods. Recited on Thursdays with yellow flowers.",
+ "when": "गुरुवार की सुबह, पीले फूल के साथ",
+ "days": [
+  4
+ ],
+ "festivals": [],
+ "sections": [
+  {
+   "type": "para",
+   "lines": [
+    "अस्य श्रीबृहस्पतिस्तोत्रस्य गृत्समद ऋषिः अनुष्टुप् छन्दः बृहस्पतिर्देवता बृहस्पतिप्रीत्यर्थे जपे विनियोगः॥"
+   ]
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "गुरुर्बृहस्पतिर्जीवः सुराचार्यो विदांवरः।",
+    "वागीशो धिषणो दीर्घश्मश्रुः पीताम्बरो युवा॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सुधादृष्टिर्ग्रहाधीशो ग्रहपीडापहारकः।",
+    "दयाकरः सौम्यमूर्तिः सुरार्च्यः कुङ्कुमद्युतिः॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "लोकपूज्यो लोकगुरुर्नीतिज्ञो नीतिकारकः।",
+    "तारापतिश्चाङ्गिरसो वेदवैद्यपितामहः॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भक्त्या बृहस्पतिं स्मृत्वा नामान्येतानि यः पठेत्।",
+    "अरोगी बलवान् श्रीमान् पुत्रवान् स भवेन्नरः॥"
+   ],
+   "n": 4
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "जीवेद्वर्षशतं मर्त्यो पापं नश्यति नश्यति।",
+    "यः पूजयेद्गुरुदिने पीतगन्धाक्षताम्बरैः॥"
+   ],
+   "n": 5
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पुष्पदीपोपहारैश्च पूजयित्वा बृहस्पतिम्।",
+    "ब्राह्मणान् भोजयित्वा च पीडाशान्तिर्भवेद्गुरोः॥"
+   ],
+   "n": 6
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/sri-brihaspathi-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/brihaspati-stotram-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "The pages agree, except for \"कुङ्कुमद्युतिः\", which Hindu Nidhi prints as \"कुड्मलद्युतिः\"."
+}

@@ -1,0 +1,73 @@
+{
+ "id": "budh-stotra",
+ "kind": "stotra",
+ "god": "budh",
+ "also": [],
+ "title": "श्री बुध पञ्चविंशतिनाम स्तोत्रम्",
+ "title_en": "Budh Stotra (25 names)",
+ "alt": [
+  "budha stotram",
+  "budh ke 25 naam",
+  "budho buddhimatam shreshtho"
+ ],
+ "lang": "sa",
+ "author": "पद्म पुराण",
+ "rank": 2,
+ "about": "बुधदेव के पच्चीस नाम। अच्छी बुद्धि और पढ़ाई के लिए बुधवार को पढ़ते हैं।",
+ "about_en": "The twenty-five names of Budh Dev, recited on Wednesdays for a clear mind and good studies.",
+ "when": "बुधवार की सुबह",
+ "days": [
+  3
+ ],
+ "festivals": [],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "बुधो बुद्धिमतां श्रेष्ठो बुद्धिदाता धनप्रदः।",
+    "प्रियङ्गुकलिकाश्यामः कञ्जनेत्रो मनोहरः॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ग्रहोपमो रौहिणेयो नक्षत्रेशो दयाकरः।",
+    "विरुद्धकार्यहन्ता च सौम्यो बुद्धिविवर्धनः॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "चन्द्रात्मजो विष्णुरूपी ज्ञानी ज्ञो ज्ञानिनायकः।",
+    "ग्रहपीडाहरो दारपुत्रधान्यपशुप्रदः॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "लोकप्रियः सौम्यमूर्तिर्गुणदो गुणिवत्सलः।",
+    "पञ्चविंशतिनामानि बुधस्यैतानि यः पठेत्॥"
+   ],
+   "n": 4
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "स्मृत्वा बुधं सदा तस्य पीडा सर्वा विनश्यति।",
+    "तद्दिने वा पठेद्यस्तु लभते स मनोगतम्॥"
+   ],
+   "n": 5
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/sri-budha-panchavimsati-nama-stotram-in-sanskrit/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "Found on one permitted page only."
+}

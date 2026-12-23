@@ -1,0 +1,157 @@
+{
+ "id": "runmochak-mangal-stotra",
+ "kind": "stotra",
+ "god": "mangal",
+ "also": [],
+ "title": "श्री ऋणमोचक मङ्गल स्तोत्रम्",
+ "title_en": "Rinmochak Mangal Stotra",
+ "alt": [
+  "rin mochan mangal stotra",
+  "runmochak mangal",
+  "mangalo bhumiputrashcha",
+  "karz mukti"
+ ],
+ "lang": "sa",
+ "author": "स्कन्द पुराण",
+ "rank": 1,
+ "about": "कर्ज़ से छुटकारे के लिए मंगलदेव के नामों का पाठ। हर मंगलवार को पढ़ा जाता है।",
+ "about_en": "The names of Mangal Dev, recited every Tuesday for freedom from debt.",
+ "when": "मंगलवार की सुबह",
+ "days": [
+  2
+ ],
+ "festivals": [],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "मङ्गलो भूमिपुत्रश्च ऋणहर्ता धनप्रदः।",
+    "स्थिरासनो महाकायः सर्वकर्मविरोधकः॥"
+   ],
+   "n": 1,
+   "meaning": "मंगल, भूमि के पुत्र, कर्ज़ हरने वाले, धन देने वाले, अपने आसन पर स्थिर, बड़े शरीर वाले और कामों की रुकावट के स्वामी।",
+   "meaning_en": "Mangal, son of the Earth, remover of debt, giver of wealth, firm in his seat, great of body, and master over the hurdles in all work."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "लोहितो लोहिताक्षश्च सामगानां कृपाकरः।",
+    "धरात्मजः कुजो भौमो भूतिदो भूमिनन्दनः॥"
+   ],
+   "n": 2,
+   "meaning": "लाल रंग और लाल आँखों वाले, सामवेद गाने वालों पर कृपा करने वाले, धरती के पुत्र, कुज, भौम, वैभव देने वाले और धरती को आनंद देने वाले।",
+   "meaning_en": "Red in colour and red-eyed, kind to the singers of the Samaveda, born of the Earth, Kuja, Bhauma, giver of prosperity and joy of the Earth."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अङ्गारको यमश्चैव सर्वरोगापहारकः।",
+    "वृष्टेः कर्ताऽपहर्ता च सर्वकामफलप्रदः॥"
+   ],
+   "n": 3,
+   "meaning": "अंगारक, यम, सब रोग दूर करने वाले, वर्षा करने और रोकने वाले, और सब इच्छाएँ पूरी करने वाले।",
+   "meaning_en": "Angarak, Yama, remover of all illness, who sends the rain and holds it back, and who fulfils every wish."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एतानि कुजनामानि नित्यं यः श्रद्धया पठेत्।",
+    "ऋणं न जायते तस्य धनं शीघ्रमवाप्नुयात्॥"
+   ],
+   "n": 4,
+   "meaning": "जो रोज़ श्रद्धा से मंगलदेव के ये नाम पढ़ता है, उस पर कर्ज़ नहीं चढ़ता और उसे जल्दी धन मिलता है।",
+   "meaning_en": "One who recites these names of Mangal daily with faith does not fall into debt and soon gains wealth."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "धरणीगर्भसम्भूतं विद्युत्कान्तिसमप्रभम्।",
+    "कुमारं शक्तिहस्तं च मङ्गलं प्रणमाम्यहम्॥"
+   ],
+   "n": 5,
+   "meaning": "धरती के गर्भ से जन्मे, बिजली जैसी चमक वाले, कुमार रूप वाले और हाथ में शक्ति धारण करने वाले मंगलदेव को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Mangal, born from the womb of the Earth, bright as lightning, youthful, with a spear in his hand."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "स्तोत्रमङ्गारकस्यैतत्पठनीयं सदा नृभिः।",
+    "न तेषां भौमजा पीडा स्वल्पाऽपि भवति क्वचित्॥"
+   ],
+   "n": 6,
+   "meaning": "अंगारक का यह स्तोत्र लोगों को सदा पढ़ना चाहिए। पढ़ने वालों को मंगल ग्रह की थोड़ी सी भी पीड़ा कभी नहीं होती।",
+   "meaning_en": "People should always recite this hymn of Angarak. Those who do never suffer even a little from the troubles of Mars."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अङ्गारक महाभाग भगवन्भक्तवत्सल।",
+    "त्वां नमामि ममाशेषमृणमाशु विनाशय॥"
+   ],
+   "n": 7,
+   "meaning": "हे अंगारक, हे महाभाग, हे भक्तों पर स्नेह करने वाले भगवान, मैं आपको नमस्कार करता हूँ। मेरा सारा कर्ज़ जल्दी मिटा दीजिए।",
+   "meaning_en": "O Angarak, most blessed Lord, loving to your devotees, I bow to you. Please end all my debt quickly."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "ऋणरोगादिदारिद्र्यं ये चान्ये ह्यपमृत्यवः।",
+    "भयक्लेशमनस्तापा नश्यन्तु मम सर्वदा॥"
+   ],
+   "n": 8,
+   "meaning": "कर्ज़, रोग, गरीबी, अकाल मृत्यु का डर, भय, कष्ट और मन की चिंता, मेरे ये सब दुख सदा के लिए मिट जाएँ।",
+   "meaning_en": "May debt, illness, poverty, the danger of untimely death, fear, hardship and worry all leave me for ever."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अतिवक्र दुराराध्य भोगमुक्तजितात्मनः।",
+    "तुष्टो ददासि साम्राज्यं रुष्टो हरसि तत्क्षणात्॥"
+   ],
+   "n": 9,
+   "meaning": "हे बहुत टेढ़ी चाल वाले, कठिनाई से प्रसन्न होने वाले और मन को जीतने वाले देव, आप खुश हों तो राज्य दे देते हैं और नाराज़ हों तो पल भर में ले लेते हैं।",
+   "meaning_en": "O you of the winding course, hard to please and master of yourself, when pleased you give a kingdom, and when angry you take it away in a moment."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तेन त्वं सर्वसत्त्वेन ग्रहराजो महाबलः॥"
+   ],
+   "n": 10,
+   "meaning": "इसलिए अपने पूरे बल के कारण आप ग्रहों के महाबली राजा हैं।",
+   "meaning_en": "And so, by all your might, you are the most powerful king among the planets."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पुत्रान्देहि धनं देहि त्वामस्मि शरणं गतः।",
+    "ऋणदारिद्र्यदुःखेन शत्रूणां च भयात्ततः॥"
+   ],
+   "n": 11,
+   "meaning": "मुझे संतान दीजिए, धन दीजिए। कर्ज़ और गरीबी के दुख से और शत्रुओं के डर से घबराकर मैं आपकी शरण में आया हूँ।",
+   "meaning_en": "Give me children, give me wealth. Troubled by debt, by poverty and by fear of enemies, I have come to you for refuge."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एभिर्द्वादशभिः श्लोकैर्यः स्तौति च धरासुतम्।",
+    "महतीं श्रियमाप्नोति ह्यपरो धनदो युवा॥"
+   ],
+   "n": 12,
+   "meaning": "जो इन बारह श्लोकों से धरतीपुत्र मंगल की स्तुति करता है, वह बहुत धन पाता है और जैसे दूसरा कुबेर बन जाता है।",
+   "meaning_en": "One who praises the son of the Earth with these twelve verses gains great wealth, like a second Kuber."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/rin-mochan-mangal-stotram"
+  },
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/shree-runmochak-mangal-stotra-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Spelling slips on Bhakti Bharat were corrected from Hindu Nidhi. Hindu Nidhi reads \"लोहिताङ्गश्च\" for \"लोहिताक्षश्च\" and \"सर्वकर्मावरोधकः\" for \"सर्वकर्मविरोधकः\". Verse 10 is only half a shlok on both pages."
+}

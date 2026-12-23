@@ -1,0 +1,118 @@
+{
+ "id": "shiv-panchakshar-stotra",
+ "kind": "stotra",
+ "god": "shiv",
+ "also": [],
+ "title": "शिव पञ्चाक्षर स्तोत्रम्",
+ "title_en": "Shiv Panchakshar Stotra",
+ "alt": [
+  "nagendraharaya trilochanaya",
+  "shiva panchakshara stotram"
+ ],
+ "lang": "sa",
+ "author": "आदि शंकराचार्य",
+ "rank": 1,
+ "about": "नमः शिवाय के पाँच अक्षरों, न म शि वा य, पर एक-एक श्लोक। छोटा, मधुर और रोज़ के पाठ के लिए सरल।",
+ "about_en": "One verse for each of the five syllables of Namah Shivaya. Short, sweet and easy to recite daily.",
+ "when": "रोज़ सुबह, सोमवार और शिवरात्रि पर",
+ "days": [
+  1
+ ],
+ "festivals": [
+  "mahashivratri",
+  "sawan",
+  "pradosh"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "नागेन्द्रहाराय त्रिलोचनाय",
+    "भस्माङ्गरागाय महेश्वराय।",
+    "नित्याय शुद्धाय दिगम्बराय",
+    "तस्मै नकाराय नमः शिवाय॥"
+   ],
+   "n": 1,
+   "meaning": "जिनके गले में नागराज का हार है, जिनके तीन नेत्र हैं, जो शरीर पर भस्म लगाते हैं, जो नित्य, शुद्ध और दिगंबर महेश्वर हैं, उन ‘न’ अक्षर रूपी शिव को नमस्कार।",
+   "meaning_en": "He wears the king of serpents as a garland, has three eyes and is smeared with ash; he is the great Lord, eternal, pure, clothed by the sky. Salutation to Shiv, who is the syllable Na."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "मन्दाकिनीसलिलचन्दनचर्चिताय",
+    "नन्दीश्वरप्रमथनाथमहेश्वराय।",
+    "मन्दारमुख्यबहुपुष्पसुपूजिताय",
+    "तस्मै मकाराय नमः शिवाय॥"
+   ],
+   "n": 2,
+   "meaning": "गंगाजल और चंदन से जिनकी पूजा होती है, जो नंदी और प्रमथ गणों के स्वामी हैं, मंदार और बहुत से फूलों से जिनका पूजन हुआ है, उन ‘म’ अक्षर रूपी शिव को नमस्कार।",
+   "meaning_en": "He is worshipped with Ganga water and sandal, he is the Lord of Nandi and the ganas, honoured with mandar and many other flowers. Salutation to Shiv, who is the syllable Ma."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "शिवाय गौरीवदनाब्जवृन्द-",
+    "सूर्याय दक्षाध्वरनाशकाय।",
+    "श्रीनीलकण्ठाय वृषध्वजाय",
+    "तस्मै शिकाराय नमः शिवाय॥"
+   ],
+   "n": 3,
+   "meaning": "जो कल्याणमय हैं, जो गौरी के मुख कमल को खिलाने वाले सूर्य हैं, जिन्होंने दक्ष का यज्ञ मिटाया, जिनका कंठ नीला है और ध्वजा पर बैल है, उन ‘शि’ अक्षर रूपी शिव को नमस्कार।",
+   "meaning_en": "He is goodness, the sun that opens the lotus of Gauri's face, who ended Daksha's sacrifice, whose throat is blue and whose flag bears the bull. Salutation to Shiv, who is the syllable Shi."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वसिष्ठकुम्भोद्भवगौतमार्य-",
+    "मुनीन्द्रदेवार्चितशेखराय।",
+    "चन्द्रार्कवैश्वानरलोचनाय",
+    "तस्मै वकाराय नमः शिवाय॥"
+   ],
+   "n": 4,
+   "meaning": "वशिष्ठ, अगस्त्य, गौतम जैसे महान मुनि और देवता जिनकी पूजा करते हैं, चंद्रमा, सूर्य और अग्नि जिनके तीन नेत्र हैं, उन ‘वा’ अक्षर रूपी शिव को नमस्कार।",
+   "meaning_en": "Great sages like Vasishtha, Agastya and Gautam, and the gods, worship him; the moon, sun and fire are his eyes. Salutation to Shiv, who is the syllable Va."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "यक्षस्वरूपाय जटाधराय",
+    "पिनाकहस्ताय सनातनाय।",
+    "दिव्याय देवाय दिगम्बराय",
+    "तस्मै यकाराय नमः शिवाय॥"
+   ],
+   "n": 5,
+   "meaning": "जिन्होंने यक्ष का रूप लिया, जो जटाधारी हैं, जिनके हाथ में पिनाक धनुष है, जो सनातन, दिव्य और दिगंबर देव हैं, उन ‘य’ अक्षर रूपी शिव को नमस्कार।",
+   "meaning_en": "He took the form of a Yaksha, wears matted locks, holds the bow Pinak, and is the ancient, divine Lord clothed by the sky. Salutation to Shiv, who is the syllable Ya."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पञ्चाक्षरमिदं पुण्यं यः पठेच्छिवसन्निधौ।",
+    "शिवलोकमवाप्नोति शिवेन सह मोदते॥"
+   ],
+   "n": 6,
+   "meaning": "जो पाँच अक्षरों के इस पवित्र स्तोत्र को शिवजी के पास पढ़ता है, वह शिवलोक पाता है और शिवजी के साथ आनंद करता है।",
+   "meaning_en": "Whoever recites this holy hymn of five syllables near Shiv reaches his abode and rejoices with him."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/shiva-panchakshara-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Drik Panchang",
+   "url": "https://www.drikpanchang.com/lyrics/stotram/lord-shiva/shiva-panchakshara-stotram.html"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-shiv-panchakshar-stotram"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A4%BF%E0%A4%B5%E0%A4%AA%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D_%28%E0%A4%AC%E0%A5%83%E0%A4%B9%E0%A4%A4%E0%A5%8D%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A4%BE%E0%A4%95%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A4%E0%A4%AE%E0%A5%8D%29%29"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Verse 2 \"मन्दारमुख्यबहुपुष्प\" (Stotra Nidhi, Wikisource) is also printed \"मन्दारपुष्पबहुपुष्प\". The closing verse is not on Stotra Nidhi; it is on the other three pages."
+}

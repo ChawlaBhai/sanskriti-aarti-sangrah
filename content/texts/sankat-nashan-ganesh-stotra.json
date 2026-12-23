@@ -1,0 +1,130 @@
+{
+ "id": "sankat-nashan-ganesh-stotra",
+ "kind": "stotra",
+ "god": "ganesh",
+ "also": [],
+ "title": "सङ्कटनाशन गणेश स्तोत्रम्",
+ "title_en": "Sankat Nashan Ganesh Stotra",
+ "alt": [
+  "pranamya shirasa devam",
+  "ganesh dwadash naam stotra",
+  "sankashta nashanam"
+ ],
+ "lang": "sa",
+ "author": "नारद मुनि (नारद पुराण)",
+ "rank": 1,
+ "about": "नारद जी का बताया गणेश जी के बारह नामों का पाठ। संकट और रुकावटें दूर करने के लिए घर-घर में पढ़ा जाता है।",
+ "about_en": "The twelve names of Ganesh as told by Narad. Recited in countless homes to remove troubles and obstacles.",
+ "when": "सुबह, दोपहर और शाम, चतुर्थी पर ज़रूर",
+ "days": [
+  2,
+  3
+ ],
+ "festivals": [
+  "ganesh-chaturthi",
+  "sankashti-chaturthi"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "नारद उवाच।",
+    "प्रणम्य शिरसा देवं गौरीपुत्रं विनायकम्।",
+    "भक्तावासं स्मरेन्नित्यमायुष्कामार्थसिद्धये॥"
+   ],
+   "n": 1,
+   "meaning": "नारद जी कहते हैं: भक्तों के हृदय में रहने वाले गौरीपुत्र विनायक को सिर झुकाकर प्रणाम करें और आयु, इच्छा और धन की सिद्धि के लिए रोज़ उनका स्मरण करें।",
+   "meaning_en": "Narad says: Bow your head to Vinayak, son of Gauri, who lives in his devotees, and remember him daily for long life and the fulfilment of wishes."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "प्रथमं वक्रतुण्डं च एकदन्तं द्वितीयकम्।",
+    "तृतीयं कृष्णपिङ्गाक्षं गजवक्त्रं चतुर्थकम्॥"
+   ],
+   "n": 2,
+   "meaning": "पहला नाम वक्रतुंड, दूसरा एकदंत, तीसरा कृष्णपिंगाक्ष और चौथा गजवक्त्र है।",
+   "meaning_en": "The first name is Vakratunda, the second Ekadanta, the third Krishnapingaksha, the fourth Gajavaktra."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "लम्बोदरं पञ्चमं च षष्ठं विकटमेव च।",
+    "सप्तमं विघ्नराजं च धूम्रवर्णं तथाष्टमम्॥"
+   ],
+   "n": 3,
+   "meaning": "पाँचवाँ लंबोदर, छठा विकट, सातवाँ विघ्नराज और आठवाँ धूम्रवर्ण है।",
+   "meaning_en": "The fifth is Lambodar, the sixth Vikat, the seventh Vighnaraj, the eighth Dhumravarna."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नवमं भालचन्द्रं च दशमं तु विनायकम्।",
+    "एकादशं गणपतिं द्वादशं तु गजाननम्॥"
+   ],
+   "n": 4,
+   "meaning": "नौवाँ भालचंद्र, दसवाँ विनायक, ग्यारहवाँ गणपति और बारहवाँ गजानन है।",
+   "meaning_en": "The ninth is Bhalachandra, the tenth Vinayak, the eleventh Ganapati, the twelfth Gajanan."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "द्वादशैतानि नामानि त्रिसन्ध्यं यः पठेन्नरः।",
+    "न च विघ्नभयं तस्य सर्वसिद्धिकरं प्रभो॥"
+   ],
+   "n": 5,
+   "meaning": "जो मनुष्य ये बारह नाम सुबह, दोपहर और शाम पढ़ता है, उसे विघ्न का डर नहीं रहता और सब काम सफल होते हैं।",
+   "meaning_en": "One who recites these twelve names at morning, noon and evening has no fear of obstacles and succeeds in everything."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "विद्यार्थी लभते विद्यां धनार्थी लभते धनम्।",
+    "पुत्रार्थी लभते पुत्रान्मोक्षार्थी लभते गतिम्॥"
+   ],
+   "n": 6,
+   "meaning": "विद्या चाहने वाले को विद्या, धन चाहने वाले को धन, संतान चाहने वाले को संतान और मोक्ष चाहने वाले को मुक्ति मिलती है।",
+   "meaning_en": "The seeker of learning gains learning, the seeker of wealth gains wealth, those who wish for children receive them, and the seeker of freedom reaches it."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "जपेद्गणपतिस्तोत्रं षड्भिर्मासैः फलं लभेत्।",
+    "संवत्सरेण सिद्धिं च लभते नात्र संशयः॥"
+   ],
+   "n": 7,
+   "meaning": "इस गणपति स्तोत्र का जप छह महीने में फल देता है और एक साल में पूरी सिद्धि मिलती है, इसमें संदेह नहीं।",
+   "meaning_en": "This hymn to Ganapati bears fruit in six months, and in a year brings full success. There is no doubt of it."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "अष्टभ्यो ब्राह्मणेभ्यश्च लिखित्वा यः समर्पयेत्।",
+    "तस्य विद्या भवेत्सर्वा गणेशस्य प्रसादतः॥"
+   ],
+   "n": 8,
+   "meaning": "जो इसे लिखकर आठ ब्राह्मणों को देता है, गणेश जी की कृपा से उसे सारी विद्या मिलती है।",
+   "meaning_en": "One who writes it out and gives it to eight Brahmins gains all learning by the grace of Ganesh."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/sankata-nasana-ganesha-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Drik Panchang",
+   "url": "https://www.drikpanchang.com/lyrics/stotram/lord-ganesha/sankatanashana-ganesha-stotram.html"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-sankat-nashan-ganesh-stotra"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%B8%E0%A4%99%E0%A5%8D%E0%A4%95%E0%A4%9F%E0%A4%A8%E0%A4%BE%E0%A4%B6%E0%A4%A8%E0%A4%97%E0%A4%A3%E0%A5%87%E0%A4%B6%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Verse 5 ends \"सर्वसिद्धिकरं प्रभो\" on three pages and \"परम्\" on Stotra Nidhi."
+}

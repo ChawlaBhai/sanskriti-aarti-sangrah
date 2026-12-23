@@ -1,0 +1,95 @@
+{
+ "id": "shiv-shadakshar-stotra",
+ "kind": "stotra",
+ "god": "shiv",
+ "also": [],
+ "title": "श्री शिव षडक्षर स्तोत्रम्",
+ "title_en": "Shiv Shadakshar Stotra",
+ "alt": [
+  "omkaram bindu samyuktam",
+  "shiva shadakshara"
+ ],
+ "lang": "sa",
+ "author": "रुद्रयामल तन्त्र",
+ "rank": 2,
+ "about": "ॐ नमः शिवाय के छह अक्षरों पर एक-एक श्लोक। छोटा और सरल पाठ है जो बच्चों को भी सिखाया जाता है।",
+ "about_en": "One verse for each of the six syllables of Om Namah Shivaya. A short, simple prayer taught to children too.",
+ "when": "रोज़ सुबह या सोमवार को",
+ "days": [
+  1
+ ],
+ "festivals": [
+  "mahashivratri",
+  "sawan"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "ॐकारं बिन्दुसंयुक्तं नित्यं ध्यायन्ति योगिनः।",
+    "कामदं मोक्षदं चैव ॐकाराय नमो नमः॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नमन्ति ऋषयो देवा नमन्त्यप्सरसां गणाः।",
+    "नरा नमन्ति देवेशं नकाराय नमो नमः॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "महादेवं महात्मानं महाध्यानपरायणम्।",
+    "महापापहरं देवं मकाराय नमो नमः॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "शिवं शान्तं जगन्नाथं लोकानुग्रहकारकम्।",
+    "शिवमेकपदं नित्यं शिकाराय नमो नमः॥"
+   ],
+   "n": 4
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वाहनं वृषभो यस्य वासुकिः कण्ठभूषणम्।",
+    "वामे शक्तिधरं देवं वकाराय नमो नमः॥"
+   ],
+   "n": 5
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "यत्र यत्र स्थितो देवः सर्वव्यापी महेश्वरः।",
+    "यो गुरुः सर्वदेवानां यकाराय नमो नमः॥"
+   ],
+   "n": 6
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "षडक्षरमिदं स्तोत्रं यः पठेच्छिवसन्निधौ।",
+    "शिवलोकमवाप्नोति शिवेन सह मोदते॥"
+   ],
+   "n": 7
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/shiva-shadakshara-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A4%BF%E0%A4%B5%E0%A4%B7%E0%A4%A1%E0%A4%BE%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "The Rudrayamal version. A second version said to be by Shankaracharya has different verses."
+}

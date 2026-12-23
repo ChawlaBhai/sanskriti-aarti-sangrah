@@ -1,0 +1,160 @@
+{
+ "id": "mahalakshmi-ashtakam",
+ "kind": "stotra",
+ "god": "lakshmi",
+ "title": "महालक्ष्म्यष्टकम्",
+ "title_en": "Mahalakshmi Ashtakam",
+ "alt": [
+  "namastestu mahamaye",
+  "mahalakshmi ashtak",
+  "mahalaxmi ashtakam",
+  "namastestu mahamaye shripithe surapujite"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "देवराज इंद्र ने माँ लक्ष्मी की यह स्तुति की थी। धन, धान्य और घर की बरकत के लिए इसे पढ़ते हैं।",
+ "about_en": "The praise that Indra offered to Mother Lakshmi. People recite it for plenty and well-being at home.",
+ "when": "शुक्रवार, दीपावली और रोज़ शाम",
+ "days": [
+  5
+ ],
+ "festivals": [
+  "diwali"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "इन्द्र उवाच ।",
+    "नमस्तेऽस्तु महामाये श्रीपीठे सुरपूजिते ।",
+    "शङ्खचक्रगदाहस्ते महालक्ष्मि नमोऽस्तु ते ॥"
+   ],
+   "n": 1,
+   "meaning": "इंद्र बोले: हे महामाया, हे श्रीपीठ पर विराजने वाली, देवता जिनकी पूजा करते हैं, आपको प्रणाम। हाथों में शंख, चक्र और गदा लिए महालक्ष्मी, आपको प्रणाम।",
+   "meaning_en": "Indra said: Salutations, O great Maya, seated on the holy throne, worshipped by the gods. Mahalakshmi with conch, discus and mace in your hands, I bow to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "नमस्ते गरुडारूढे कोलासुरभयङ्करि ।",
+    "सर्वपापहरे देवि महालक्ष्मि नमोऽस्तु ते ॥"
+   ],
+   "n": 2,
+   "meaning": "गरुड़ पर बैठने वाली, कोलासुर को डराने वाली, सब पाप हरने वाली देवी महालक्ष्मी, आपको प्रणाम।",
+   "meaning_en": "You ride on Garuda and are the terror of the demon Kola. Goddess who takes away all sins, Mahalakshmi, I bow to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सर्वज्ञे सर्ववरदे सर्वदुष्टभयङ्करि ।",
+    "सर्वदुःखहरे देवि महालक्ष्मि नमोऽस्तु ते ॥"
+   ],
+   "n": 3,
+   "meaning": "आप सब जानती हैं, सबको वर देती हैं, दुष्टों को डराती हैं और सब दुख हरती हैं। हे देवी महालक्ष्मी, आपको प्रणाम।",
+   "meaning_en": "You know everything, you grant every boon, you frighten all the wicked and remove every sorrow. Goddess Mahalakshmi, I bow to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "सिद्धिबुद्धिप्रदे देवि भुक्तिमुक्तिप्रदायिनि ।",
+    "मन्त्रमूर्ते सदा देवि महालक्ष्मि नमोऽस्तु ते ॥"
+   ],
+   "n": 4,
+   "meaning": "आप सफलता और समझ देती हैं, सुख भी देती हैं और मुक्ति भी। आप मंत्रों का रूप हैं। हे महालक्ष्मी, आपको सदा प्रणाम।",
+   "meaning_en": "You give success and wisdom, worldly joy and freedom too. You are the form of the sacred mantra. Mahalakshmi, I bow to you always."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "आद्यन्तरहिते देवि आद्यशक्ति महेश्वरि ।",
+    "योगजे योगसम्भूते महालक्ष्मि नमोऽस्तु ते ॥"
+   ],
+   "n": 5,
+   "meaning": "आपका न आदि है न अंत। आप पहली शक्ति हैं, सबसे बड़ी ईश्वरी हैं। आप योग से प्रकट होती हैं। हे महालक्ष्मी, आपको प्रणाम।",
+   "meaning_en": "You have no beginning and no end. You are the first power, the great Goddess, revealed through yoga. Mahalakshmi, I bow to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "स्थूलसूक्ष्ममहारौद्रे महाशक्ति महोदरे ।",
+    "महापापहरे देवि महालक्ष्मि नमोऽस्तु ते ॥"
+   ],
+   "n": 6,
+   "meaning": "आप मोटे रूप में भी हैं और बहुत सूक्ष्म रूप में भी, आप उग्र भी हैं। आप महाशक्ति हैं, सारा जग आपके भीतर है। बड़े पाप हरने वाली महालक्ष्मी, आपको प्रणाम।",
+   "meaning_en": "You are in what we see and in what is too fine to see, and you can be fierce. You are the great power who holds the world within. Remover of great sins, Mahalakshmi, I bow to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पद्मासनस्थिते देवि परब्रह्मस्वरूपिणि ।",
+    "परमेशि जगन्मातर्महालक्ष्मि नमोऽस्तु ते ॥"
+   ],
+   "n": 7,
+   "meaning": "कमल के आसन पर बैठी देवी, आप परब्रह्म का ही रूप हैं। हे परमेश्वरी, हे जगत की माता महालक्ष्मी, आपको प्रणाम।",
+   "meaning_en": "Goddess seated on the lotus, you are the Supreme itself. Highest Goddess, mother of the world, Mahalakshmi, I bow to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "श्वेताम्बरधरे देवि नानालङ्कारभूषिते ।",
+    "जगत्स्थिते जगन्मातर्महालक्ष्मि नमोऽस्तु ते ॥"
+   ],
+   "n": 8,
+   "meaning": "सफ़ेद वस्त्र पहनने वाली, तरह तरह के गहनों से सजी देवी, आप सारे जगत में बसी हैं और जगत की माता हैं। हे महालक्ष्मी, आपको प्रणाम।",
+   "meaning_en": "Goddess in white, decked with many ornaments, you live in the whole world and are its mother. Mahalakshmi, I bow to you."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "महालक्ष्म्यष्टकं स्तोत्रं यः पठेद्भक्तिमान्नरः ।",
+    "सर्वसिद्धिमवाप्नोति राज्यं प्राप्नोति सर्वदा ॥"
+   ],
+   "n": 9,
+   "meaning": "जो भक्त मन से इस महालक्ष्मी अष्टक को पढ़ता है, उसे हर काम में सफलता मिलती है और वह राजा जैसा सुख पाता है।",
+   "meaning_en": "The devotee who reads this Mahalakshmi Ashtakam gains success in everything and the happiness of a king."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एककाले पठेन्नित्यं महापापविनाशनम् ।",
+    "द्विकालं यः पठेन्नित्यं धनधान्यसमन्वितः ॥"
+   ],
+   "n": 10,
+   "meaning": "जो रोज़ एक बार पढ़ता है, उसके बड़े पाप मिट जाते हैं। जो रोज़ दो बार पढ़ता है, उसके घर धन और अन्न भरा रहता है।",
+   "meaning_en": "Read once a day, it destroys great sins. Whoever reads it twice a day has a home full of wealth and grain."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "त्रिकालं यः पठेन्नित्यं महाशत्रुविनाशनम् ।",
+    "महालक्ष्मीर्भवेन्नित्यं प्रसन्ना वरदा शुभा ॥"
+   ],
+   "n": 11,
+   "meaning": "जो रोज़ तीन बार पढ़ता है, उसके बड़े शत्रु भी मिट जाते हैं। शुभ वर देने वाली महालक्ष्मी उस पर सदा प्रसन्न रहती हैं।",
+   "meaning_en": "Read three times a day, it ends even great enmity. Mahalakshmi, kind and giving, is always pleased with that person."
+  },
+  {
+   "type": "para",
+   "label": "समाप्ति",
+   "lines": [
+    "इति श्री महालक्ष्म्यष्टकम् ॥"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "स्तोत्रनिधि (stotranidhi.com)",
+   "url": "https://stotranidhi.com/hi/mahalakshmi-ashtakam-in-sanskrit/"
+  },
+  {
+   "name": "भक्तिभारत (bhaktibharat.com)",
+   "url": "https://www.bhaktibharat.com/mantra/shri-mahalakshmi-ashtakam"
+  },
+  {
+   "name": "स्तोत्रसङ्ग्रहः (stotrasamhita, GitHub)",
+   "url": "https://github.com/stotrasamhita/stotra-sangrahah/blob/master/stotras/lakshmi/Mahalakshmyashtakam.tex"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "From the Padma Purana by tradition. Verse 6 महाशक्ति and verse 10 एककाले follow three sources against one (महाशक्ते, एककालं). Verse 5: some books print योगज्ञे for योगजे."
+}

@@ -1,0 +1,79 @@
+{
+ "id": "hanuman-dwadash-naam",
+ "kind": "stotra",
+ "god": "hanuman",
+ "also": [],
+ "title": "श्री हनुमान द्वादशनाम स्तोत्रम्",
+ "title_en": "Hanuman Dwadash Naam Stotra",
+ "alt": [
+  "12 names of hanuman",
+  "hanuman anjani sunu",
+  "hanumanji ke 12 naam"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "हनुमान जी के बारह नाम। सोते समय, जागने पर और यात्रा से पहले इन्हें बोलने से डर दूर होता है, ऐसा माना जाता है।",
+ "about_en": "The twelve names of Hanuman. Said at bedtime, on waking and before travel to drive away fear.",
+ "when": "सोते समय, सुबह उठने पर और यात्रा से पहले",
+ "days": [
+  2,
+  6
+ ],
+ "festivals": [
+  "hanuman-jayanti"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "हनुमानञ्जनीसूनुर्वायुपुत्रो महाबलः।",
+    "रामेष्टः फाल्गुनसखः पिङ्गाक्षोऽमितविक्रमः॥"
+   ],
+   "n": 1,
+   "meaning": "हनुमान, माता अंजनी के पुत्र, वायु के पुत्र, महाबली, राम जी के प्यारे, अर्जुन के मित्र, भूरी आँखों वाले और अपार पराक्रम वाले।",
+   "meaning_en": "Hanuman, son of Anjani, son of the Wind, of great strength, dear to Ram, friend of Arjun, tawny-eyed, of boundless valour."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "उदधिक्रमणश्चैव सीताशोकविनाशनः।",
+    "लक्ष्मणप्राणदाता च दशग्रीवस्य दर्पहा॥"
+   ],
+   "n": 2,
+   "meaning": "समुद्र लाँघने वाले, सीता जी का दुख मिटाने वाले, लक्ष्मण जी को प्राण देने वाले और दस सिर वाले रावण का घमंड तोड़ने वाले।",
+   "meaning_en": "He who leapt across the ocean, ended Sita's sorrow, gave life back to Lakshman and broke the pride of ten-headed Ravan."
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "एवं द्वादश नामानि कपीन्द्रस्य महात्मनः।",
+    "स्वापकाले प्रबोधे च यात्राकाले च यः पठेत्॥"
+   ],
+   "n": 3,
+   "meaning": "वानरों के राजा महात्मा हनुमान के ये बारह नाम जो सोते समय, जागने पर और यात्रा के समय पढ़ता है,",
+   "meaning_en": "Whoever recites these twelve names of the great lord of the monkeys at bedtime, on waking and when travelling,"
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "तस्य सर्वभयं नास्ति रणे च विजयी भवेत्।",
+    "राजद्वारे गह्वरे च भयं नास्ति कदाचन॥"
+   ],
+   "n": 4,
+   "meaning": "उसे कोई डर नहीं रहता और वह हर संघर्ष में जीतता है। राजदरबार में या गहरी गुफा में भी उसे कभी भय नहीं होता।",
+   "meaning_en": "has no fear at all and wins in every battle. Neither at the king's door nor in a deep cave does fear ever touch him."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/hanuman-dwadash-naam-stotram"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%86%E0%A4%82%E0%A4%9C%E0%A4%A8%E0%A5%87%E0%A4%AF_%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%A6%E0%A4%B6%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Wikisource reads \"अञ्जनासूनुः\" and \"विनाशकः\" and has a shorter closing verse. The closing lines differ from book to book."
+}

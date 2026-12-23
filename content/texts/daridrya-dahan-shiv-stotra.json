@@ -1,0 +1,133 @@
+{
+ "id": "daridrya-dahan-shiv-stotra",
+ "kind": "stotra",
+ "god": "shiv",
+ "also": [],
+ "title": "दारिद्र्य दहन शिव स्तोत्रम्",
+ "title_en": "Daridrya Dahan Shiv Stotra",
+ "alt": [
+  "vishweshwaraya narakarnava taranaya",
+  "daridra dahan"
+ ],
+ "lang": "sa",
+ "author": "महर्षि वसिष्ठ",
+ "rank": 2,
+ "about": "गरीबी और दुख को जलाने वाले शिवजी को नमन। घर की तंगी में भक्त इसे श्रद्धा से पढ़ते हैं।",
+ "about_en": "A bow to Shiv who burns away the sorrow of poverty. Recited with faith in times of money trouble.",
+ "when": "रोज़ या सोमवार को, आर्थिक कठिनाई के समय",
+ "days": [
+  1
+ ],
+ "festivals": [
+  "mahashivratri",
+  "sawan",
+  "pradosh"
+ ],
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "विश्वेश्वराय नरकार्णवतारणाय",
+    "कर्णामृताय शशिशेखरधारणाय।",
+    "कर्पूरकान्तिधवलाय जटाधराय",
+    "दारिद्र्यदुःखदहनाय नमः शिवाय॥"
+   ],
+   "n": 1
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "गौरीप्रियाय रजनीशकलाधराय",
+    "कालान्तकाय भुजगाधिपकङ्कणाय।",
+    "गङ्गाधराय गजराजविमर्दनाय",
+    "दारिद्र्यदुःखदहनाय नमः शिवाय॥"
+   ],
+   "n": 2
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भक्तिप्रियाय भवरोगभयापहाय",
+    "उग्राय दुर्गभवसागरतारणाय।",
+    "ज्योतिर्मयाय गुणनामसुनृत्यकाय",
+    "दारिद्र्यदुःखदहनाय नमः शिवाय॥"
+   ],
+   "n": 3
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "चर्माम्बराय शवभस्मविलेपनाय",
+    "भालेक्षणाय मणिकुण्डलमण्डिताय।",
+    "मञ्जीरपादयुगलाय जटाधराय",
+    "दारिद्र्यदुःखदहनाय नमः शिवाय॥"
+   ],
+   "n": 4
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "पञ्चाननाय फणिराजविभूषणाय",
+    "हेमांशुकाय भुवनत्रयमण्डिताय।",
+    "आनन्दभूमिवरदाय तमोमयाय",
+    "दारिद्र्यदुःखदहनाय नमः शिवाय॥"
+   ],
+   "n": 5
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "भानुप्रियाय भवसागरतारणाय",
+    "कालान्तकाय कमलासनपूजिताय।",
+    "नेत्रत्रयाय शुभलक्षणलक्षिताय",
+    "दारिद्र्यदुःखदहनाय नमः शिवाय॥"
+   ],
+   "n": 6
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "रामप्रियाय रघुनाथवरप्रदाय",
+    "नागप्रियाय नरकार्णवतारणाय।",
+    "पुण्येषु पुण्यभरिताय सुरार्चिताय",
+    "दारिद्र्यदुःखदहनाय नमः शिवाय॥"
+   ],
+   "n": 7
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "मुक्तेश्वराय फलदाय गणेश्वराय",
+    "गीतप्रियाय वृषभेश्वरवाहनाय।",
+    "मातङ्गचर्मवसनाय महेश्वराय",
+    "दारिद्र्यदुःखदहनाय नमः शिवाय॥"
+   ],
+   "n": 8
+  },
+  {
+   "type": "verse",
+   "lines": [
+    "वसिष्ठेन कृतं स्तोत्रं सर्वरोगनिवारणम्।",
+    "सर्वसम्पत्करं शीघ्रं पुत्रपौत्राभिवर्धनम्।",
+    "त्रिसन्ध्यं यः पठेन्नित्यं स हि स्वर्गमवाप्नुयात्॥"
+   ],
+   "n": 9
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/daridrya-dahana-siva-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/%E0%A4%A6%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%A6%E0%A4%B9%E0%A4%A8%E0%A4%B6%E0%A4%BF%E0%A4%B5%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/daridraya-dahana-shiv-stotram"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "The usual eight verses plus the closing. Stotra Nidhi has one more verse (\"गौरीविलासभवनाय\") not found on the other two pages. Closing verse from Wikisource."
+}
