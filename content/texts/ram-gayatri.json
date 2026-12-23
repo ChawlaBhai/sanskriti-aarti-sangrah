@@ -1,0 +1,44 @@
+{
+ "id": "ram-gayatri",
+ "kind": "mantra",
+ "god": "ram",
+ "also": [],
+ "title": "राम गायत्री मंत्र",
+ "title_en": "Ram Gayatri Mantra",
+ "alt": [
+  "dasharathaya vidmahe"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "गायत्री छंद में प्रभु श्रीराम का ध्यान मंत्र।",
+ "about_en": "A meditation on Lord Rama in the Gayatri form.",
+ "when": "रामनवमी और रोज़ की पूजा में",
+ "days": [],
+ "festivals": [
+  "ram-navami"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ दाशरथाय विद्महे सीतावल्लभाय धीमहि ।",
+    "तन्नो रामः प्रचोदयात् ॥"
+   ],
+   "meaning": "हम दशरथ जी के पुत्र को जानें और सीता जी के प्रिय पति का ध्यान करें। वे श्रीराम हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know the son of Dasharatha and meditate on the beloved of Sita. May Rama guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/rama-gayatri-mantra"
+  },
+  {
+   "name": "Patrika",
+   "url": "https://www.patrika.com/dharma-karma/24-gayatri-mantra-in-hindi-3570577"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "पहले शब्द के रूप अलग मिलते हैं: दाशरथाय, दाशरथये और दशरथाय। अर्थ एक ही है, दशरथ जी के पुत्र।"
+}

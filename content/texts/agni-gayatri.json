@@ -1,0 +1,42 @@
+{
+ "id": "agni-gayatri",
+ "kind": "mantra",
+ "god": "all",
+ "also": [],
+ "title": "अग्नि गायत्री मंत्र",
+ "title_en": "Agni Gayatri Mantra",
+ "alt": [
+  "vaishvanaraya vidmahe"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "हवन की अग्नि को प्रणाम करने वाला गायत्री मंत्र।",
+ "about_en": "A Gayatri mantra to honour the sacred fire during a havan.",
+ "when": "हवन करते समय",
+ "days": [],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ वैश्वानराय विद्महे लालीलाय धीमहि ।",
+    "तन्नो अग्निः प्रचोदयात् ॥"
+   ],
+   "meaning": "हम सब प्राणियों में बसने वाली अग्नि को जानें और लपलपाती ज्वाला वाले अग्निदेव का ध्यान करें। वे हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know the fire that lives in all beings and meditate on Agni of the playful flames. May he guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/agni-gayatri-mantra"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/mantra-pushpam-in-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

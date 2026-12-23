@@ -1,0 +1,46 @@
+{
+ "id": "rahu-dhyan",
+ "kind": "shloka",
+ "god": "rahu",
+ "also": [
+  "navgrah"
+ ],
+ "title": "राहु ध्यान श्लोक",
+ "title_en": "Rahu Dhyan Shloka",
+ "alt": [
+  "navagraha stotra",
+  "rahu shloka",
+  "राहु ग्रह प्रार्थना"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "व्यास जी के नवग्रह स्तोत्र का यह श्लोक राहुदेव के रूप का ध्यान कराता है।",
+ "about_en": "This verse from the Navagraha Stotra, attributed to Vyasa, pictures the form of Rahu.",
+ "when": "शनिवार की शाम",
+ "days": [],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अर्धकायं महावीर्यं चन्द्रादित्यविमर्दनम् ।",
+    "सिंहिकागर्भसम्भूतं तं राहुं प्रणमाम्यहम् ॥"
+   ],
+   "meaning": "जिनका आधा ही शरीर है, जो बड़े बलवान हैं, चंद्रमा और सूर्य को भी ग्रहण लगाते हैं और सिंहिका के पुत्र हैं, उन राहु को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Rahu, half in body yet mighty, who troubles even the Moon and the Sun, born of Simhika."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/navagraha-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/navagraha-stotram"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

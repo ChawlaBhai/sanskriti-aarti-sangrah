@@ -1,0 +1,44 @@
+{
+ "id": "krishna-mantra",
+ "kind": "mantra",
+ "god": "krishna",
+ "also": [],
+ "title": "कृष्ण मंत्र",
+ "title_en": "Krishna Mantra",
+ "alt": [
+  "om kleem krishnaya namah",
+  "kanha mantra"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "भगवान श्रीकृष्ण को प्रेम से प्रणाम करने का छोटा मंत्र।",
+ "about_en": "A short mantra bowing to Lord Krishna with love.",
+ "when": "सुबह-शाम और जन्माष्टमी को",
+ "days": [],
+ "festivals": [
+  "janmashtami"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ क्लीं कृष्णाय नमः ॥"
+   ],
+   "meaning": "'क्लीं' प्रेम का बीज अक्षर है। सबके मन को अपनी ओर खींचने वाले श्रीकृष्ण को मेरा नमस्कार।",
+   "meaning_en": "Kleem is the seed sound of love. I bow to Krishna, who draws every heart to himself."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/krishna-mantra"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/krishna"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

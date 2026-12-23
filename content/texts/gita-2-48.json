@@ -1,0 +1,50 @@
+{
+  "id": "gita-2-48",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "योगस्थः कुरु कर्माणि",
+  "title_en": "Yogasthah Kuru Karmani",
+  "alt": [
+    "gita 2.48",
+    "geeta 2 48",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 2,
+  "about": "श्रीमद्भगवद्गीता के दूसरे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 48 of chapter 2 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय ।",
+        "सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥"
+      ],
+      "meaning": "हे अर्जुन, आसक्ति छोड़कर, सफलता और असफलता में एक-से रहकर, योग में टिककर काम करो। मन का यही एक-सा रहना योग कहलाता है।",
+      "meaning_en": "Arjuna, do your work steady in yoga, letting go of attachment and staying the same in success and failure. This evenness of mind is called yoga."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "2.48"
+}

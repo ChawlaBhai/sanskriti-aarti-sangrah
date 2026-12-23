@@ -1,0 +1,50 @@
+{
+  "id": "gita-2-14",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "मात्रास्पर्शास्तु कौन्तेय",
+  "title_en": "Matra Sparshas Tu Kaunteya",
+  "alt": [
+    "gita 2.14",
+    "geeta 2 14",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 2,
+  "about": "श्रीमद्भगवद्गीता के दूसरे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 14 of chapter 2 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः ।",
+        "आगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत ॥"
+      ],
+      "meaning": "हे अर्जुन, सर्दी-गर्मी और सुख-दुख तो इंद्रियों के मेल से होते हैं। ये आते-जाते रहते हैं, टिकते नहीं। इन्हें धीरज से सह लो।",
+      "meaning_en": "Arjuna, cold and heat, pleasure and pain come from the touch of the senses. They come and go and do not last. Bear them with patience."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "2.14"
+}

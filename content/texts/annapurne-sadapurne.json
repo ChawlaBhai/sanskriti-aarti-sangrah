@@ -1,0 +1,49 @@
+{
+ "id": "annapurne-sadapurne",
+ "kind": "shloka",
+ "god": "annapurna",
+ "also": [
+  "parvati",
+  "shiv"
+ ],
+ "title": "अन्नपूर्णे सदापूर्णे",
+ "title_en": "Annapurne Sadapurne",
+ "alt": [
+  "bhojan mantra",
+  "annapurna mantra",
+  "khane se pehle",
+  "भोजन मंत्र",
+  "bhiksham dehi cha parvati"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "भोजन से पहले माँ अन्नपूर्णा को याद करने का श्लोक। यह आदि शंकराचार्य के अन्नपूर्णा स्तोत्र से है।",
+ "about_en": "A verse to remember Mother Annapurna before a meal, from Adi Shankaracharya's Annapurna Stotra.",
+ "when": "भोजन बनाने और खाने से पहले",
+ "days": [],
+ "festivals": [],
+ "moment": "food",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अन्नपूर्णे सदापूर्णे शङ्करप्राणवल्लभे ।",
+    "ज्ञानवैराग्यसिद्ध्यर्थं भिक्षां देहि च पार्वति ॥"
+   ],
+   "meaning": "हे सदा भरी रहने वाली माँ अन्नपूर्णा, हे शंकर जी की प्राण प्यारी पार्वती माँ! हमें भिक्षा दीजिए, ताकि हमें ज्ञान और वैराग्य मिल सके।",
+   "meaning_en": "Mother Annapurna, ever full, dear as life to Shankara, O Parvati, give us alms so that we may grow in wisdom and detachment."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/annapurne-sadapurne"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

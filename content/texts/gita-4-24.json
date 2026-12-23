@@ -1,0 +1,50 @@
+{
+  "id": "gita-4-24",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "ब्रह्मार्पणं ब्रह्म हविः",
+  "title_en": "Brahmarpanam Brahma Havih",
+  "alt": [
+    "gita 4.24",
+    "geeta 4 24",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 1,
+  "about": "श्रीमद्भगवद्गीता के चौथे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 24 of chapter 4 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "ब्रह्मार्पणं ब्रह्महविर्ब्रह्माग्नौ ब्रह्मणा हुतम् ।",
+        "ब्रह्मैव तेन गन्तव्यं ब्रह्मकर्मसमाधिना ॥"
+      ],
+      "meaning": "अर्पण करना ब्रह्म है, हवन की सामग्री ब्रह्म है, ब्रह्म रूपी अग्नि में ब्रह्म ही आहुति देता है। जो अपने हर काम में ब्रह्म को देखता है, वह ब्रह्म को ही पाता है।",
+      "meaning_en": "The act of offering is Brahman, the offering is Brahman, and Brahman pours it into the fire that is Brahman. One who sees Brahman in every action reaches Brahman alone."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "food",
+  "ref": "4.24"
+}

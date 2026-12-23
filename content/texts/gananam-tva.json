@@ -1,0 +1,44 @@
+{
+ "id": "gananam-tva",
+ "kind": "mantra",
+ "god": "ganesh",
+ "also": [],
+ "title": "गणानां त्वा (गणपति वैदिक मंत्र)",
+ "title_en": "Gananam Tva Ganapatim",
+ "alt": [
+  "ganapati vedic mantra",
+  "ganapati sukta mantra"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "ऋग्वेद का यह मंत्र पूजा के आरंभ में गणपति को बुलाने के लिए बोला जाता है।",
+ "about_en": "This Rig Veda mantra is recited at the start of worship to invite Ganapati.",
+ "when": "पूजा, हवन या शुभ काम के आरंभ में",
+ "days": [],
+ "festivals": [],
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ गणानां त्वा गणपतिं हवामहे",
+    "कविं कवीनामुपमश्रवस्तमम् ।",
+    "ज्येष्ठराजं ब्रह्मणां ब्रह्मणस्पत",
+    "आ नः शृण्वन्नूतिभिः सीद सादनम् ॥"
+   ],
+   "meaning": "हे गणों के स्वामी गणपति, हम आपको बुलाते हैं। आप ज्ञानियों में सबसे बड़े ज्ञानी हैं और आपका यश सबसे ऊँचा है। हे प्रार्थनाओं के स्वामी, हमारी पुकार सुनिए और अपनी कृपा के साथ हमारे यहाँ विराजिए।",
+   "meaning_en": "O Ganapati, lord of the ganas, we call you. You are the wisest of the wise and your fame is highest. Lord of prayers, hear us and come with your protection to sit in our home."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/gananam-tva-ganapatim"
+  },
+  {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ganesha"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

@@ -1,0 +1,50 @@
+{
+  "id": "gita-4-7",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "यदा यदा हि धर्मस्य",
+  "title_en": "Yada Yada Hi Dharmasya",
+  "alt": [
+    "gita 4.7",
+    "geeta 4 7",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 1,
+  "about": "श्रीमद्भगवद्गीता के चौथे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 7 of chapter 4 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत ।",
+        "अभ्युत्थानमधर्मस्य तदाऽऽत्मानं सृजाम्यहम् ॥"
+      ],
+      "meaning": "हे अर्जुन, जब-जब धर्म घटता है और अधर्म बढ़ता है, तब-तब मैं स्वयं प्रकट होता हूँ।",
+      "meaning_en": "Arjuna, whenever righteousness declines and unrighteousness rises, I bring myself into being."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "4.7"
+}

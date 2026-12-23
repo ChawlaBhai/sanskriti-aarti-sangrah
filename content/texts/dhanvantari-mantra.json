@@ -1,0 +1,46 @@
+{
+ "id": "dhanvantari-mantra",
+ "kind": "mantra",
+ "god": "vishnu",
+ "also": [],
+ "title": "धन्वंतरि मंत्र",
+ "title_en": "Dhanvantari Mantra",
+ "alt": [
+  "dhanteras mantra",
+  "ayurveda mantra",
+  "arogya mantra"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "भगवान धन्वंतरि आयुर्वेद के देवता और विष्णु जी के अवतार माने जाते हैं। यह आरोग्य की प्रार्थना है, इलाज और डॉक्टर की सलाह इसके साथ ज़रूर लें।",
+ "about_en": "Lord Dhanvantari is honoured as the god of Ayurveda and a form of Vishnu. This is a prayer for good health, to be said alongside proper medical care.",
+ "when": "धनतेरस की पूजा में और आरोग्य की प्रार्थना करते समय",
+ "days": [],
+ "festivals": [
+  "dhanteras"
+ ],
+ "jaap": 108,
+ "moment": "health",
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ नमो भगवते महासुदर्शनाय वासुदेवाय",
+    "धन्वन्तरये अमृतकलशहस्ताय",
+    "सर्वामयविनाशनाय त्रैलोक्यनाथाय",
+    "श्रीमहाविष्णुस्वरूप श्रीधन्वन्तरिस्वरूप",
+    "श्रीश्रीश्री औषधचक्रनारायणाय नमः ॥"
+   ],
+   "meaning": "भगवान वासुदेव के रूप, अमृत का कलश हाथ में लिए, सब रोगों को मिटाने वाले, तीनों लोकों के स्वामी, महाविष्णु स्वरूप और औषधियों के चक्र वाले नारायण श्री धन्वंतरि को मेरा नमस्कार।",
+   "meaning_en": "I bow to Lord Dhanvantari, a form of Vasudeva and of great Vishnu, who holds the pot of nectar, who is praised as the remover of all illness, lord of the three worlds and master of healing herbs."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/dhanteras-dhanvantari-puja-mantra"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "इस मंत्र के कई रूप मिलते हैं। कुछ पुस्तकों में 'सर्वभयविनाशाय सर्वरोगनिवारणाय' और अंत में 'नमः' की जगह 'स्वाहा' है।"
+}

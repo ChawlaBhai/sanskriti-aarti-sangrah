@@ -1,0 +1,51 @@
+{
+  "id": "gita-6-35",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "असंशयं महाबाहो",
+  "title_en": "Asamshayam Mahabaho",
+  "alt": [
+    "gita 6.35",
+    "geeta 6 35",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 2,
+  "about": "श्रीमद्भगवद्गीता के छठे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 35 of chapter 6 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "श्रीभगवानुवाच",
+        "असंशयं महाबाहो मनो दुर्निग्रहं चलम् ।",
+        "अभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते ॥"
+      ],
+      "meaning": "भगवान ने कहा: हे अर्जुन, इसमें संदेह नहीं कि मन चंचल है और मुश्किल से वश में आता है। पर अभ्यास और वैराग्य से इसे वश में किया जा सकता है।",
+      "meaning_en": "The Lord said: no doubt, Arjuna, the mind is restless and hard to hold. But it can be held by practice and by letting go."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "6.35"
+}

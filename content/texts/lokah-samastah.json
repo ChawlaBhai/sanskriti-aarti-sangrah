@@ -1,0 +1,40 @@
+{
+ "id": "lokah-samastah",
+ "kind": "mantra",
+ "god": "all",
+ "also": [],
+ "title": "लोकाः समस्ताः सुखिनो भवन्तु",
+ "title_en": "Lokah Samastah Sukhino Bhavantu",
+ "alt": [
+  "loka samasta",
+  "विश्व शांति मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "सारे लोकों के सुख की छोटी प्रार्थना, जिसे तीन बार दोहराया जाता है।",
+ "about_en": "A short prayer for the happiness of all the worlds, repeated three times.",
+ "when": "पूजा या योग के अंत में",
+ "days": [],
+ "festivals": [],
+ "moment": "peace",
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ लोकाः समस्ताः सुखिनो भवन्तु ।",
+    "लोकाः समस्ताः सुखिनो भवन्तु ।",
+    "लोकाः समस्ताः सुखिनो भवन्तु ॥"
+   ],
+   "meaning": "सभी लोकों के सभी प्राणी सुखी हों।",
+   "meaning_en": "May all beings in all the worlds be happy."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/lokah-samastah-sukhino-bhavantu"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

@@ -1,0 +1,41 @@
+{
+ "id": "abhivadana-shilasya",
+ "kind": "shloka",
+ "god": "all",
+ "also": [],
+ "title": "अभिवादनशीलस्य",
+ "title_en": "Abhivadana Shilasya",
+ "alt": [
+  "bado ko pranam",
+  "pair chhoona",
+  "ayur vidya yasho balam",
+  "बड़ों को प्रणाम"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "बड़ों को प्रणाम करने और उनकी सेवा करने की महिमा बताने वाला श्लोक।",
+ "about_en": "A verse on the worth of bowing to elders and serving them.",
+ "when": "बड़ों को प्रणाम करते समय",
+ "days": [],
+ "festivals": [],
+ "moment": "children",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अभिवादनशीलस्य नित्यं वृद्धोपसेविनः ।",
+    "चत्वारि तस्य वर्धन्ते आयुर्धर्मो यशो बलम् ॥"
+   ],
+   "meaning": "जो रोज़ बड़ों को प्रणाम करता है और उनकी सेवा करता है, उसकी चार चीज़ें बढ़ती हैं: आयु, धर्म, यश और बल।",
+   "meaning_en": "For one who always greets and serves the elders, four things grow: life, goodness, good name and strength."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/मनुस्मृतिः/द्वितीयोध्यायः"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "बोलचाल में 'आयुर्विद्या यशो बलम्' पाठ प्रसिद्ध है, जिसमें धर्म की जगह विद्या है। यहाँ मनुस्मृति के स्रोत का पाठ रखा है।"
+}

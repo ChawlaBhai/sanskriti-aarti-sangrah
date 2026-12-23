@@ -1,0 +1,42 @@
+{
+ "id": "ganga-gangeti",
+ "kind": "shloka",
+ "god": "ganga",
+ "also": [],
+ "title": "गङ्गा गङ्गेति यो ब्रूयात्",
+ "title_en": "Ganga Gangeti Yo Bruyat",
+ "alt": [
+  "ganga smaran",
+  "ganga snan shloka",
+  "गंगा स्मरण"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "दूर रहकर भी गंगा जी को नाम से याद करने का श्लोक।",
+ "about_en": "A verse for remembering Mother Ganga by name, even from far away.",
+ "when": "नहाते समय या गंगा जी को याद करते हुए",
+ "days": [],
+ "festivals": [
+  "ganga-dussehra"
+ ],
+ "moment": "bath",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "गङ्गा गङ्गेति यो ब्रूयात् योजनानां शतैरपि ।",
+    "मुच्यते सर्वपापेभ्यो विष्णुलोकं स गच्छति ॥"
+   ],
+   "meaning": "शास्त्र कहते हैं कि जो सैकड़ों योजन दूर से भी 'गंगा, गंगा' कहकर उन्हें याद करता है, वह सब पापों से छूटकर विष्णु लोक को जाता है।",
+   "meaning_en": "The scriptures say that one who calls out 'Ganga, Ganga' even from hundreds of leagues away is freed from sins and goes to Vishnu's world."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/nitya-parayana-sloka-in-hindi/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "स्रोत में 'सर्व पापाभ्यो' छपा था, व्याकरण के अनुसार 'सर्वपापेभ्यो' किया गया।"
+}

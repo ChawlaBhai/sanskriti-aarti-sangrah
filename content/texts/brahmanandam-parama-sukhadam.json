@@ -1,0 +1,48 @@
+{
+ "id": "brahmanandam-parama-sukhadam",
+ "kind": "shloka",
+ "god": "guru",
+ "also": [],
+ "title": "ब्रह्मानन्दं परमसुखदम्",
+ "title_en": "Brahmanandam Parama Sukhadam",
+ "alt": [
+  "guru dhyan",
+  "sadgurum tam namami",
+  "गुरु ध्यान"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "सद्गुरु के स्वरूप का ध्यान कराने वाला प्रसिद्ध श्लोक।",
+ "about_en": "A well-known meditation on the true teacher.",
+ "when": "गुरु पूजा में और गुरु पूर्णिमा को",
+ "days": [],
+ "festivals": [
+  "guru-purnima"
+ ],
+ "moment": "study",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "ब्रह्मानन्दं परमसुखदं केवलं ज्ञानमूर्तिं",
+    "द्वन्द्वातीतं गगनसदृशं तत्त्वमस्यादिलक्ष्यम् ।",
+    "एकं नित्यं विमलमचलं सर्वधीसाक्षिभूतं",
+    "भावातीतं त्रिगुणरहितं सद्गुरुं तं नमामि ॥"
+   ],
+   "meaning": "जो ब्रह्म के आनंद में रहते हैं, परम सुख देते हैं, केवल ज्ञान की मूर्ति हैं, सुख-दुःख से परे और आकाश जैसे निर्मल हैं, जो एक, नित्य, अचल और सबके मन के साक्षी हैं, जो भावों और तीनों गुणों से परे हैं, उन सद्गुरु को मैं नमन करता हूँ।",
+   "meaning_en": "I bow to the true guru, the joy of the Supreme, giver of the highest happiness, pure knowledge itself, beyond pairs like joy and sorrow, clear as the sky, one, eternal, spotless, unmoving, witness of every mind, beyond moods and the three qualities."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/brahmanandam-parama-sukhadam"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/guru-stotram-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

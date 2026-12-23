@@ -1,0 +1,44 @@
+{
+ "id": "kasturi-tilakam",
+ "kind": "shloka",
+ "god": "krishna",
+ "also": [],
+ "title": "कस्तूरीतिलकं ललाटपटले",
+ "title_en": "Kasturi Tilakam Lalatapatale",
+ "alt": [
+  "krishna shringar shloka",
+  "gopal chudamani",
+  "कृष्ण श्रृंगार"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "सजे-धजे श्रीकृष्ण के रूप का ध्यान कराने वाला श्लोक।",
+ "about_en": "A verse that pictures Krishna in all his adornment.",
+ "when": "कृष्ण पूजा और श्रृंगार दर्शन में",
+ "days": [],
+ "festivals": [
+  "janmashtami"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "कस्तूरीतिलकं ललाटपटले वक्षःस्थले कौस्तुभं",
+    "नासाग्रे नवमौक्तिकं करतले वेणुं करे कङ्कणम् ।",
+    "सर्वाङ्गे हरिचन्दनं सुललितं कण्ठे च मुक्तावलिं",
+    "गोपस्त्रीपरिवेष्टितो विजयते गोपालचूडामणिः ॥"
+   ],
+   "meaning": "जिनके माथे पर कस्तूरी का तिलक है, छाती पर कौस्तुभ मणि, नाक पर नया मोती, हाथ में बाँसुरी और कलाई में कंगन हैं, सारे शरीर पर चंदन लगा है और गले में मोतियों की माला है, गोपियों से घिरे उन ग्वालों के सिरमौर श्रीकृष्ण की जय हो।",
+   "meaning_en": "Musk tilak on his forehead, the Kaustubha gem on his chest, a fresh pearl at his nose, a flute in his palm, bangles on his wrists, sandal paste on all his limbs and pearls at his neck: glory to Krishna, crest-jewel of the cowherds, with the gopis all around him."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/kasturi-tilakam"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

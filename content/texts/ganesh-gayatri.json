@@ -1,0 +1,47 @@
+{
+ "id": "ganesh-gayatri",
+ "kind": "mantra",
+ "god": "ganesh",
+ "also": [],
+ "title": "गणेश गायत्री मंत्र",
+ "title_en": "Ganesh Gayatri Mantra",
+ "alt": [
+  "ekadantaya vidmahe",
+  "एकदन्ताय विद्महे"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "गायत्री छंद में गणेश जी का ध्यान मंत्र। इससे मिलता मंत्र गणपति अथर्वशीर्ष में भी आता है।",
+ "about_en": "A meditation on Lord Ganesha in the Gayatri form, also known from the Ganapati Atharvashirsha.",
+ "when": "गणेश पूजा में, बुधवार और चतुर्थी को",
+ "days": [
+  3
+ ],
+ "festivals": [
+  "ganesh-chaturthi"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ एकदन्ताय विद्महे वक्रतुण्डाय धीमहि ।",
+    "तन्नो दन्तिः प्रचोदयात् ॥"
+   ],
+   "meaning": "हम एक दाँत वाले गणेश जी को जानें, मुड़ी हुई सूँड वाले उन प्रभु का ध्यान करें। वे दन्ती भगवान हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know the single-tusked Lord and meditate on the one with the curved trunk. May Ganesha guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/ganesh-gayatri-mantra"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

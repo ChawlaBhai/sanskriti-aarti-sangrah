@@ -1,0 +1,48 @@
+{
+ "id": "karagre-vasate-lakshmi",
+ "kind": "shloka",
+ "god": "lakshmi",
+ "also": [
+  "saraswati",
+  "vishnu"
+ ],
+ "title": "कराग्रे वसते लक्ष्मीः",
+ "title_en": "Karagre Vasate Lakshmi",
+ "alt": [
+  "kar darshan",
+  "morning shloka",
+  "hatheli darshan",
+  "करदर्शन मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "सुबह उठते ही अपनी दोनों हथेलियाँ देखकर यह श्लोक बोला जाता है। यह याद दिलाता है कि भगवान हमारे काम करने वाले हाथों में बसते हैं।",
+ "about_en": "Said on waking while looking at one's own palms. It reminds us that God lives in the hands we work with.",
+ "when": "सुबह आँख खुलते ही, बिस्तर पर बैठे-बैठे",
+ "days": [],
+ "festivals": [],
+ "moment": "waking",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "कराग्रे वसते लक्ष्मीः करमध्ये सरस्वती ।",
+    "करमूले तु गोविन्दः प्रभाते करदर्शनम् ॥"
+   ],
+   "meaning": "हथेली के आगे के भाग में माँ लक्ष्मी, बीच में माँ सरस्वती और मूल में भगवान गोविन्द बसते हैं। इसलिए सुबह-सुबह अपनी हथेलियों के दर्शन करने चाहिए।",
+   "meaning_en": "Lakshmi lives at the tips of the fingers, Saraswati in the palm and Govinda at its base. So look at your hands in the morning."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/karagre-vasate-lakshmi"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/pratah-smaran-dainik-upasana"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "तीसरे चरण के पाठ अलग मिलते हैं: 'करमूले स्थितो ब्रह्मा' और 'करमूले स्थिता गौरी'।"
+}

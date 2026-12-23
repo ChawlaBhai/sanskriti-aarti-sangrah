@@ -1,0 +1,51 @@
+{
+ "id": "ekashloki-ramayan",
+ "kind": "shloka",
+ "god": "ram",
+ "also": [
+  "sita",
+  "hanuman"
+ ],
+ "title": "एकश्लोकी रामायण",
+ "title_en": "Ek Shloki Ramayan",
+ "alt": [
+  "one shloka ramayana",
+  "aadau ram tapovanadi",
+  "पूरी रामायण एक श्लोक में"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "पूरी रामायण की कथा एक ही श्लोक में। जब पूरा पाठ न हो सके तब घर के बड़े इसे बोल लेते हैं।",
+ "about_en": "The whole story of the Ramayana in one verse, said by elders on days when a full reading is not possible.",
+ "when": "सुबह या जब पूरा पाठ न हो सके",
+ "days": [],
+ "festivals": [
+  "ram-navami"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "आदौ रामतपोवनादिगमनं हत्वा मृगं काञ्चनं",
+    "वैदेहीहरणं जटायुमरणं सुग्रीवसम्भाषणम् ।",
+    "वालीनिग्रहणं समुद्रतरणं लङ्कापुरीदाहनं",
+    "पश्चाद्रावणकुम्भकर्णहननमेतद्धि रामायणम् ॥"
+   ],
+   "meaning": "पहले श्रीराम का वन जाना, सोने के हिरण का वध, सीता जी का हरण, जटायु का प्राण त्यागना, सुग्रीव से मित्रता, वाली का वध, समुद्र पार करना, लंका का जलना और फिर रावण और कुंभकर्ण का अंत। यही रामायण है।",
+   "meaning_en": "First Rama goes to the forest, the golden deer is slain, Sita is taken, Jatayu dies, friendship is made with Sugriva, Vali falls, the ocean is crossed, Lanka is burnt, and then Ravana and Kumbhakarna are slain. This is the Ramayana."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/nitya-parayana-sloka-in-hindi/"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "स्रोत में 'चेतद्धि' था, प्रचलित पाठ 'एतद्धि' रखा है।"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "udyamena-hi-sidhyanti",
+ "kind": "shloka",
+ "god": "all",
+ "also": [],
+ "title": "उद्यमेन हि सिध्यन्ति",
+ "title_en": "Udyamena Hi Sidhyanti",
+ "alt": [
+  "mehnat ka shloka",
+  "hard work shloka",
+  "subhashit",
+  "मेहनत पर श्लोक"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "मेहनत का महत्व बताने वाला श्लोक। बच्चों को शेर की मिसाल से समझाया जाता है।",
+ "about_en": "A verse on the worth of effort, explained to children through the example of the lion.",
+ "when": "पढ़ाई या काम शुरू करते समय",
+ "days": [],
+ "festivals": [],
+ "moment": "children",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः ।",
+    "न हि सुप्तस्य सिंहस्य प्रविशन्ति मुखे मृगाः ॥"
+   ],
+   "meaning": "काम मेहनत से पूरे होते हैं, केवल सोचने से नहीं। सोए हुए शेर के मुँह में हिरण अपने आप नहीं चला आता।",
+   "meaning_en": "Work gets done by effort, not by wishing. Deer do not walk into the mouth of a sleeping lion."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/udyamena-hi-sidhyanti"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/सुभाषितानि"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

@@ -1,0 +1,48 @@
+{
+ "id": "ya-kundendu-tushara",
+ "kind": "shloka",
+ "god": "saraswati",
+ "also": [],
+ "title": "या कुन्देन्दुतुषारहारधवला",
+ "title_en": "Ya Kundendu Tushara Hara Dhavala",
+ "alt": [
+  "saraswati vandana",
+  "ya kundendu",
+  "सरस्वती वंदना"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "माँ सरस्वती की सबसे प्रसिद्ध वंदना, जो विद्यालयों की प्रार्थना में भी गाई जाती है।",
+ "about_en": "The best-known prayer to Mother Saraswati, also sung in school assemblies.",
+ "when": "पढ़ाई से पहले, सुबह की प्रार्थना में और बसंत पंचमी को",
+ "days": [],
+ "festivals": [
+  "vasant-panchami"
+ ],
+ "moment": "study",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "या कुन्देन्दुतुषारहारधवला या शुभ्रवस्त्रावृता",
+    "या वीणावरदण्डमण्डितकरा या श्वेतपद्मासना ।",
+    "या ब्रह्माच्युतशंकरप्रभृतिभिर्देवैः सदा पूजिता",
+    "सा मां पातु सरस्वती भगवती निःशेषजाड्यापहा ॥"
+   ],
+   "meaning": "जो कुंद के फूल, चंद्रमा, बर्फ और मोतियों के हार जैसी उजली हैं, सफेद वस्त्र पहने हैं, जिनके हाथ वीणा से शोभा पाते हैं, जो सफेद कमल पर बैठी हैं और ब्रह्मा, विष्णु, शंकर आदि देवता जिनकी सदा पूजा करते हैं, वे सारा अज्ञान मिटाने वाली भगवती सरस्वती मेरी रक्षा करें।",
+   "meaning_en": "White as jasmine, moon, snow and a string of pearls, robed in white, her hands graced by the veena, seated on a white lotus, ever worshipped by Brahma, Vishnu, Shiva and the other gods: may Mother Saraswati, who removes all dullness, protect me."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/saraswati-vandana"
+  },
+  {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Saraswati_Vandana"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

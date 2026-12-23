@@ -1,0 +1,42 @@
+{
+ "id": "annam-brahmeti",
+ "kind": "shloka",
+ "god": "annapurna",
+ "also": [],
+ "title": "अन्नं ब्रह्मेति",
+ "title_en": "Annam Brahmeti",
+ "alt": [
+  "anna brahma hai",
+  "taittiriya upanishad",
+  "अन्न ब्रह्म है"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "तैत्तिरीय उपनिषद का यह वाक्य सिखाता है कि अन्न भगवान का रूप है, उसका अनादर न करें।",
+ "about_en": "This passage of the Taittiriya Upanishad teaches that food is a form of God and should never be disrespected.",
+ "when": "भोजन से पहले",
+ "days": [],
+ "festivals": [],
+ "moment": "food",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अन्नं ब्रह्मेति व्यजानात् ।",
+    "अन्नाद्ध्येव खल्विमानि भूतानि जायन्ते ।",
+    "अन्नेन जातानि जीवन्ति ।",
+    "अन्नं प्रयन्त्यभिसंविशन्तीति ॥"
+   ],
+   "meaning": "भृगु ने जाना कि अन्न ही ब्रह्म है। अन्न से ही ये सब प्राणी जन्म लेते हैं, जन्म लेकर अन्न से ही जीते हैं और अंत में अन्न में ही मिल जाते हैं।",
+   "meaning_en": "Bhrigu understood that food is Brahman. From food all beings are born, by food they live once born, and into food they return at the end."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/annam-brahmeti"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

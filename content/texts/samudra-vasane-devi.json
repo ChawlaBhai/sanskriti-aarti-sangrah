@@ -1,0 +1,47 @@
+{
+ "id": "samudra-vasane-devi",
+ "kind": "shloka",
+ "god": "vishnu",
+ "also": [
+  "lakshmi"
+ ],
+ "title": "समुद्रवसने देवि (भूमि वंदना)",
+ "title_en": "Samudra Vasane Devi (Bhumi Vandana)",
+ "alt": [
+  "dharti mata vandana",
+  "bhumi pranam",
+  "पृथ्वी प्रार्थना",
+  "padasparsham kshamasva me"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "धरती माता पर पैर रखने से पहले उनसे क्षमा माँगने का श्लोक।",
+ "about_en": "Said before the feet touch the floor, asking Mother Earth to forgive us for stepping on her.",
+ "when": "सुबह बिस्तर से उतरकर धरती पर पैर रखने से पहले",
+ "days": [],
+ "festivals": [],
+ "moment": "waking",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "समुद्रवसने देवि पर्वतस्तनमण्डले ।",
+    "विष्णुपत्नि नमस्तुभ्यं पादस्पर्शं क्षमस्व मे ॥"
+   ],
+   "meaning": "समुद्र जिनका वस्त्र है और पर्वत जिनकी शोभा हैं, हे विष्णु भगवान की पत्नी धरती माता, आपको नमस्कार। मेरे पैर आपको छुएँगे, इसके लिए मुझे क्षमा कीजिए।",
+   "meaning_en": "O Mother Earth, robed in the oceans and adorned with mountains, consort of Vishnu, I bow to you. Please forgive the touch of my feet."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/samudra-vasane-devi"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/nitya-parayana-sloka-in-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

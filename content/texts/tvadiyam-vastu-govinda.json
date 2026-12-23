@@ -1,0 +1,47 @@
+{
+ "id": "tvadiyam-vastu-govinda",
+ "kind": "shloka",
+ "god": "krishna",
+ "also": [
+  "vishnu"
+ ],
+ "title": "त्वदीयं वस्तु गोविन्द",
+ "title_en": "Tvadiyam Vastu Govinda",
+ "alt": [
+  "bhog mantra",
+  "naivedya mantra",
+  "bhog lagane ka mantra",
+  "भोग मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "भगवान को भोग लगाते हुए बोला जाने वाला श्लोक। जो उनका है वही उन्हें लौटाने का भाव है।",
+ "about_en": "Said while offering food to God, in the spirit of giving back what is already his.",
+ "when": "भगवान को भोग लगाते समय",
+ "days": [],
+ "festivals": [],
+ "moment": "food",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "त्वदीयं वस्तु गोविन्द तुभ्यमेव समर्पये ।",
+    "गृहाण सुमुखो भूत्वा प्रसीद परमेश्वर ॥"
+   ],
+   "meaning": "हे गोविन्द! यह वस्तु आपकी ही दी हुई है, आपको ही अर्पण करता हूँ। प्रसन्न मुख से इसे स्वीकार कीजिए और हे परमेश्वर, मुझ पर कृपा कीजिए।",
+   "meaning_en": "Govinda, this is already yours, and to you alone I offer it. Accept it with a smile, and be gracious to me, O Lord."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/tvadiyam-vastu-govinda-samarpaye"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

@@ -1,0 +1,50 @@
+{
+  "id": "gita-3-35",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "श्रेयान्स्वधर्मो विगुणः",
+  "title_en": "Shreyan Svadharmo Vigunah",
+  "alt": [
+    "gita 3.35",
+    "geeta 3 35",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 2,
+  "about": "श्रीमद्भगवद्गीता के तीसरे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 35 of chapter 3 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् ।",
+        "स्वधर्मे निधनं श्रेयः परधर्मो भयावहः ॥"
+      ],
+      "meaning": "अपना धर्म, चाहे उसमें कमी दिखे, दूसरे के अच्छी तरह निभाए धर्म से बेहतर है। अपने धर्म में मरना भी भला है, दूसरे का धर्म भय देने वाला है।",
+      "meaning_en": "One's own duty, even done imperfectly, is better than another's duty done well. It is better to die in one's own duty; the duty of another brings fear."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "3.35"
+}

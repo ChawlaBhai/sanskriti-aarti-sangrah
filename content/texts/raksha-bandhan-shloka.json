@@ -1,0 +1,50 @@
+{
+ "id": "raksha-bandhan-shloka",
+ "kind": "shloka",
+ "god": "vishnu",
+ "also": [
+  "lakshmi"
+ ],
+ "title": "रक्षाबंधन श्लोक (येन बद्धो बली राजा)",
+ "title_en": "Raksha Bandhan Shloka",
+ "alt": [
+  "rakhi mantra",
+  "kalava mantra",
+  "mauli mantra",
+  "राखी मंत्र",
+  "कलावा मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "राखी बाँधते समय और पूजा में कलावा बाँधते समय बोला जाने वाला श्लोक।",
+ "about_en": "Said while tying a rakhi, and while tying the red thread in a puja.",
+ "when": "राखी या कलावा बाँधते समय",
+ "days": [],
+ "festivals": [
+  "raksha-bandhan"
+ ],
+ "moment": "festival",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "येन बद्धो बली राजा दानवेन्द्रो महाबलः ।",
+    "तेन त्वामनुबध्नामि रक्षे मा चल मा चल ॥"
+   ],
+   "meaning": "जिस रक्षा सूत्र से महाबली दानवराज बलि बाँधे गए थे, उसी से मैं तुम्हें बाँधता हूँ। हे रक्षा सूत्र, तुम अटल रहना, हिलना नहीं।",
+   "meaning_en": "With the same thread that bound the mighty King Bali, I bind you. O thread of protection, stay firm, do not slip."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/raksha-sutra-bandhana-mantra"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

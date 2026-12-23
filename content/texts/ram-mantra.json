@@ -1,0 +1,44 @@
+{
+ "id": "ram-mantra",
+ "kind": "mantra",
+ "god": "ram",
+ "also": [],
+ "title": "श्री राम मंत्र",
+ "title_en": "Shri Ram Mantra",
+ "alt": [
+  "om shri ramaya namah",
+  "ram naam"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "प्रभु श्रीराम को प्रणाम करने का सरल मंत्र।",
+ "about_en": "A simple mantra bowing to Lord Rama.",
+ "when": "किसी भी समय, विशेषकर रामनवमी पर",
+ "days": [],
+ "festivals": [
+  "ram-navami"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ श्री रामाय नमः ॥"
+   ],
+   "meaning": "प्रभु श्रीराम को मेरा नमस्कार।",
+   "meaning_en": "I bow to Lord Shri Rama."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/rama"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-ram-mantra"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

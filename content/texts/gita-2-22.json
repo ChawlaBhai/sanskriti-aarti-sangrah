@@ -1,0 +1,52 @@
+{
+  "id": "gita-2-22",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "वासांसि जीर्णानि",
+  "title_en": "Vasansi Jirnani",
+  "alt": [
+    "gita 2.22",
+    "geeta 2 22",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 1,
+  "about": "श्रीमद्भगवद्गीता के दूसरे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 22 of chapter 2 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "वासांसि जीर्णानि यथा विहाय",
+        "नवानि गृह्णाति नरोऽपराणि ।",
+        "तथा शरीराणि विहाय जीर्णा-",
+        "न्यन्यानि संयाति नवानि देही ॥"
+      ],
+      "meaning": "जैसे मनुष्य पुराने कपड़े उतारकर नए पहन लेता है, वैसे ही आत्मा पुराने शरीर छोड़कर नए शरीर धारण करती है।",
+      "meaning_en": "As a person puts away worn-out clothes and puts on new ones, the soul leaves worn-out bodies and takes new ones."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "2.22"
+}

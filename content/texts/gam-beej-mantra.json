@@ -1,0 +1,44 @@
+{
+ "id": "gam-beej-mantra",
+ "kind": "mantra",
+ "god": "ganesh",
+ "also": [],
+ "title": "गं बीज मंत्र",
+ "title_en": "Gam Beej Mantra",
+ "alt": [
+  "ganesh beej",
+  "गणेश बीज"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "एक अक्षर का यह बीज मंत्र गणेश जी का है।",
+ "about_en": "This one-syllable seed mantra belongs to Lord Ganesha.",
+ "when": "बुधवार को और काम शुरू करने से पहले",
+ "days": [
+  3
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ गं ॥"
+   ],
+   "meaning": "'गं' में विघ्न हरने वाले गणेश जी का स्मरण है।",
+   "meaning_en": "Gam calls to mind Ganesha, remover of obstacles."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/gam-ganesha-beej-mantra"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/sri-maha-ganapathi-moola-mantra-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

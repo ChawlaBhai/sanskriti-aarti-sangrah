@@ -1,0 +1,45 @@
+{
+ "id": "durga-gayatri",
+ "kind": "mantra",
+ "god": "durga",
+ "also": [],
+ "title": "दुर्गा गायत्री मंत्र",
+ "title_en": "Durga Gayatri Mantra",
+ "alt": [
+  "girijayai vidmahe",
+  "katyayanaya vidmahe"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "गायत्री छंद में माँ दुर्गा का ध्यान मंत्र।",
+ "about_en": "A meditation on Mother Durga in the Gayatri form.",
+ "when": "नवरात्रि और अष्टमी को",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ गिरिजायै च विद्महे शिवप्रियायै च धीमहि ।",
+    "तन्नो दुर्गा प्रचोदयात् ॥"
+   ],
+   "meaning": "हम पर्वतराज की पुत्री गिरिजा को जानें और भगवान शिव की प्रिया का ध्यान करें। वे माँ दुर्गा हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know Girija, daughter of the mountain, and meditate on the beloved of Shiva. May Durga guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/durga"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-durga-mantra"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "दक्षिण की परंपरा में दुर्गा गायत्री का दूसरा रूप 'कात्यायनाय विद्महे' से शुरू होता है।"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "atulita-baladhamam",
+ "kind": "shloka",
+ "god": "hanuman",
+ "also": [
+  "ram"
+ ],
+ "title": "अतुलितबलधामम्",
+ "title_en": "Atulita Baladhamam",
+ "alt": [
+  "hanuman vandana",
+  "sundarkand mangalacharan",
+  "अतुलित बल धामं"
+ ],
+ "lang": "sa",
+ "author": "गोस्वामी तुलसीदास",
+ "rank": 1,
+ "about": "रामचरितमानस के सुंदरकांड के आरंभ में हनुमान जी की यह वंदना आती है।",
+ "about_en": "This praise of Hanuman opens the Sundarkand of the Ramcharitmanas.",
+ "when": "सुंदरकांड के पाठ से पहले, मंगलवार और शनिवार को",
+ "days": [
+  2,
+  6
+ ],
+ "festivals": [
+  "hanuman-jayanti"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अतुलितबलधामं हेमशैलाभदेहं",
+    "दनुजवनकृशानुं ज्ञानिनामग्रगण्यम् ।",
+    "सकलगुणनिधानं वानराणामधीशं",
+    "रघुपतिप्रियभक्तं वातजातं नमामि ॥"
+   ],
+   "meaning": "जिनके बल की कोई तुलना नहीं, जिनका शरीर सोने के पर्वत जैसा है, जो राक्षसों के वन के लिए आग जैसे हैं, ज्ञानियों में सबसे आगे, सब गुणों के भंडार, वानरों के स्वामी और रघुनाथ जी के प्यारे भक्त हैं, उन पवनपुत्र को मैं नमन करता हूँ।",
+   "meaning_en": "I bow to the son of the Wind, home of matchless strength, body like a mountain of gold, a fire to the forest of demons, first among the wise, store of all virtues, lord of the monkeys, dear devotee of Rama."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-hanuman-stawan-hanumanna-namskarah"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

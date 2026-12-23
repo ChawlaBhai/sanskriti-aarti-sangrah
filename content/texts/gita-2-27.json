@@ -1,0 +1,50 @@
+{
+  "id": "gita-2-27",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "जातस्य हि ध्रुवो मृत्युः",
+  "title_en": "Jatasya Hi Dhruvo Mrityuh",
+  "alt": [
+    "gita 2.27",
+    "geeta 2 27",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 2,
+  "about": "श्रीमद्भगवद्गीता के दूसरे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 27 of chapter 2 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "जातस्य हि ध्रुवो मृत्युर्ध्रुवं जन्म मृतस्य च ।",
+        "तस्मादपरिहार्येऽर्थे न त्वं शोचितुमर्हसि ॥"
+      ],
+      "meaning": "जो जन्मा है उसकी मृत्यु निश्चित है, और जो मरा है उसका फिर जन्म निश्चित है। इसलिए जो टल नहीं सकता, उस पर तुम्हें शोक नहीं करना चाहिए।",
+      "meaning_en": "Death is certain for one who is born, and birth is certain for one who has died. So you should not grieve over what cannot be avoided."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "2.27"
+}

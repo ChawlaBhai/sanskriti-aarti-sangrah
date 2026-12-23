@@ -1,0 +1,48 @@
+{
+ "id": "tulsi-shri-sakhi",
+ "kind": "shloka",
+ "god": "tulsi",
+ "also": [
+  "vishnu"
+ ],
+ "title": "तुलसि श्रीसखि शुभे",
+ "title_en": "Tulasi Shri Sakhi Shubhe",
+ "alt": [
+  "tulsi puja mantra",
+  "narayan manah priye",
+  "तुलसी पूजा"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "कार्तिक में और रोज़ की तुलसी पूजा में बोला जाने वाला स्तुति श्लोक।",
+ "about_en": "A verse of praise said in daily Tulsi worship and in the month of Kartik.",
+ "when": "तुलसी पूजा में, विशेषकर कार्तिक में",
+ "days": [],
+ "festivals": [
+  "tulsi-vivah"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "तुलसि श्रीसखि शुभे पापहारिणि पुण्यदे ।",
+    "नमस्ते नारदनुते नारायणमनःप्रिये ॥"
+   ],
+   "meaning": "हे तुलसी माता, आप माँ लक्ष्मी की सखी हैं, शुभ हैं, पाप हरने वाली और पुण्य देने वाली हैं। नारद जी आपकी स्तुति करते हैं और आप नारायण के मन को प्यारी हैं। आपको नमस्कार।",
+   "meaning_en": "O Tulsi, friend of Lakshmi, auspicious, remover of sin and giver of merit, praised by Narada and dear to Narayana's heart, I bow to you."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/tulasi-puja-mantra"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

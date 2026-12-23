@@ -1,0 +1,43 @@
+{
+ "id": "padmasane-padmakare",
+ "kind": "shloka",
+ "god": "lakshmi",
+ "also": [],
+ "title": "पद्मासने पद्मकरे",
+ "title_en": "Padmasane Padmakare",
+ "alt": [
+  "lakshmi prarthana",
+  "narayanpriye devi suprita bhava sarvada"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "माँ लक्ष्मी से सदा प्रसन्न रहने की सरल प्रार्थना।",
+ "about_en": "A simple prayer asking Mother Lakshmi to remain pleased always.",
+ "when": "शुक्रवार और दिवाली की पूजा में",
+ "days": [
+  5
+ ],
+ "festivals": [
+  "diwali"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "पद्मासने पद्मकरे सर्वलोकैकपूजिते ।",
+    "नारायणप्रिये देवि सुप्रीता भव सर्वदा ॥"
+   ],
+   "meaning": "कमल पर विराजने वाली, हाथ में कमल लिए, सारे लोकों में पूजी जाने वाली, नारायण की प्रिया देवी! मुझ पर सदा प्रसन्न रहिए।",
+   "meaning_en": "Goddess seated on a lotus with a lotus in your hand, worshipped in all the worlds, beloved of Narayana, be pleased with me always."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/om-shreem-mahalakshmiyei-namah"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

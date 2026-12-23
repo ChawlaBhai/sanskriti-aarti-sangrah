@@ -1,0 +1,44 @@
+{
+ "id": "ayurbalam-yasho-varchah",
+ "kind": "shloka",
+ "god": "all",
+ "also": [],
+ "title": "आयुर्बलं यशो वर्चः (दातुन श्लोक)",
+ "title_en": "Ayurbalam Yasho Varchah",
+ "alt": [
+  "datun mantra",
+  "brushing shloka",
+  "वनस्पति प्रार्थना"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "पुराने समय में दातुन लेते हुए पेड़ से यह प्रार्थना की जाती थी।",
+ "about_en": "In older days this prayer was said to the tree when taking a twig to clean the teeth.",
+ "when": "सुबह दातुन या मंजन करते समय",
+ "days": [],
+ "festivals": [],
+ "moment": "bath",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "आयुर्बलं यशो वर्चः प्रजाः पशुवसूनि च ।",
+    "ब्रह्म प्रज्ञां च मेधां च त्वं नो देहि वनस्पते ॥"
+   ],
+   "meaning": "हे वनस्पति देव! आप हमें आयु, बल, यश, तेज, संतान, पशु, धन, ज्ञान और अच्छी स्मरण शक्ति दीजिए।",
+   "meaning_en": "O lord of the trees, give us long life, strength, good name, brightness, children, cattle, wealth, wisdom and a good memory."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Patrika",
+   "url": "https://www.patrika.com/dharma-karma/know-importance-of-mantra-in-daily-life-6570208/"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

@@ -1,0 +1,44 @@
+{
+ "id": "vasudhaiva-kutumbakam",
+ "kind": "shloka",
+ "god": "all",
+ "also": [],
+ "title": "अयं निजः परो वेति (वसुधैव कुटुम्बकम्)",
+ "title_en": "Ayam Nijah Paro Veti (Vasudhaiva Kutumbakam)",
+ "alt": [
+  "vasudhaiva kutumbakam",
+  "udar charitanam",
+  "वसुधैव कुटुंबकम"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "सारी धरती को एक परिवार मानने की सीख देने वाला प्रसिद्ध श्लोक।",
+ "about_en": "The famous verse that teaches us to see the whole earth as one family.",
+ "when": "बच्चों को सिखाते समय या सभा में",
+ "days": [],
+ "festivals": [],
+ "moment": "peace",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अयं निजः परो वेति गणना लघुचेतसाम् ।",
+    "उदारचरितानां तु वसुधैव कुटुम्बकम् ॥"
+   ],
+   "meaning": "'यह अपना है, वह पराया है', ऐसी गिनती छोटे मन वाले लोग करते हैं। बड़े दिल वालों के लिए तो सारी धरती ही परिवार है।",
+   "meaning_en": "'This one is mine, that one is a stranger' is how small minds count. For the large-hearted, the whole earth is one family."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/udara-charitanam"
+  },
+  {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vasudhaiva_Kutumbakam"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

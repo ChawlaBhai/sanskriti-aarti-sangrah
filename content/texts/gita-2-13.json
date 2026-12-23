@@ -1,0 +1,50 @@
+{
+  "id": "gita-2-13",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "देहिनोऽस्मिन्यथा देहे",
+  "title_en": "Dehino Smin Yatha Dehe",
+  "alt": [
+    "gita 2.13",
+    "geeta 2 13",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 2,
+  "about": "श्रीमद्भगवद्गीता के दूसरे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 13 of chapter 2 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "देहिनोऽस्मिन्यथा देहे कौमारं यौवनं जरा ।",
+        "तथा देहान्तरप्राप्तिर्धीरस्तत्र न मुह्यति ॥"
+      ],
+      "meaning": "जैसे इस शरीर में बचपन, जवानी और बुढ़ापा आते हैं, वैसे ही आत्मा को दूसरा शरीर मिलता है। समझदार व्यक्ति इससे घबराता नहीं।",
+      "meaning_en": "As childhood, youth and old age come to us in this body, so does the soul pass into another body. A steady person is not troubled by this."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "2.13"
+}

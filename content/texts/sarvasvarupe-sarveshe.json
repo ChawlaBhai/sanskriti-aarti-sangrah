@@ -1,0 +1,45 @@
+{
+ "id": "sarvasvarupe-sarveshe",
+ "kind": "shloka",
+ "god": "durga",
+ "also": [],
+ "title": "सर्वस्वरूपे सर्वेशे",
+ "title_en": "Sarvasvarupe Sarveshe",
+ "alt": [
+  "bhayebhyastrahi no devi",
+  "bhay nivaran durga shloka"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "दुर्गा सप्तशती में भय से रक्षा की प्रार्थना का श्लोक।",
+ "about_en": "A Durga Saptashati verse praying for protection from fear.",
+ "when": "डर लगने पर और नवरात्रि में",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "सर्वस्वरूपे सर्वेशे सर्वशक्तिसमन्विते ।",
+    "भयेभ्यस्त्राहि नो देवि दुर्गे देवि नमोऽस्तु ते ॥"
+   ],
+   "meaning": "हे माँ! आप सब रूपों में हैं, सबकी स्वामिनी हैं और सारी शक्तियों से भरी हैं। हे दुर्गा देवी, हमें हर भय से बचाइए। आपको नमस्कार।",
+   "meaning_en": "Mother, you are in every form, ruler of all, full of every power. Goddess Durga, save us from all fears. I bow to you."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/sarvasvarupe-sarveshe"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/durga"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

@@ -1,0 +1,41 @@
+{
+ "id": "priya-vakya-pradanena",
+ "kind": "shloka",
+ "god": "all",
+ "also": [],
+ "title": "प्रियवाक्यप्रदानेन (मीठी बोली)",
+ "title_en": "Priya Vakya Pradanena (Sweet Speech)",
+ "alt": [
+  "meethi boli",
+  "sweet words shloka",
+  "vachane ka daridrata",
+  "मीठे बोल"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "मीठा बोलने की सीख देने वाला आसान श्लोक।",
+ "about_en": "An easy verse that teaches sweet speech.",
+ "when": "बच्चों को सिखाते समय",
+ "days": [],
+ "festivals": [],
+ "moment": "children",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "प्रियवाक्यप्रदानेन सर्वे तुष्यन्ति जन्तवः ।",
+    "तस्मात्तदेव वक्तव्यं वचने का दरिद्रता ॥"
+   ],
+   "meaning": "मीठे बोल बोलने से सब प्राणी खुश होते हैं। इसलिए मीठा ही बोलना चाहिए। बोलने में कैसी कंजूसी?",
+   "meaning_en": "Everyone is made happy by kind words. So speak kindly. Why be poor in words?"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/सुभाषितानि"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

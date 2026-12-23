@@ -1,0 +1,48 @@
+{
+ "id": "shiv-gayatri",
+ "kind": "mantra",
+ "god": "shiv",
+ "also": [],
+ "title": "शिव गायत्री मंत्र",
+ "title_en": "Shiv Gayatri Mantra",
+ "alt": [
+  "rudra gayatri",
+  "tatpurushaya vidmahe mahadevaya",
+  "रुद्र गायत्री"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "गायत्री छंद में भगवान शिव का ध्यान मंत्र, जिसे रुद्र गायत्री भी कहते हैं।",
+ "about_en": "A meditation on Lord Shiva in the Gayatri form, also called the Rudra Gayatri.",
+ "when": "सोमवार, प्रदोष और शिवरात्रि को",
+ "days": [
+  1
+ ],
+ "festivals": [
+  "mahashivratri"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ तत्पुरुषाय विद्महे महादेवाय धीमहि ।",
+    "तन्नो रुद्रः प्रचोदयात् ॥"
+   ],
+   "meaning": "हम उस परम पुरुष को जानें और महादेव का ध्यान करें। वे रुद्र भगवान हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know the Supreme Being and meditate on Mahadeva. May Rudra guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/shiva-gayatri-mantra"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/mantra-pushpam-in-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

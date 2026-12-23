@@ -1,0 +1,49 @@
+{
+ "id": "yanmule-sarva-tirthani",
+ "kind": "shloka",
+ "god": "tulsi",
+ "also": [
+  "vishnu"
+ ],
+ "title": "यन्मूले सर्वतीर्थानि (तुलसी प्रणाम)",
+ "title_en": "Yanmule Sarva Tirthani (Tulsi Pranam)",
+ "alt": [
+  "tulsi darshan",
+  "tulsi pranam mantra",
+  "tulsi mantra",
+  "तुलसी प्रणाम मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "आँगन की तुलसी को प्रणाम करते हुए बोला जाने वाला श्लोक।",
+ "about_en": "Said while bowing to the Tulsi plant in the courtyard.",
+ "when": "तुलसी जी के दर्शन करते हुए, सुबह-शाम",
+ "days": [],
+ "festivals": [
+  "tulsi-vivah"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "यन्मूले सर्वतीर्थानि यन्मध्ये सर्वदेवताः ।",
+    "यदग्रे सर्ववेदाश्च तुलसि त्वां नमाम्यहम् ॥"
+   ],
+   "meaning": "जिनकी जड़ में सब तीर्थ हैं, जिनके बीच में सब देवता हैं और जिनके ऊपरी भाग में सब वेद हैं, उन तुलसी माता को मैं प्रणाम करता हूँ।",
+   "meaning_en": "All holy places are at your root, all the gods in your middle, all the Vedas at your tip. Mother Tulsi, I bow to you."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/nitya-parayana-sloka-in-hindi/"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/tulasi-puja-mantra"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

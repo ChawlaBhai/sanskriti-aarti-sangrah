@@ -1,0 +1,44 @@
+{
+ "id": "hanuman-mantra",
+ "kind": "mantra",
+ "god": "hanuman",
+ "also": [],
+ "title": "हनुमान मंत्र",
+ "title_en": "Hanuman Mantra",
+ "alt": [
+  "om han hanumate namah",
+  "bajrangbali mantra",
+  "बजरंगबली मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "हनुमान जी को प्रणाम करने का सरल मंत्र। भक्त इसे मन की घबराहट में बजरंगबली को याद करने के लिए जपते हैं।",
+ "about_en": "A simple mantra bowing to Hanuman. Devotees repeat it to remember him when the mind is anxious.",
+ "when": "मंगलवार और शनिवार को",
+ "days": [
+  2,
+  6
+ ],
+ "festivals": [
+  "hanuman-jayanti"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ हं हनुमते नमः ॥"
+   ],
+   "meaning": "'हं' हनुमान जी का बीज अक्षर है। श्री हनुमान जी को मेरा नमस्कार।",
+   "meaning_en": "Ham is the seed sound of Hanuman. I bow to Shri Hanuman."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/hanuman-mantra"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

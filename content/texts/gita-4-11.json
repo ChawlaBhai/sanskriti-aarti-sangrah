@@ -1,0 +1,50 @@
+{
+  "id": "gita-4-11",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "ये यथा मां प्रपद्यन्ते",
+  "title_en": "Ye Yatha Mam Prapadyante",
+  "alt": [
+    "gita 4.11",
+    "geeta 4 11",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 2,
+  "about": "श्रीमद्भगवद्गीता के चौथे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 11 of chapter 4 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "ये यथा मां प्रपद्यन्ते तांस्तथैव भजाम्यहम् ।",
+        "मम वर्त्मानुवर्तन्ते मनुष्याः पार्थ सर्वशः ॥"
+      ],
+      "meaning": "जो मुझे जिस भाव से भजते हैं, मैं भी उन्हें उसी भाव से अपनाता हूँ। हे अर्जुन, मनुष्य हर तरह से मेरे ही मार्ग पर चलते हैं।",
+      "meaning_en": "However people come to me, I receive them in the same way. Arjuna, on every side it is my path that people follow."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "4.11"
+}

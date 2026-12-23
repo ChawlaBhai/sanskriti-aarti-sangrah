@@ -1,0 +1,46 @@
+{
+ "id": "sarvesham-svastir-bhavatu",
+ "kind": "shloka",
+ "god": "all",
+ "also": [],
+ "title": "सर्वेषां स्वस्तिर्भवतु",
+ "title_en": "Sarvesham Svastir Bhavatu",
+ "alt": [
+  "shanti mantra",
+  "sabka mangal",
+  "सबका मंगल"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "सबके कल्याण, शांति और मंगल की छोटी प्रार्थना।",
+ "about_en": "A short prayer for the welfare, peace and good of everyone.",
+ "when": "पूजा या प्रार्थना के अंत में",
+ "days": [],
+ "festivals": [],
+ "moment": "peace",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "सर्वेषां स्वस्तिर्भवतु ।",
+    "सर्वेषां शान्तिर्भवतु ।",
+    "सर्वेषां पूर्णं भवतु ।",
+    "सर्वेषां मङ्गलं भवतु ॥"
+   ],
+   "meaning": "सबका कल्याण हो, सबको शांति मिले, सबको पूर्णता मिले और सबका मंगल हो।",
+   "meaning_en": "May all be well, may all have peace, may all be fulfilled, may all be blessed."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/om-sarvesham-svastir-bhavatu"
+  },
+  {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shanti_Mantra"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

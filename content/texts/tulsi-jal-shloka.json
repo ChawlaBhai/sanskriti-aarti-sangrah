@@ -1,0 +1,49 @@
+{
+ "id": "tulsi-jal-shloka",
+ "kind": "shloka",
+ "god": "tulsi",
+ "also": [
+  "vishnu"
+ ],
+ "title": "तुलसी जल श्लोक (महाप्रसादजननी)",
+ "title_en": "Tulsi Watering Shloka (Mahaprasada Janani)",
+ "alt": [
+  "tulsi ko jal",
+  "tulsi watering mantra",
+  "tulsi jal mantra",
+  "महाप्रसाद जननी"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "घर की तुलसी को जल चढ़ाते हुए यह श्लोक बोला जाता है।",
+ "about_en": "Said while watering the Tulsi plant at home.",
+ "when": "सुबह तुलसी में जल देते समय",
+ "days": [],
+ "festivals": [
+  "tulsi-vivah"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "महाप्रसादजननी सर्वसौभाग्यवर्धिनी ।",
+    "आधिव्याधिहरा नित्यं तुलसी त्वं नमोऽस्तु ते ॥"
+   ],
+   "meaning": "हे तुलसी माता, आप भगवान का महाप्रसाद देने वाली और सबका सौभाग्य बढ़ाने वाली हैं। मन और शरीर के कष्ट हरने वाली माता, आपको सदा नमस्कार।",
+   "meaning_en": "O Tulsi, you give the great blessing of the Lord and increase every good fortune. Mother, praised as the one who eases the troubles of mind and body, I bow to you always."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Patrika",
+   "url": "https://www.patrika.com/religion-news/tulsi-puja-ka-mantra-chant-this-mantra-during-tulsi-puja-will-get-good-luck-and-prosperity-in-life-7750394/"
+  },
+  {
+   "name": "Navbharat Live",
+   "url": "https://navbharatlive.com/religion/tulsi-plant-connection-with-luck-how-to-get-goddess-lakshmi-blessings-1684638.html"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "लोक में प्रचलित पाठ है। 'नित्यं' की जगह कहीं 'जरा मुक्तं' भी मिलता है।"
+}

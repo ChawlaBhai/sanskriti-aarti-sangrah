@@ -1,0 +1,41 @@
+{
+ "id": "sita-gayatri",
+ "kind": "mantra",
+ "god": "sita",
+ "also": [
+  "ram"
+ ],
+ "title": "सीता गायत्री मंत्र",
+ "title_en": "Sita Gayatri Mantra",
+ "alt": [
+  "janaki gayatri",
+  "जानकी गायत्री"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "गायत्री छंद में माता सीता का ध्यान मंत्र।",
+ "about_en": "A meditation on Mother Sita in the Gayatri form.",
+ "when": "सीता नवमी और रोज़ की पूजा में",
+ "days": [],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ जनकनन्दिन्यै विद्महे भूमिजायै धीमहि ।",
+    "तन्नो सीता प्रचोदयात् ॥"
+   ],
+   "meaning": "हम राजा जनक की पुत्री को जानें और धरती से प्रकट हुई माता का ध्यान करें। वे माता सीता हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know the daughter of King Janaka and meditate on her who was born from the earth. May Sita guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Patrika",
+   "url": "https://www.patrika.com/dharma-karma/24-gayatri-mantra-in-hindi-3570577"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

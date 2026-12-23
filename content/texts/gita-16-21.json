@@ -1,0 +1,50 @@
+{
+  "id": "gita-16-21",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "त्रिविधं नरकस्येदम्",
+  "title_en": "Trividham Narakasyedam",
+  "alt": [
+    "gita 16.21",
+    "geeta 16 21",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 2,
+  "about": "श्रीमद्भगवद्गीता के सोलहवें अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 21 of chapter 16 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः ।",
+        "कामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत् ॥"
+      ],
+      "meaning": "काम, क्रोध और लोभ, ये नरक के तीन दरवाज़े हैं और मनुष्य का नाश करते हैं। इसलिए इन तीनों को छोड़ देना चाहिए।",
+      "meaning_en": "Lust, anger and greed are the three gates of hell and they ruin a person. So one should give up all three."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "16.21"
+}

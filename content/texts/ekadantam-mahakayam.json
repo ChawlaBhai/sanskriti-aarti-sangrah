@@ -1,0 +1,46 @@
+{
+ "id": "ekadantam-mahakayam",
+ "kind": "shloka",
+ "god": "ganesh",
+ "also": [],
+ "title": "एकदन्तं महाकायम्",
+ "title_en": "Ekadantam Mahakayam",
+ "alt": [
+  "ganesh vandana",
+  "heramba",
+  "lambodara gajanana"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "गणेश जी को प्रणाम करने का छोटा और सरल श्लोक।",
+ "about_en": "A short and simple verse bowing to Lord Ganesha.",
+ "when": "गणेश पूजा में",
+ "days": [
+  3
+ ],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "एकदन्तं महाकायं लम्बोदरगजाननम् ।",
+    "विघ्ननाशकरं देवं हेरम्बं प्रणमाम्यहम् ॥"
+   ],
+   "meaning": "एक दाँत वाले, विशाल शरीर वाले, बड़े पेट और हाथी के मुख वाले, विघ्नों का नाश करने वाले हेरम्ब देव को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Heramba, single-tusked and mighty in body, big-bellied and elephant-faced, the god who destroys obstacles."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/ekadantam-mahakayam"
+  },
+  {
+   "name": "स्तोत्र रत्नावली, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zeFv_stotra-ratnavali-gita-press/Stotra%20Ratnavali%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

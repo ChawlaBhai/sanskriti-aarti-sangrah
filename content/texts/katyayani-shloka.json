@@ -1,0 +1,45 @@
+{
+ "id": "katyayani-shloka",
+ "kind": "shloka",
+ "god": "durga",
+ "also": [
+  "krishna"
+ ],
+ "title": "कात्यायनि महामाये",
+ "title_en": "Katyayani Mahamaye",
+ "alt": [
+  "katyayani mantra",
+  "gopi vrat",
+  "vivah prarthana",
+  "कात्यायनी मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "भागवत में ब्रज की कन्याओं ने श्रीकृष्ण को पति रूप में पाने के लिए माँ कात्यायनी से यह प्रार्थना की थी। अच्छे वर की कामना से आज भी कन्याएँ इसे बोलती हैं।",
+ "about_en": "In the Bhagavata the girls of Vraj prayed to Mother Katyayani with these words to have Krishna as husband. Girls still say it when praying for a good match.",
+ "when": "मार्गशीर्ष में और नवरात्रि के छठे दिन",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "कात्यायनि महामाये महायोगिन्यधीश्वरि ।",
+    "नन्दगोपसुतं देवि पतिं मे कुरु ते नमः ॥"
+   ],
+   "meaning": "हे कात्यायनी, हे महामाया, हे महान योगिनी, हे सबकी स्वामिनी देवी! नंद गोप के पुत्र श्रीकृष्ण को मेरा पति बनाइए। आपको नमस्कार।",
+   "meaning_en": "O Katyayani, great power, great yogini, ruler of all, please make the son of the cowherd Nanda my husband. Goddess, I bow to you."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/katyayani-mantra"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

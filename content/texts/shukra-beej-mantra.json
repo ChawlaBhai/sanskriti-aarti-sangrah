@@ -1,0 +1,47 @@
+{
+ "id": "shukra-beej-mantra",
+ "kind": "mantra",
+ "god": "shukra",
+ "also": [
+  "navgrah"
+ ],
+ "title": "शुक्र बीज मंत्र",
+ "title_en": "Shukra Beej Mantra",
+ "alt": [
+  "shukra beej",
+  "shukra tantrik mantra",
+  "शुक्र ग्रह जप"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "नवग्रह जप में शुक्रदेव के लिए बोला जाने वाला बीज मंत्र। परंपरा में इसे ग्रह शांति की पूजा में जपते हैं।",
+ "about_en": "The seed mantra for Shukra, the planet Venus in Navagraha recitation, by tradition repeated in worship for the peace of the planets.",
+ "when": "शुक्रवार की सुबह",
+ "days": [
+  5
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ द्रां द्रीं द्रौं सः शुक्राय नमः ॥"
+   ],
+   "meaning": "'द्रां द्रीं द्रौं सः' शुक्रदेव के बीज अक्षर हैं, जिनका अलग से शब्द-अर्थ नहीं होता। शुक्रदेव को मेरा नमस्कार।",
+   "meaning_en": "The opening syllables are the seed sounds of Shukra, the planet Venus and carry no separate word meaning. I bow to Shukra, the planet Venus."
+  }
+ ],
+ "sources": [
+  {
+   "name": "AstroSage",
+   "url": "https://astrosage.com/mantra/navgrah-mantra.asp"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/navagraha-beeja-mantras-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

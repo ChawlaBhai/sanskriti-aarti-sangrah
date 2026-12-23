@@ -1,0 +1,47 @@
+{
+ "id": "mangal-beej-mantra",
+ "kind": "mantra",
+ "god": "mangal",
+ "also": [
+  "navgrah"
+ ],
+ "title": "मंगल बीज मंत्र",
+ "title_en": "Mangal Beej Mantra",
+ "alt": [
+  "mangal beej",
+  "mangal tantrik mantra",
+  "मंगल ग्रह जप"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "नवग्रह जप में मंगलदेव के लिए बोला जाने वाला बीज मंत्र। परंपरा में इसे ग्रह शांति की पूजा में जपते हैं।",
+ "about_en": "The seed mantra for Mangal, the planet Mars in Navagraha recitation, by tradition repeated in worship for the peace of the planets.",
+ "when": "मंगलवार की सुबह",
+ "days": [
+  2
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ क्रां क्रीं क्रौं सः भौमाय नमः ॥"
+   ],
+   "meaning": "'क्रां क्रीं क्रौं सः' मंगलदेव के बीज अक्षर हैं, जिनका अलग से शब्द-अर्थ नहीं होता। मंगलदेव को मेरा नमस्कार।",
+   "meaning_en": "The opening syllables are the seed sounds of Mangal, the planet Mars and carry no separate word meaning. I bow to Mangal, the planet Mars."
+  }
+ ],
+ "sources": [
+  {
+   "name": "AstroSage",
+   "url": "https://astrosage.com/mantra/navgrah-mantra.asp"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/navagraha-beeja-mantras-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

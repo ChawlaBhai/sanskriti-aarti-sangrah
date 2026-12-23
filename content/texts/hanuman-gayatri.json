@@ -1,0 +1,47 @@
+{
+ "id": "hanuman-gayatri",
+ "kind": "mantra",
+ "god": "hanuman",
+ "also": [],
+ "title": "हनुमान गायत्री मंत्र",
+ "title_en": "Hanuman Gayatri Mantra",
+ "alt": [
+  "anjaneyaya vidmahe"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "गायत्री छंद में हनुमान जी का ध्यान मंत्र।",
+ "about_en": "A meditation on Hanuman in the Gayatri form.",
+ "when": "मंगलवार और शनिवार को",
+ "days": [
+  2,
+  6
+ ],
+ "festivals": [
+  "hanuman-jayanti"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ आञ्जनेयाय विद्महे वायुपुत्राय धीमहि ।",
+    "तन्नो हनुमत् प्रचोदयात् ॥"
+   ],
+   "meaning": "हम माता अंजनी के पुत्र को जानें और पवनपुत्र का ध्यान करें। वे हनुमान जी हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know the son of Anjani and meditate on the son of the Wind. May Hanuman guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/hanuman-gayatri-mantra"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/hanuman"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

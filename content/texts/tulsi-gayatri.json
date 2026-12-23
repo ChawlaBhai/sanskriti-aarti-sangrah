@@ -1,0 +1,41 @@
+{
+ "id": "tulsi-gayatri",
+ "kind": "mantra",
+ "god": "tulsi",
+ "also": [],
+ "title": "तुलसी गायत्री मंत्र",
+ "title_en": "Tulsi Gayatri Mantra",
+ "alt": [
+  "shri tulasyai vidmahe",
+  "vrinda gayatri"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "गायत्री छंद में तुलसी माता का ध्यान मंत्र।",
+ "about_en": "A meditation on Mother Tulsi in the Gayatri form.",
+ "when": "तुलसी में जल देते समय और कार्तिक में",
+ "days": [],
+ "festivals": [
+  "tulsi-vivah"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ श्रीतुलस्यै विद्महे विष्णुप्रियायै धीमहि ।",
+    "तन्नो वृन्दा प्रचोदयात् ॥"
+   ],
+   "meaning": "हम श्री तुलसी को जानें और भगवान विष्णु की प्रिया का ध्यान करें। वे वृन्दा माता हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know holy Tulsi and meditate on Vishnu's beloved. May Vrinda guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Patrika",
+   "url": "https://www.patrika.com/dharma-karma/24-gayatri-mantra-in-hindi-3570577"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

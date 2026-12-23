@@ -1,0 +1,47 @@
+{
+ "id": "mantrahinam-kriyahinam",
+ "kind": "shloka",
+ "god": "all",
+ "also": [
+  "vishnu"
+ ],
+ "title": "मन्त्रहीनं क्रियाहीनम्",
+ "title_en": "Mantrahinam Kriyahinam",
+ "alt": [
+  "kshama prarthana",
+  "mantraheenam",
+  "pooja ki kami",
+  "क्षमा प्रार्थना"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "पूजा में मंत्र, विधि या भक्ति की कमी रह गई हो तो उसे पूरा मान लेने की विनती।",
+ "about_en": "A request that God accept our worship as complete even if words, method or devotion fell short.",
+ "when": "हर पूजा के अंत में",
+ "days": [],
+ "festivals": [],
+ "moment": "forgiveness",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "मन्त्रहीनं क्रियाहीनं भक्तिहीनं जनार्दन ।",
+    "यत्पूजितं मया देव परिपूर्णं तदस्तु मे ॥"
+   ],
+   "meaning": "हे जनार्दन! मेरी पूजा में मंत्र की, विधि की और भक्ति की कमी रही। हे देव, मैंने जैसी भी पूजा की है, उसे आप पूरा मान लीजिए।",
+   "meaning_en": "O Janardana, my worship lacked the right words, the right acts and enough devotion. However I have worshipped you, Lord, let it be complete."
+  }
+ ],
+ "sources": [
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/durga-saptasati-aparadha-kshamapana-stotram-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "देवी पूजा में 'जनार्दन' की जगह 'सुरेश्वरि' और 'देव' की जगह 'देवि' बोला जाता है।"
+}

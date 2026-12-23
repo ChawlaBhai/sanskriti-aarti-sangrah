@@ -1,0 +1,65 @@
+{
+ "id": "sangacchadhvam",
+ "kind": "mantra",
+ "god": "all",
+ "also": [],
+ "title": "संगच्छध्वं संवदध्वम्",
+ "title_en": "Sangacchadhvam Samvadadhvam",
+ "alt": [
+  "sangathan mantra",
+  "aikya mantra",
+  "संगठन मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "ऋग्वेद का अंतिम संदेश है कि सब मिलकर चलें और मिलकर बोलें। इसे सभाओं में साथ बोला जाता है।",
+ "about_en": "The closing message of the Rig Veda is to walk together and speak together. It is recited in gatherings.",
+ "when": "सभा या परिवार की प्रार्थना में",
+ "days": [],
+ "festivals": [],
+ "moment": "peace",
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "सं गच्छध्वं सं वदध्वं सं वो मनांसि जानताम् ।",
+    "देवा भागं यथा पूर्वे संजानाना उपासते ॥"
+   ],
+   "meaning": "साथ मिलकर चलो, साथ मिलकर बोलो, तुम्हारे मन एक-दूसरे को समझें, जैसे पहले के समय में देवता मिलकर अपना-अपना भाग ग्रहण करते थे।",
+   "meaning_en": "Walk together, speak together, and let your minds understand one another, as the gods of old shared their portions in harmony.",
+   "n": 1
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "समानो मन्त्रः समितिः समानी समानं मनः सह चित्तमेषाम् ।",
+    "समानं मन्त्रमभि मन्त्रये वः समानेन वो हविषा जुहोमि ॥"
+   ],
+   "meaning": "तुम्हारी सलाह एक हो, सभा एक हो, मन और सोच एक हो। मैं तुम्हें एक ही मंत्र देता हूँ और एक ही आहुति से तुम्हारे लिए हवन करता हूँ।",
+   "meaning_en": "May your counsel be one, your gathering one, your mind and thought one. I give you one mantra and make one offering for you all.",
+   "n": 2
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "समानी व आकूतिः समाना हृदयानि वः ।",
+    "समानमस्तु वो मनो यथा वः सुसहासति ॥"
+   ],
+   "meaning": "तुम्हारे इरादे एक हों, तुम्हारे दिल एक हों और तुम्हारे मन एक हों, ताकि तुम सब अच्छी तरह साथ रह सको।",
+   "meaning_en": "May your purpose be one, your hearts one and your minds one, so that you live well together.",
+   "n": 3
+  }
+ ],
+ "sources": [
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.१९१"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/sangathan-mantra-sangacchadhvam-samvadadhvam"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

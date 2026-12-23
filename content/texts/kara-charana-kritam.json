@@ -1,0 +1,49 @@
+{
+ "id": "kara-charana-kritam",
+ "kind": "shloka",
+ "god": "shiv",
+ "also": [],
+ "title": "करचरणकृतं वाक्कायजम्",
+ "title_en": "Kara Charana Kritam",
+ "alt": [
+  "shiv kshama prarthana",
+  "jaya jaya karunabdhe",
+  "kshamasva shri mahadeva shambho",
+  "शिव क्षमा"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "भगवान शिव से दिन भर की जानी-अनजानी भूलों की क्षमा माँगने का श्लोक।",
+ "about_en": "A verse asking Lord Shiva's pardon for known and unknown mistakes.",
+ "when": "शिव पूजा के अंत में और सोने से पहले",
+ "days": [
+  1
+ ],
+ "festivals": [],
+ "moment": "forgiveness",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "करचरणकृतं वाक्कायजं कर्मजं वा",
+    "श्रवणनयनजं वा मानसं वापराधम् ।",
+    "विहितमविहितं वा सर्वमेतत्क्षमस्व",
+    "जय जय करुणाब्धे श्रीमहादेव शम्भो ॥"
+   ],
+   "meaning": "हे करुणा के सागर महादेव शंभु! हाथ-पैर से, वाणी से, शरीर से, कर्म से, कान-आँख से या मन से, जान-बूझकर या अनजाने में मुझसे जो भी अपराध हुआ हो, वह सब क्षमा कीजिए। आपकी जय हो, जय हो।",
+   "meaning_en": "Ocean of mercy, Mahadeva Shambhu, whatever wrong I have done with hands or feet, by speech, body or deed, with ears or eyes or in my mind, knowingly or not, forgive it all. Glory, glory to you."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/kara-charana-kritam-kshama"
+  },
+  {
+   "name": "स्तोत्र रत्नावली, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zeFv_stotra-ratnavali-gita-press/Stotra%20Ratnavali%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

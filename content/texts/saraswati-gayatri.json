@@ -1,0 +1,44 @@
+{
+ "id": "saraswati-gayatri",
+ "kind": "mantra",
+ "god": "saraswati",
+ "also": [],
+ "title": "सरस्वती गायत्री मंत्र",
+ "title_en": "Saraswati Gayatri Mantra",
+ "alt": [
+  "saraswatyai vidmahe brahmaputryai"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "गायत्री छंद में माँ सरस्वती का ध्यान मंत्र।",
+ "about_en": "A meditation on Mother Saraswati in the Gayatri form.",
+ "when": "पढ़ाई से पहले और बसंत पंचमी को",
+ "days": [],
+ "festivals": [
+  "vasant-panchami"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ सरस्वत्यै च विद्महे ब्रह्मपुत्र्यै च धीमहि ।",
+    "तन्नो देवी प्रचोदयात् ॥"
+   ],
+   "meaning": "हम माँ सरस्वती को जानें और ब्रह्मा जी की पुत्री का ध्यान करें। वे देवी हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know Saraswati and meditate on the daughter of Brahma. May the goddess guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/saraswati-gayatri-mantra"
+  },
+  {
+   "name": "Patrika",
+   "url": "https://www.patrika.com/dharma-karma/24-gayatri-mantra-in-hindi-3570577"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

@@ -1,0 +1,50 @@
+{
+  "id": "gita-18-65",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "मन्मना भव मद्भक्तः",
+  "title_en": "Manmana Bhava Mad Bhaktah",
+  "alt": [
+    "gita 18.65",
+    "geeta 18 65",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 2,
+  "about": "श्रीमद्भगवद्गीता के अठारहवें अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 65 of chapter 18 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु ।",
+        "मामेवैष्यसि सत्यं ते प्रतिजाने प्रियोऽसि मे ॥"
+      ],
+      "meaning": "मुझमें मन लगाओ, मेरे भक्त बनो, मेरी पूजा करो और मुझे प्रणाम करो। तुम मुझे ही पाओगे, यह मैं तुमसे सच्चा वचन देता हूँ, क्योंकि तुम मुझे प्यारे हो।",
+      "meaning_en": "Fix your mind on me, be my devotee, worship me and bow to me. You will come to me; I promise you this truly, for you are dear to me."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "18.65"
+}

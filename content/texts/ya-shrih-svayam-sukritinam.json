@@ -1,0 +1,50 @@
+{
+ "id": "ya-shrih-svayam-sukritinam",
+ "kind": "shloka",
+ "god": "durga",
+ "also": [
+  "lakshmi"
+ ],
+ "title": "या श्रीः स्वयं सुकृतिनाम्",
+ "title_en": "Ya Shrih Svayam Sukritinam",
+ "alt": [
+  "shakradi stuti",
+  "lakshmi durga saptashati shloka"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "दुर्गा सप्तशती के चौथे अध्याय में देवताओं द्वारा माँ की स्तुति।",
+ "about_en": "Praise of the Mother by the gods, from the fourth chapter of the Durga Saptashati.",
+ "when": "दिवाली, नवरात्रि और देवी पूजा में",
+ "days": [],
+ "festivals": [
+  "navratri",
+  "diwali"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "या श्रीः स्वयं सुकृतिनां भवनेष्वलक्ष्मीः",
+    "पापात्मनां कृतधियां हृदयेषु बुद्धिः ।",
+    "श्रद्धा सतां कुलजनप्रभवस्य लज्जा",
+    "तां त्वां नताः स्म परिपालय देवि विश्वम् ॥"
+   ],
+   "meaning": "जो अच्छे काम करने वालों के घर में लक्ष्मी हैं और पापियों के यहाँ दरिद्रता हैं, जो बुद्धिमानों के हृदय में बुद्धि, सज्जनों में श्रद्धा और कुलीन लोगों में लाज बनकर रहती हैं, हे देवी, हम आपको प्रणाम करते हैं। इस विश्व का पालन कीजिए।",
+   "meaning_en": "You are fortune in the homes of the good and misfortune in the homes of the wicked, wisdom in the hearts of the thoughtful, faith in the honest and modesty in the well-bred. Goddess, we bow to you. Please care for this world."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/ya-shrih-svayam-sukritinam"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/durga-saptasati-chapter-4-sakradi-stuti-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

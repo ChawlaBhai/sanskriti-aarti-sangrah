@@ -1,0 +1,41 @@
+{
+ "id": "uttishthata-jagrata",
+ "kind": "shloka",
+ "god": "guru",
+ "also": [],
+ "title": "उत्तिष्ठत जाग्रत",
+ "title_en": "Uttishthata Jagrata",
+ "alt": [
+  "arise awake",
+  "swami vivekananda",
+  "katha upanishad",
+  "उठो जागो"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "कठोपनिषद का यह वाक्य स्वामी विवेकानंद को बहुत प्रिय था।",
+ "about_en": "These words of the Katha Upanishad were dear to Swami Vivekananda.",
+ "when": "सुबह, पढ़ाई या नए काम से पहले",
+ "days": [],
+ "festivals": [],
+ "moment": "study",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत ।",
+    "क्षुरस्य धारा निशिता दुरत्यया दुर्गं पथस्तत्कवयो वदन्ति ॥"
+   ],
+   "meaning": "उठो, जागो और अच्छे गुरुओं के पास जाकर ज्ञान पाओ। ज्ञानी कहते हैं कि यह रास्ता छुरे की तेज़ धार जैसा कठिन है।",
+   "meaning_en": "Arise, awake, go to the best teachers and learn. The wise say this path is hard to cross, like the sharp edge of a razor."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/uttishthata-jagrata"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

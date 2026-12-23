@@ -1,0 +1,47 @@
+{
+ "id": "surya-mantra",
+ "kind": "mantra",
+ "god": "surya",
+ "also": [
+  "navgrah"
+ ],
+ "title": "सूर्य मंत्र",
+ "title_en": "Surya Mantra",
+ "alt": [
+  "surya graha mantra",
+  "surya naam mantra",
+  "सूर्य ग्रह"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "नवग्रह पूजा में सूर्यदेव को प्रणाम करने का सरल नाम मंत्र।",
+ "about_en": "A simple name mantra bowing to the Sun, used in Navagraha worship.",
+ "when": "रविवार को, सुबह सूर्योदय के समय",
+ "days": [
+  0
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ घृणिः सूर्याय नमः ॥"
+   ],
+   "meaning": "'घृणिः' का अर्थ है चमकने वाले। सूर्यदेव को मेरा नमस्कार।",
+   "meaning_en": "Ghrini means the shining one. I bow to the Sun."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/surya-mantra"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/surya"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

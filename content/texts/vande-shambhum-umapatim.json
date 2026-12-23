@@ -1,0 +1,50 @@
+{
+ "id": "vande-shambhum-umapatim",
+ "kind": "shloka",
+ "god": "shiv",
+ "also": [],
+ "title": "वन्दे शम्भुमुमापतिम्",
+ "title_en": "Vande Shambhum Umapatim",
+ "alt": [
+  "shiv vandana",
+  "shiv stuti",
+  "शिव वंदना"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "भगवान शिव को बार-बार प्रणाम करने वाला सुंदर श्लोक।",
+ "about_en": "A beautiful verse that bows to Lord Shiva again and again.",
+ "when": "सोमवार और शिव पूजा में",
+ "days": [
+  1
+ ],
+ "festivals": [
+  "mahashivratri"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "वन्दे शम्भुमुमापतिं सुरगुरुं वन्दे जगत्कारणं",
+    "वन्दे पन्नगभूषणं मृगधरं वन्दे पशूनां पतिम् ।",
+    "वन्दे सूर्यशशाङ्कवह्निनयनं वन्दे मुकुन्दप्रियं",
+    "वन्दे भक्तजनाश्रयं च वरदं वन्दे शिवं शङ्करम् ॥"
+   ],
+   "meaning": "माँ उमा के पति, देवताओं के गुरु, जगत के कारण शंभु को प्रणाम। सर्पों के आभूषण वाले, हाथ में मृग लिए, सब जीवों के स्वामी को प्रणाम। सूर्य, चंद्रमा और अग्नि जिनके नेत्र हैं, जो मुकुंद के प्यारे हैं, उन्हें प्रणाम। भक्तों को सहारा और वर देने वाले कल्याणकारी शंकर को प्रणाम।",
+   "meaning_en": "I bow to Shambhu, husband of Uma, teacher of the gods, cause of the world. I bow to him who wears serpents and holds a deer, lord of all creatures. I bow to him whose eyes are sun, moon and fire, dear to Vishnu. I bow to Shankara, shelter of devotees and giver of boons."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/vande-shambhum-umapatim"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

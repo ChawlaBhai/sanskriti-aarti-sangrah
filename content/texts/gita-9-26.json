@@ -1,0 +1,50 @@
+{
+  "id": "gita-9-26",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "पत्रं पुष्पं फलं तोयम्",
+  "title_en": "Patram Pushpam Phalam Toyam",
+  "alt": [
+    "gita 9.26",
+    "geeta 9 26",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 1,
+  "about": "श्रीमद्भगवद्गीता के नौवें अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 26 of chapter 9 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति ।",
+        "तदहं भक्त्युपहृतमश्नामि प्रयतात्मनः ॥"
+      ],
+      "meaning": "जो कोई मुझे प्रेम से पत्ता, फूल, फल या जल चढ़ाता है, उस शुद्ध मन वाले भक्त की प्रेम भरी भेंट मैं स्वीकार करता हूँ।",
+      "meaning_en": "Whoever offers me a leaf, a flower, a fruit or water with love, that loving gift from a pure heart I accept."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "9.26"
+}

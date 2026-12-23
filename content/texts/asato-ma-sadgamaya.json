@@ -1,0 +1,45 @@
+{
+ "id": "asato-ma-sadgamaya",
+ "kind": "mantra",
+ "god": "all",
+ "also": [],
+ "title": "असतो मा सद्गमय",
+ "title_en": "Asato Ma Sadgamaya",
+ "alt": [
+  "tamaso ma jyotirgamaya",
+  "pavamana mantra"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "बृहदारण्यक उपनिषद की यह प्रार्थना झूठ से सच और अँधेरे से उजाले की ओर ले चलने की विनती है।",
+ "about_en": "This prayer from the Brihadaranyaka Upanishad asks to be led from falsehood to truth and from darkness to light.",
+ "when": "सुबह या शाम की प्रार्थना में, दीप जलाते समय",
+ "days": [],
+ "festivals": [],
+ "moment": "peace",
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ असतो मा सद्गमय ।",
+    "तमसो मा ज्योतिर्गमय ।",
+    "मृत्योर्मा अमृतं गमय ।",
+    "ॐ शान्तिः शान्तिः शान्तिः ॥"
+   ],
+   "meaning": "हे प्रभु, मुझे असत्य से सत्य की ओर ले चलिए, अँधेरे से उजाले की ओर ले चलिए, मृत्यु से अमरता की ओर ले चलिए। ॐ शांति, शांति, शांति।",
+   "meaning_en": "Lord, lead me from the false to the true, from darkness to light, from death to immortality. Om, peace, peace, peace."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/asato-ma-sadgamaya"
+  },
+  {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pavamana_Mantra"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

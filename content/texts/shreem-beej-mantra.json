@@ -1,0 +1,38 @@
+{
+ "id": "shreem-beej-mantra",
+ "kind": "mantra",
+ "god": "lakshmi",
+ "also": [],
+ "title": "श्रीं बीज मंत्र",
+ "title_en": "Shreem Beej Mantra",
+ "alt": [
+  "lakshmi beej",
+  "श्री बीज"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "एक अक्षर का यह बीज मंत्र माँ लक्ष्मी का माना जाता है।",
+ "about_en": "This one-syllable seed mantra is held to belong to Mother Lakshmi.",
+ "when": "शुक्रवार और दिवाली को",
+ "days": [],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ श्रीं ॥"
+   ],
+   "meaning": "'श्रीं' में माँ लक्ष्मी का स्मरण है, जो शोभा, सुख और भरपूरी की देवी हैं।",
+   "meaning_en": "Shreem calls to mind Mother Lakshmi, goddess of grace, well-being and plenty."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/shreem-beej-mantra"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

@@ -1,0 +1,44 @@
+{
+ "id": "avahanam-na-janami",
+ "kind": "shloka",
+ "god": "all",
+ "also": [],
+ "title": "आवाहनं न जानामि (क्षमा प्रार्थना)",
+ "title_en": "Avahanam Na Janami (Prayer for Forgiveness)",
+ "alt": [
+  "kshama prarthana",
+  "pooja ke baad kshama",
+  "क्षमा याचना"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "पूजा में हुई भूल के लिए क्षमा माँगने का श्लोक।",
+ "about_en": "A verse asking forgiveness for mistakes made in worship.",
+ "when": "हर पूजा के अंत में",
+ "days": [],
+ "festivals": [],
+ "moment": "forgiveness",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "आवाहनं न जानामि न जानामि विसर्जनम् ।",
+    "पूजां चैव न जानामि क्षमस्व परमेश्वर ॥"
+   ],
+   "meaning": "हे परमेश्वर! मुझे न आपको बुलाना आता है, न विदा करना आता है और न ही पूजा करना आता है। मुझे क्षमा कीजिए।",
+   "meaning_en": "O Lord, I do not know how to invite you, nor how to bid you farewell, nor even how to worship. Please forgive me."
+  }
+ ],
+ "sources": [
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/nitya-karma-puja-prakash-gita-press-gorakhpur_202012/Nitya%20Karma%20Puja%20Prakash%20-%20Gita%20Press%20Gorakhpur_djvu.txt"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/durga-saptasati-aparadha-kshamapana-stotram-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "देवी पूजा में अंत में 'परमेश्वरि' बोला जाता है और कहीं 'क्षमस्व' की जगह 'क्षम्यतां' मिलता है।"
+}

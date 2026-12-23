@@ -1,0 +1,43 @@
+{
+ "id": "brahma-gayatri",
+ "kind": "mantra",
+ "god": "brahma",
+ "also": [],
+ "title": "ब्रह्मा गायत्री मंत्र",
+ "title_en": "Brahma Gayatri Mantra",
+ "alt": [
+  "vedatmanaya vidmahe",
+  "ब्रह्म गायत्री"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "गायत्री छंद में सृष्टि के रचने वाले ब्रह्मा जी का ध्यान मंत्र।",
+ "about_en": "A meditation on Brahma, maker of the world, in the Gayatri form.",
+ "when": "रोज़ की पूजा में",
+ "days": [],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ वेदात्मनाय विद्महे हिरण्यगर्भाय धीमहि ।",
+    "तन्नो ब्रह्मा प्रचोदयात् ॥"
+   ],
+   "meaning": "हम वेद स्वरूप प्रभु को जानें और हिरण्यगर्भ का ध्यान करें। वे ब्रह्मा जी हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know him whose very self is the Veda and meditate on Hiranyagarbha. May Brahma guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/brahma-gayatri-mantra"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/mantra-pushpam-in-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "कहीं-कहीं 'ब्रह्मा' की जगह 'ब्रह्म' भी मिलता है।"
+}

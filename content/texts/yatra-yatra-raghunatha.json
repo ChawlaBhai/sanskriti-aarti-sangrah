@@ -1,0 +1,46 @@
+{
+ "id": "yatra-yatra-raghunatha",
+ "kind": "shloka",
+ "god": "hanuman",
+ "also": [
+  "ram"
+ ],
+ "title": "यत्र यत्र रघुनाथकीर्तनम्",
+ "title_en": "Yatra Yatra Raghunatha Kirtanam",
+ "alt": [
+  "hanuman kirtan shloka",
+  "marutim namata rakshasantakam"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "जहाँ भी राम जी का कीर्तन होता है वहाँ हनुमान जी आते हैं, यह श्लोक यही बताता है।",
+ "about_en": "It says that wherever Rama's praise is sung, Hanuman is there.",
+ "when": "राम कथा और कीर्तन के आरंभ में",
+ "days": [
+  2,
+  6
+ ],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "यत्र यत्र रघुनाथकीर्तनं",
+    "तत्र तत्र कृतमस्तकाञ्जलिम् ।",
+    "बाष्पवारिपरिपूर्णलोचनं",
+    "मारुतिं नमत राक्षसान्तकम् ॥"
+   ],
+   "meaning": "जहाँ-जहाँ रघुनाथ जी का कीर्तन होता है, वहाँ-वहाँ जो सिर पर हाथ जोड़े, प्रेम के आँसुओं से भरी आँखों के साथ खड़े रहते हैं, उन राक्षसों का अंत करने वाले हनुमान जी को प्रणाम करो।",
+   "meaning_en": "Wherever the praise of Raghunatha is sung, there he stands, hands joined above his head, eyes full of tears. Bow to Hanuman, who ends the demons."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-hanuman-stawan-hanumanna-namskarah"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

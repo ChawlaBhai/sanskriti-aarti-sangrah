@@ -1,0 +1,42 @@
+{
+ "id": "anyatha-sharanam-nasti",
+ "kind": "shloka",
+ "god": "all",
+ "also": [
+  "vishnu"
+ ],
+ "title": "अन्यथा शरणं नास्ति",
+ "title_en": "Anyatha Sharanam Nasti",
+ "alt": [
+  "tvameva sharanam mama",
+  "sharanagati",
+  "शरणागति श्लोक"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "भगवान को ही अपना एक सहारा मानकर रक्षा माँगने का श्लोक।",
+ "about_en": "A verse that takes God as one's only shelter and asks for protection.",
+ "when": "पूजा और परिक्रमा के अंत में",
+ "days": [],
+ "festivals": [],
+ "moment": "forgiveness",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अन्यथा शरणं नास्ति त्वमेव शरणं मम ।",
+    "तस्मात् कारुण्यभावेन रक्ष मां परमेश्वर ॥"
+   ],
+   "meaning": "हे परमेश्वर! मेरा और कोई सहारा नहीं है, आप ही मेरी शरण हैं। इसलिए दया करके मेरी रक्षा कीजिए।",
+   "meaning_en": "O Lord, I have no other shelter; you alone are my refuge. So, out of kindness, protect me."
+  }
+ ],
+ "sources": [
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/nitya-karma-puja-prakash-gita-press-gorakhpur_202012/Nitya%20Karma%20Puja%20Prakash%20-%20Gita%20Press%20Gorakhpur_djvu.txt"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

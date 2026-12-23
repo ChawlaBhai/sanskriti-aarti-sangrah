@@ -1,0 +1,43 @@
+{
+ "id": "mangal-gayatri",
+ "kind": "mantra",
+ "god": "mangal",
+ "also": [
+  "navgrah"
+ ],
+ "title": "मंगल गायत्री मंत्र",
+ "title_en": "Mangal Gayatri Mantra",
+ "alt": [
+  "mangal graha gayatri",
+  "मंगल ग्रह गायत्री"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "गायत्री छंद में मंगलदेव का ध्यान मंत्र।",
+ "about_en": "A meditation on Mangal, the planet Mars in the Gayatri form.",
+ "when": "मंगलवार की सुबह",
+ "days": [
+  2
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ अङ्गारकाय विद्महे शक्तिहस्ताय धीमहि ।",
+    "तन्नो भौमः प्रचोदयात् ॥"
+   ],
+   "meaning": "हम अंगार जैसे तेज वाले को जानें और हाथ में शक्ति लिए देव का ध्यान करें। वे धरती पुत्र भौम हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know the one who glows like an ember and meditate on the bearer of the spear. May the son of Earth guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/mangala-gayatri-mantra"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

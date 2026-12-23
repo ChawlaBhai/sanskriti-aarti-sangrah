@@ -1,0 +1,44 @@
+{
+ "id": "dum-beej-mantra",
+ "kind": "mantra",
+ "god": "durga",
+ "also": [],
+ "title": "दुं बीज मंत्र",
+ "title_en": "Dum Beej Mantra",
+ "alt": [
+  "durga beej",
+  "दुर्गा बीज"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "एक अक्षर का यह बीज मंत्र माँ दुर्गा का है।",
+ "about_en": "This one-syllable seed mantra belongs to Mother Durga.",
+ "when": "नवरात्रि में",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ दुं ॥"
+   ],
+   "meaning": "'दुं' में दुर्गति से बचाने वाली माँ दुर्गा का स्मरण है।",
+   "meaning_en": "Dum calls to mind Mother Durga, who protects us from hardship."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/dum-durga-beej-mantra"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/durga"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

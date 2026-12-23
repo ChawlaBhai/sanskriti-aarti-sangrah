@@ -1,0 +1,44 @@
+{
+ "id": "ekashloki-bhagavat",
+ "kind": "shloka",
+ "god": "krishna",
+ "also": [],
+ "title": "एकश्लोकी भागवत",
+ "title_en": "Ek Shloki Bhagavat",
+ "alt": [
+  "one shloka bhagavatam",
+  "aadau devaki devi garbha jananam",
+  "पूरी भागवत एक श्लोक में"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "श्रीकृष्ण की पूरी कथा एक ही श्लोक में।",
+ "about_en": "The whole story of Lord Krishna in one verse.",
+ "when": "जन्माष्टमी को और जब पूरा पाठ न हो सके",
+ "days": [],
+ "festivals": [
+  "janmashtami"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "आदौ देवकिदेविगर्भजननं गोपीगृहे वर्धनं",
+    "मायापूतनजीवितापहरणं गोवर्धनोद्धारणम् ।",
+    "कंसच्छेदनकौरवादिहननं कुन्तीसुतापालनं",
+    "ह्येतद्भागवतं पुराणकथितं श्रीकृष्णलीलामृतम् ॥"
+   ],
+   "meaning": "पहले माता देवकी के गर्भ से जन्म, गोपी यशोदा के घर पलना, मायावी पूतना का अंत, गोवर्धन पर्वत उठाना, कंस का वध, कौरवों का अंत और कुंती के पुत्रों की रक्षा। पुराणों में कही गई श्रीकृष्ण की यही अमृत जैसी लीला भागवत है।",
+   "meaning_en": "First birth from Mother Devaki, then growing up in the cowherd's home, ending the demoness Putana, lifting Govardhan, slaying Kamsa, the fall of the Kauravas and the care of Kunti's sons. This nectar of Krishna's play, told in the Purana, is the Bhagavata."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/nitya-parayana-sloka-in-hindi/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

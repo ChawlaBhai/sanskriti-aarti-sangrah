@@ -1,0 +1,46 @@
+{
+ "id": "krishnaya-vasudevaya",
+ "kind": "shloka",
+ "god": "krishna",
+ "also": [],
+ "title": "कृष्णाय वासुदेवाय हरये",
+ "title_en": "Krishnaya Vasudevaya Haraye",
+ "alt": [
+  "pranata klesha nashaya",
+  "govindaya namo namah",
+  "कृष्ण प्रणाम"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "भागवत का यह श्लोक श्रीकृष्ण को दुःख हरने वाले के रूप में प्रणाम करता है।",
+ "about_en": "A verse from the Bhagavata bowing to Krishna as the one who takes away sorrow.",
+ "when": "सुबह-शाम की पूजा में",
+ "days": [],
+ "festivals": [
+  "janmashtami"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "कृष्णाय वासुदेवाय हरये परमात्मने ।",
+    "प्रणतक्लेशनाशाय गोविन्दाय नमो नमः ॥"
+   ],
+   "meaning": "वसुदेव जी के पुत्र श्रीकृष्ण को, हरि को, परमात्मा को, प्रणाम करने वालों का कष्ट मिटाने वाले गोविन्द को बार-बार नमस्कार।",
+   "meaning_en": "I bow again and again to Krishna, son of Vasudeva, to Hari, the Supreme Self, to Govinda who ends the troubles of those who bow to him."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/krishnaya-vasudevaya"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/krishna"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

@@ -1,0 +1,52 @@
+{
+  "id": "gita-2-20",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "न जायते म्रियते वा कदाचित्",
+  "title_en": "Na Jayate Mriyate",
+  "alt": [
+    "gita 2.20",
+    "geeta 2 20",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 1,
+  "about": "श्रीमद्भगवद्गीता के दूसरे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 20 of chapter 2 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "न जायते म्रियते वा कदाचि-",
+        "न्नायं भूत्वा भविता वा न भूयः ।",
+        "अजो नित्यः शाश्वतोऽयं पुराणो",
+        "न हन्यते हन्यमाने शरीरे ॥"
+      ],
+      "meaning": "आत्मा न कभी जन्म लेती है, न मरती है। वह अजन्मी, सदा रहने वाली और पुरानी है। शरीर के मारे जाने पर भी वह नहीं मरती।",
+      "meaning_en": "The soul is never born and never dies. It is unborn, everlasting and ancient. It is not killed when the body is killed."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "2.20"
+}

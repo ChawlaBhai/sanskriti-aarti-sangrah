@@ -1,0 +1,38 @@
+{
+ "id": "kali-gayatri",
+ "kind": "mantra",
+ "god": "kali",
+ "also": [],
+ "title": "काली गायत्री मंत्र",
+ "title_en": "Kali Gayatri Mantra",
+ "alt": [
+  "mahakalyai vidmahe"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "गायत्री छंद में माँ काली का ध्यान मंत्र।",
+ "about_en": "A meditation on Mother Kali in the Gayatri form.",
+ "when": "काली पूजा और नवरात्रि में",
+ "days": [],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ महाकाल्यै विद्महे श्मशानवासिन्यै धीमहि ।",
+    "तन्नो काली प्रचोदयात् ॥"
+   ],
+   "meaning": "हम महाकाली को जानें और श्मशान में निवास करने वाली माँ का ध्यान करें। वे माँ काली हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know Mahakali and meditate on the Mother who dwells in the cremation ground. May Kali guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/kali"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

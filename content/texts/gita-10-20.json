@@ -1,0 +1,50 @@
+{
+  "id": "gita-10-20",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "अहमात्मा गुडाकेश",
+  "title_en": "Aham Atma Gudakesha",
+  "alt": [
+    "gita 10.20",
+    "geeta 10 20",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 2,
+  "about": "श्रीमद्भगवद्गीता के दसवें अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 20 of chapter 10 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "अहमात्मा गुडाकेश सर्वभूताशयस्थितः ।",
+        "अहमादिश्च मध्यं च भूतानामन्त एव च ॥"
+      ],
+      "meaning": "हे अर्जुन, मैं सब प्राणियों के हृदय में बसी आत्मा हूँ। सब प्राणियों का आदि, मध्य और अंत भी मैं ही हूँ।",
+      "meaning_en": "Arjuna, I am the Self that lives in the heart of all beings. I am their beginning, their middle and their end."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "10.20"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "surya-tridev",
+ "kind": "shloka",
+ "god": "surya",
+ "also": [
+  "brahma",
+  "vishnu",
+  "shiv"
+ ],
+ "title": "ब्रह्मस्वरूपमुदये",
+ "title_en": "Brahma Svarupam Udaye",
+ "alt": [
+  "surya trimurti",
+  "sham ka surya pranam",
+  "त्रिमूर्ति सूर्य"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "सूर्यदेव को दिन के तीनों समय तीन देवों के रूप में देखने का श्लोक।",
+ "about_en": "A verse that sees the Sun as the three great gods at the three times of day.",
+ "when": "सुबह, दोपहर और शाम सूर्य को प्रणाम करते समय",
+ "days": [
+  0
+ ],
+ "festivals": [],
+ "moment": "evening",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "ब्रह्मस्वरूपमुदये मध्याह्ने तु महेश्वरम् ।",
+    "सायं ध्यायेत्सदा विष्णुं त्रिमूर्तिं च दिवाकरम् ॥"
+   ],
+   "meaning": "सूर्यदेव उगते समय ब्रह्मा जी का रूप हैं, दोपहर में शिव जी का और शाम को विष्णु भगवान का। इस तरह तीनों देवों के रूप सूर्य का सदा ध्यान करना चाहिए।",
+   "meaning_en": "The Sun is Brahma at dawn, Shiva at noon and Vishnu at evening. Meditate always on the Sun as the three in one."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/nitya-parayana-sloka-in-hindi/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

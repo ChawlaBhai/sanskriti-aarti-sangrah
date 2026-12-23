@@ -1,0 +1,47 @@
+{
+ "id": "chandra-gayatri",
+ "kind": "mantra",
+ "god": "chandra",
+ "also": [
+  "navgrah"
+ ],
+ "title": "चंद्र गायत्री मंत्र",
+ "title_en": "Chandra Gayatri Mantra",
+ "alt": [
+  "chandra graha gayatri",
+  "चंद्र ग्रह गायत्री"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "गायत्री छंद में चंद्रदेव का ध्यान मंत्र।",
+ "about_en": "A meditation on the Moon in the Gayatri form.",
+ "when": "सोमवार को और पूर्णिमा की शाम",
+ "days": [
+  1
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ क्षीरपुत्राय विद्महे अमृततत्त्वाय धीमहि ।",
+    "तन्नश्चन्द्रः प्रचोदयात् ॥"
+   ],
+   "meaning": "हम क्षीरसागर के पुत्र को जानें और अमृत स्वरूप का ध्यान करें। वे चंद्रदेव हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know the son of the milk ocean and meditate on the nectar-like one. May the Moon guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/chandra-gayatri-mantra"
+  },
+  {
+   "name": "Patrika",
+   "url": "https://www.patrika.com/dharma-karma/24-gayatri-mantra-in-hindi-3570577"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

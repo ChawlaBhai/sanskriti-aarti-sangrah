@@ -1,0 +1,44 @@
+{
+ "id": "saraswati-mantra",
+ "kind": "mantra",
+ "god": "saraswati",
+ "also": [],
+ "title": "सरस्वती मंत्र",
+ "title_en": "Saraswati Mantra",
+ "alt": [
+  "om aim saraswatyai namah",
+  "vidya mantra"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "विद्या और वाणी की देवी माँ सरस्वती का सरल मंत्र। बच्चे पढ़ने बैठने से पहले इसे जपते हैं।",
+ "about_en": "A simple mantra of Mother Saraswati, goddess of learning and speech. Children repeat it before study.",
+ "when": "पढ़ाई शुरू करने से पहले और बसंत पंचमी को",
+ "days": [],
+ "festivals": [
+  "vasant-panchami"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ ऐं सरस्वत्यै नमः ॥"
+   ],
+   "meaning": "'ऐं' माँ सरस्वती का बीज अक्षर है। ज्ञान और वाणी देने वाली माँ सरस्वती को मेरा नमस्कार।",
+   "meaning_en": "Aim is the seed sound of Saraswati. I bow to Mother Saraswati, giver of knowledge and speech."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/saraswati-mantra"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/saraswati"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

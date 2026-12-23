@@ -1,0 +1,47 @@
+{
+ "id": "durge-smrita-harasi",
+ "kind": "shloka",
+ "god": "durga",
+ "also": [],
+ "title": "दुर्गे स्मृता हरसि भीतिम्",
+ "title_en": "Durge Smrita Harasi Bhitim",
+ "alt": [
+  "daridrya dukh bhay harini",
+  "durga saptashloki"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "दुर्गा सप्तशती का यह श्लोक भय और तंगी के समय माँ को याद करने के लिए बोला जाता है।",
+ "about_en": "A Durga Saptashati verse for remembering the Mother in times of fear and want.",
+ "when": "डर या चिंता के समय, नवरात्रि में",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "दुर्गे स्मृता हरसि भीतिमशेषजन्तोः",
+    "स्वस्थैः स्मृता मतिमतीव शुभां ददासि ।",
+    "दारिद्र्यदुःखभयहारिणि का त्वदन्या",
+    "सर्वोपकारकरणाय सदाऽऽर्द्रचित्ता ॥"
+   ],
+   "meaning": "हे माँ दुर्गा! याद करते ही आप सब प्राणियों का भय हर लेती हैं, और जो शांत मन से याद करें उन्हें और भी अच्छी बुद्धि देती हैं। दरिद्रता, दुःख और भय को हरने वाली माँ, सबका भला करने के लिए जिनका मन सदा दया से भरा रहे, ऐसा आपके सिवा और कौन है?",
+   "meaning_en": "O Durga, remembered, you take away the fear of every being; remembered in calm, you give an even better mind. Remover of poverty, sorrow and fear, who but you has a heart always soft with the wish to help everyone?"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/durga-saptasati-chapter-4-sakradi-stuti-in-sanskrit/"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

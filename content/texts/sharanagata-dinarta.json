@@ -1,0 +1,46 @@
+{
+ "id": "sharanagata-dinarta",
+ "kind": "shloka",
+ "god": "durga",
+ "also": [],
+ "title": "शरणागतदीनार्त",
+ "title_en": "Sharanagata Dinarta",
+ "alt": [
+  "narayani namostute",
+  "sharnagat dinart",
+  "saptashloki durga"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "नारायणी स्तुति का श्लोक, जो माँ को दुखियों की रक्षा करने वाली कहता है।",
+ "about_en": "A verse from the Narayani Stuti that praises the Mother as protector of the suffering.",
+ "when": "नवरात्रि और देवी पूजा में",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "शरणागतदीनार्तपरित्राणपरायणे ।",
+    "सर्वस्यार्तिहरे देवि नारायणि नमोऽस्तु ते ॥"
+   ],
+   "meaning": "जो शरण में आए दीन और दुखी लोगों की रक्षा में लगी रहती हैं और सबकी पीड़ा हरती हैं, हे देवी नारायणी, आपको नमस्कार।",
+   "meaning_en": "Goddess Narayani, ever busy saving the poor and suffering who come to you, and taking away everyone's pain, I bow to you."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/rogan-asheshan"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/durga-saptasati-chapter-11-narayani-stuthi-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

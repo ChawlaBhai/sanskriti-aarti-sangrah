@@ -1,0 +1,47 @@
+{
+ "id": "shani-gayatri",
+ "kind": "mantra",
+ "god": "shani",
+ "also": [
+  "navgrah"
+ ],
+ "title": "शनि गायत्री मंत्र",
+ "title_en": "Shani Gayatri Mantra",
+ "alt": [
+  "shani graha gayatri",
+  "शनि ग्रह गायत्री"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "गायत्री छंद में शनिदेव का ध्यान मंत्र।",
+ "about_en": "A meditation on Shani, the planet Saturn in the Gayatri form.",
+ "when": "शनिवार की शाम",
+ "days": [
+  6
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ काकध्वजाय विद्महे खड्गहस्ताय धीमहि ।",
+    "तन्नो मन्दः प्रचोदयात् ॥"
+   ],
+   "meaning": "हम कौए के चिह्न वाली ध्वजा वाले को जानें और हाथ में तलवार लिए देव का ध्यान करें। वे धीमे चलने वाले शनिदेव हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know the one with the crow banner and meditate on him who holds a sword. May slow-moving Shani guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/shani-gayatri-mantra"
+  },
+  {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shani"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

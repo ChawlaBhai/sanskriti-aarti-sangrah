@@ -1,0 +1,46 @@
+{
+ "id": "dyauh-shanti",
+ "kind": "mantra",
+ "god": "all",
+ "also": [],
+ "title": "शांति पाठ (द्यौः शान्तिः)",
+ "title_en": "Shanti Path (Dyauh Shanti)",
+ "alt": [
+  "shanti path",
+  "dyau shanti",
+  "ॐ द्यौः शान्तिः"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "यजुर्वेद का यह शांति पाठ पूजा के अंत में बोला जाता है। इसमें धरती, जल, पेड़-पौधे और आकाश, सबके लिए शांति माँगी जाती है।",
+ "about_en": "This peace prayer from the Yajur Veda is said at the end of worship. It asks for peace for the earth, waters, plants and sky alike.",
+ "when": "पूजा, हवन और शुभ काम के अंत में",
+ "days": [],
+ "festivals": [],
+ "moment": "peace",
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "द्यौः शान्तिरन्तरिक्षं शान्तिः",
+    "पृथिवी शान्तिरापः शान्तिरोषधयः शान्तिः ।",
+    "वनस्पतयः शान्तिर्विश्वेदेवाः शान्तिर्ब्रह्म शान्तिः",
+    "सर्वं शान्तिः शान्तिरेव शान्तिः सा मा शान्तिरेधि ॥"
+   ],
+   "meaning": "स्वर्गलोक में शांति हो, आकाश में शांति हो, धरती पर शांति हो, जल में शांति हो, औषधियों और वनस्पतियों में शांति हो। सब देवताओं में, ब्रह्म में और सब कुछ में शांति हो। चारों ओर केवल शांति ही हो और वही शांति मुझे भी मिले।",
+   "meaning_en": "May there be peace in the heavens, in the sky, on the earth, in the waters, in the herbs and in the trees. May there be peace in all the gods, in Brahman, in everything. May there be peace alone, and may that peace come to me."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hindi Wikipedia",
+   "url": "https://hi.wikipedia.org/wiki/शान्ति_मंत्र"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shanti-path"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

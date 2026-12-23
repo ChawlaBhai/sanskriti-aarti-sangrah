@@ -1,0 +1,49 @@
+{
+ "id": "gange-cha-yamune-chaiva",
+ "kind": "shloka",
+ "god": "ganga",
+ "also": [
+  "yamuna",
+  "narmada"
+ ],
+ "title": "गङ्गे च यमुने चैव (स्नान श्लोक)",
+ "title_en": "Gange Cha Yamune Chaiva (Bathing Shloka)",
+ "alt": [
+  "snan mantra",
+  "bath mantra",
+  "nahane ka mantra",
+  "सात नदियाँ",
+  "ganga snan"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "घर के पानी में सात पवित्र नदियों को बुलाने का श्लोक। इसे बोलकर घर का स्नान भी तीर्थ जैसा माना जाता है।",
+ "about_en": "It invites the seven holy rivers into the water at home, so that even a bath at home feels like a pilgrimage.",
+ "when": "नहाते समय, पानी को छूकर",
+ "days": [],
+ "festivals": [],
+ "moment": "bath",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "गङ्गे च यमुने चैव गोदावरि सरस्वति ।",
+    "नर्मदे सिन्धु कावेरि जलेऽस्मिन् सन्निधिं कुरु ॥"
+   ],
+   "meaning": "हे गंगा, यमुना, गोदावरी, सरस्वती, नर्मदा, सिंधु और कावेरी! आप सब इस जल में पधारिए।",
+   "meaning_en": "O Ganga, Yamuna, Godavari, Saraswati, Narmada, Sindhu and Kaveri, please be present in this water."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/gange-yamune-godavari-saraswati"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/nitya-karma-puja-prakash-gita-press-gorakhpur_202012/Nitya%20Karma%20Puja%20Prakash%20-%20Gita%20Press%20Gorakhpur_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

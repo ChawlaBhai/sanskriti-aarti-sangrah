@@ -1,0 +1,49 @@
+{
+ "id": "sarva-mangala-mangalye",
+ "kind": "shloka",
+ "god": "durga",
+ "also": [
+  "parvati"
+ ],
+ "title": "सर्वमङ्गलमाङ्गल्ये",
+ "title_en": "Sarva Mangala Mangalye",
+ "alt": [
+  "sarva mangal mangalye",
+  "durga mantra",
+  "narayani namostute",
+  "सर्व मंगल मांगल्ये"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "दुर्गा सप्तशती का यह श्लोक देवी पूजा में सबसे अधिक बोला जाता है।",
+ "about_en": "From the Durga Saptashati, this is the verse most often said in worship of the Goddess.",
+ "when": "देवी पूजा, नवरात्रि और हर मंगल काम में",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके ।",
+    "शरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते ॥"
+   ],
+   "meaning": "हे नारायणी! आप सब मंगलों का मंगल हैं, कल्याण करने वाली हैं, सबके काम पूरे करने वाली और शरण देने वाली हैं। हे तीन नेत्रों वाली गौरी माँ, आपको नमस्कार।",
+   "meaning_en": "O Narayani, the good in all that is good, kind one, who fulfils every aim and gives shelter to all, three-eyed Mother Gauri, I bow to you."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/sarva-mangala-mangalye"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/durga-saptasati-chapter-11-narayani-stuthi-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

@@ -1,0 +1,44 @@
+{
+ "id": "kali-mantra",
+ "kind": "mantra",
+ "god": "kali",
+ "also": [],
+ "title": "काली मंत्र",
+ "title_en": "Kali Mantra",
+ "alt": [
+  "om kreem kalikayai namah",
+  "mahakali mantra"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "माँ काली को प्रणाम करने का छोटा मंत्र। भक्त इसे भय के समय माँ को याद करने के लिए जपते हैं।",
+ "about_en": "A short mantra bowing to Mother Kali. Devotees repeat it to remember the Mother in moments of fear.",
+ "when": "नवरात्रि और काली पूजा में",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ क्रीं कालिकायै नमः ॥"
+   ],
+   "meaning": "'क्रीं' माँ काली का बीज अक्षर है। माँ कालिका को मेरा नमस्कार।",
+   "meaning_en": "Kreem is the seed sound of Kali. I bow to Mother Kalika."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/kali"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/kreem-kali-beej-mantra"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

@@ -1,0 +1,48 @@
+{
+ "id": "shukra-dhyan",
+ "kind": "shloka",
+ "god": "shukra",
+ "also": [
+  "navgrah"
+ ],
+ "title": "शुक्र ध्यान श्लोक",
+ "title_en": "Shukra Dhyan Shloka",
+ "alt": [
+  "navagraha stotra",
+  "shukra shloka",
+  "शुक्र ग्रह प्रार्थना"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "व्यास जी के नवग्रह स्तोत्र का यह श्लोक शुक्रदेव के रूप का ध्यान कराता है।",
+ "about_en": "This verse from the Navagraha Stotra, attributed to Vyasa, pictures the form of Shukra, the planet Venus.",
+ "when": "शुक्रवार की सुबह",
+ "days": [
+  5
+ ],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "हिमकुन्दमृणालाभं दैत्यानां परमं गुरुम् ।",
+    "सर्वशास्त्रप्रवक्तारं भार्गवं प्रणमाम्यहम् ॥"
+   ],
+   "meaning": "जो बर्फ, कुंद के फूल और कमल की नाल जैसे उजले हैं, दैत्यों के परम गुरु हैं और सब शास्त्रों को समझाने वाले हैं, उन भृगु पुत्र शुक्रदेव को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Shukra, son of Bhrigu, white as snow, jasmine and lotus stalk, supreme teacher of the asuras, who explains every scripture."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/navagraha-stotram-in-sanskrit/"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

@@ -1,0 +1,48 @@
+{
+ "id": "santan-gopal-mantra",
+ "kind": "mantra",
+ "god": "krishna",
+ "also": [],
+ "title": "संतान गोपाल मंत्र",
+ "title_en": "Santan Gopal Mantra",
+ "alt": [
+  "devaki sut govind",
+  "santana gopala",
+  "देवकीसुत गोविन्द"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "संतान की कामना रखने वाले दंपती बाल गोपाल से यह प्रार्थना करते आए हैं। यह श्रद्धा की प्रार्थना है, फल का वचन नहीं।",
+ "about_en": "Couples who long for a child have prayed to baby Krishna with these words. It is a prayer of faith, not a promise.",
+ "when": "जन्माष्टमी और गुरुवार को",
+ "days": [
+  4
+ ],
+ "festivals": [
+  "janmashtami"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "देवकीसुत गोविन्द वासुदेव जगत्पते ।",
+    "देहि मे तनयं कृष्ण त्वामहं शरणं गतः ॥"
+   ],
+   "meaning": "हे देवकी के पुत्र, हे गोविन्द, हे वासुदेव, हे जगत के स्वामी श्रीकृष्ण! मुझे संतान दीजिए, मैं आपकी शरण में आया हूँ।",
+   "meaning_en": "O son of Devaki, Govinda, Vasudeva, lord of the world! Krishna, please bless me with a child. I have come to you for shelter."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/santana-gopala-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/santan-gopal-mantra"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

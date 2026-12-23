@@ -1,0 +1,40 @@
+{
+ "id": "yasya-smritya-cha",
+ "kind": "shloka",
+ "god": "vishnu",
+ "also": [],
+ "title": "यस्य स्मृत्या च नामोक्त्या",
+ "title_en": "Yasya Smritya Cha Namoktya",
+ "alt": [
+  "puja samapti",
+  "sadyo vande tam achyutam",
+  "पूजा समाप्ति"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "पूजा में रह गई कमी को भगवान के नाम से पूरी मानने का श्लोक।",
+ "about_en": "A verse that trusts the Lord's name to complete whatever was lacking in our worship.",
+ "when": "पूजा, हवन या व्रत के अंत में",
+ "days": [],
+ "festivals": [],
+ "moment": "forgiveness",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "यस्य स्मृत्या च नामोक्त्या तपोयज्ञक्रियादिषु ।",
+    "न्यूनं सम्पूर्णतां याति सद्यो वन्दे तमच्युतम् ॥"
+   ],
+   "meaning": "जिन्हें याद करने और जिनका नाम लेने से तप, यज्ञ और पूजा की हर कमी तुरंत पूरी हो जाती है, उन भगवान अच्युत को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Achyuta. By remembering him and saying his name, whatever was lacking in penance, sacrifice and worship is at once made whole."
+  }
+ ],
+ "sources": [
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

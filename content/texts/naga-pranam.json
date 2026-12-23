@@ -1,0 +1,44 @@
+{
+ "id": "naga-pranam",
+ "kind": "shloka",
+ "god": "shiv",
+ "also": [
+  "vishnu"
+ ],
+ "title": "नाग प्रणाम श्लोक",
+ "title_en": "Naga Pranam Shloka",
+ "alt": [
+  "nag panchami mantra",
+  "adishesha",
+  "शेषनाग प्रार्थना"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "नाग पंचमी पर शेषनाग को प्रणाम करने का श्लोक।",
+ "about_en": "A verse bowing to the serpent Shesha on Nag Panchami.",
+ "when": "नाग पंचमी को",
+ "days": [],
+ "festivals": [
+  "nag-panchami"
+ ],
+ "moment": "festival",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "नमस्ते देवदेवेश नमस्ते धरणीधर ।",
+    "नमस्ते सर्वनागेन्द्र आदिशेष नमोऽस्तु ते ॥"
+   ],
+   "meaning": "हे देवों के देव, आपको नमस्कार। हे धरती को धारण करने वाले, आपको नमस्कार। हे सब नागों के राजा आदिशेष, आपको नमस्कार।",
+   "meaning_en": "God of gods, I bow to you. Bearer of the earth, I bow to you. Adishesha, king of all serpents, I bow to you."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/nitya-parayana-sloka-in-hindi/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

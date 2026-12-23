@@ -1,0 +1,44 @@
+{
+ "id": "janani-janmabhumishcha",
+ "kind": "shloka",
+ "god": "ram",
+ "also": [],
+ "title": "जननी जन्मभूमिश्च",
+ "title_en": "Janani Janmabhumishcha",
+ "alt": [
+  "swargadapi gariyasi",
+  "matribhumi",
+  "जन्मभूमि श्लोक"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "लंका जीतने के बाद श्रीराम का लक्ष्मण जी से कहा हुआ माना जाने वाला श्लोक।",
+ "about_en": "Words held to have been spoken by Rama to Lakshmana after the victory in Lanka.",
+ "when": "बच्चों को सिखाते समय, राष्ट्रीय पर्व पर",
+ "days": [],
+ "festivals": [],
+ "moment": "children",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अपि स्वर्णमयी लङ्का न मे लक्ष्मण रोचते ।",
+    "जननी जन्मभूमिश्च स्वर्गादपि गरीयसी ॥"
+   ],
+   "meaning": "हे लक्ष्मण! यह लंका सोने की है, फिर भी मुझे अच्छी नहीं लगती। माँ और जन्मभूमि तो स्वर्ग से भी बढ़कर हैं।",
+   "meaning_en": "Lakshmana, this Lanka may be made of gold, but it does not please me. Mother and motherland are greater even than heaven."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/janani-janmabhumishcha"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/सुभाषितानि"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

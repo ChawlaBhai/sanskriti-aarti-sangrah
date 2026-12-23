@@ -1,0 +1,46 @@
+{
+ "id": "akhanda-mandalakaram",
+ "kind": "shloka",
+ "god": "guru",
+ "also": [],
+ "title": "अखण्डमण्डलाकारम्",
+ "title_en": "Akhanda Mandalakaram",
+ "alt": [
+  "guru stotram",
+  "guru vandana",
+  "गुरु स्तोत्र"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "गुरु स्तोत्र का श्लोक, जो भगवान का पता बताने वाले गुरु को प्रणाम करता है।",
+ "about_en": "A verse of the Guru Stotram, bowing to the teacher who shows us God.",
+ "when": "गुरु पूजा में और गुरु पूर्णिमा को",
+ "days": [],
+ "festivals": [
+  "guru-purnima"
+ ],
+ "moment": "study",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अखण्डमण्डलाकारं व्याप्तं येन चराचरम् ।",
+    "तत्पदं दर्शितं येन तस्मै श्रीगुरवे नमः ॥"
+   ],
+   "meaning": "जो अखंड हैं और चर-अचर सारे जगत में फैले हुए हैं, उन परमात्मा के दर्शन जिन्होंने कराए, उन श्री गुरु को मेरा नमस्कार।",
+   "meaning_en": "I bow to the guru who showed me the Supreme, whole and unbroken, who fills all that moves and all that is still."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/guru-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/guru-stuti"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

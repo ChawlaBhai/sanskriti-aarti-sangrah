@@ -1,0 +1,43 @@
+{
+ "id": "devi-prapannarti-hare",
+ "kind": "shloka",
+ "god": "durga",
+ "also": [],
+ "title": "देवि प्रपन्नार्तिहरे प्रसीद",
+ "title_en": "Devi Prapannarti Hare Prasida",
+ "alt": [
+  "narayani stuti pehla shloka",
+  "praseed matar jagato"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "नारायणी स्तुति का पहला श्लोक, जिसमें माँ से सारे संसार पर कृपा माँगी गई है।",
+ "about_en": "The first verse of the Narayani Stuti, asking the Mother to be gracious to the whole world.",
+ "when": "नवरात्रि और देवी पूजा में",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "देवि प्रपन्नार्तिहरे प्रसीद",
+    "प्रसीद मातर्जगतोऽखिलस्य ।",
+    "प्रसीद विश्वेश्वरि पाहि विश्वं",
+    "त्वमीश्वरी देवि चराचरस्य ॥"
+   ],
+   "meaning": "शरण में आए लोगों की पीड़ा हरने वाली देवी, प्रसन्न हों। सारे जगत की माता, प्रसन्न हों। विश्व की स्वामिनी, प्रसन्न हों, विश्व की रक्षा कीजिए। हे देवी, चर और अचर सबकी स्वामिनी आप ही हैं।",
+   "meaning_en": "Goddess who removes the pain of those who come to you, be gracious. Mother of the whole world, be gracious. Ruler of all, be gracious and protect the world. You alone rule all that moves and all that is still."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/durga-saptasati-chapter-11-narayani-stuthi-in-sanskrit/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

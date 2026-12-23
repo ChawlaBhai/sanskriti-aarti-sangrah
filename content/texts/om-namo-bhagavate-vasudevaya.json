@@ -1,0 +1,48 @@
+{
+ "id": "om-namo-bhagavate-vasudevaya",
+ "kind": "mantra",
+ "god": "vishnu",
+ "also": [
+  "krishna"
+ ],
+ "title": "ॐ नमो भगवते वासुदेवाय",
+ "title_en": "Om Namo Bhagavate Vasudevaya",
+ "alt": [
+  "dwadashakshar mantra",
+  "द्वादशाक्षर मंत्र",
+  "vishnu mantra",
+  "dhruv mantra"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "यह भगवान विष्णु और श्रीकृष्ण का बारह अक्षरों वाला मंत्र है। भागवत की कथा में नारद जी ने बालक ध्रुव को यही मंत्र दिया था।",
+ "about_en": "The twelve-syllable mantra of Lord Vishnu and Krishna. In the Bhagavata story, Narada gave this mantra to the child Dhruva.",
+ "when": "सुबह-शाम, एकादशी और गुरुवार को",
+ "days": [
+  4
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ नमो भगवते वासुदेवाय ॥"
+   ],
+   "meaning": "सबके हृदय में बसने वाले भगवान वासुदेव को मेरा नमस्कार।",
+   "meaning_en": "I bow to Lord Vasudeva, who lives in every heart."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/om-namo-bhagavate-vasudevaya"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/sri-dhanvantari-mantra-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

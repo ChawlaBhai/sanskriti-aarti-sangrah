@@ -1,0 +1,50 @@
+{
+  "id": "gita-2-47",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "कर्मण्येवाधिकारस्ते",
+  "title_en": "Karmanye Vadhikaraste",
+  "alt": [
+    "gita 2.47",
+    "geeta 2 47",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 1,
+  "about": "श्रीमद्भगवद्गीता के दूसरे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 47 of chapter 2 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।",
+        "मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥"
+      ],
+      "meaning": "तुम्हारा अधिकार केवल कर्म करने में है, उसके फल पर कभी नहीं। फल के लिए ही काम मत करो, और काम छोड़कर भी मत बैठो।",
+      "meaning_en": "You have a right to do your work, but never to its fruits. Do not act only for the result, and do not be drawn to doing nothing either."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "2.47"
+}

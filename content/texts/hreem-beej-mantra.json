@@ -1,0 +1,41 @@
+{
+ "id": "hreem-beej-mantra",
+ "kind": "mantra",
+ "god": "durga",
+ "also": [],
+ "title": "ह्रीं बीज मंत्र",
+ "title_en": "Hreem Beej Mantra",
+ "alt": [
+  "maya beej",
+  "shakti beej",
+  "माया बीज"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "एक अक्षर का यह बीज मंत्र आदिशक्ति माँ का माना जाता है। देवी के कई मंत्रों में यह आता है।",
+ "about_en": "This one-syllable seed mantra is held to belong to the Mother as first power. It appears in many mantras of the Goddess.",
+ "when": "नवरात्रि और देवी पूजा में",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ ह्रीं ॥"
+   ],
+   "meaning": "'ह्रीं' में जगत को रचने वाली महामाया माँ का स्मरण है।",
+   "meaning_en": "Hreem calls to mind the great Mother who brings the world into being."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/hreem-beej-mantra"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

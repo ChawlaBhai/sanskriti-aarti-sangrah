@@ -1,0 +1,48 @@
+{
+ "id": "kayena-vacha",
+ "kind": "shloka",
+ "god": "vishnu",
+ "also": [
+  "krishna"
+ ],
+ "title": "कायेन वाचा मनसेन्द्रियैर्वा",
+ "title_en": "Kayena Vacha Manasendriyairva",
+ "alt": [
+  "narayanayeti samarpayami",
+  "samarpan mantra",
+  "समर्पण श्लोक"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "अपना किया हुआ सब कुछ भगवान को सौंप देने का श्लोक।",
+ "about_en": "A verse that hands over everything we do to God.",
+ "when": "पूजा के अंत में और रात को सोने से पहले",
+ "days": [],
+ "festivals": [],
+ "moment": "aarti-end",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "कायेन वाचा मनसेन्द्रियैर्वा",
+    "बुद्ध्यात्मना वा प्रकृतेः स्वभावात् ।",
+    "करोमि यद्यत्सकलं परस्मै",
+    "नारायणायेति समर्पयामि ॥"
+   ],
+   "meaning": "शरीर से, वाणी से, मन से, इंद्रियों से, बुद्धि से, आत्मा से या अपने स्वभाव से मैं जो कुछ भी करता हूँ, वह सब नारायण को समर्पित करता हूँ।",
+   "meaning_en": "Whatever I do with body, speech, mind, senses, intellect or soul, or simply by my nature, I offer it all to Narayana."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/kayena-vacha"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "'प्रकृतेः स्वभावात्' की जगह कहीं 'प्रकृतिस्वभावात्' मिलता है।"
+}

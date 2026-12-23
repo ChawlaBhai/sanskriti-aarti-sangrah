@@ -1,0 +1,44 @@
+{
+ "id": "purnamadah",
+ "kind": "mantra",
+ "god": "all",
+ "also": [],
+ "title": "ॐ पूर्णमदः पूर्णमिदम्",
+ "title_en": "Om Purnamadah Purnamidam",
+ "alt": [
+  "isha upanishad shanti mantra",
+  "ईशावास्य शांति मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "ईशावास्य उपनिषद का शांति मंत्र। यह बताता है कि परमात्मा पूर्ण है और उसमें कभी कमी नहीं आती।",
+ "about_en": "The peace mantra of the Isha Upanishad. It says that God is full and never lessens.",
+ "when": "ध्यान, पाठ या पूजा के आरंभ और अंत में",
+ "days": [],
+ "festivals": [],
+ "moment": "peace",
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते ।",
+    "पूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते ॥",
+    "ॐ शान्तिः शान्तिः शान्तिः ॥"
+   ],
+   "meaning": "वह परमात्मा पूर्ण है और यह जगत भी पूर्ण है। उस पूर्ण से ही यह पूर्ण निकला है। पूर्ण में से पूर्ण ले लें, तब भी पूर्ण ही बचता है। ॐ शांति, शांति, शांति।",
+   "meaning_en": "That Supreme is full, and this world too is full. This fullness has come from that fullness. Take fullness from fullness, and still fullness remains. Om, peace, peace, peace."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/om-purnamadah-purnamidam"
+  },
+  {
+   "name": "Hindi Wikipedia",
+   "url": "https://hi.wikipedia.org/wiki/शान्ति_मंत्र"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

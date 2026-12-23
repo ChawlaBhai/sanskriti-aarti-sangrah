@@ -1,0 +1,48 @@
+{
+ "id": "jayanti-mangala-kali",
+ "kind": "shloka",
+ "god": "durga",
+ "also": [
+  "kali"
+ ],
+ "title": "जयन्ती मङ्गला काली",
+ "title_en": "Jayanti Mangala Kali",
+ "alt": [
+  "argala stotra pehla shloka",
+  "bhadrakali kapalini",
+  "जयंती मंगला काली"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "अर्गला स्तोत्र का पहला श्लोक, जिसमें माँ के ग्यारह नामों को प्रणाम है।",
+ "about_en": "The first verse of the Argala Stotra, bowing to eleven names of the Mother.",
+ "when": "नवरात्रि और देवी पूजा में",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "जयन्ती मङ्गला काली भद्रकाली कपालिनी ।",
+    "दुर्गा शिवा क्षमा धात्री स्वाहा स्वधा नमोऽस्तु ते ॥"
+   ],
+   "meaning": "जयन्ती, मंगला, काली, भद्रकाली, कपालिनी, दुर्गा, शिवा, क्षमा, धात्री, स्वाहा और स्वधा, इन सब नामों वाली माँ, आपको नमस्कार।",
+   "meaning_en": "Jayanti, Mangala, Kali, Bhadrakali, Kapalini, Durga, Shiva, Kshama, Dhatri, Svaha and Svadha: Mother of all these names, I bow to you."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/rupam-dehi-jayam-dehi"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/durga-puja-pushpanjali"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "कई पुस्तकों में 'दुर्गा क्षमा शिवा धात्री' क्रम मिलता है।"
+}

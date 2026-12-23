@@ -1,0 +1,47 @@
+{
+ "id": "shani-beej-mantra",
+ "kind": "mantra",
+ "god": "shani",
+ "also": [
+  "navgrah"
+ ],
+ "title": "शनि बीज मंत्र",
+ "title_en": "Shani Beej Mantra",
+ "alt": [
+  "shani beej",
+  "shani tantrik mantra",
+  "शनि ग्रह जप"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "नवग्रह जप में शनिदेव के लिए बोला जाने वाला बीज मंत्र। परंपरा में इसे ग्रह शांति की पूजा में जपते हैं।",
+ "about_en": "The seed mantra for Shani, the planet Saturn in Navagraha recitation, by tradition repeated in worship for the peace of the planets.",
+ "when": "शनिवार की शाम",
+ "days": [
+  6
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ प्रां प्रीं प्रौं सः शनैश्चराय नमः ॥"
+   ],
+   "meaning": "'प्रां प्रीं प्रौं सः' शनिदेव के बीज अक्षर हैं, जिनका अलग से शब्द-अर्थ नहीं होता। शनिदेव को मेरा नमस्कार।",
+   "meaning_en": "The opening syllables are the seed sounds of Shani, the planet Saturn and carry no separate word meaning. I bow to Shani, the planet Saturn."
+  }
+ ],
+ "sources": [
+  {
+   "name": "AstroSage",
+   "url": "https://astrosage.com/mantra/navgrah-mantra.asp"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/navagraha-beeja-mantras-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

@@ -1,0 +1,47 @@
+{
+ "id": "shani-mantra",
+ "kind": "mantra",
+ "god": "shani",
+ "also": [
+  "navgrah"
+ ],
+ "title": "शनि मंत्र",
+ "title_en": "Shani Mantra",
+ "alt": [
+  "shani graha mantra",
+  "shani naam mantra",
+  "शनि ग्रह"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "नवग्रह पूजा में शनिदेव को प्रणाम करने का सरल नाम मंत्र।",
+ "about_en": "A simple name mantra bowing to Shani, the planet Saturn, used in Navagraha worship.",
+ "when": "शनिवार की शाम",
+ "days": [
+  6
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ शं शनैश्चराय नमः ॥"
+   ],
+   "meaning": "'शं' शनिदेव का बीज अक्षर है। शनैश्चर यानी धीरे-धीरे चलने वाले। शनिदेव को मेरा नमस्कार।",
+   "meaning_en": "Sham is the seed sound of Shani. Shanaishchara means the slow-moving one. I bow to Shani, the planet Saturn."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/shani-mantra"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/shani"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

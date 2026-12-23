@@ -1,0 +1,50 @@
+{
+  "id": "gita-4-8",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "परित्राणाय साधूनाम्",
+  "title_en": "Paritranaya Sadhunam",
+  "alt": [
+    "gita 4.8",
+    "geeta 4 8",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 1,
+  "about": "श्रीमद्भगवद्गीता के चौथे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 8 of chapter 4 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "परित्राणाय साधूनां विनाशाय च दुष्कृताम् ।",
+        "धर्मसंस्थापनार्थाय संभवामि युगे युगे ॥"
+      ],
+      "meaning": "सज्जनों की रक्षा के लिए, बुरे कर्म करने वालों के नाश के लिए और धर्म को फिर से स्थापित करने के लिए मैं हर युग में आता हूँ।",
+      "meaning_en": "To protect the good, to destroy those who do evil and to set righteousness firmly in place, I come in age after age."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "4.8"
+}

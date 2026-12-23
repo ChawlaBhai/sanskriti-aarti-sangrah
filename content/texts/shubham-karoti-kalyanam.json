@@ -1,0 +1,48 @@
+{
+ "id": "shubham-karoti-kalyanam",
+ "kind": "shloka",
+ "god": "lakshmi",
+ "also": [],
+ "title": "शुभं करोति कल्याणम्",
+ "title_en": "Shubham Karoti Kalyanam",
+ "alt": [
+  "deep prajwalan mantra",
+  "deepak mantra",
+  "lamp mantra",
+  "दीप ज्योति",
+  "sandhya deep"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "शाम को घर में दीपक जलाते हुए यह श्लोक बोला जाता है। बच्चों को सबसे पहले सिखाए जाने वाले श्लोकों में से एक।",
+ "about_en": "Said while lighting the evening lamp at home. It is one of the first verses children are taught.",
+ "when": "शाम को दीपक जलाते समय",
+ "days": [],
+ "festivals": [
+  "diwali"
+ ],
+ "moment": "lamp",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "शुभं करोति कल्याणम् आरोग्यं धनसम्पदा ।",
+    "शत्रुबुद्धिविनाशाय दीपज्योतिर्नमोऽस्तु ते ॥"
+   ],
+   "meaning": "हे दीपक की ज्योति! आप शुभ और कल्याण करने वाली हैं, आरोग्य और धन-संपदा देने वाली मानी जाती हैं और बैर की भावना को मिटाती हैं। आपको नमस्कार।",
+   "meaning_en": "O light of the lamp, you bring good and well-being, health and plenty, and you put an end to thoughts of enmity. I bow to you."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/shubham-karoti-kalyanam"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "कुछ पुस्तकों में 'करोतु' और 'सुखसम्पदम्' पाठ है।"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "mushikavahana-modakahasta",
+ "kind": "shloka",
+ "god": "ganesh",
+ "also": [],
+ "title": "मूषिकवाहन मोदकहस्त",
+ "title_en": "Mushikavahana Modakahasta",
+ "alt": [
+  "bachchon ke liye ganesh shloka",
+  "mooshika vahana",
+  "बच्चों का गणेश श्लोक"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "छोटे-छोटे शब्दों वाला गणेश श्लोक, जिसे बच्चे जल्दी याद कर लेते हैं।",
+ "about_en": "A Ganesha verse of short words that children learn quickly.",
+ "when": "सुबह या गणेश पूजा में, बच्चों के साथ",
+ "days": [
+  3
+ ],
+ "festivals": [
+  "ganesh-chaturthi"
+ ],
+ "moment": "children",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "मूषिकवाहन मोदकहस्त चामरकर्ण विलम्बितसूत्र ।",
+    "वामनरूप महेश्वरपुत्र विघ्नविनायक पाद नमस्ते ॥"
+   ],
+   "meaning": "चूहा जिनका वाहन है, हाथ में मोदक है, कान पंखे जैसे हैं और जिन्होंने लंबा जनेऊ पहना है, ऐसे छोटे कद वाले, शिव जी के पुत्र, विघ्न हरने वाले विनायक के चरणों में नमस्कार।",
+   "meaning_en": "You ride a mouse, hold a modak, have ears like fans and wear a long sacred thread. Little one, son of Shiva, Vinayaka who removes obstacles, I bow at your feet."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/mushikavahana-modaka-hasta"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

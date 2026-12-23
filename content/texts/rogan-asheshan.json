@@ -1,0 +1,46 @@
+{
+ "id": "rogan-asheshan",
+ "kind": "shloka",
+ "god": "durga",
+ "also": [],
+ "title": "रोगानशेषानपहंसि तुष्टा",
+ "title_en": "Rogan Asheshan Apahamsi Tushta",
+ "alt": [
+  "rog nashak devi shloka",
+  "arogya devi shloka"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "दुर्गा सप्तशती का यह श्लोक बीमारी के समय माँ की शरण लेने की प्रार्थना है। इलाज साथ में ज़रूर कराएँ।",
+ "about_en": "A Durga Saptashati verse said as a prayer to the Mother in times of illness, alongside proper treatment.",
+ "when": "नवरात्रि में और घर में कोई बीमार हो तब प्रार्थना के रूप में",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "moment": "health",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "रोगानशेषानपहंसि तुष्टा रुष्टा तु कामान् सकलानभीष्टान् ।",
+    "त्वामाश्रितानां न विपन्नराणां",
+    "त्वामाश्रिता ह्याश्रयतां प्रयान्ति ॥"
+   ],
+   "meaning": "माँ, आप प्रसन्न हों तो सब रोग दूर कर देती हैं और रूठ जाएँ तो मन की सब इच्छाएँ रोक देती हैं। जो आपकी शरण में आते हैं उन पर विपत्ति नहीं आती, वे तो दूसरों को भी सहारा देने लायक बन जाते हैं।",
+   "meaning_en": "Mother, when pleased you take away all illness; when displeased you hold back every wish. No disaster comes to those who shelter in you; they become a shelter for others."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/rogan-asheshan"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/durga-saptasati-chapter-11-narayani-stuthi-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

@@ -1,0 +1,47 @@
+{
+ "id": "om-namah-shivaya",
+ "kind": "mantra",
+ "god": "shiv",
+ "also": [],
+ "title": "ॐ नमः शिवाय",
+ "title_en": "Om Namah Shivaya",
+ "alt": [
+  "panchakshar mantra",
+  "पंचाक्षर मंत्र",
+  "shiv mantra"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "यह भगवान शिव का पाँच अक्षरों वाला मूल मंत्र है। इसे कोई भी, कभी भी, मन ही मन जप सकता है।",
+ "about_en": "The five-syllable root mantra of Lord Shiva. Anyone can repeat it at any time, aloud or silently.",
+ "when": "किसी भी समय, विशेषकर सोमवार और सावन में",
+ "days": [
+  1
+ ],
+ "festivals": [
+  "mahashivratri"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ नमः शिवाय ॥"
+   ],
+   "meaning": "भगवान शिव को मेरा नमस्कार। शिव का अर्थ है कल्याण करने वाले। मैं अपने आप को उनकी शरण में सौंपता हूँ।",
+   "meaning_en": "I bow to Lord Shiva, the kind and auspicious one, and place myself in his care."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/om-namah-shivaya"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/shiva"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

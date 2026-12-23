@@ -1,0 +1,47 @@
+{
+ "id": "brihaspati-beej-mantra",
+ "kind": "mantra",
+ "god": "brihaspati",
+ "also": [
+  "navgrah"
+ ],
+ "title": "बृहस्पति बीज मंत्र",
+ "title_en": "Brihaspati Beej Mantra",
+ "alt": [
+  "brihaspati beej",
+  "brihaspati tantrik mantra",
+  "बृहस्पति ग्रह जप"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "नवग्रह जप में देवगुरु बृहस्पति के लिए बोला जाने वाला बीज मंत्र। परंपरा में इसे ग्रह शांति की पूजा में जपते हैं।",
+ "about_en": "The seed mantra for Brihaspati, the planet Jupiter in Navagraha recitation, by tradition repeated in worship for the peace of the planets.",
+ "when": "गुरुवार की सुबह",
+ "days": [
+  4
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ ग्रां ग्रीं ग्रौं सः गुरवे नमः ॥"
+   ],
+   "meaning": "'ग्रां ग्रीं ग्रौं सः' देवगुरु बृहस्पति के बीज अक्षर हैं, जिनका अलग से शब्द-अर्थ नहीं होता। देवगुरु बृहस्पति को मेरा नमस्कार।",
+   "meaning_en": "The opening syllables are the seed sounds of Brihaspati, the planet Jupiter and carry no separate word meaning. I bow to Brihaspati, the planet Jupiter."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/navagraha-beeja-mantras-in-sanskrit/"
+  },
+  {
+   "name": "AstroSage",
+   "url": "https://astrosage.com/mantra/navgrah-mantra.asp"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

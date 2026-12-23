@@ -1,0 +1,46 @@
+{
+ "id": "hare-krishna-mahamantra",
+ "kind": "mantra",
+ "god": "krishna",
+ "also": [
+  "ram"
+ ],
+ "title": "हरे कृष्ण महामंत्र",
+ "title_en": "Hare Krishna Mahamantra",
+ "alt": [
+  "hare rama hare krishna",
+  "maha mantra",
+  "हरे राम हरे कृष्ण"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "सोलह नामों का यह महामंत्र भगवान को केवल नाम से पुकारना है। चैतन्य महाप्रभु ने इसे घर-घर के कीर्तन में पहुँचाया।",
+ "about_en": "A great mantra of sixteen names that simply calls out to God. Chaitanya Mahaprabhu made it loved in group singing everywhere.",
+ "when": "किसी भी समय, माला पर जप या कीर्तन में",
+ "days": [],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे",
+    "हरे राम हरे राम राम राम हरे हरे ॥"
+   ],
+   "meaning": "हे राधे, हे कृष्ण, हे राम! आप मुझे अपने प्रेम और अपनी सेवा में लगाइए।",
+   "meaning_en": "O Radha, O Krishna, O Rama! Please keep me in your love and in your service."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/hare-krishna-mahamantra"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/krishna"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "नाम वही हैं, कुछ परंपराओं में पहले 'हरे राम' वाली पंक्ति बोली जाती है।"
+}

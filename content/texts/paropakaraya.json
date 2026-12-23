@@ -1,0 +1,42 @@
+{
+ "id": "paropakaraya",
+ "kind": "shloka",
+ "god": "all",
+ "also": [],
+ "title": "पिबन्ति नद्यः (परोपकार)",
+ "title_en": "Pibanti Nadyah (Helping Others)",
+ "alt": [
+  "paropkar shloka",
+  "paropakaraya satam vibhutayah",
+  "परोपकार श्लोक"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "दूसरों की भलाई करने की सीख देने वाला श्लोक, नदी, पेड़ और बादल की मिसाल के साथ।",
+ "about_en": "A verse on helping others, with the example of the river, the tree and the cloud.",
+ "when": "बच्चों को सिखाते समय",
+ "days": [],
+ "festivals": [],
+ "moment": "children",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "पिबन्ति नद्यः स्वयमेव नाम्भः",
+    "स्वयं न खादन्ति फलानि वृक्षाः ।",
+    "नादन्ति सस्यं खलु वारिवाहाः",
+    "परोपकाराय सतां विभूतयः ॥"
+   ],
+   "meaning": "नदियाँ अपना पानी खुद नहीं पीतीं, पेड़ अपने फल खुद नहीं खाते, बादल अपना उगाया अनाज खुद नहीं खाते। सज्जनों की संपत्ति दूसरों की भलाई के लिए ही होती है।",
+   "meaning_en": "Rivers do not drink their own water, trees do not eat their own fruit, clouds do not eat the grain they grow. What good people have is for the good of others."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/paropakaraya-phalanti-vrikshah"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

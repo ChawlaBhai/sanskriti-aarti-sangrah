@@ -1,0 +1,43 @@
+{
+ "id": "achyutananda-govinda",
+ "kind": "shloka",
+ "god": "vishnu",
+ "also": [
+  "krishna"
+ ],
+ "title": "अच्युतानन्द गोविन्द (दवा लेते समय)",
+ "title_en": "Achyutananda Govinda (While Taking Medicine)",
+ "alt": [
+  "dawa lete samay",
+  "medicine shloka",
+  "nam uchcharan bheshajat",
+  "दवा का श्लोक"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "दवा लेते हुए भगवान का नाम लेने का श्लोक। दवा डॉक्टर के कहे अनुसार ही लें, यह साथ की प्रार्थना है।",
+ "about_en": "A verse for taking God's name along with one's medicine. It is a prayer to go with the doctor's treatment.",
+ "when": "दवा लेते समय",
+ "days": [],
+ "festivals": [],
+ "moment": "health",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अच्युतानन्द गोविन्द नामोच्चारणभेषजात् ।",
+    "नश्यन्ति सकला रोगाः सत्यं सत्यं वदाम्यहम् ॥"
+   ],
+   "meaning": "'अच्युत, आनंद, गोविन्द', इन नामों को बोलने की औषधि से सब रोग मिटते हैं, यह मैं सच-सच कहता हूँ। यह ऋषि की श्रद्धा भरी वाणी है।",
+   "meaning_en": "'By the medicine of saying the names Achyuta, Ananda, Govinda, all illnesses fade; I speak the truth, the truth.' These are a sage's words of faith."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/nitya-parayana-sloka-in-hindi/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "कई पुस्तकों में 'अच्युतानन्तगोविन्द' पाठ है। स्रोत की छपाई की भूल 'नामोच्छारण' सुधारी गई।"
+}

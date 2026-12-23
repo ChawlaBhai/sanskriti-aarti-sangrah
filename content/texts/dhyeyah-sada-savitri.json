@@ -1,0 +1,50 @@
+{
+ "id": "dhyeyah-sada-savitri",
+ "kind": "shloka",
+ "god": "surya",
+ "also": [
+  "vishnu"
+ ],
+ "title": "ध्येयः सदा सवितृमण्डल (सूर्य ध्यान)",
+ "title_en": "Dhyeyah Sada Savitri Mandala",
+ "alt": [
+  "surya narayan dhyan",
+  "surya namaskar dhyan",
+  "सूर्य नारायण ध्यान"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "सूर्य के मंडल में बैठे भगवान नारायण का ध्यान। सूर्य नमस्कार इसी श्लोक से शुरू किया जाता है।",
+ "about_en": "A picture of Lord Narayana seated in the disc of the Sun. Surya Namaskar traditionally begins with it.",
+ "when": "सूर्य नमस्कार से पहले, सुबह",
+ "days": [
+  0
+ ],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "ध्येयः सदा सवितृमण्डलमध्यवर्ती",
+    "नारायणः सरसिजासनसन्निविष्टः ।",
+    "केयूरवान् मकरकुण्डलवान् किरीटी",
+    "हारी हिरण्मयवपुर्धृतशंखचक्रः ॥"
+   ],
+   "meaning": "सूर्य के मंडल के बीच कमल के आसन पर बैठे भगवान नारायण का सदा ध्यान करना चाहिए। वे बाजूबंद, मकर के आकार के कुंडल, मुकुट और हार पहने हैं, उनका शरीर सोने जैसा चमकता है और हाथों में शंख और चक्र हैं।",
+   "meaning_en": "Always meditate on Narayana seated on a lotus in the heart of the Sun, wearing armlets, fish-shaped earrings, crown and necklace, his body shining like gold, holding the conch and the discus."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hindi Wikipedia",
+   "url": "https://hi.wikipedia.org/wiki/सूर्य_नमस्कार"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/nitya-karma-puja-prakash-gita-press-gorakhpur_202012/Nitya%20Karma%20Puja%20Prakash%20-%20Gita%20Press%20Gorakhpur_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

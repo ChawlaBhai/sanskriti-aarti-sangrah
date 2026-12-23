@@ -1,0 +1,47 @@
+{
+ "id": "ram-rameti-rameti",
+ "kind": "shloka",
+ "god": "ram",
+ "also": [
+  "vishnu"
+ ],
+ "title": "राम रामेति रामेति",
+ "title_en": "Rama Rameti Rameti",
+ "alt": [
+  "shri ram ram rameti",
+  "rame rame manorame",
+  "sahasranama tattulyam",
+  "राम नाम"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "शिव जी ने माँ पार्वती को बताया कि राम का एक नाम हज़ार नामों के बराबर है।",
+ "about_en": "Lord Shiva told Mother Parvati that the one name Rama equals a thousand names.",
+ "when": "किसी भी समय, सहस्रनाम के बाद",
+ "days": [],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "राम रामेति रामेति रमे रामे मनोरमे ।",
+    "सहस्रनाम तत्तुल्यं रामनाम वरानने ॥"
+   ],
+   "meaning": "हे सुंदर मुख वाली पार्वती! मैं 'राम, राम, राम' कहकर मन को प्यारे लगने वाले राम में ही रमता हूँ। एक राम नाम भगवान के हज़ार नामों के बराबर है।",
+   "meaning_en": "O lovely-faced Parvati, saying 'Rama, Rama, Rama', I delight in Rama who charms the heart. The name of Rama equals the thousand names of the Lord."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/ramarameti-rameti"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

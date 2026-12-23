@@ -1,0 +1,47 @@
+{
+ "id": "surya-beej-mantra",
+ "kind": "mantra",
+ "god": "surya",
+ "also": [
+  "navgrah"
+ ],
+ "title": "सूर्य बीज मंत्र",
+ "title_en": "Surya Beej Mantra",
+ "alt": [
+  "surya beej",
+  "surya tantrik mantra",
+  "सूर्य ग्रह जप"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "नवग्रह जप में सूर्यदेव के लिए बोला जाने वाला बीज मंत्र। परंपरा में इसे ग्रह शांति की पूजा में जपते हैं।",
+ "about_en": "The seed mantra for the Sun in Navagraha recitation, by tradition repeated in worship for the peace of the planets.",
+ "when": "रविवार को, सुबह सूर्योदय के समय",
+ "days": [
+  0
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ ह्रां ह्रीं ह्रौं सः सूर्याय नमः ॥"
+   ],
+   "meaning": "'ह्रां ह्रीं ह्रौं सः' सूर्यदेव के बीज अक्षर हैं, जिनका अलग से शब्द-अर्थ नहीं होता। सूर्यदेव को मेरा नमस्कार।",
+   "meaning_en": "The opening syllables are the seed sounds of the Sun and carry no separate word meaning. I bow to the Sun."
+  }
+ ],
+ "sources": [
+  {
+   "name": "AstroSage",
+   "url": "https://astrosage.com/mantra/navgrah-mantra.asp"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/navagraha-beeja-mantras-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

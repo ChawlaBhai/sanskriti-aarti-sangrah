@@ -1,0 +1,48 @@
+{
+ "id": "gayatri-mantra",
+ "kind": "mantra",
+ "god": "gayatri",
+ "also": [
+  "surya"
+ ],
+ "title": "गायत्री मंत्र",
+ "title_en": "Gayatri Mantra",
+ "alt": [
+  "savitri mantra",
+  "om bhur bhuva swaha",
+  "सावित्री मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "ऋग्वेद का यह मंत्र सूर्य रूपी परमात्मा की प्रार्थना है। घर-घर में सुबह की पूजा इसी से शुरू होती है और इसमें अच्छी बुद्धि माँगी जाती है।",
+ "about_en": "This mantra from the Rig Veda prays to the Divine in the form of the sun. Many homes begin the morning with it, asking for a clear and good mind.",
+ "when": "सुबह, दोपहर और शाम की संध्या में, स्नान के बाद",
+ "days": [],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ भूर्भुवः स्वः",
+    "तत्सवितुर्वरेण्यं",
+    "भर्गो देवस्य धीमहि",
+    "धियो यो नः प्रचोदयात् ॥"
+   ],
+   "meaning": "जो परमात्मा धरती, आकाश और स्वर्ग तीनों लोकों में बसे हैं, उन सविता देव के उत्तम और पवित्र तेज का हम ध्यान करते हैं। वे हमारी बुद्धि को सही रास्ते पर चलाएँ।",
+   "meaning_en": "We meditate on the pure and excellent light of the divine Sun, who fills the earth, the sky and the heavens. May he guide our minds along the right path."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/gayatri-mantra"
+  },
+  {
+   "name": "Hindi Wikipedia",
+   "url": "https://hi.wikipedia.org/wiki/गायत्री_मन्त्र"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

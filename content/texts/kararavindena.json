@@ -1,0 +1,49 @@
+{
+ "id": "kararavindena",
+ "kind": "shloka",
+ "god": "krishna",
+ "also": [],
+ "title": "करारविन्देन पदारविन्दम् (बाल मुकुंद)",
+ "title_en": "Kararavindena Padaravindam (Bal Mukund)",
+ "alt": [
+  "bal mukund",
+  "balam mukundam manasa smarami",
+  "baby krishna shloka",
+  "बाल मुकुंद"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "बरगद के पत्ते पर लेटे नन्हे कृष्ण का प्यारा ध्यान। माताएँ इसे बच्चों को सुनाती हैं।",
+ "about_en": "A sweet picture of baby Krishna lying on a banyan leaf. Mothers recite it to their little ones.",
+ "when": "बच्चों को सुलाते हुए और जन्माष्टमी को",
+ "days": [],
+ "festivals": [
+  "janmashtami"
+ ],
+ "moment": "children",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "करारविन्देन पदारविन्दं",
+    "मुखारविन्दे विनिवेशयन्तम् ।",
+    "वटस्य पत्रस्य पुटे शयानं",
+    "बालं मुकुन्दं मनसा स्मरामि ॥"
+   ],
+   "meaning": "जो अपने कमल जैसे हाथ से कमल जैसा पैर पकड़कर कमल जैसे मुँह में डाल रहे हैं और बरगद के पत्ते पर लेटे हैं, उन बाल मुकुंद को मैं मन से याद करता हूँ।",
+   "meaning_en": "With his lotus hand he puts his lotus foot into his lotus mouth as he lies on a banyan leaf. I remember that baby Mukunda in my heart."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/kararavindena"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/bala-mukundashtakam-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

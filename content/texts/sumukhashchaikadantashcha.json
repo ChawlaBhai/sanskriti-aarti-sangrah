@@ -1,0 +1,46 @@
+{
+ "id": "sumukhashchaikadantashcha",
+ "kind": "shloka",
+ "god": "ganesh",
+ "also": [],
+ "title": "सुमुखश्चैकदन्तश्च (गणेश नाम)",
+ "title_en": "Sumukhashchaikadantashcha",
+ "alt": [
+  "ganesh ke naam",
+  "ganesh dwadash naam",
+  "गणेश के नाम"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "इस श्लोक में गणेश जी के आठ नाम आते हैं, जिन्हें शुभ काम के आरंभ में याद किया जाता है।",
+ "about_en": "This verse holds eight names of Ganesha, remembered at the start of auspicious work.",
+ "when": "किसी भी शुभ काम के आरंभ में",
+ "days": [
+  3
+ ],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "सुमुखश्चैकदन्तश्च कपिलो गजकर्णकः ।",
+    "लम्बोदरश्च विकटो विघ्ननाशो गणाधिपः ॥"
+   ],
+   "meaning": "सुंदर मुख वाले, एक दाँत वाले, कपिल रंग वाले, हाथी के कान वाले, बड़े पेट वाले, विशाल रूप वाले, विघ्नों का नाश करने वाले और गणों के स्वामी, ये गणेश जी के नाम हैं।",
+   "meaning_en": "Of lovely face, single-tusked, tawny, elephant-eared, big-bellied, mighty in form, destroyer of obstacles, leader of the ganas: these are names of Ganesha."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/sumukhashchaikadantashcha"
+  },
+  {
+   "name": "स्तोत्र रत्नावली, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zeFv_stotra-ratnavali-gita-press/Stotra%20Ratnavali%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

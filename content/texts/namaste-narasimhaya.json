@@ -1,0 +1,48 @@
+{
+ "id": "namaste-narasimhaya",
+ "kind": "shloka",
+ "god": "narasimha",
+ "also": [
+  "vishnu"
+ ],
+ "title": "नमस्ते नरसिंहाय",
+ "title_en": "Namaste Narasimhaya",
+ "alt": [
+  "narsingh pranam",
+  "prahlad ahlad dayine",
+  "नृसिंह प्रणाम"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "प्रह्लाद को आनंद देने वाले भगवान नृसिंह को प्रणाम करने का श्लोक।",
+ "about_en": "A verse bowing to Lord Narasimha, who gave joy to Prahlada.",
+ "when": "नृसिंह जयंती को और संध्या की प्रार्थना में",
+ "days": [],
+ "festivals": [
+  "narasimha-jayanti"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "नमस्ते नरसिंहाय प्रह्लादाह्लाददायिने ।",
+    "हिरण्यकशिपोर्वक्षःशिलाटङ्कनखालये ॥"
+   ],
+   "meaning": "हे नरसिंह भगवान, आपको नमस्कार। आप प्रह्लाद को आनंद देने वाले हैं और हिरण्यकशिपु की पत्थर जैसी छाती के लिए आपके नाखून छेनी जैसे हैं।",
+   "meaning_en": "I bow to you, Lord Narasimha, giver of joy to Prahlada, whose nails were like chisels on the stone-hard chest of Hiranyakashipu."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/namaste-narasimhaya"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/narasimha"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

@@ -1,0 +1,45 @@
+{
+ "id": "matru-devo-bhava",
+ "kind": "shloka",
+ "god": "all",
+ "also": [
+  "guru"
+ ],
+ "title": "मातृदेवो भव",
+ "title_en": "Matru Devo Bhava",
+ "alt": [
+  "atithi devo bhava",
+  "pitru devo bhava",
+  "acharya devo bhava",
+  "अतिथि देवो भव"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "तैत्तिरीय उपनिषद में गुरु अपने शिष्य को यह सीख देते हैं।",
+ "about_en": "In the Taittiriya Upanishad a teacher gives this advice to the student.",
+ "when": "सुबह बड़ों के पैर छूते समय",
+ "days": [],
+ "festivals": [],
+ "moment": "children",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "मातृदेवो भव ।",
+    "पितृदेवो भव ।",
+    "आचार्यदेवो भव ।",
+    "अतिथिदेवो भव ॥"
+   ],
+   "meaning": "माता को भगवान मानो। पिता को भगवान मानो। गुरु को भगवान मानो। घर आए मेहमान को भगवान मानो।",
+   "meaning_en": "Treat your mother as God. Treat your father as God. Treat your teacher as God. Treat your guest as God."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/taittiriya-upanishad-shikshavalli-in-sanskrit/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

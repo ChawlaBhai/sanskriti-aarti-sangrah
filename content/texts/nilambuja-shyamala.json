@@ -1,0 +1,47 @@
+{
+ "id": "nilambuja-shyamala",
+ "kind": "shloka",
+ "god": "ram",
+ "also": [
+  "sita"
+ ],
+ "title": "नीलाम्बुजश्यामलकोमलाङ्गम्",
+ "title_en": "Nilambuja Shyamala Komalangam",
+ "alt": [
+  "ramcharitmanas shloka",
+  "neelambuj shyamal",
+  "ramayan mangalacharan"
+ ],
+ "lang": "sa",
+ "author": "गोस्वामी तुलसीदास",
+ "rank": 2,
+ "about": "रामचरितमानस के अयोध्याकांड के मंगलाचरण का श्लोक।",
+ "about_en": "From the opening prayers of the Ayodhya Kand in the Ramcharitmanas.",
+ "when": "राम पूजा और मानस पाठ में",
+ "days": [],
+ "festivals": [
+  "ram-navami"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "नीलाम्बुजश्यामलकोमलाङ्गं",
+    "सीतासमारोपितवामभागम् ।",
+    "पाणौ महासायकचारुचापं",
+    "नमामि रामं रघुवंशनाथम् ॥"
+   ],
+   "meaning": "नीले कमल जैसे साँवले और कोमल अंगों वाले, जिनके बाईं ओर सीता जी विराजती हैं और जिनके हाथों में बड़ा बाण और सुंदर धनुष है, उन रघुवंश के स्वामी श्रीराम को मैं नमन करता हूँ।",
+   "meaning_en": "I bow to Rama, lord of the Raghu line, dark and tender as a blue lotus, Sita seated at his left, a great arrow and a beautiful bow in his hands."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/neelambuj-shyamal-komalangam"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

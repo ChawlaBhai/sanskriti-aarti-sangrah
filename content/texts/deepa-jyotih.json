@@ -1,0 +1,45 @@
+{
+ "id": "deepa-jyotih",
+ "kind": "shloka",
+ "god": "all",
+ "also": [],
+ "title": "दीपज्योतिः परब्रह्म",
+ "title_en": "Deepa Jyotih Parabrahma",
+ "alt": [
+  "sandhya deep mantra",
+  "deepak pranam",
+  "दीप नमस्कार",
+  "dipo jyoti param brahma"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "दीपक को भगवान का रूप मानकर प्रणाम करने का श्लोक।",
+ "about_en": "A verse bowing to the lamp as a form of God.",
+ "when": "दीपक जलाने के बाद हाथ जोड़कर",
+ "days": [],
+ "festivals": [],
+ "moment": "lamp",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "दीपज्योतिः परब्रह्म दीपज्योतिर्जनार्दनः ।",
+    "दीपो हरतु मे पापं दीपज्योतिर्नमोऽस्तु ते ॥"
+   ],
+   "meaning": "दीपक की ज्योति परब्रह्म है, दीपक की ज्योति ही भगवान जनार्दन है। यह दीपक मेरे पाप हर ले। हे दीपक की ज्योति, आपको नमस्कार।",
+   "meaning_en": "The light of the lamp is the Supreme, the light of the lamp is the Lord. May this lamp take away my sins. O light, I bow to you."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/deepa-jyotih-parabrahma-janardanah"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "दूसरे स्रोतों में 'दीपो ज्योतिः परं ब्रह्म' और अंत में 'सन्ध्यादीप नमोऽस्तु ते' पाठ है।"
+}

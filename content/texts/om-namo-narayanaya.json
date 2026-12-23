@@ -1,0 +1,45 @@
+{
+ "id": "om-namo-narayanaya",
+ "kind": "mantra",
+ "god": "vishnu",
+ "also": [],
+ "title": "ॐ नमो नारायणाय",
+ "title_en": "Om Namo Narayanaya",
+ "alt": [
+  "ashtakshar mantra",
+  "अष्टाक्षर मंत्र",
+  "narayan mantra"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "यह भगवान नारायण का आठ अक्षरों वाला मंत्र है। वैष्णव परंपरा में यह सबसे प्रिय मंत्रों में गिना जाता है।",
+ "about_en": "The eight-syllable mantra of Lord Narayana, among the most loved mantras in the Vaishnava tradition.",
+ "when": "सुबह-शाम, एकादशी और गुरुवार को",
+ "days": [
+  4
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ नमो नारायणाय ॥"
+   ],
+   "meaning": "भगवान नारायण को नमस्कार, जो सब जीवों का सहारा हैं और सबके भीतर रहते हैं।",
+   "meaning_en": "I bow to Lord Narayana, the shelter of all beings, who dwells within everyone."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/om-namo-narayanaya"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/vishnu"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

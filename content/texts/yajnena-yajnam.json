@@ -1,0 +1,47 @@
+{
+ "id": "yajnena-yajnam",
+ "kind": "shloka",
+ "god": "vishnu",
+ "also": [
+  "all"
+ ],
+ "title": "यज्ञेन यज्ञमयजन्त (मंत्र पुष्पांजलि)",
+ "title_en": "Yajnena Yajnam Ayajanta (Mantra Pushpanjali)",
+ "alt": [
+  "mantra pushpanjali",
+  "yagyen yagyam",
+  "पुरुष सूक्त",
+  "मंत्र पुष्पांजलि"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "मंत्र पुष्पांजलि का पहला मंत्र, जो वेद के पुरुष सूक्त में भी आता है।",
+ "about_en": "The first mantra of the Mantra Pushpanjali, also found in the Purusha Sukta of the Veda.",
+ "when": "आरती के बाद पुष्पांजलि में",
+ "days": [],
+ "festivals": [],
+ "moment": "aarti-end",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "यज्ञेन यज्ञमयजन्त देवास्तानि धर्माणि प्रथमान्यासन् ।",
+    "ते ह नाकं महिमानः सचन्त यत्र पूर्वे साध्याः सन्ति देवाः ॥"
+   ],
+   "meaning": "देवताओं ने यज्ञ से ही यज्ञ रूपी भगवान की पूजा की। वही सबसे पहले धर्म के नियम बने। ऐसी पूजा करने वाले महान लोग उस स्वर्ग को पाते हैं जहाँ पहले के सिद्ध देवता रहते हैं।",
+   "meaning_en": "By sacrifice the gods worshipped the Lord who is sacrifice itself. Those became the first laws of dharma. The great ones who worship so reach the heaven where the ancient divine beings dwell."
+  }
+ ],
+ "sources": [
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/mantra-pushpanjali"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

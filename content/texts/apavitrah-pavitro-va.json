@@ -1,0 +1,44 @@
+{
+ "id": "apavitrah-pavitro-va",
+ "kind": "shloka",
+ "god": "vishnu",
+ "also": [],
+ "title": "अपवित्रः पवित्रो वा (शुद्धि श्लोक)",
+ "title_en": "Apavitrah Pavitro Va",
+ "alt": [
+  "pavitrikaran mantra",
+  "shuddhi mantra",
+  "पवित्रीकरण मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "पूजा से पहले जल छिड़कते हुए यह श्लोक बोला जाता है। भाव यह है कि भगवान को याद करने से मन शुद्ध होता है।",
+ "about_en": "Said before puja while sprinkling water on oneself. Its message is that remembering God makes the heart clean.",
+ "when": "पूजा शुरू करते समय, अपने ऊपर जल छिड़ककर",
+ "days": [],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अपवित्रः पवित्रो वा सर्वावस्थां गतोऽपि वा ।",
+    "यः स्मरेत् पुण्डरीकाक्षं स बाह्याभ्यन्तरः शुचिः ॥"
+   ],
+   "meaning": "कोई अपवित्र हो या पवित्र, किसी भी हालत में हो, जो कमल जैसे नेत्रों वाले भगवान विष्णु को याद करता है, वह बाहर और भीतर दोनों से शुद्ध हो जाता है।",
+   "meaning_en": "Whether impure or pure, in whatever state, one who remembers the lotus-eyed Vishnu becomes clean outside and within."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/apavitrah-pavitro"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

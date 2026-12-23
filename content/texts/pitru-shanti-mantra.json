@@ -1,0 +1,45 @@
+{
+ "id": "pitru-shanti-mantra",
+ "kind": "mantra",
+ "god": "all",
+ "also": [],
+ "title": "पितृ मंत्र (देवताभ्यः पितृभ्यश्च)",
+ "title_en": "Pitru Mantra (Devatabhyah Pitribhyashcha)",
+ "alt": [
+  "pitra gayatri",
+  "shraddh mantra",
+  "पितृ गायत्री"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "श्राद्ध और तर्पण में पितरों को याद करते हुए यह मंत्र तीन बार बोला जाता है। इसे पितृ गायत्री भी कहते हैं।",
+ "about_en": "Said three times in shraddha and tarpan while remembering one's ancestors. It is also called the Pitru Gayatri.",
+ "when": "श्राद्ध, तर्पण और अमावस्या को",
+ "days": [],
+ "festivals": [
+  "pitru-paksha"
+ ],
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "देवताभ्यः पितृभ्यश्च महायोगिभ्य एव च ।",
+    "नमः स्वधायै स्वाहायै नित्यमेव नमो नमः ॥"
+   ],
+   "meaning": "देवताओं को, पितरों को, महान योगियों को, स्वधा और स्वाहा को मेरा सदा-सदा नमस्कार।",
+   "meaning_en": "I bow always, again and again, to the gods, to the ancestors, to the great yogis, and to Svadha and Svaha."
+  }
+ ],
+ "sources": [
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/pitra-gaytri-mantra"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "कहीं-कहीं पहले 'स्वाहायै' और बाद में 'स्वधायै' मिलता है। यहाँ नित्यकर्म पूजा प्रकाश का पाठ रखा है।"
+}

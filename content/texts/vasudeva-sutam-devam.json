@@ -1,0 +1,46 @@
+{
+ "id": "vasudeva-sutam-devam",
+ "kind": "shloka",
+ "god": "krishna",
+ "also": [],
+ "title": "वसुदेवसुतं देवम्",
+ "title_en": "Vasudeva Sutam Devam",
+ "alt": [
+  "krishnam vande jagadgurum",
+  "krishna shloka",
+  "कृष्णं वन्दे जगद्गुरुम्"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "श्रीकृष्ण को जगत का गुरु मानकर प्रणाम करने का प्रसिद्ध श्लोक।",
+ "about_en": "A famous verse bowing to Krishna as teacher of the world.",
+ "when": "सुबह-शाम की पूजा और जन्माष्टमी को",
+ "days": [],
+ "festivals": [
+  "janmashtami"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "वसुदेवसुतं देवं कंसचाणूरमर्दनम् ।",
+    "देवकीपरमानन्दं कृष्णं वन्दे जगद्गुरुम् ॥"
+   ],
+   "meaning": "जो वसुदेव जी के पुत्र हैं, कंस और चाणूर का अंत करने वाले हैं और माता देवकी को परम आनंद देने वाले हैं, उन जगत के गुरु श्रीकृष्ण को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Krishna, teacher of the world, son of Vasudeva, who ended Kamsa and Chanura, the great joy of Mother Devaki."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/vasudeva-sutam-devam"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

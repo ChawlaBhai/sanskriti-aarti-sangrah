@@ -1,0 +1,40 @@
+{
+ "id": "dhanvantari-naam-mantra",
+ "kind": "mantra",
+ "god": "vishnu",
+ "also": [],
+ "title": "धन्वंतरि सरल मंत्र",
+ "title_en": "Short Dhanvantari Mantra",
+ "alt": [
+  "om dham dhanvantaraye namah"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "भगवान धन्वंतरि का छोटा मंत्र, जो याद रखने में आसान है।",
+ "about_en": "A short mantra of Lord Dhanvantari that is easy to remember.",
+ "when": "धनतेरस को और आरोग्य की प्रार्थना में",
+ "days": [],
+ "festivals": [
+  "dhanteras"
+ ],
+ "jaap": 108,
+ "moment": "health",
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ धं धन्वन्तरये नमः ॥"
+   ],
+   "meaning": "'धं' भगवान धन्वंतरि का बीज अक्षर है। उन्हें मेरा नमस्कार।",
+   "meaning_en": "Dham is the seed sound of Dhanvantari. I bow to him."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/sri-dhanvantari-mantra-in-sanskrit/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

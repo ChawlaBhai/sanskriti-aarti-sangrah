@@ -1,0 +1,50 @@
+{
+  "id": "gita-4-39",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "श्रद्धावाँल्लभते ज्ञानम्",
+  "title_en": "Shraddhavan Labhate Jnanam",
+  "alt": [
+    "gita 4.39",
+    "geeta 4 39",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 2,
+  "about": "श्रीमद्भगवद्गीता के चौथे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 39 of chapter 4 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "श्रद्धावाँल्लभते ज्ञानं तत्परः संयतेन्द्रियः ।",
+        "ज्ञानं लब्ध्वा परां शान्तिमचिरेणाधिगच्छति ॥"
+      ],
+      "meaning": "जिसमें श्रद्धा है, जो लगन से जुटा है और जिसने इंद्रियों को वश में किया है, उसे ज्ञान मिलता है। ज्ञान पाकर वह जल्दी ही परम शांति पा लेता है।",
+      "meaning_en": "One who has faith, is devoted to it and has mastered the senses gains knowledge. Having gained it, that person soon reaches the highest peace."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "4.39"
+}

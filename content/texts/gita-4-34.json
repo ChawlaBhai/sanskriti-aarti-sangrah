@@ -1,0 +1,50 @@
+{
+  "id": "gita-4-34",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "तद्विद्धि प्रणिपातेन",
+  "title_en": "Tad Viddhi Pranipatena",
+  "alt": [
+    "gita 4.34",
+    "geeta 4 34",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 2,
+  "about": "श्रीमद्भगवद्गीता के चौथे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 34 of chapter 4 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "तद्विद्धि प्रणिपातेन परिप्रश्नेन सेवया ।",
+        "उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनस्तत्त्वदर्शिनः ॥"
+      ],
+      "meaning": "इस ज्ञान को गुरु के पास जाकर समझो, उन्हें प्रणाम करके, सच्चे मन से पूछकर और उनकी सेवा करके। सत्य को देख चुके ज्ञानी तुम्हें यह ज्ञान देंगे।",
+      "meaning_en": "Learn this by bowing to a teacher, by asking sincerely and by serving. The wise who have seen the truth will teach you this knowledge."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "4.34"
+}

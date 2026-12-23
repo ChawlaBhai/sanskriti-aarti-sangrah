@@ -1,0 +1,50 @@
+{
+  "id": "gita-18-78",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "यत्र योगेश्वरः कृष्णः",
+  "title_en": "Yatra Yogeshwarah Krishnah",
+  "alt": [
+    "gita 18.78",
+    "geeta 18 78",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 1,
+  "about": "यह गीता का अंतिम श्लोक है, जो संजय ने राजा धृतराष्ट्र से कहा था।",
+  "about_en": "The last verse of the Gita, spoken by Sanjaya to King Dhritarashtra.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः ।",
+        "तत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम ॥"
+      ],
+      "meaning": "जहाँ योगेश्वर श्रीकृष्ण हैं और जहाँ धनुष धारण करने वाले अर्जुन हैं, वहीं लक्ष्मी, विजय, वैभव और अटल नीति है, ऐसा मेरा मत है।",
+      "meaning_en": "Where Krishna, the Lord of yoga, is, and where Arjuna the archer is, there will be fortune, victory, well-being and firm justice. This is my belief."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "18.78"
+}

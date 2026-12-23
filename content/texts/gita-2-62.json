@@ -1,0 +1,50 @@
+{
+  "id": "gita-2-62",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "ध्यायतो विषयान्पुंसः",
+  "title_en": "Dhyayato Vishayan Pumsah",
+  "alt": [
+    "gita 2.62",
+    "geeta 2 62",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 2,
+  "about": "श्रीमद्भगवद्गीता के दूसरे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 62 of chapter 2 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते ।",
+        "सङ्गात् संजायते कामः कामात्क्रोधोऽभिजायते ॥"
+      ],
+      "meaning": "जो मनुष्य विषयों के बारे में सोचता रहता है, उसे उनसे लगाव हो जाता है। लगाव से इच्छा और इच्छा पूरी न होने पर क्रोध पैदा होता है।",
+      "meaning_en": "When a person keeps thinking of sense objects, attachment to them grows. From attachment comes desire, and from desire comes anger."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "2.62"
+}

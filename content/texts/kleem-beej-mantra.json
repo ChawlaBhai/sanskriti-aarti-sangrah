@@ -1,0 +1,40 @@
+{
+ "id": "kleem-beej-mantra",
+ "kind": "mantra",
+ "god": "krishna",
+ "also": [
+  "kali"
+ ],
+ "title": "क्लीं बीज मंत्र",
+ "title_en": "Kleem Beej Mantra",
+ "alt": [
+  "kaam beej",
+  "krishna beej"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "एक अक्षर का यह बीज मंत्र श्रीकृष्ण और देवी दोनों की उपासना में आता है।",
+ "about_en": "This one-syllable seed mantra is used in the worship of both Krishna and the Goddess.",
+ "when": "सुबह की पूजा में",
+ "days": [],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ क्लीं ॥"
+   ],
+   "meaning": "'क्लीं' प्रेम और आकर्षण का बीज है। इससे भक्त का मन भगवान की ओर खिंचता है।",
+   "meaning_en": "Kleem is the seed of love and attraction, drawing the devotee's mind to God."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/kleem-beej-mantra"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

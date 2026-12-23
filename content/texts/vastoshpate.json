@@ -1,0 +1,44 @@
+{
+ "id": "vastoshpate",
+ "kind": "mantra",
+ "god": "all",
+ "also": [],
+ "title": "वास्तु शांति मंत्र",
+ "title_en": "Vastu Shanti Mantra",
+ "alt": [
+  "griha pravesh mantra",
+  "vastoshpate",
+  "गृह प्रवेश मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "नए घर में प्रवेश करते समय घर के देवता से की जाने वाली ऋग्वेद की प्रार्थना।",
+ "about_en": "A Rig Veda prayer to the guardian of the home, said on entering a new house.",
+ "when": "गृह प्रवेश और वास्तु पूजा में",
+ "days": [],
+ "festivals": [],
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "वास्तोष्पते प्रति जानीह्यस्मान्त्स्वावेशो अनमीवो भवा नः ।",
+    "यत्त्वेमहे प्रति तन्नो जुषस्व",
+    "शं नो भव द्विपदे शं चतुष्पदे ॥"
+   ],
+   "meaning": "हे घर के स्वामी देवता, हमें अपना जानिए। हमारा यहाँ रहना सुखद और रोग से मुक्त हो। हम आपसे जो माँगते हैं उसे प्रसन्न होकर दीजिए। घर के लोगों और पशुओं, सबका भला कीजिए।",
+   "meaning_en": "O guardian of the home, know us as your own. May our stay here be happy and free from illness. Be pleased with what we ask of you. Be kind to our people and to our animals."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/vastu-shanti-mantra"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/nitya-karma-puja-prakash-gita-press-gorakhpur_202012/Nitya%20Karma%20Puja%20Prakash%20-%20Gita%20Press%20Gorakhpur_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

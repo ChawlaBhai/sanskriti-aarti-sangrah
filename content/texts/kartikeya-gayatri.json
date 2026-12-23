@@ -1,0 +1,43 @@
+{
+ "id": "kartikeya-gayatri",
+ "kind": "mantra",
+ "god": "kartikeya",
+ "also": [],
+ "title": "कार्तिकेय गायत्री मंत्र",
+ "title_en": "Kartikeya Gayatri Mantra",
+ "alt": [
+  "shanmukha gayatri",
+  "षण्मुख गायत्री"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "गायत्री छंद में छह मुख वाले भगवान कार्तिकेय का ध्यान मंत्र।",
+ "about_en": "A meditation on the six-faced Lord Kartikeya in the Gayatri form.",
+ "when": "मंगलवार और षष्ठी को",
+ "days": [],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ तत्पुरुषाय विद्महे महासेनाय धीमहि ।",
+    "तन्नः षण्मुखः प्रचोदयात् ॥"
+   ],
+   "meaning": "हम उस परम पुरुष को जानें और देवताओं के महान सेनापति का ध्यान करें। वे छह मुख वाले प्रभु हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know the Supreme Being and meditate on the great commander of the gods. May the six-faced Lord guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/kartikeya"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/mantra-pushpam-in-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

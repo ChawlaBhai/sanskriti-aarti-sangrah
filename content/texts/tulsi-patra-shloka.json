@@ -1,0 +1,42 @@
+{
+ "id": "tulsi-patra-shloka",
+ "kind": "shloka",
+ "god": "tulsi",
+ "also": [
+  "vishnu"
+ ],
+ "title": "तुलसी पत्ता तोड़ने का श्लोक",
+ "title_en": "Tulsi Leaf Plucking Shloka",
+ "alt": [
+  "tulsi todne ka mantra",
+  "tulasyamrita janmasi",
+  "तुलसी चयन"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "भगवान की पूजा के लिए तुलसी का पत्ता लेने से पहले तुलसी माता से अनुमति माँगने का श्लोक।",
+ "about_en": "A verse asking Mother Tulsi's leave before taking her leaves for worship.",
+ "when": "पूजा के लिए तुलसी का पत्ता तोड़ते समय",
+ "days": [],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "तुलस्यमृतजन्मासि सदा त्वं केशवप्रिया ।",
+    "चिनोमि केशवस्यार्थे वरदा भव शोभने ॥"
+   ],
+   "meaning": "हे तुलसी माता, आप अमृत से जन्मी हैं और सदा भगवान केशव की प्यारी हैं। मैं केशव की पूजा के लिए ही आपके पत्ते ले रहा हूँ। हे सुंदर माता, मुझे आशीर्वाद दीजिए।",
+   "meaning_en": "O Tulsi, born of nectar and always dear to Keshava, I take your leaves only for Keshava's worship. Beautiful Mother, bless me."
+  }
+ ],
+ "sources": [
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "दूसरे पाठ में दूसरी पंक्ति 'केशवार्थं चिनोमि त्वां क्षमस्व हरिवल्लभे' मिलती है।"
+}

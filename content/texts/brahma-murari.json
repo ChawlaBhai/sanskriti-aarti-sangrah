@@ -1,0 +1,50 @@
+{
+ "id": "brahma-murari",
+ "kind": "shloka",
+ "god": "navgrah",
+ "also": [
+  "brahma",
+  "vishnu",
+  "shiv"
+ ],
+ "title": "ब्रह्मा मुरारिस्त्रिपुरान्तकारी",
+ "title_en": "Brahma Murari Tripurantakari",
+ "alt": [
+  "suprabhatam shloka",
+  "navgrah morning prayer",
+  "नवग्रह प्रार्थना"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "सुबह-सुबह तीनों देवों और नौ ग्रहों को याद करके दिन के शुभ होने की प्रार्थना।",
+ "about_en": "A morning prayer that remembers the three great gods and the nine planets and asks for a good day.",
+ "when": "सुबह उठकर",
+ "days": [],
+ "festivals": [],
+ "moment": "waking",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "ब्रह्मा मुरारिस्त्रिपुरान्तकारी",
+    "भानुः शशी भूमिसुतो बुधश्च ।",
+    "गुरुश्च शुक्रः शनिराहुकेतवः",
+    "कुर्वन्तु सर्वे मम सुप्रभातम् ॥"
+   ],
+   "meaning": "ब्रह्मा जी, विष्णु भगवान, शिव जी और सूर्य, चंद्र, मंगल, बुध, गुरु, शुक्र, शनि, राहु और केतु, ये सब मेरी सुबह को शुभ करें।",
+   "meaning_en": "May Brahma, Vishnu, Shiva and the Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu and Ketu all make my morning a good one."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/brahma-murari-tripurantakari-suprabhatam"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

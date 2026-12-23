@@ -1,0 +1,49 @@
+{
+ "id": "guru-brahma-guru-vishnu",
+ "kind": "shloka",
+ "god": "guru",
+ "also": [],
+ "title": "गुरुर्ब्रह्मा गुरुर्विष्णुः",
+ "title_en": "Guru Brahma Guru Vishnu",
+ "alt": [
+  "guru vandana",
+  "guru mantra",
+  "guru purnima shloka",
+  "गुरु वंदना"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "गुरु को प्रणाम करने का सबसे प्रसिद्ध श्लोक।",
+ "about_en": "The best-known verse for bowing to one's teacher.",
+ "when": "पढ़ाई से पहले, गुरुवार और गुरु पूर्णिमा को",
+ "days": [
+  4
+ ],
+ "festivals": [
+  "guru-purnima"
+ ],
+ "moment": "study",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "गुरुर्ब्रह्मा गुरुर्विष्णुः गुरुर्देवो महेश्वरः ।",
+    "गुरुः साक्षात् परब्रह्म तस्मै श्रीगुरवे नमः ॥"
+   ],
+   "meaning": "गुरु ही ब्रह्मा हैं, गुरु ही विष्णु हैं, गुरु ही भगवान महेश्वर हैं। गुरु तो साक्षात परब्रह्म हैं। उन श्री गुरु को मेरा नमस्कार।",
+   "meaning_en": "The guru is Brahma, the guru is Vishnu, the guru is Lord Shiva. The guru is the Supreme itself before our eyes. I bow to that guru."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/guru-stotram-gururbrahma"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "'परब्रह्म' की जगह 'परं ब्रह्म' भी लिखा जाता है।"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "pradakshina-shloka",
+ "kind": "shloka",
+ "god": "all",
+ "also": [],
+ "title": "प्रदक्षिणा श्लोक (यानि कानि च पापानि)",
+ "title_en": "Pradakshina Shloka",
+ "alt": [
+  "parikrama mantra",
+  "yani kani cha papani",
+  "परिक्रमा मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "मंदिर में या अपनी जगह पर घूमकर परिक्रमा करते हुए यह श्लोक बोला जाता है।",
+ "about_en": "Said while walking around the deity, or turning around in one's own place.",
+ "when": "भगवान की परिक्रमा करते समय",
+ "days": [],
+ "festivals": [],
+ "moment": "aarti-end",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "यानि कानि च पापानि जन्मान्तरकृतानि च ।",
+    "तानि सर्वाणि नश्यन्तु प्रदक्षिणपदे पदे ॥"
+   ],
+   "meaning": "इस जन्म में और पिछले जन्मों में मुझसे जो भी पाप हुए हों, वे सब परिक्रमा के एक-एक कदम पर नष्ट हो जाएँ।",
+   "meaning_en": "Whatever wrongs I have done in this life and in earlier births, may they all be wiped away at every step of this circling."
+  }
+ ],
+ "sources": [
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "दूसरे पाठ में 'तानि तानि प्रणश्यन्ति' मिलता है।"
+}

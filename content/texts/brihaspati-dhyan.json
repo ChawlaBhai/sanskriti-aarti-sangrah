@@ -1,0 +1,48 @@
+{
+ "id": "brihaspati-dhyan",
+ "kind": "shloka",
+ "god": "brihaspati",
+ "also": [
+  "navgrah"
+ ],
+ "title": "बृहस्पति ध्यान श्लोक",
+ "title_en": "Brihaspati Dhyan Shloka",
+ "alt": [
+  "navagraha stotra",
+  "brihaspati shloka",
+  "बृहस्पति ग्रह प्रार्थना"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "व्यास जी के नवग्रह स्तोत्र का यह श्लोक देवगुरु बृहस्पति के रूप का ध्यान कराता है।",
+ "about_en": "This verse from the Navagraha Stotra, attributed to Vyasa, pictures the form of Brihaspati, the planet Jupiter.",
+ "when": "गुरुवार की सुबह",
+ "days": [
+  4
+ ],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "देवानां च ऋषीणां च गुरुं काञ्चनसन्निभम् ।",
+    "बुद्धिभूतं त्रिलोकेशं तं नमामि बृहस्पतिम् ॥"
+   ],
+   "meaning": "जो देवताओं और ऋषियों के गुरु हैं, सोने जैसे चमकते हैं, बुद्धि के रूप हैं और तीनों लोकों के स्वामी हैं, उन बृहस्पति देव को मैं नमन करता हूँ।",
+   "meaning_en": "I bow to Brihaspati, teacher of gods and sages, bright as gold, wisdom itself, lord of the three worlds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/navagraha-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/navagraha-stotram"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

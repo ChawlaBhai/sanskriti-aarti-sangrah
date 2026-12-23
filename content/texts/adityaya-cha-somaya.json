@@ -1,0 +1,40 @@
+{
+ "id": "adityaya-cha-somaya",
+ "kind": "shloka",
+ "god": "navgrah",
+ "also": [],
+ "title": "आदित्याय च सोमाय (नवग्रह नमस्कार)",
+ "title_en": "Adityaya Cha Somaya",
+ "alt": [
+  "navagraha namaskar",
+  "navgrah shloka",
+  "नवग्रह नमस्कार"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "एक ही श्लोक में नौ ग्रहों को प्रणाम करने का आसान तरीका।",
+ "about_en": "An easy way to bow to all nine planets in a single verse.",
+ "when": "सुबह उठकर या नवग्रह पूजा में",
+ "days": [],
+ "festivals": [],
+ "moment": "waking",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "आदित्याय च सोमाय मङ्गलाय बुधाय च ।",
+    "गुरुशुक्रशनिभ्यश्च राहवे केतवे नमः ॥"
+   ],
+   "meaning": "सूर्य, चंद्रमा, मंगल, बुध, गुरु, शुक्र, शनि, राहु और केतु, सब ग्रहों को मेरा नमस्कार।",
+   "meaning_en": "I bow to the Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu and Ketu."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/nitya-parayana-sloka-in-hindi/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

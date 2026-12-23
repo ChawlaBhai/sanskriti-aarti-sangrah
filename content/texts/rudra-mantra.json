@@ -1,0 +1,40 @@
+{
+ "id": "rudra-mantra",
+ "kind": "mantra",
+ "god": "shiv",
+ "also": [],
+ "title": "रुद्र मंत्र",
+ "title_en": "Rudra Mantra",
+ "alt": [
+  "om namo bhagavate rudraya",
+  "ॐ नमो भगवते रुद्राय"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "भगवान शिव के रुद्र रूप को नमन करने वाला छोटा मंत्र। इसे अभिषेक करते समय भी बोला जाता है।",
+ "about_en": "A short mantra bowing to Shiva as Rudra, often said while pouring water over the Shivling.",
+ "when": "सोमवार को और शिवलिंग पर जल चढ़ाते समय",
+ "days": [
+  1
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ नमो भगवते रुद्राय ॥"
+   ],
+   "meaning": "भगवान रुद्र को नमस्कार। रुद्र वे हैं जो दुःख को दूर भगाते हैं।",
+   "meaning_en": "I bow to Lord Rudra, the one who drives sorrow away."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/om-namo-bhagavate-rudraya"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

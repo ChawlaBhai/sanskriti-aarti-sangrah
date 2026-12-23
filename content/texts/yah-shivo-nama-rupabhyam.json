@@ -1,0 +1,43 @@
+{
+ "id": "yah-shivo-nama-rupabhyam",
+ "kind": "shloka",
+ "god": "shiv",
+ "also": [
+  "parvati"
+ ],
+ "title": "यः शिवो नामरूपाभ्याम् (यात्रा से पहले)",
+ "title_en": "Yah Shivo Nama Rupabhyam (Before Travel)",
+ "alt": [
+  "yatra mantra",
+  "safar se pehle",
+  "travel shloka",
+  "यात्रा श्लोक"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "यात्रा पर निकलने से पहले शिव-पार्वती को याद करने का श्लोक।",
+ "about_en": "A verse to remember Shiva and Parvati before setting out on a journey.",
+ "when": "घर से यात्रा पर निकलने से पहले",
+ "days": [],
+ "festivals": [],
+ "moment": "travel",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "यः शिवो नामरूपाभ्यां या देवी सर्वमङ्गला ।",
+    "तयोः संस्मरणात् पुंसां सर्वतो जयमङ्गलम् ॥"
+   ],
+   "meaning": "जो नाम और रूप दोनों से कल्याणकारी शिव हैं और जो सब मंगल देने वाली देवी पार्वती हैं, उन दोनों को याद करने से मनुष्य का हर ओर जय और मंगल होता है।",
+   "meaning_en": "Shiva, auspicious in name and form, and the Goddess who is all goodness: by remembering these two, people find victory and good on every side."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/nitya-parayana-sloka-in-hindi/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

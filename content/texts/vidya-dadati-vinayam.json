@@ -1,0 +1,45 @@
+{
+ "id": "vidya-dadati-vinayam",
+ "kind": "shloka",
+ "god": "saraswati",
+ "also": [],
+ "title": "विद्या ददाति विनयम्",
+ "title_en": "Vidya Dadati Vinayam",
+ "alt": [
+  "subhashit",
+  "vidya shloka",
+  "hitopadesh",
+  "सुभाषित"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "हितोपदेश का यह प्रसिद्ध श्लोक बताता है कि सच्ची पढ़ाई पहले विनम्रता सिखाती है।",
+ "about_en": "This famous verse from the Hitopadesha says that true learning first teaches humility.",
+ "when": "पढ़ाई के समय",
+ "days": [],
+ "festivals": [],
+ "moment": "children",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "विद्या ददाति विनयं विनयाद्याति पात्रताम् ।",
+    "पात्रत्वाद्धनमाप्नोति धनाद्धर्मं ततः सुखम् ॥"
+   ],
+   "meaning": "विद्या से विनम्रता आती है, विनम्रता से योग्यता आती है, योग्यता से धन मिलता है, धन से धर्म के काम होते हैं और उससे सुख मिलता है।",
+   "meaning_en": "Learning gives humility, humility brings worthiness, worthiness brings wealth, wealth lets us do good, and from that comes happiness."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/vidya-dadati-vinayam"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/vidya-dadati-vinayam"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

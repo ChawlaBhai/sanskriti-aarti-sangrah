@@ -1,0 +1,45 @@
+{
+ "id": "rahu-beej-mantra",
+ "kind": "mantra",
+ "god": "rahu",
+ "also": [
+  "navgrah"
+ ],
+ "title": "राहु बीज मंत्र",
+ "title_en": "Rahu Beej Mantra",
+ "alt": [
+  "rahu beej",
+  "rahu tantrik mantra",
+  "राहु ग्रह जप"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "नवग्रह जप में राहुदेव के लिए बोला जाने वाला बीज मंत्र। परंपरा में इसे ग्रह शांति की पूजा में जपते हैं।",
+ "about_en": "The seed mantra for Rahu in Navagraha recitation, by tradition repeated in worship for the peace of the planets.",
+ "when": "शनिवार की शाम",
+ "days": [],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः ॥"
+   ],
+   "meaning": "'भ्रां भ्रीं भ्रौं सः' राहुदेव के बीज अक्षर हैं, जिनका अलग से शब्द-अर्थ नहीं होता। राहुदेव को मेरा नमस्कार।",
+   "meaning_en": "The opening syllables are the seed sounds of Rahu and carry no separate word meaning. I bow to Rahu."
+  }
+ ],
+ "sources": [
+  {
+   "name": "AstroSage",
+   "url": "https://astrosage.com/mantra/navgrah-mantra.asp"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/navagraha-beeja-mantras-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

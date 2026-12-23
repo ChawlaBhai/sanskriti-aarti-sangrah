@@ -1,0 +1,42 @@
+{
+ "id": "dehi-saubhagyam-arogyam",
+ "kind": "shloka",
+ "god": "durga",
+ "also": [],
+ "title": "देहि सौभाग्यमारोग्यम्",
+ "title_en": "Dehi Saubhagyam Arogyam",
+ "alt": [
+  "rupam dehi jayam dehi",
+  "argala stotra",
+  "रूपं देहि जयं देहि"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "अर्गला स्तोत्र का प्रसिद्ध श्लोक, जिसमें माँ से सौभाग्य, आरोग्य और सुख माँगा जाता है।",
+ "about_en": "A well-known Argala Stotra verse asking the Mother for good fortune, health and happiness.",
+ "when": "नवरात्रि और रोज़ की देवी पूजा में",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "देहि सौभाग्यमारोग्यं देहि देवि परं सुखम् ।",
+    "रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥"
+   ],
+   "meaning": "हे देवी! मुझे सौभाग्य और आरोग्य दीजिए, उत्तम सुख दीजिए। मुझे अच्छा रूप दीजिए, जीत दीजिए, यश दीजिए और मेरे भीतर के काम-क्रोध जैसे शत्रुओं को मिटाइए।",
+   "meaning_en": "O Goddess, give me good fortune and health, give me the highest happiness. Give me a good form, victory and a good name, and destroy my enemies such as anger and greed."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/durga-saptasati-argala-stotram-in-sanskrit/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "दूसरे पाठ में 'देहि देवि परं सुखम्' की जगह 'देहि मे परमं सुखम्' मिलता है।"
+}

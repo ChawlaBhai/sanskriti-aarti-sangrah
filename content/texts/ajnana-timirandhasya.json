@@ -1,0 +1,46 @@
+{
+ "id": "ajnana-timirandhasya",
+ "kind": "shloka",
+ "god": "guru",
+ "also": [],
+ "title": "अज्ञानतिमिरान्धस्य",
+ "title_en": "Ajnana Timirandhasya",
+ "alt": [
+  "guru vandana",
+  "om agyan timirandhasya",
+  "gyananjan shalakaya"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "अज्ञान का अँधेरा दूर करने वाले गुरु को प्रणाम करने का श्लोक।",
+ "about_en": "A verse bowing to the teacher who removes the darkness of ignorance.",
+ "when": "पढ़ाई या सत्संग के आरंभ में",
+ "days": [],
+ "festivals": [
+  "guru-purnima"
+ ],
+ "moment": "study",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अज्ञानतिमिरान्धस्य ज्ञानाञ्जनशलाकया ।",
+    "चक्षुरुन्मीलितं येन तस्मै श्रीगुरवे नमः ॥"
+   ],
+   "meaning": "मैं अज्ञान के अँधेरे में अंधा था। जिन्होंने ज्ञान के काजल की सलाई से मेरी आँखें खोल दीं, उन श्री गुरु को मेरा नमस्कार।",
+   "meaning_en": "I was blind in the darkness of ignorance. I bow to the guru who opened my eyes with the balm of knowledge."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/guru-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/guru-stuti"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

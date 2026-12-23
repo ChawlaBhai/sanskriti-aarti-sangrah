@@ -1,0 +1,44 @@
+{
+ "id": "durga-mantra",
+ "kind": "mantra",
+ "god": "durga",
+ "also": [],
+ "title": "दुर्गा मंत्र",
+ "title_en": "Durga Mantra",
+ "alt": [
+  "om dum durgayai namah",
+  "mata rani mantra"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "माँ दुर्गा का सरल मंत्र, जिसे भक्त मन में साहस रखने के लिए जपते हैं।",
+ "about_en": "A simple mantra of Mother Durga, repeated by devotees to keep courage in the heart.",
+ "when": "नवरात्रि, अष्टमी और रोज़ की पूजा में",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ दुं दुर्गायै नमः ॥"
+   ],
+   "meaning": "'दुं' माँ दुर्गा का बीज अक्षर है। कठिनाई से पार लगाने वाली माँ दुर्गा को मेरा नमस्कार।",
+   "meaning_en": "Dum is the seed sound of Durga. I bow to Mother Durga, who carries us across difficulty."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/durga-mantra"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/durga"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

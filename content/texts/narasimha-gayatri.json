@@ -1,0 +1,47 @@
+{
+ "id": "narasimha-gayatri",
+ "kind": "mantra",
+ "god": "narasimha",
+ "also": [
+  "vishnu"
+ ],
+ "title": "नृसिंह गायत्री मंत्र",
+ "title_en": "Narasimha Gayatri Mantra",
+ "alt": [
+  "vajranakhaya vidmahe",
+  "narsingh gayatri"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "गायत्री छंद में भगवान नृसिंह का ध्यान मंत्र।",
+ "about_en": "A meditation on Lord Narasimha in the Gayatri form.",
+ "when": "नृसिंह जयंती को",
+ "days": [],
+ "festivals": [
+  "narasimha-jayanti"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ वज्रनखाय विद्महे तीक्ष्णदंष्ट्राय धीमहि ।",
+    "तन्नो नृसिंहः प्रचोदयात् ॥"
+   ],
+   "meaning": "हम वज्र जैसे नाखूनों वाले प्रभु को जानें और तीखे दाँतों वाले प्रभु का ध्यान करें। वे नृसिंह भगवान हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know the Lord with nails like thunderbolts and meditate on the one with sharp teeth. May Narasimha guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/narasimha-gayatri-mantra"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/narasimha"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

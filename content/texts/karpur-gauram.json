@@ -1,0 +1,53 @@
+{
+ "id": "karpur-gauram",
+ "kind": "shloka",
+ "god": "shiv",
+ "also": [
+  "parvati"
+ ],
+ "title": "कर्पूरगौरं करुणावतारम्",
+ "title_en": "Karpur Gauram Karunavataram",
+ "alt": [
+  "karpura gauram",
+  "shiv aarti mantra",
+  "karpoor gauram",
+  "कर्पूर गौरम"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "कपूर की आरती के बाद बोला जाने वाला भगवान शिव का प्रिय श्लोक।",
+ "about_en": "A beloved verse to Lord Shiva, said after the camphor aarti.",
+ "when": "आरती के बाद, विशेषकर सोमवार को",
+ "days": [
+  1
+ ],
+ "festivals": [
+  "mahashivratri"
+ ],
+ "moment": "aarti-end",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "कर्पूरगौरं करुणावतारं",
+    "संसारसारं भुजगेन्द्रहारम् ।",
+    "सदावसन्तं हृदयारविन्दे",
+    "भवं भवानीसहितं नमामि ॥"
+   ],
+   "meaning": "जो कपूर जैसे गोरे हैं, दया के अवतार हैं, संसार का सार हैं और सर्पों का हार पहनते हैं, जो हृदय के कमल में सदा बसते हैं, उन भगवान शिव को माता भवानी के साथ मैं नमस्कार करता हूँ।",
+   "meaning_en": "White as camphor, compassion itself, the essence of this world, wearing the king of serpents as a garland, always living in the lotus of the heart: I bow to Shiva together with Mother Bhavani."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/karpur-gauram"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/shiva"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

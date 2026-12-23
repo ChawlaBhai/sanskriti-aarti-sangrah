@@ -1,0 +1,45 @@
+{
+ "id": "sarvabadha-prashamanam",
+ "kind": "shloka",
+ "god": "durga",
+ "also": [],
+ "title": "सर्वबाधाप्रशमनम्",
+ "title_en": "Sarvabadha Prashamanam",
+ "alt": [
+  "badha nivaran devi shloka",
+  "sarva badha prashamanam trailokyasya"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "दुर्गा सप्तशती में देवताओं ने माँ से तीनों लोकों की बाधाएँ शांत करने की यह विनती की थी।",
+ "about_en": "In the Durga Saptashati the gods ask the Mother with these words to calm the troubles of the three worlds.",
+ "when": "नवरात्रि में और कठिन समय में",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "सर्वबाधाप्रशमनं त्रैलोक्यस्याखिलेश्वरि ।",
+    "एवमेव त्वया कार्यमस्मद्वैरिविनाशनम् ॥"
+   ],
+   "meaning": "हे सारे जगत की स्वामिनी! आप तीनों लोकों की सब बाधाओं को शांत कीजिए और इसी तरह बैर रखने वालों का नाश करती रहिए।",
+   "meaning_en": "O ruler of all, calm every trouble in the three worlds, and go on in this way ending what is hostile to us."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/durga-saptasati-chapter-11-narayani-stuthi-in-sanskrit/"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "पहला शब्द 'सर्वबाधा' और 'सर्वाबाधा' दोनों रूपों में मिलता है।"
+}

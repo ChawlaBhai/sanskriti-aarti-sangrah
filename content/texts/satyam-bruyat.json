@@ -1,0 +1,45 @@
+{
+ "id": "satyam-bruyat",
+ "kind": "shloka",
+ "god": "all",
+ "also": [],
+ "title": "सत्यं ब्रूयात् प्रियं ब्रूयात्",
+ "title_en": "Satyam Bruyat Priyam Bruyat",
+ "alt": [
+  "sach bolo",
+  "manusmriti",
+  "speak truth shloka",
+  "सच बोलने का श्लोक"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "सच बोलो और प्यार से बोलो, यह सीख देने वाला श्लोक।",
+ "about_en": "A verse that teaches us to speak the truth, and to speak it kindly.",
+ "when": "बच्चों को सिखाते समय",
+ "days": [],
+ "festivals": [],
+ "moment": "children",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "सत्यं ब्रूयात् प्रियं ब्रूयात् न ब्रूयात् सत्यमप्रियम् ।",
+    "प्रियं च नानृतं ब्रूयात् एष धर्मः सनातनः ॥"
+   ],
+   "meaning": "सच बोलना चाहिए और मीठा बोलना चाहिए। चुभने वाला सच नहीं बोलना चाहिए, और मीठा लगने वाला झूठ भी नहीं बोलना चाहिए। यही सदा का धर्म है।",
+   "meaning_en": "Speak the truth, and speak it pleasantly. Do not speak truth that wounds, and do not speak a pleasant lie. This is the eternal way."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/satyam-bruyat-priyam-bruyat"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/सुभाषितानि"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

@@ -1,0 +1,45 @@
+{
+ "id": "sarve-bhavantu-sukhinah",
+ "kind": "mantra",
+ "god": "all",
+ "also": [],
+ "title": "सर्वे भवन्तु सुखिनः",
+ "title_en": "Sarve Bhavantu Sukhinah",
+ "alt": [
+  "shanti mantra",
+  "sabke sukh ki prarthana",
+  "शांति मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "सबके सुख की यह प्रार्थना किसी एक के लिए नहीं, सारे संसार के लिए है। इसे पूजा और प्रार्थना सभा के अंत में बोलते हैं।",
+ "about_en": "A prayer for the happiness of the whole world, not of one person. It is said at the end of worship and prayer meetings.",
+ "when": "पूजा, सभा या प्रार्थना के अंत में",
+ "days": [],
+ "festivals": [],
+ "moment": "peace",
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः ।",
+    "सर्वे भद्राणि पश्यन्तु मा कश्चिद्दुःखभाग्भवेत् ॥",
+    "ॐ शान्तिः शान्तिः शान्तिः ॥"
+   ],
+   "meaning": "सब सुखी हों, सब निरोग रहें, सब अच्छा ही देखें और किसी को भी दुःख न मिले। ॐ, सब ओर शांति हो।",
+   "meaning_en": "May all be happy, may all be free from illness, may all see what is good, and may no one suffer. Om, peace, peace, peace."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/sarve-bhavantu-sukhinah"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/om-sarve-bhavantu-sukhinaha"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

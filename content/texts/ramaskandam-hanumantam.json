@@ -1,0 +1,49 @@
+{
+ "id": "ramaskandam-hanumantam",
+ "kind": "shloka",
+ "god": "ram",
+ "also": [
+  "hanuman",
+  "kartikeya"
+ ],
+ "title": "रामं स्कन्दं हनूमन्तम् (सोने से पहले)",
+ "title_en": "Ramam Skandam Hanumantam (Before Sleep)",
+ "alt": [
+  "sone se pehle mantra",
+  "sleep shloka",
+  "bure sapne",
+  "सोने का श्लोक",
+  "bad dreams"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "रात को सोने से पहले बोला जाने वाला श्लोक। डर लगने पर बच्चों को भी यही सिखाया जाता है।",
+ "about_en": "Said before sleeping at night. Children who feel afraid are taught it too.",
+ "when": "रात को सोने से पहले",
+ "days": [],
+ "festivals": [],
+ "moment": "sleep",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "रामं स्कन्दं हनूमन्तं वैनतेयं वृकोदरम् ।",
+    "शयने यः स्मरेन्नित्यं दुःस्वप्नस्तस्य नश्यति ॥"
+   ],
+   "meaning": "जो सोते समय रोज़ श्रीराम, कार्तिकेय, हनुमान जी, गरुड़ जी और भीम को याद करता है, उसके बुरे सपने मिट जाते हैं, ऐसा माना जाता है।",
+   "meaning_en": "It is held that bad dreams leave the one who, on lying down each night, remembers Rama, Kartikeya, Hanuman, Garuda and Bhima."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/ramaskandam-hanumantam"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/nitya-parayana-sloka-in-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "'रामं स्कन्दं' और 'रामस्कन्दं' दोनों रूप मिलते हैं।"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "pashyema-sharadah-shatam",
+ "kind": "shloka",
+ "god": "surya",
+ "also": [],
+ "title": "पश्येम शरदः शतम् (सौ वर्ष की प्रार्थना)",
+ "title_en": "Pashyema Sharadah Shatam",
+ "alt": [
+  "birthday mantra",
+  "jeevem sharadah shatam",
+  "shatayu",
+  "जीवेम शरदः शतम्",
+  "जन्मदिन मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "यजुर्वेद की यह प्रार्थना सौ वर्ष तक स्वस्थ और स्वाभिमान से जीने की है। जन्मदिन पर बड़े इसी से आशीर्वाद देते हैं।",
+ "about_en": "A Yajur Veda prayer to live a hundred years in health and dignity. Elders bless people with it on birthdays.",
+ "when": "जन्मदिन पर और सुबह सूर्य के दर्शन करते समय",
+ "days": [],
+ "festivals": [],
+ "moment": "festival",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "तच्चक्षुर्देवहितं पुरस्ताच्छुक्रमुच्चरत् ।",
+    "पश्येम शरदः शतं जीवेम शरदः शतं",
+    "शृणुयाम शरदः शतं प्र ब्रवाम शरदः शतम्",
+    "अदीनाः स्याम शरदः शतं भूयश्च शरदः शतात् ॥"
+   ],
+   "meaning": "सबका भला करने वाले सूर्यदेव सामने उदय हो रहे हैं, वे जगत की आँख हैं। हम सौ वर्ष तक देखें, सौ वर्ष तक जिएँ, सौ वर्ष तक सुनें, सौ वर्ष तक बोलें और सौ वर्ष तक किसी के आगे दीन न बनें। सौ वर्ष के बाद भी ऐसे ही रहें।",
+   "meaning_en": "The bright Sun, eye of the world and friend of the gods, rises before us. May we see for a hundred years, live for a hundred years, hear for a hundred years, speak for a hundred years, and never be helpless for a hundred years, and even beyond a hundred years."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/pashyema-sharadah-shatam"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

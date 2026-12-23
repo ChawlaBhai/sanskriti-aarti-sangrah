@@ -1,0 +1,48 @@
+{
+ "id": "shuklam-brahma-vichara",
+ "kind": "shloka",
+ "god": "saraswati",
+ "also": [],
+ "title": "शुक्लां ब्रह्मविचारसार",
+ "title_en": "Shuklam Brahma Vichara Sara",
+ "alt": [
+  "saraswati vandana doosra shloka",
+  "sharda vandana",
+  "शारदा वंदना"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "सरस्वती वंदना का दूसरा श्लोक, जो माँ से अच्छी बुद्धि माँगता है।",
+ "about_en": "The second verse of the Saraswati prayer, asking the Mother for a good mind.",
+ "when": "पढ़ाई से पहले और बसंत पंचमी को",
+ "days": [],
+ "festivals": [
+  "vasant-panchami"
+ ],
+ "moment": "study",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "शुक्लां ब्रह्मविचारसारपरमामाद्यां जगद्व्यापिनीं",
+    "वीणापुस्तकधारिणीमभयदां जाड्यान्धकारापहाम् ।",
+    "हस्ते स्फाटिकमालिकां च दधतीं पद्मासने संस्थिताम्",
+    "वन्दे तां परमेश्वरीं भगवतीं बुद्धिप्रदां शारदाम् ॥"
+   ],
+   "meaning": "जो उजली हैं, ब्रह्म ज्ञान का सार हैं, सबसे पहली शक्ति हैं और सारे जगत में फैली हैं, जो वीणा और पुस्तक धारण करती हैं, निर्भय करती हैं और अज्ञान का अँधेरा मिटाती हैं, हाथ में स्फटिक की माला लिए कमल पर बैठी हैं, उन बुद्धि देने वाली माँ शारदा को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Mother Sharada: bright, the essence of all thought about the Supreme, the first power who fills the world, holding veena and book, freeing us from fear and the darkness of dullness, a crystal rosary in her hand, seated on a lotus, giver of wisdom."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/saraswati-vandana"
+  },
+  {
+   "name": "स्तोत्र रत्नावली, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zeFv_stotra-ratnavali-gita-press/Stotra%20Ratnavali%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

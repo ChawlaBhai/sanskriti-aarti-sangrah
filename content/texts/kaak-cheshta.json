@@ -1,0 +1,40 @@
+{
+ "id": "kaak-cheshta",
+ "kind": "shloka",
+ "god": "saraswati",
+ "also": [],
+ "title": "काकचेष्टा बकोध्यानम् (विद्यार्थी के पाँच गुण)",
+ "title_en": "Kaak Cheshta Bako Dhyanam",
+ "alt": [
+  "vidyarthi ke panch lakshan",
+  "five qualities of a student",
+  "काक चेष्टा"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "अच्छे विद्यार्थी के पाँच गुण बताने वाला श्लोक, जो दादा-दादी बच्चों को सुनाते आए हैं।",
+ "about_en": "A verse on the five qualities of a good student, passed down from grandparents to children.",
+ "when": "पढ़ाई के समय",
+ "days": [],
+ "festivals": [],
+ "moment": "children",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "काकचेष्टा बकोध्यानं श्वाननिद्रा तथैव च ।",
+    "अल्पाहारी गृहत्यागी विद्यार्थी पञ्चलक्षणम् ॥"
+   ],
+   "meaning": "अच्छे विद्यार्थी के पाँच गुण हैं: कौए जैसी कोशिश, बगुले जैसा ध्यान, कुत्ते जैसी हल्की नींद, कम भोजन और घर के आराम का मोह छोड़ना।",
+   "meaning_en": "A good student has five qualities: the effort of a crow, the focus of a heron, the light sleep of a dog, simple eating, and letting go of the comforts of home."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/kaak-cheshta-vidyarthee-ke-panch-gun"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "स्रोत में 'काक चेष्टा', 'स्वान', 'अल्पहारी' छपा था। वर्तनी सुधारी गई है।"
+}

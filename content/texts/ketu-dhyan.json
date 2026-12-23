@@ -1,0 +1,46 @@
+{
+ "id": "ketu-dhyan",
+ "kind": "shloka",
+ "god": "ketu",
+ "also": [
+  "navgrah"
+ ],
+ "title": "केतु ध्यान श्लोक",
+ "title_en": "Ketu Dhyan Shloka",
+ "alt": [
+  "navagraha stotra",
+  "ketu shloka",
+  "केतु ग्रह प्रार्थना"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "व्यास जी के नवग्रह स्तोत्र का यह श्लोक केतुदेव के रूप का ध्यान कराता है।",
+ "about_en": "This verse from the Navagraha Stotra, attributed to Vyasa, pictures the form of Ketu.",
+ "when": "मंगलवार या शनिवार की शाम",
+ "days": [],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "पलाशपुष्पसङ्काशं तारकाग्रहमस्तकम् ।",
+    "रौद्रं रौद्रात्मकं घोरं तं केतुं प्रणमाम्यहम् ॥"
+   ],
+   "meaning": "जो पलाश के फूल जैसे लाल हैं, तारों और ग्रहों में सबसे आगे माने जाते हैं, जो रौद्र और उग्र रूप वाले हैं, उन केतु को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Ketu, red as the palash flower, foremost among stars and planets, fierce and stern in form."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/navagraha-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/navagraha-stotram"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

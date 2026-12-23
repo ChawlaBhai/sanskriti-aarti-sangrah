@@ -1,0 +1,48 @@
+{
+ "id": "yesham-na-vidya",
+ "kind": "shloka",
+ "god": "saraswati",
+ "also": [],
+ "title": "यस्य न विद्या न तपो न दानम्",
+ "title_en": "Yasya Na Vidya Na Tapo Na Danam",
+ "alt": [
+  "yesham na vidya",
+  "niti shatak",
+  "bhartrihari",
+  "नीति श्लोक"
+ ],
+ "lang": "sa",
+ "author": "भर्तृहरि",
+ "rank": 3,
+ "about": "नीतिशतक का श्लोक, जो विद्या, दान और अच्छे स्वभाव का महत्व बताता है।",
+ "about_en": "A Niti Shataka verse on the worth of learning, giving and good character.",
+ "when": "पढ़ाई के समय",
+ "days": [],
+ "festivals": [],
+ "moment": "children",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "यस्य न विद्या न तपो न दानं",
+    "ज्ञानं न शीलं न गुणो न धर्मः ।",
+    "ते मर्त्यलोके भुवि भारभूता",
+    "मनुष्यरूपेण मृगाश्चरन्ति ॥"
+   ],
+   "meaning": "जिनके पास न विद्या है, न तप, न दान, न ज्ञान, न अच्छा स्वभाव, न गुण और न धर्म, वे इस धरती पर भार हैं और मनुष्य के रूप में घूमते पशु जैसे हैं।",
+   "meaning_en": "Those without learning, effort, giving, knowledge, good character, virtue or dharma are a burden on this earth, moving about like animals in human form."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/yasya-na-vidya-na-tapo-na-danam"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/नीतिशतकम्"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "अधिक प्रचलित पाठ 'येषां न विद्या' है, अर्थ वही है।"
+}

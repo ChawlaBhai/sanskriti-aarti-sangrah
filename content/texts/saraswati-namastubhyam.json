@@ -1,0 +1,47 @@
+{
+ "id": "saraswati-namastubhyam",
+ "kind": "shloka",
+ "god": "saraswati",
+ "also": [],
+ "title": "सरस्वति नमस्तुभ्यम् (पढ़ाई से पहले)",
+ "title_en": "Saraswati Namastubhyam (Before Study)",
+ "alt": [
+  "vidyarambham karishyami",
+  "padhai se pehle",
+  "exam mantra",
+  "विद्यारंभ श्लोक"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "पढ़ाई शुरू करने से पहले बच्चों का श्लोक। अक्षर ज्ञान शुरू करते समय भी यही बोला जाता है।",
+ "about_en": "The verse children say before they begin to study, also used when a child first learns to write.",
+ "when": "पढ़ने बैठने से पहले, रोज़",
+ "days": [],
+ "festivals": [
+  "vasant-panchami"
+ ],
+ "moment": "study",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "सरस्वति नमस्तुभ्यं वरदे कामरूपिणि ।",
+    "विद्यारम्भं करिष्यामि सिद्धिर्भवतु मे सदा ॥"
+   ],
+   "meaning": "हे माँ सरस्वती, आपको नमस्कार। हे वर देने वाली, मैं पढ़ाई शुरू करने जा रहा हूँ। मुझे इसमें सदा सफलता मिले।",
+   "meaning_en": "Mother Saraswati, giver of boons, I bow to you. I am about to begin my studies. May I always do well in them."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/saraswati-namastubhyam"
+  },
+  {
+   "name": "Navbharat Live",
+   "url": "https://navbharatlive.com/religion/10-best-mantras-and-sanskrit-shlokas-for-kids-with-meaning-sns03"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

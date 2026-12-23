@@ -1,0 +1,47 @@
+{
+ "id": "budh-mantra",
+ "kind": "mantra",
+ "god": "budh",
+ "also": [
+  "navgrah"
+ ],
+ "title": "बुध मंत्र",
+ "title_en": "Budh Mantra",
+ "alt": [
+  "budh graha mantra",
+  "budh naam mantra",
+  "बुध ग्रह"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "नवग्रह पूजा में बुधदेव को प्रणाम करने का सरल नाम मंत्र।",
+ "about_en": "A simple name mantra bowing to Budh, the planet Mercury, used in Navagraha worship.",
+ "when": "बुधवार की सुबह",
+ "days": [
+  3
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ बुं बुधाय नमः ॥"
+   ],
+   "meaning": "'बुं' बुधदेव का बीज अक्षर है। बुधदेव को मेरा नमस्कार।",
+   "meaning_en": "Bum is the seed sound of Budh. I bow to Budh, the planet Mercury."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/budh-mantra"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/budh-dev-ji-mantra"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

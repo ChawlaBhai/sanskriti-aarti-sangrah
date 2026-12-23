@@ -1,0 +1,39 @@
+{
+ "id": "hraum-beej-mantra",
+ "kind": "mantra",
+ "god": "shiv",
+ "also": [],
+ "title": "ह्रौं बीज मंत्र",
+ "title_en": "Hraum Beej Mantra",
+ "alt": [
+  "shiv beej"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "एक अक्षर का यह बीज मंत्र भगवान शिव का माना जाता है।",
+ "about_en": "This one-syllable seed mantra is held to belong to Lord Shiva.",
+ "when": "सोमवार को",
+ "days": [
+  1
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ ह्रौं ॥"
+   ],
+   "meaning": "'ह्रौं' में कल्याण करने वाले भगवान शिव का स्मरण है।",
+   "meaning_en": "Hraum calls to mind Lord Shiva, the giver of good."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/hraum-shiva-beej-mantra"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

@@ -1,0 +1,48 @@
+{
+ "id": "ramaya-ramabhadraya",
+ "kind": "shloka",
+ "god": "ram",
+ "also": [
+  "sita"
+ ],
+ "title": "रामाय रामभद्राय",
+ "title_en": "Ramaya Ramabhadraya",
+ "alt": [
+  "ramchandraya vedhase",
+  "raghunathaya nathaya sitayah pataye namah",
+  "राम प्रणाम"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "श्रीराम के प्यारे नामों से उन्हें प्रणाम करने का श्लोक।",
+ "about_en": "A verse bowing to Shri Rama by the dear names people call him.",
+ "when": "सुबह-शाम की पूजा में",
+ "days": [],
+ "festivals": [
+  "ram-navami"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "रामाय रामभद्राय रामचन्द्राय वेधसे ।",
+    "रघुनाथाय नाथाय सीतायाः पतये नमः ॥"
+   ],
+   "meaning": "राम को, रामभद्र को, रामचंद्र को, जगत के रचने वाले को, रघुनाथ को, सबके नाथ को, माता सीता के पति को नमस्कार।",
+   "meaning_en": "I bow to Rama, to Ramabhadra, to Ramachandra, to the maker of all, to Raghunatha, lord of all, the husband of Sita."
+  }
+ ],
+ "sources": [
+  {
+   "name": "स्तोत्र रत्नावली, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zeFv_stotra-ratnavali-gita-press/Stotra%20Ratnavali%20-%20Gita%20Press_djvu.txt"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

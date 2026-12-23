@@ -1,0 +1,50 @@
+{
+  "id": "gita-2-38",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "सुखदुःखे समे कृत्वा",
+  "title_en": "Sukha Duhkhe Same Kritva",
+  "alt": [
+    "gita 2.38",
+    "geeta 2 38",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 2,
+  "about": "श्रीमद्भगवद्गीता के दूसरे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 38 of chapter 2 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ ।",
+        "ततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि ॥"
+      ],
+      "meaning": "सुख-दुख, लाभ-हानि और जीत-हार को बराबर मानकर अपने कर्तव्य के लिए युद्ध में लग जाओ। इस तरह तुम्हें पाप नहीं लगेगा।",
+      "meaning_en": "Hold pleasure and pain, gain and loss, victory and defeat as equal, and then take up the battle that is your duty. You will incur no sin in this way."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "2.38"
+}

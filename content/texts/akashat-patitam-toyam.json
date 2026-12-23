@@ -1,0 +1,45 @@
+{
+ "id": "akashat-patitam-toyam",
+ "kind": "shloka",
+ "god": "vishnu",
+ "also": [
+  "krishna"
+ ],
+ "title": "आकाशात् पतितं तोयम्",
+ "title_en": "Akashat Patitam Toyam",
+ "alt": [
+  "sarva deva namaskar",
+  "keshavam prati gacchati"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "यह श्लोक बताता है कि किसी भी देवता को किया प्रणाम एक ही भगवान तक पहुँचता है।",
+ "about_en": "This verse says that a bow to any god reaches the one God.",
+ "when": "पूजा के अंत में प्रणाम करते हुए",
+ "days": [],
+ "festivals": [],
+ "moment": "aarti-end",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "आकाशात्पतितं तोयं यथा गच्छति सागरम् ।",
+    "सर्वदेवनमस्कारः केशवं प्रतिगच्छति ॥"
+   ],
+   "meaning": "जैसे आकाश से गिरा हुआ सारा पानी समुद्र में ही पहुँचता है, वैसे ही सब देवताओं को किया गया नमस्कार भगवान केशव तक पहुँचता है।",
+   "meaning_en": "As all water that falls from the sky reaches the sea, so a bow to any god reaches Lord Keshava."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/mantra-pushpam-in-hindi/"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

@@ -1,0 +1,48 @@
+{
+ "id": "namastulasi-kalyani",
+ "kind": "shloka",
+ "god": "tulsi",
+ "also": [
+  "vishnu"
+ ],
+ "title": "नमस्तुलसि कल्याणि",
+ "title_en": "Namastulasi Kalyani",
+ "alt": [
+  "tulsi namaskar",
+  "tulsi stuti",
+  "तुलसी नमस्कार"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "शाम को तुलसी के आगे दीपक रखकर प्रणाम करने का श्लोक।",
+ "about_en": "A verse for bowing to Tulsi after placing a lamp before her in the evening.",
+ "when": "शाम को तुलसी के पास दीपक रखते समय",
+ "days": [],
+ "festivals": [
+  "tulsi-vivah"
+ ],
+ "moment": "evening",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "नमस्तुलसि कल्याणि नमो विष्णुप्रिये शुभे ।",
+    "नमो मोक्षप्रदे देवि नमः सम्पत्प्रदायिके ॥"
+   ],
+   "meaning": "हे कल्याण करने वाली तुलसी माता, आपको नमस्कार। हे विष्णु भगवान की प्रिया, हे शुभ माता, आपको नमस्कार। मोक्ष देने वाली और संपत्ति देने वाली देवी, आपको नमस्कार।",
+   "meaning_en": "Kind Mother Tulsi, I bow to you. Beloved of Vishnu, bringer of good, I bow to you. Goddess praised as the giver of freedom and plenty, I bow to you."
+  }
+ ],
+ "sources": [
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/nitya-parayana-sloka-in-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

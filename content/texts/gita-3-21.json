@@ -1,0 +1,50 @@
+{
+  "id": "gita-3-21",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "यद्यदाचरति श्रेष्ठः",
+  "title_en": "Yad Yad Acharati Shreshthah",
+  "alt": [
+    "gita 3.21",
+    "geeta 3 21",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 2,
+  "about": "श्रीमद्भगवद्गीता के तीसरे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 21 of chapter 3 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः ।",
+        "स यत्प्रमाणं कुरुते लोकस्तदनुवर्तते ॥"
+      ],
+      "meaning": "श्रेष्ठ व्यक्ति जैसा आचरण करता है, दूसरे लोग भी वैसा ही करते हैं। वह जो उदाहरण रखता है, संसार उसी पर चलता है।",
+      "meaning_en": "Whatever a great person does, others do as well. The world follows the example that person sets."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "3.21"
+}

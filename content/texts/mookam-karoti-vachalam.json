@@ -1,0 +1,47 @@
+{
+ "id": "mookam-karoti-vachalam",
+ "kind": "shloka",
+ "god": "krishna",
+ "also": [
+  "vishnu"
+ ],
+ "title": "मूकं करोति वाचालम्",
+ "title_en": "Mookam Karoti Vachalam",
+ "alt": [
+  "mukam karoti",
+  "pangum langhayate girim",
+  "gita dhyan",
+  "मूकम करोति"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "भगवान की कृपा की महिमा बताने वाला श्लोक, जो गीता पाठ से पहले भी बोला जाता है।",
+ "about_en": "A verse on the power of God's grace, also said before reading the Gita.",
+ "when": "सुबह की प्रार्थना और गीता पाठ के आरंभ में",
+ "days": [],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "मूकं करोति वाचालं पङ्गुं लङ्घयते गिरिम् ।",
+    "यत्कृपा तमहं वन्दे परमानन्दमाधवम् ॥"
+   ],
+   "meaning": "जिनकी कृपा गूँगे को बोलने वाला बना देती है और लँगड़े को पर्वत पार करा देती है, उन परम आनंद स्वरूप माधव को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Madhava, supreme joy, whose grace makes the silent speak and lets the lame cross mountains."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/slokas-for-kids-in-sanskrit/"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/nitya-karma-puja-prakash-gita-press-gorakhpur_202012/Nitya%20Karma%20Puja%20Prakash%20-%20Gita%20Press%20Gorakhpur_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

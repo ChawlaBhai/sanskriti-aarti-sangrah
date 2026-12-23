@@ -1,0 +1,144 @@
+{
+ "id": "surya-namaskar-mantra",
+ "kind": "mantra",
+ "god": "surya",
+ "also": [],
+ "title": "सूर्य नमस्कार के बारह मंत्र",
+ "title_en": "Twelve Surya Namaskar Mantras",
+ "alt": [
+  "surya ke 12 naam",
+  "dwadash surya naam",
+  "om mitraya namah"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "सूर्य नमस्कार के हर बार एक नाम लेकर सूर्यदेव को प्रणाम किया जाता है। ये वही बारह नाम हैं।",
+ "about_en": "In Surya Namaskar, each round is offered with one name of the Sun. These are the twelve names.",
+ "when": "सुबह सूर्योदय के समय",
+ "days": [
+  0
+ ],
+ "festivals": [],
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ मित्राय नमः ॥"
+   ],
+   "meaning": "सबके मित्र सूर्यदेव को नमस्कार।",
+   "meaning_en": "I bow to the Sun, friend of all.",
+   "n": 1
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ रवये नमः ॥"
+   ],
+   "meaning": "प्रकाश से गूँजने वाले रवि को नमस्कार।",
+   "meaning_en": "I bow to Ravi, resounding with light.",
+   "n": 2
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ सूर्याय नमः ॥"
+   ],
+   "meaning": "सबको काम में लगाने वाले सूर्य को नमस्कार।",
+   "meaning_en": "I bow to Surya, who sets everyone to work.",
+   "n": 3
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ भानवे नमः ॥"
+   ],
+   "meaning": "उजाला करने वाले भानु को नमस्कार।",
+   "meaning_en": "I bow to Bhanu, who shines.",
+   "n": 4
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ खगाय नमः ॥"
+   ],
+   "meaning": "आकाश में चलने वाले खग को नमस्कार।",
+   "meaning_en": "I bow to Khaga, who moves across the sky.",
+   "n": 5
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ पूष्णे नमः ॥"
+   ],
+   "meaning": "सबका पालन करने वाले पूषा को नमस्कार।",
+   "meaning_en": "I bow to Pushan, who nourishes all.",
+   "n": 6
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ हिरण्यगर्भाय नमः ॥"
+   ],
+   "meaning": "सोने जैसे तेज वाले, जिनसे सृष्टि निकली, उन हिरण्यगर्भ को नमस्कार।",
+   "meaning_en": "I bow to Hiranyagarbha, the golden source of creation.",
+   "n": 7
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ मरीचये नमः ॥"
+   ],
+   "meaning": "किरणों वाले मरीचि को नमस्कार।",
+   "meaning_en": "I bow to Marichi, lord of rays.",
+   "n": 8
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ आदित्याय नमः ॥"
+   ],
+   "meaning": "माता अदिति के पुत्र आदित्य को नमस्कार।",
+   "meaning_en": "I bow to Aditya, son of Mother Aditi.",
+   "n": 9
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ सवित्रे नमः ॥"
+   ],
+   "meaning": "जगत को जन्म और प्रेरणा देने वाले सविता को नमस्कार।",
+   "meaning_en": "I bow to Savitri, who gives life and inspires.",
+   "n": 10
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ अर्काय नमः ॥"
+   ],
+   "meaning": "पूजा के योग्य, तेजस्वी अर्क को नमस्कार।",
+   "meaning_en": "I bow to Arka, radiant and worthy of worship.",
+   "n": 11
+  },
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ भास्कराय नमः ॥"
+   ],
+   "meaning": "चारों ओर प्रकाश फैलाने वाले भास्कर को नमस्कार।",
+   "meaning_en": "I bow to Bhaskara, who spreads light everywhere.",
+   "n": 12
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/surya-namaskar-mantra"
+  },
+  {
+   "name": "Hindi Wikipedia",
+   "url": "https://hi.wikipedia.org/wiki/सूर्य_नमस्कार"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

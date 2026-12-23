@@ -1,0 +1,47 @@
+{
+ "id": "chandra-mantra",
+ "kind": "mantra",
+ "god": "chandra",
+ "also": [
+  "navgrah"
+ ],
+ "title": "चंद्र मंत्र",
+ "title_en": "Chandra Mantra",
+ "alt": [
+  "chandra graha mantra",
+  "chandra naam mantra",
+  "चंद्र ग्रह"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "नवग्रह पूजा में चंद्रदेव को प्रणाम करने का सरल नाम मंत्र।",
+ "about_en": "A simple name mantra bowing to the Moon, used in Navagraha worship.",
+ "when": "सोमवार को और पूर्णिमा की शाम",
+ "days": [
+  1
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ सों सोमाय नमः ॥"
+   ],
+   "meaning": "'सों' सोम यानी चंद्रदेव का बीज अक्षर है। चंद्रदेव को मेरा नमस्कार।",
+   "meaning_en": "Som is the seed sound of the Moon. I bow to the Moon."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/chandra-mantra"
+  },
+  {
+   "name": "AstroSage",
+   "url": "https://astrosage.com/mantra/navgrah-mantra.asp"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

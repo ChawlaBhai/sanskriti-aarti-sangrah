@@ -1,0 +1,45 @@
+{
+ "id": "rahu-mantra",
+ "kind": "mantra",
+ "god": "rahu",
+ "also": [
+  "navgrah"
+ ],
+ "title": "राहु मंत्र",
+ "title_en": "Rahu Mantra",
+ "alt": [
+  "rahu graha mantra",
+  "rahu naam mantra",
+  "राहु ग्रह"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "नवग्रह पूजा में राहुदेव को प्रणाम करने का सरल नाम मंत्र।",
+ "about_en": "A simple name mantra bowing to Rahu, used in Navagraha worship.",
+ "when": "शनिवार की शाम",
+ "days": [],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ रां राहवे नमः ॥"
+   ],
+   "meaning": "'रां' राहुदेव का बीज अक्षर है। राहुदेव को मेरा नमस्कार।",
+   "meaning_en": "Ram is the seed sound of Rahu here. I bow to Rahu."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/rahu-mantra"
+  },
+  {
+   "name": "AstroSage",
+   "url": "https://astrosage.com/mantra/navgrah-mantra.asp"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

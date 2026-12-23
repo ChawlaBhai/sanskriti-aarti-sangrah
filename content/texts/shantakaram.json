@@ -1,0 +1,51 @@
+{
+ "id": "shantakaram",
+ "kind": "shloka",
+ "god": "vishnu",
+ "also": [
+  "lakshmi"
+ ],
+ "title": "शान्ताकारं भुजगशयनम्",
+ "title_en": "Shantakaram Bhujagashayanam",
+ "alt": [
+  "vishnu dhyan",
+  "shantakaram bhujagshayanam",
+  "विष्णु वंदना",
+  "vishnu stuti"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "शेषनाग पर विराजे भगवान विष्णु का ध्यान कराने वाला सबसे प्रिय श्लोक।",
+ "about_en": "The best-loved verse for picturing Lord Vishnu resting on the serpent Shesha.",
+ "when": "विष्णु पूजा में, गुरुवार और एकादशी को",
+ "days": [
+  4
+ ],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "शान्ताकारं भुजगशयनं पद्मनाभं सुरेशं",
+    "विश्वाधारं गगनसदृशं मेघवर्णं शुभाङ्गम् ।",
+    "लक्ष्मीकान्तं कमलनयनं योगिभिर्ध्यानगम्यं",
+    "वन्दे विष्णुं भवभयहरं सर्वलोकैकनाथम् ॥"
+   ],
+   "meaning": "जिनका रूप शांत है, जो शेषनाग पर विराजते हैं, जिनकी नाभि से कमल निकला है, जो देवताओं के स्वामी और विश्व का आधार हैं, आकाश जैसे व्यापक, बादल जैसे रंग वाले और सुंदर अंगों वाले हैं, लक्ष्मी जी के पति, कमल जैसे नेत्रों वाले, योगियों को ध्यान में मिलने वाले, संसार का भय हरने वाले और सब लोकों के स्वामी भगवान विष्णु को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Vishnu, peaceful in form, resting on the serpent, a lotus rising from his navel, lord of the gods, support of the universe, vast as the sky, dark as a cloud, of beautiful limbs, husband of Lakshmi, lotus-eyed, reached by yogis in meditation, remover of the fear of worldly life, the one lord of all the worlds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/shantakaram-bhujagashayanam"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/vishnu"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

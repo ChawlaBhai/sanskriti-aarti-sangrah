@@ -1,0 +1,46 @@
+{
+ "id": "shri-ram-jai-ram",
+ "kind": "mantra",
+ "god": "ram",
+ "also": [
+  "hanuman"
+ ],
+ "title": "श्री राम जय राम जय जय राम",
+ "title_en": "Shri Ram Jai Ram Jai Jai Ram",
+ "alt": [
+  "tarak mantra",
+  "trayodashakshar mantra",
+  "तारक मंत्र",
+  "राम धुन"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "तेरह अक्षरों का यह राम नाम मंत्र महाराष्ट्र में समर्थ रामदास जी की परंपरा से घर-घर पहुँचा। इसे धुन की तरह भी गाया जाता है।",
+ "about_en": "This thirteen-syllable mantra of Rama's name spread through the tradition of Samarth Ramdas in Maharashtra. It is also sung as a tune.",
+ "when": "किसी भी समय, बैठकर, चलते हुए या काम करते हुए",
+ "days": [],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "श्री राम जय राम जय जय राम ॥"
+   ],
+   "meaning": "श्रीराम की जय हो, राम की जय हो, बार-बार राम की जय हो।",
+   "meaning_en": "Glory to Shri Rama, glory to Rama, again and again glory to Rama."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/shri-rama-jaya-rama-taraka-mantra"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/rama"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

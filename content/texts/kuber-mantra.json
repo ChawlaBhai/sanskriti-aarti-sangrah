@@ -1,0 +1,47 @@
+{
+ "id": "kuber-mantra",
+ "kind": "mantra",
+ "god": "kuber",
+ "also": [],
+ "title": "कुबेर मंत्र",
+ "title_en": "Kuber Mantra",
+ "alt": [
+  "yakshaya kuberaya",
+  "dhanteras mantra",
+  "vaishravanaya"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "धन के रखवाले माने जाने वाले कुबेर जी का मंत्र, जो धनतेरस और दिवाली की पूजा में बोला जाता है।",
+ "about_en": "The mantra of Kubera, honoured as the keeper of wealth, said in the Dhanteras and Diwali pujas.",
+ "when": "धनतेरस और दिवाली की पूजा में",
+ "days": [],
+ "festivals": [
+  "dhanteras",
+  "diwali"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ यक्षाय कुबेराय वैश्रवणाय धनधान्याधिपतये",
+    "धनधान्यसमृद्धिं मे देहि दापय स्वाहा ॥"
+   ],
+   "meaning": "यक्षों के राजा, विश्रवा के पुत्र, धन और अन्न के स्वामी कुबेर जी को प्रणाम। आप मुझे धन और अन्न की भरपूरी दें और दिलाएँ।",
+   "meaning_en": "Salutations to Kubera, king of the yakshas, son of Vishrava, lord of wealth and grain. Please give, and help me receive, plenty of wealth and grain."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/kubera-mantra"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/kubera"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

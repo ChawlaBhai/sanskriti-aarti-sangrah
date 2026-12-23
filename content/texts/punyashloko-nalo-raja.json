@@ -1,0 +1,40 @@
+{
+ "id": "punyashloko-nalo-raja",
+ "kind": "shloka",
+ "god": "all",
+ "also": [],
+ "title": "पुण्यश्लोको नलो राजा",
+ "title_en": "Punyashloko Nalo Raja",
+ "alt": [
+  "pratah smaran",
+  "morning remembrance",
+  "प्रातः स्मरण"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "सुबह अच्छे और पवित्र चरित्र वाले लोगों को याद करने का श्लोक, ताकि दिन में उनके जैसे काम हों।",
+ "about_en": "A morning verse to remember people of pure and noble life, so that our day may follow their example.",
+ "when": "सुबह उठकर",
+ "days": [],
+ "festivals": [],
+ "moment": "waking",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "पुण्यश्लोको नलो राजा पुण्यश्लोको जनार्दनः ।",
+    "पुण्यश्लोका च वैदेही पुण्यश्लोको युधिष्ठिरः ॥"
+   ],
+   "meaning": "राजा नल का नाम पवित्र है, भगवान जनार्दन का नाम पवित्र है, माता सीता का नाम पवित्र है और राजा युधिष्ठिर का नाम पवित्र है।",
+   "meaning_en": "Holy is the name of King Nala, holy the name of Lord Janardana, holy the name of Sita, and holy the name of Yudhishthira."
+  }
+ ],
+ "sources": [
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "कुछ पुस्तकों में युधिष्ठिर का नाम जनार्दन से पहले आता है।"
+}

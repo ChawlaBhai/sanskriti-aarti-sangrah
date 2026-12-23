@@ -1,0 +1,46 @@
+{
+ "id": "ya-devi-shakti-rupena",
+ "kind": "shloka",
+ "god": "durga",
+ "also": [],
+ "title": "या देवी सर्वभूतेषु शक्तिरूपेण",
+ "title_en": "Ya Devi Sarvabhuteshu Shakti Rupena",
+ "alt": [
+  "ya devi sarva bhuteshu",
+  "namastasyai",
+  "देवी सूक्त"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "दुर्गा सप्तशती के पाँचवें अध्याय का श्लोक, जिसमें देवताओं ने माँ को हर प्राणी में शक्ति के रूप में देखा।",
+ "about_en": "From the fifth chapter of the Durga Saptashati, where the gods see the Mother as strength in every being.",
+ "when": "नवरात्रि और देवी पूजा में",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "या देवी सर्वभूतेषु शक्तिरूपेण संस्थिता ।",
+    "नमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः ॥"
+   ],
+   "meaning": "जो देवी सब प्राणियों में शक्ति के रूप में बसी हैं, उन्हें नमस्कार, उन्हें नमस्कार, उन्हें बार-बार नमस्कार।",
+   "meaning_en": "To the Goddess who dwells in all beings as strength, I bow, I bow, I bow again and again."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/ya-devi-sarvabhuteshu-shakti-rupena"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

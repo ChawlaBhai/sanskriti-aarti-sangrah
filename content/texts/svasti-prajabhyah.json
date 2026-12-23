@@ -1,0 +1,42 @@
+{
+ "id": "svasti-prajabhyah",
+ "kind": "shloka",
+ "god": "all",
+ "also": [],
+ "title": "स्वस्ति प्रजाभ्यः",
+ "title_en": "Svasti Prajabhyah",
+ "alt": [
+  "mangal shloka",
+  "lokah samastah sukhino bhavantu",
+  "विश्व मंगल"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "प्रजा और सारे संसार के भले की प्रार्थना।",
+ "about_en": "A prayer for the good of the people and of the whole world.",
+ "when": "पूजा, कथा या सभा के अंत में",
+ "days": [],
+ "festivals": [],
+ "moment": "peace",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "स्वस्ति प्रजाभ्यः परिपालयन्तां",
+    "न्याय्येन मार्गेण महीं महीशाः ।",
+    "गोब्राह्मणेभ्यः शुभमस्तु नित्यं",
+    "लोकाः समस्ताः सुखिनो भवन्तु ॥"
+   ],
+   "meaning": "प्रजा का कल्याण हो, राजा न्याय के रास्ते से धरती का पालन करें, गौओं और ब्राह्मणों का सदा भला हो और सब लोग सुखी हों।",
+   "meaning_en": "May the people be well, may rulers guard the earth by the path of justice, may cows and brahmins always be safe, and may all the worlds be happy."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/svasti-prajabhyah-paripalayantam"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

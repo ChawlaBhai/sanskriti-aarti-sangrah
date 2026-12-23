@@ -1,0 +1,40 @@
+{
+ "id": "radha-gayatri",
+ "kind": "mantra",
+ "god": "radha",
+ "also": [
+  "krishna"
+ ],
+ "title": "राधा गायत्री मंत्र",
+ "title_en": "Radha Gayatri Mantra",
+ "alt": [
+  "vrishabhanujayai vidmahe"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "गायत्री छंद में श्री राधा रानी का ध्यान मंत्र।",
+ "about_en": "A meditation on Shri Radha in the Gayatri form.",
+ "when": "राधाष्टमी और रोज़ की पूजा में",
+ "days": [],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ वृषभानुजायै विद्महे कृष्णप्रियायै धीमहि ।",
+    "तन्नो राधा प्रचोदयात् ॥"
+   ],
+   "meaning": "हम वृषभानु जी की पुत्री को जानें और श्रीकृष्ण की प्रिया का ध्यान करें। वे राधा रानी हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know the daughter of Vrishabhanu and meditate on Krishna's beloved. May Radha guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Patrika",
+   "url": "https://www.patrika.com/dharma-karma/24-gayatri-mantra-in-hindi-3570577"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

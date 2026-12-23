@@ -1,0 +1,47 @@
+{
+ "id": "agajanana-padmarkam",
+ "kind": "shloka",
+ "god": "ganesh",
+ "also": [
+  "parvati"
+ ],
+ "title": "अगजानन पद्मार्कम्",
+ "title_en": "Agajanana Padmarkam",
+ "alt": [
+  "ganesh vandana",
+  "agajanana padmarkam gajananam aharnisham"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "सुंदर शब्दों वाला गणेश श्लोक, जो पूजा और संगीत के आरंभ में गाया जाता है।",
+ "about_en": "A Ganesha verse of beautiful wordplay, sung at the start of worship and music.",
+ "when": "पूजा, संगीत या किसी कार्यक्रम के आरंभ में",
+ "days": [
+  3
+ ],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अगजानन पद्मार्कं गजाननमहर्निशम् ।",
+    "अनेकदन्तं भक्तानामेकदन्तमुपास्महे ॥"
+   ],
+   "meaning": "जैसे सूर्य कमल को खिलाता है वैसे ही जो माँ पार्वती के मुख कमल को खिलाते हैं, जिनका मुख हाथी का है और जो भक्तों को अनेक वर देते हैं, उन एक दाँत वाले गणेश जी की हम दिन-रात उपासना करते हैं।",
+   "meaning_en": "Day and night we worship the single-tusked, elephant-faced Lord, who makes Mother Parvati's lotus face bloom as the sun opens a lotus, and who grants many gifts to his devotees."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/vakratunda-mahakaya"
+  },
+  {
+   "name": "स्तोत्र रत्नावली, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zeFv_stotra-ratnavali-gita-press/Stotra%20Ratnavali%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

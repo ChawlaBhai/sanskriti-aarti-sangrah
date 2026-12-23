@@ -1,0 +1,51 @@
+{
+ "id": "peepal-pranam",
+ "kind": "shloka",
+ "god": "vishnu",
+ "also": [
+  "brahma",
+  "shiv"
+ ],
+ "title": "मूलतो ब्रह्मरूपाय (पीपल प्रणाम)",
+ "title_en": "Mulato Brahmarupaya (Peepal Pranam)",
+ "alt": [
+  "peepal mantra",
+  "ashwattha",
+  "peepal ko jal",
+  "पीपल पूजा",
+  "अश्वत्थ"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "पीपल के पेड़ में तीनों देवों का वास माना जाता है। यह श्लोक उसे प्रणाम करते हुए बोला जाता है।",
+ "about_en": "The three great gods are believed to live in the peepal tree. This verse is said while bowing to it.",
+ "when": "पीपल को जल चढ़ाते या परिक्रमा करते समय, शनिवार को",
+ "days": [
+  6
+ ],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "मूलतो ब्रह्मरूपाय मध्यतो विष्णुरूपिणे ।",
+    "अग्रतः शिवरूपाय वृक्षराजाय ते नमः ॥"
+   ],
+   "meaning": "जिनकी जड़ में ब्रह्मा जी, बीच में विष्णु भगवान और ऊपर शिव जी हैं, उन वृक्षों के राजा पीपल को नमस्कार।",
+   "meaning_en": "I bow to the king of trees, who is Brahma at the root, Vishnu in the middle and Shiva at the top."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/nitya-parayana-sloka-in-hindi/"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

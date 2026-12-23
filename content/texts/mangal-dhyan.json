@@ -1,0 +1,48 @@
+{
+ "id": "mangal-dhyan",
+ "kind": "shloka",
+ "god": "mangal",
+ "also": [
+  "navgrah"
+ ],
+ "title": "मंगल ध्यान श्लोक",
+ "title_en": "Mangal Dhyan Shloka",
+ "alt": [
+  "navagraha stotra",
+  "mangal shloka",
+  "मंगल ग्रह प्रार्थना"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "व्यास जी के नवग्रह स्तोत्र का यह श्लोक मंगलदेव के रूप का ध्यान कराता है।",
+ "about_en": "This verse from the Navagraha Stotra, attributed to Vyasa, pictures the form of Mangal, the planet Mars.",
+ "when": "मंगलवार की सुबह",
+ "days": [
+  2
+ ],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "धरणीगर्भसम्भूतं विद्युत्कान्तिसमप्रभम् ।",
+    "कुमारं शक्तिहस्तं तं मङ्गलं प्रणमाम्यहम् ॥"
+   ],
+   "meaning": "जो धरती माता के गर्भ से प्रकट हुए, जिनकी चमक बिजली जैसी है, जो कुमार हैं और हाथ में शक्ति धारण करते हैं, उन मंगलदेव को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Mangal, born of Mother Earth, bright as lightning, ever young, with a spear in his hand."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/navagraha-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/navagraha-stotram"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

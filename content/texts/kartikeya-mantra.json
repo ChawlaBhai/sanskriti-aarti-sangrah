@@ -1,0 +1,44 @@
+{
+ "id": "kartikeya-mantra",
+ "kind": "mantra",
+ "god": "kartikeya",
+ "also": [],
+ "title": "कार्तिकेय मंत्र",
+ "title_en": "Kartikeya Mantra",
+ "alt": [
+  "om saravanabhava",
+  "murugan mantra",
+  "subrahmanya mantra",
+  "षडक्षर मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "शिव-पार्वती के पुत्र भगवान कार्तिकेय का छह अक्षरों वाला मंत्र, जो दक्षिण भारत में घर-घर जपा जाता है।",
+ "about_en": "The six-syllable mantra of Lord Kartikeya, son of Shiva and Parvati, repeated in homes all over South India.",
+ "when": "मंगलवार और षष्ठी को",
+ "days": [],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ शरवणभव ॥"
+   ],
+   "meaning": "शरवण यानी सरकंडों के वन में प्रकट हुए भगवान कार्तिकेय का मैं स्मरण करता हूँ।",
+   "meaning_en": "I remember Lord Kartikeya, who appeared in Sharavana, the grove of reeds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/om-saravanabhava-mantra"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/kartikeya"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

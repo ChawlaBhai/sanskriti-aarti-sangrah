@@ -1,0 +1,44 @@
+{
+ "id": "apadam-apahartaram",
+ "kind": "shloka",
+ "god": "ram",
+ "also": [],
+ "title": "आपदामपहर्तारम्",
+ "title_en": "Apadam Apahartaram",
+ "alt": [
+  "sankat nivaran ram shloka",
+  "apadamapahartaram dataram",
+  "आपदा निवारण"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "कठिन समय में श्रीराम को याद करने का श्लोक।",
+ "about_en": "A verse for remembering Shri Rama in difficult times.",
+ "when": "कठिन समय में और रोज़ की राम पूजा में",
+ "days": [],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "आपदामपहर्तारं दातारं सर्वसम्पदाम् ।",
+    "लोकाभिरामं श्रीरामं भूयो भूयो नमाम्यहम् ॥"
+   ],
+   "meaning": "जो विपत्तियों को हरने वाले, सब संपदा देने वाले और सब लोगों को प्यारे लगने वाले हैं, उन श्रीराम को मैं बार-बार प्रणाम करता हूँ।",
+   "meaning_en": "Again and again I bow to Shri Rama, who takes away troubles, gives every good thing and delights all people."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/apadamapahartaram"
+  },
+  {
+   "name": "स्तोत्र रत्नावली, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zeFv_stotra-ratnavali-gita-press/Stotra%20Ratnavali%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

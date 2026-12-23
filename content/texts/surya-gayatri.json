@@ -1,0 +1,47 @@
+{
+ "id": "surya-gayatri",
+ "kind": "mantra",
+ "god": "surya",
+ "also": [
+  "navgrah"
+ ],
+ "title": "सूर्य गायत्री मंत्र",
+ "title_en": "Surya Gayatri Mantra",
+ "alt": [
+  "surya graha gayatri",
+  "सूर्य ग्रह गायत्री"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "गायत्री छंद में सूर्यदेव का ध्यान मंत्र।",
+ "about_en": "A meditation on the Sun in the Gayatri form.",
+ "when": "रविवार को, सुबह सूर्योदय के समय",
+ "days": [
+  0
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ भास्कराय विद्महे दिवाकराय धीमहि ।",
+    "तन्नः सूर्यः प्रचोदयात् ॥"
+   ],
+   "meaning": "हम प्रकाश देने वाले भास्कर को जानें और दिन को लाने वाले दिवाकर का ध्यान करें। वे सूर्यदेव हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know the light-giver and meditate on the maker of day. May the Sun guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/surya-gayatri-mantra"
+  },
+  {
+   "name": "Patrika",
+   "url": "https://www.patrika.com/dharma-karma/24-gayatri-mantra-in-hindi-3570577"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

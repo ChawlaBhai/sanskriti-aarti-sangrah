@@ -1,0 +1,47 @@
+{
+ "id": "chandra-beej-mantra",
+ "kind": "mantra",
+ "god": "chandra",
+ "also": [
+  "navgrah"
+ ],
+ "title": "चंद्र बीज मंत्र",
+ "title_en": "Chandra Beej Mantra",
+ "alt": [
+  "chandra beej",
+  "chandra tantrik mantra",
+  "चंद्र ग्रह जप"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "नवग्रह जप में चंद्रदेव के लिए बोला जाने वाला बीज मंत्र। परंपरा में इसे ग्रह शांति की पूजा में जपते हैं।",
+ "about_en": "The seed mantra for the Moon in Navagraha recitation, by tradition repeated in worship for the peace of the planets.",
+ "when": "सोमवार को और पूर्णिमा की शाम",
+ "days": [
+  1
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ श्रां श्रीं श्रौं सः चन्द्राय नमः ॥"
+   ],
+   "meaning": "'श्रां श्रीं श्रौं सः' चंद्रदेव के बीज अक्षर हैं, जिनका अलग से शब्द-अर्थ नहीं होता। चंद्रदेव को मेरा नमस्कार।",
+   "meaning_en": "The opening syllables are the seed sounds of the Moon and carry no separate word meaning. I bow to the Moon."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/navagraha-beeja-mantras-in-sanskrit/"
+  },
+  {
+   "name": "AstroSage",
+   "url": "https://astrosage.com/mantra/navgrah-mantra.asp"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "कुछ पुस्तकों में 'चन्द्राय' की जगह 'चन्द्रमसे' मिलता है। अर्थ एक ही है।"
+}

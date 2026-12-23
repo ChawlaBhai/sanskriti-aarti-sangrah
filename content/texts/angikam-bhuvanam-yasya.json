@@ -1,0 +1,41 @@
+{
+ "id": "angikam-bhuvanam-yasya",
+ "kind": "shloka",
+ "god": "shiv",
+ "also": [],
+ "title": "आङ्गिकं भुवनं यस्य",
+ "title_en": "Angikam Bhuvanam Yasya",
+ "alt": [
+  "natraj shloka",
+  "dance prayer",
+  "bharatanatyam shloka",
+  "नटराज वंदना"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "नटराज शिव का श्लोक, जिसे शास्त्रीय नृत्य शुरू करने से पहले बोला जाता है।",
+ "about_en": "A verse to Shiva as Nataraja, said before classical dance begins.",
+ "when": "नृत्य या शिव पूजा के आरंभ में",
+ "days": [],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "आङ्गिकं भुवनं यस्य वाचिकं सर्ववाङ्मयम् ।",
+    "आहार्यं चन्द्रतारादि तं नुमः सात्त्विकं शिवम् ॥"
+   ],
+   "meaning": "यह सारा जगत जिनका शरीर है, सारी वाणी जिनके बोल हैं, चाँद और तारे जिनके आभूषण हैं, उन सात्विक भगवान शिव को हम नमन करते हैं।",
+   "meaning_en": "The whole world is his body, all speech is his word, the moon and stars are his ornaments. We bow to that pure Lord Shiva."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/angikam-bhuvanam-yasya"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

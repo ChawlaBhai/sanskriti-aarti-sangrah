@@ -1,0 +1,46 @@
+{
+ "id": "saraswati-mahabhage",
+ "kind": "shloka",
+ "god": "saraswati",
+ "also": [],
+ "title": "सरस्वति महाभागे",
+ "title_en": "Saraswati Mahabhage",
+ "alt": [
+  "vidyam dehi namostute",
+  "saraswati pushpanjali",
+  "विद्या प्रार्थना"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "माँ सरस्वती से विद्या माँगने का सरल श्लोक।",
+ "about_en": "A simple verse asking Mother Saraswati for learning.",
+ "when": "पढ़ाई से पहले और बसंत पंचमी को",
+ "days": [],
+ "festivals": [
+  "vasant-panchami"
+ ],
+ "moment": "study",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "सरस्वति महाभागे विद्ये कमललोचने ।",
+    "विश्वरूपे विशालाक्षि विद्यां देहि नमोऽस्तु ते ॥"
+   ],
+   "meaning": "हे बड़े भाग्य वाली, हे विद्या की देवी, कमल जैसे नेत्रों वाली, सारे विश्व के रूप वाली, बड़ी आँखों वाली माँ सरस्वती! मुझे विद्या दीजिए, आपको नमस्कार।",
+   "meaning_en": "Great and blessed Saraswati, goddess of learning, lotus-eyed, whose form is the whole world, large-eyed Mother, give me knowledge. I bow to you."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/saraswati-mahabhage"
+  },
+  {
+   "name": "स्तोत्र रत्नावली, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zeFv_stotra-ratnavali-gita-press/Stotra%20Ratnavali%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "स्तोत्र रत्नावली में 'विश्वरूपे' की जगह 'विद्यारूपे' पाठ है।"
+}

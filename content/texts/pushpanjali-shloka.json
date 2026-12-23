@@ -1,0 +1,41 @@
+{
+ "id": "pushpanjali-shloka",
+ "kind": "shloka",
+ "god": "all",
+ "also": [],
+ "title": "पुष्पांजलि श्लोक (नानासुगन्धिपुष्पाणि)",
+ "title_en": "Pushpanjali Shloka",
+ "alt": [
+  "phool chadhane ka mantra",
+  "pushpanjali mantra",
+  "nana sugandhi pushpani",
+  "फूल चढ़ाने का श्लोक"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "आरती के बाद सब लोग हाथों में फूल लेकर यह श्लोक बोलते हैं और भगवान को चढ़ाते हैं।",
+ "about_en": "After aarti everyone holds flowers, says this verse and offers them to God.",
+ "when": "आरती के बाद हाथों में फूल लेकर",
+ "days": [],
+ "festivals": [],
+ "moment": "aarti-end",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "नानासुगन्धिपुष्पाणि यथाकालोद्भवानि च ।",
+    "पुष्पाञ्जलिर्मया दत्तो गृहाण परमेश्वर ॥"
+   ],
+   "meaning": "हे परमेश्वर! इस मौसम में खिले तरह-तरह के सुगंधित फूलों की यह अंजलि मैंने आपको दी है, इसे स्वीकार कीजिए।",
+   "meaning_en": "O Lord, these fragrant flowers of the season I offer to you in my joined hands. Please accept them."
+  }
+ ],
+ "sources": [
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

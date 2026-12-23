@@ -1,0 +1,41 @@
+{
+ "id": "rahu-gayatri",
+ "kind": "mantra",
+ "god": "rahu",
+ "also": [
+  "navgrah"
+ ],
+ "title": "राहु गायत्री मंत्र",
+ "title_en": "Rahu Gayatri Mantra",
+ "alt": [
+  "rahu graha gayatri",
+  "राहु ग्रह गायत्री"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "गायत्री छंद में राहुदेव का ध्यान मंत्र।",
+ "about_en": "A meditation on Rahu in the Gayatri form.",
+ "when": "शनिवार की शाम",
+ "days": [],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ नाकध्वजाय विद्महे पद्महस्ताय धीमहि ।",
+    "तन्नो राहुः प्रचोदयात् ॥"
+   ],
+   "meaning": "हम आकाश के चिह्न वाली ध्वजा वाले को जानें और हाथ में कमल लिए देव का ध्यान करें। वे राहुदेव हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know the one with the sky banner and meditate on him who holds a lotus. May Rahu guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/rahu-gayatri-mantra"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

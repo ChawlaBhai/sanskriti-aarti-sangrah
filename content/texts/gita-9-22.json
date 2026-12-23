@@ -1,0 +1,50 @@
+{
+  "id": "gita-9-22",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "अनन्याश्चिन्तयन्तो माम्",
+  "title_en": "Ananyash Chintayanto Mam",
+  "alt": [
+    "gita 9.22",
+    "geeta 9 22",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 1,
+  "about": "श्रीमद्भगवद्गीता के नौवें अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 22 of chapter 9 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते ।",
+        "तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम् ॥"
+      ],
+      "meaning": "जो लोग किसी और का नहीं, केवल मेरा ध्यान करते हुए मुझे भजते हैं, उन सदा जुड़े भक्तों की ज़रूरतों को मैं स्वयं पूरा करता हूँ और जो उनके पास है उसकी रक्षा करता हूँ।",
+      "meaning_en": "To those who think of me alone and worship me, who are always united with me, I myself bring what they lack and protect what they have."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "9.22"
+}

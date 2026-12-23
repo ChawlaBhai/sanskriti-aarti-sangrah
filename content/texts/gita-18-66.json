@@ -1,0 +1,50 @@
+{
+  "id": "gita-18-66",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "सर्वधर्मान्परित्यज्य",
+  "title_en": "Sarva Dharman Parityajya",
+  "alt": [
+    "gita 18.66",
+    "geeta 18 66",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 1,
+  "about": "श्रीमद्भगवद्गीता के अठारहवें अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 66 of chapter 18 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज ।",
+        "अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः ॥"
+      ],
+      "meaning": "सब धर्मों का सहारा छोड़कर एक मेरी शरण में आ जाओ। मैं तुम्हें सब पापों से मुक्त कर दूँगा, शोक मत करो।",
+      "meaning_en": "Let go of every other support and come to me alone for refuge. I will free you from all sins; do not grieve."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "18.66: अहं त्वा is kept; many reciters say अहं त्वां.",
+  "moment": "peace",
+  "ref": "18.66"
+}

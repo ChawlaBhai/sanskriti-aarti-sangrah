@@ -1,0 +1,50 @@
+{
+  "id": "gita-3-8",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "नियतं कुरु कर्म त्वम्",
+  "title_en": "Niyatam Kuru Karma Tvam",
+  "alt": [
+    "gita 3.8",
+    "geeta 3 8",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 2,
+  "about": "श्रीमद्भगवद्गीता के तीसरे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 8 of chapter 3 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः ।",
+        "शरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः ॥"
+      ],
+      "meaning": "अपना नियत कर्म करो, क्योंकि कुछ न करने से कर्म करना अच्छा है। बिना कर्म के तो शरीर का निर्वाह भी नहीं हो सकता।",
+      "meaning_en": "Do the work that is yours to do, for action is better than inaction. Without action you could not even keep your body going."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "3.8"
+}

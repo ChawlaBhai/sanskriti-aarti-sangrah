@@ -1,0 +1,48 @@
+{
+ "id": "narasimha-mantra",
+ "kind": "mantra",
+ "god": "narasimha",
+ "also": [
+  "vishnu"
+ ],
+ "title": "नृसिंह मंत्र",
+ "title_en": "Narasimha Mantra",
+ "alt": [
+  "ugram veeram maha vishnum",
+  "narsingh mantra",
+  "नरसिंह मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "भक्त प्रह्लाद की रक्षा के लिए प्रकट हुए भगवान नृसिंह का प्रसिद्ध मंत्र।",
+ "about_en": "The well-known mantra of Lord Narasimha, who appeared to protect his devotee Prahlada.",
+ "when": "नृसिंह जयंती को और भय के समय",
+ "days": [],
+ "festivals": [
+  "narasimha-jayanti"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "उग्रं वीरं महाविष्णुं ज्वलन्तं सर्वतोमुखम् ।",
+    "नृसिंहं भीषणं भद्रं मृत्युमृत्युं नमाम्यहम् ॥"
+   ],
+   "meaning": "जो उग्र हैं, वीर हैं, स्वयं महाविष्णु हैं, जिनका तेज चारों ओर जल रहा है और मुख हर दिशा में है, जो दुष्टों के लिए भयानक और भक्तों के लिए मंगलमय हैं, जो मृत्यु की भी मृत्यु हैं, उन भगवान नृसिंह को मैं नमस्कार करता हूँ।",
+   "meaning_en": "I bow to Lord Narasimha: fierce and heroic, Vishnu himself, blazing and facing every side, terrible to the wicked and kind to devotees, the death of death itself."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/ugram-viram-maha-vishnum"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/narasimha"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

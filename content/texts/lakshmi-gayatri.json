@@ -1,0 +1,47 @@
+{
+ "id": "lakshmi-gayatri",
+ "kind": "mantra",
+ "god": "lakshmi",
+ "also": [],
+ "title": "लक्ष्मी गायत्री मंत्र",
+ "title_en": "Lakshmi Gayatri Mantra",
+ "alt": [
+  "mahalakshmyai cha vidmahe",
+  "laxmi gayatri"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "गायत्री छंद में माँ लक्ष्मी का ध्यान मंत्र।",
+ "about_en": "A meditation on Mother Lakshmi in the Gayatri form.",
+ "when": "शुक्रवार और दिवाली की पूजा में",
+ "days": [
+  5
+ ],
+ "festivals": [
+  "diwali"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ महालक्ष्म्यै च विद्महे विष्णुपत्न्यै च धीमहि ।",
+    "तन्नो लक्ष्मीः प्रचोदयात् ॥"
+   ],
+   "meaning": "हम महालक्ष्मी को जानें और भगवान विष्णु की पत्नी का ध्यान करें। वे माँ लक्ष्मी हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know Mahalakshmi and meditate on the consort of Vishnu. May Lakshmi guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/lakshmi-gayatri-mantra"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/lakshmi"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

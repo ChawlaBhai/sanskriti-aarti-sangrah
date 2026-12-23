@@ -1,0 +1,40 @@
+{
+ "id": "mata-gurutara-bhumeh",
+ "kind": "shloka",
+ "god": "all",
+ "also": [],
+ "title": "माता गुरुतरा भूमेः",
+ "title_en": "Mata Gurutara Bhumeh",
+ "alt": [
+  "yaksha prashna",
+  "yudhishthir yaksha",
+  "माता-पिता श्लोक"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "महाभारत में यक्ष के प्रश्न पर युधिष्ठिर का उत्तर।",
+ "about_en": "Yudhishthira's answer to the Yaksha's question in the Mahabharata.",
+ "when": "बच्चों को सिखाते समय",
+ "days": [],
+ "festivals": [],
+ "moment": "children",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "माता गुरुतरा भूमेः खात् पितोच्चतरस्तथा ।",
+    "मनः शीघ्रतरं वातात् चिन्ता बहुतरी तृणात् ॥"
+   ],
+   "meaning": "माँ धरती से भी भारी यानी बड़ी हैं। पिता आकाश से भी ऊँचे हैं। मन हवा से भी तेज़ है और चिंताएँ घास के तिनकों से भी अधिक हैं।",
+   "meaning_en": "A mother is weightier than the earth. A father is higher than the sky. The mind is swifter than the wind, and worries are more than blades of grass."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/mata-gurutara-bhumeh"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

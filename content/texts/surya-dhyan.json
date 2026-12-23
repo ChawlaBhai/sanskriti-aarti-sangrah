@@ -1,0 +1,48 @@
+{
+ "id": "surya-dhyan",
+ "kind": "shloka",
+ "god": "surya",
+ "also": [
+  "navgrah"
+ ],
+ "title": "सूर्य ध्यान श्लोक",
+ "title_en": "Surya Dhyan Shloka",
+ "alt": [
+  "navagraha stotra",
+  "surya shloka",
+  "सूर्य ग्रह प्रार्थना"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "व्यास जी के नवग्रह स्तोत्र का यह श्लोक सूर्यदेव के रूप का ध्यान कराता है।",
+ "about_en": "This verse from the Navagraha Stotra, attributed to Vyasa, pictures the form of the Sun.",
+ "when": "रविवार को, सुबह सूर्योदय के समय",
+ "days": [
+  0
+ ],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "जपाकुसुमसङ्काशं काश्यपेयं महाद्युतिम् ।",
+    "तमोऽरिं सर्वपापघ्नं प्रणतोऽस्मि दिवाकरम् ॥"
+   ],
+   "meaning": "जो जपा यानी गुड़हल के फूल जैसे लाल हैं, कश्यप जी के पुत्र हैं, जिनका तेज बहुत बड़ा है, जो अँधेरे के शत्रु और सब पापों को हरने वाले हैं, उन सूर्यदेव को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to the Sun, red as the hibiscus flower, son of Kashyapa, of great brightness, foe of darkness and remover of all sins."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/navagraha-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/navagraha-stotram"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

@@ -1,0 +1,42 @@
+{
+ "id": "garuda-gayatri",
+ "kind": "mantra",
+ "god": "vishnu",
+ "also": [],
+ "title": "गरुड़ गायत्री मंत्र",
+ "title_en": "Garuda Gayatri Mantra",
+ "alt": [
+  "suvarnapakshaya dhimahi"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "भगवान विष्णु के वाहन गरुड़ जी का ध्यान मंत्र।",
+ "about_en": "A meditation on Garuda, who carries Lord Vishnu.",
+ "when": "विष्णु पूजा में",
+ "days": [],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ तत्पुरुषाय विद्महे सुवर्णपक्षाय धीमहि ।",
+    "तन्नो गरुडः प्रचोदयात् ॥"
+   ],
+   "meaning": "हम उस परम पुरुष को जानें और सोने जैसे पंखों वाले का ध्यान करें। वे गरुड़ जी हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know the Supreme Being and meditate on the golden-winged one. May Garuda guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/garuda-gayatri-mantra"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/mantra-pushpam-in-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

@@ -1,0 +1,41 @@
+{
+ "id": "adityasya-namaskaram",
+ "kind": "shloka",
+ "god": "surya",
+ "also": [],
+ "title": "आदित्यस्य नमस्कारम्",
+ "title_en": "Adityasya Namaskaram",
+ "alt": [
+  "surya namaskar phal",
+  "surya shloka"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "रोज़ सूर्यदेव को प्रणाम करने की महिमा बताने वाला श्लोक।",
+ "about_en": "A verse in praise of bowing to the Sun every day.",
+ "when": "सूर्य को प्रणाम करने या सूर्य नमस्कार के बाद",
+ "days": [
+  0
+ ],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "आदित्यस्य नमस्कारं ये कुर्वन्ति दिने दिने ।",
+    "जन्मान्तरसहस्रेषु दारिद्र्यं नोपजायते ॥"
+   ],
+   "meaning": "शास्त्र कहते हैं कि जो लोग रोज़ सूर्यदेव को नमस्कार करते हैं, उन्हें हज़ारों जन्मों तक दरिद्रता नहीं आती।",
+   "meaning_en": "The scriptures say that those who bow to the Sun day after day do not meet poverty through thousands of births."
+  }
+ ],
+ "sources": [
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/nitya-karma-puja-prakash-gita-press-gorakhpur_202012/Nitya%20Karma%20Puja%20Prakash%20-%20Gita%20Press%20Gorakhpur_djvu.txt"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "सूर्य नमस्कार की पुस्तकों में दूसरा चरण अलग मिलता है: 'आयुः प्रज्ञा बलं वीर्यं तेजस्तेषां च जायते'।"
+}

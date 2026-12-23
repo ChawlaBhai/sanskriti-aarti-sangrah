@@ -1,0 +1,45 @@
+{
+ "id": "namo-devyai-mahadevyai",
+ "kind": "shloka",
+ "god": "durga",
+ "also": [],
+ "title": "नमो देव्यै महादेव्यै",
+ "title_en": "Namo Devyai Mahadevyai",
+ "alt": [
+  "devi suktam pehla shloka",
+  "shivayai satatam namah"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "दुर्गा सप्तशती में देवताओं की प्रसिद्ध स्तुति का पहला श्लोक।",
+ "about_en": "The opening verse of the gods' famous hymn in the Durga Saptashati.",
+ "when": "नवरात्रि और देवी पूजा में",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "नमो देव्यै महादेव्यै शिवायै सततं नमः ।",
+    "नमः प्रकृत्यै भद्रायै नियताः प्रणताः स्म ताम् ॥"
+   ],
+   "meaning": "देवी को नमस्कार, महादेवी को नमस्कार, कल्याण करने वाली माँ को सदा नमस्कार। प्रकृति और भद्रा रूप वाली माँ को नमस्कार। हम सब मन लगाकर उन्हें प्रणाम करते हैं।",
+   "meaning_en": "I bow to the Goddess, to the great Goddess, always to the kind one. I bow to her who is Nature and all that is gentle. With steady hearts we bow to her."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/namo-devyai-mahadevyai"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/durga-saptasati-chapter-5-devi-duta-samvadam-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

@@ -1,0 +1,47 @@
+{
+ "id": "budh-beej-mantra",
+ "kind": "mantra",
+ "god": "budh",
+ "also": [
+  "navgrah"
+ ],
+ "title": "बुध बीज मंत्र",
+ "title_en": "Budh Beej Mantra",
+ "alt": [
+  "budh beej",
+  "budh tantrik mantra",
+  "बुध ग्रह जप"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "नवग्रह जप में बुधदेव के लिए बोला जाने वाला बीज मंत्र। परंपरा में इसे ग्रह शांति की पूजा में जपते हैं।",
+ "about_en": "The seed mantra for Budh, the planet Mercury in Navagraha recitation, by tradition repeated in worship for the peace of the planets.",
+ "when": "बुधवार की सुबह",
+ "days": [
+  3
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ ब्रां ब्रीं ब्रौं सः बुधाय नमः ॥"
+   ],
+   "meaning": "'ब्रां ब्रीं ब्रौं सः' बुधदेव के बीज अक्षर हैं, जिनका अलग से शब्द-अर्थ नहीं होता। बुधदेव को मेरा नमस्कार।",
+   "meaning_en": "The opening syllables are the seed sounds of Budh, the planet Mercury and carry no separate word meaning. I bow to Budh, the planet Mercury."
+  }
+ ],
+ "sources": [
+  {
+   "name": "AstroSage",
+   "url": "https://astrosage.com/mantra/navgrah-mantra.asp"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/navagraha-beeja-mantras-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

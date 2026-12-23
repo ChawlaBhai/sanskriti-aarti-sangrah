@@ -1,0 +1,47 @@
+{
+ "id": "shukra-mantra",
+ "kind": "mantra",
+ "god": "shukra",
+ "also": [
+  "navgrah"
+ ],
+ "title": "शुक्र मंत्र",
+ "title_en": "Shukra Mantra",
+ "alt": [
+  "shukra graha mantra",
+  "shukra naam mantra",
+  "शुक्र ग्रह"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "नवग्रह पूजा में शुक्रदेव को प्रणाम करने का सरल नाम मंत्र।",
+ "about_en": "A simple name mantra bowing to Shukra, the planet Venus, used in Navagraha worship.",
+ "when": "शुक्रवार की सुबह",
+ "days": [
+  5
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ शुं शुक्राय नमः ॥"
+   ],
+   "meaning": "'शुं' शुक्रदेव का बीज अक्षर है। शुक्रदेव को मेरा नमस्कार।",
+   "meaning_en": "Shum is the seed sound of Shukra. I bow to Shukra, the planet Venus."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/shukra-mantra"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shukra-beej"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

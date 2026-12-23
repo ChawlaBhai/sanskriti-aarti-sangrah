@@ -1,0 +1,46 @@
+{
+ "id": "aparadha-sahasrani",
+ "kind": "shloka",
+ "god": "all",
+ "also": [
+  "vishnu"
+ ],
+ "title": "अपराधसहस्राणि",
+ "title_en": "Aparadha Sahasrani",
+ "alt": [
+  "kshama prarthana",
+  "daso yam iti mam matva",
+  "क्षमा प्रार्थना"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "दिन भर की भूलों के लिए भगवान से क्षमा माँगने का श्लोक।",
+ "about_en": "A verse asking God's forgiveness for the mistakes of the whole day.",
+ "when": "पूजा के अंत में और रात को सोने से पहले",
+ "days": [],
+ "festivals": [],
+ "moment": "forgiveness",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अपराधसहस्राणि क्रियन्तेऽहर्निशं मया ।",
+    "दासोऽयमिति मां मत्वा क्षमस्व परमेश्वर ॥"
+   ],
+   "meaning": "हे परमेश्वर! मुझसे दिन-रात हज़ारों अपराध होते रहते हैं। मुझे अपना दास मानकर क्षमा कर दीजिए।",
+   "meaning_en": "O Lord, day and night I commit thousands of faults. Think of me as your servant, and forgive me."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/aparadha-sahasrani"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/nitya-parayana-sloka-in-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

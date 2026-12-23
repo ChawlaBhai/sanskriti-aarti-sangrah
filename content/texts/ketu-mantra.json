@@ -1,0 +1,45 @@
+{
+ "id": "ketu-mantra",
+ "kind": "mantra",
+ "god": "ketu",
+ "also": [
+  "navgrah"
+ ],
+ "title": "केतु मंत्र",
+ "title_en": "Ketu Mantra",
+ "alt": [
+  "ketu graha mantra",
+  "ketu naam mantra",
+  "केतु ग्रह"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "नवग्रह पूजा में केतुदेव को प्रणाम करने का सरल नाम मंत्र।",
+ "about_en": "A simple name mantra bowing to Ketu, used in Navagraha worship.",
+ "when": "मंगलवार या शनिवार की शाम",
+ "days": [],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ कें केतवे नमः ॥"
+   ],
+   "meaning": "'कें' केतुदेव का बीज अक्षर है। केतुदेव को मेरा नमस्कार।",
+   "meaning_en": "Kem is the seed sound of Ketu. I bow to Ketu."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/ketu-mantra"
+  },
+  {
+   "name": "AstroSage",
+   "url": "https://astrosage.com/mantra/navgrah-mantra.asp"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

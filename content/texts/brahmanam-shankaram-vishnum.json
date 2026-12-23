@@ -1,0 +1,43 @@
+{
+ "id": "brahmanam-shankaram-vishnum",
+ "kind": "shloka",
+ "god": "shiv",
+ "also": [
+  "vishnu",
+  "brahma"
+ ],
+ "title": "ब्रह्माणं शङ्करं विष्णुम् (बुरा सपना आने पर)",
+ "title_en": "Brahmanam Shankaram Vishnum (After a Bad Dream)",
+ "alt": [
+  "bura sapna",
+  "bad dream shloka",
+  "दुःस्वप्न श्लोक"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "बुरा सपना आने पर मन को शांत करने के लिए बोला जाने वाला श्लोक।",
+ "about_en": "Said to calm the mind after a bad dream.",
+ "when": "बुरा सपना आने पर या सोने से पहले",
+ "days": [],
+ "festivals": [],
+ "moment": "sleep",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "ब्रह्माणं शङ्करं विष्णुं यमं रामं दनुं बलिम् ।",
+    "सप्तैतान् संस्मरेन्नित्यं दुःस्वप्नस्तस्य नश्यति ॥"
+   ],
+   "meaning": "जो ब्रह्मा जी, शंकर जी, विष्णु भगवान, यमराज, श्रीराम, दनु और राजा बलि, इन सात को रोज़ याद करता है, उसके बुरे सपने मिट जाते हैं, ऐसा माना जाता है।",
+   "meaning_en": "It is held that bad dreams leave the one who daily remembers these seven: Brahma, Shiva, Vishnu, Yama, Rama, Danu and Bali."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/nitya-parayana-sloka-in-hindi/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "स्रोत के 'दुःस्वप्नं तस्य' को व्याकरण के अनुसार 'दुःस्वप्नस्तस्य' किया गया।"
+}

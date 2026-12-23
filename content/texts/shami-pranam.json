@@ -1,0 +1,44 @@
+{
+ "id": "shami-pranam",
+ "kind": "shloka",
+ "god": "ram",
+ "also": [
+  "durga"
+ ],
+ "title": "शमी प्रणाम श्लोक (दशहरा)",
+ "title_en": "Shami Pranam Shloka (Dussehra)",
+ "alt": [
+  "dussehra shami puja",
+  "khejri",
+  "शमी पूजन"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "दशहरे पर शमी वृक्ष की पूजा में बोला जाने वाला श्लोक।",
+ "about_en": "Said in the worship of the shami tree on Dussehra.",
+ "when": "दशहरे पर शमी के पेड़ के पास",
+ "days": [],
+ "festivals": [
+  "dussehra"
+ ],
+ "moment": "festival",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "शमी शमयते पापं शमी शत्रुविनाशिनी ।",
+    "अर्जुनस्य धनुर्धारी रामस्य प्रियदर्शिनी ॥"
+   ],
+   "meaning": "शमी पाप को शांत करती है और शत्रुओं का नाश करती है। इसी ने अर्जुन का धनुष सँभाल कर रखा था और यह श्रीराम को प्यारी है।",
+   "meaning_en": "The shami calms sin and ends enemies. It kept Arjuna's bow safe, and it is dear to the sight of Rama."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/nitya-parayana-sloka-in-hindi/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "स्रोत की छपाई की भूल 'शतृ' को 'शत्रु' किया गया।"
+}

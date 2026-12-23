@@ -1,0 +1,40 @@
+{
+ "id": "akalamrityu-haranam",
+ "kind": "shloka",
+ "god": "vishnu",
+ "also": [],
+ "title": "अकालमृत्युहरणम् (चरणामृत श्लोक)",
+ "title_en": "Akalamrityu Haranam (Charanamrit Shloka)",
+ "alt": [
+  "charnamrit mantra",
+  "charanamrit lene ka mantra",
+  "चरणामृत मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "भगवान का चरणामृत लेते हुए यह श्लोक बोला जाता है।",
+ "about_en": "Said while receiving charanamrit, the holy water from the Lord's feet.",
+ "when": "पूजा के बाद चरणामृत लेते समय",
+ "days": [],
+ "festivals": [],
+ "moment": "aarti-end",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अकालमृत्युहरणं सर्वव्याधिविनाशनम् ।",
+    "विष्णुपादोदकं पीत्वा पुनर्जन्म न विद्यते ॥"
+   ],
+   "meaning": "शास्त्र कहते हैं कि भगवान विष्णु का चरणामृत असमय की मृत्यु और रोगों को हरने वाला है और इसे श्रद्धा से पीने वाला फिर जन्म के बंधन में नहीं पड़ता।",
+   "meaning_en": "The scriptures praise the water from Vishnu's feet as keeping away untimely death and illness, and say that one who drinks it with faith is not bound to birth again."
+  }
+ ],
+ "sources": [
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

@@ -1,0 +1,42 @@
+{
+ "id": "sharire-jarjari-bhute",
+ "kind": "shloka",
+ "god": "vishnu",
+ "also": [
+  "ganga"
+ ],
+ "title": "शरीरे जर्जरीभूते",
+ "title_en": "Sharire Jarjari Bhute",
+ "alt": [
+  "vaidyo narayano harih",
+  "aushadham jahnavi toyam",
+  "वैद्यो नारायणो हरिः"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "जब शरीर कमज़ोर हो जाए तब भगवान को अपना वैद्य मानने का भाव इस श्लोक में है।",
+ "about_en": "When the body grows weak, this verse holds the Lord himself as one's physician.",
+ "when": "बीमारी या बुढ़ापे में, गंगाजल लेते समय",
+ "days": [],
+ "festivals": [],
+ "moment": "health",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "शरीरे जर्जरीभूते व्याधिग्रस्ते कलेबरे ।",
+    "औषधं जाह्नवीतोयं वैद्यो नारायणो हरिः ॥"
+   ],
+   "meaning": "जब शरीर बूढ़ा और रोगी हो जाए, तब गंगाजल ही औषधि है और नारायण श्री हरि ही वैद्य हैं।",
+   "meaning_en": "When the body has grown worn and ill, Ganga water is the medicine and Narayana, Hari himself, is the doctor."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/nitya-parayana-sloka-in-hindi/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

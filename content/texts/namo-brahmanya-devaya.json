@@ -1,0 +1,49 @@
+{
+ "id": "namo-brahmanya-devaya",
+ "kind": "shloka",
+ "god": "krishna",
+ "also": [
+  "gau",
+  "vishnu"
+ ],
+ "title": "नमो ब्रह्मण्यदेवाय",
+ "title_en": "Namo Brahmanya Devaya",
+ "alt": [
+  "go brahmana hitaya cha",
+  "jagaddhitaya krishnaya",
+  "गौ प्रार्थना"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "सारे जगत का भला करने वाले गोविन्द को प्रणाम करने का श्लोक।",
+ "about_en": "A verse bowing to Govinda, who works for the good of the whole world.",
+ "when": "सुबह की पूजा में और गौ माता को प्रणाम करते हुए",
+ "days": [],
+ "festivals": [
+  "gopashtami"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "नमो ब्रह्मण्यदेवाय गोब्राह्मणहिताय च ।",
+    "जगद्धिताय कृष्णाय गोविन्दाय नमो नमः ॥"
+   ],
+   "meaning": "ज्ञानियों के देव, गौओं और ब्राह्मणों का हित करने वाले और सारे जगत का भला करने वाले श्रीकृष्ण को, गोविन्द को बार-बार नमस्कार।",
+   "meaning_en": "I bow again and again to Krishna, to Govinda, the god of the learned, friend of cows and brahmins, who works for the good of the whole world."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/namo-brahmanya-devaya"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/gomatha-prarthana-in-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

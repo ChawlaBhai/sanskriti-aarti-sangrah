@@ -1,0 +1,41 @@
+{
+ "id": "dhanvantari-gayatri",
+ "kind": "mantra",
+ "god": "vishnu",
+ "also": [],
+ "title": "धन्वंतरि गायत्री मंत्र",
+ "title_en": "Dhanvantari Gayatri Mantra",
+ "alt": [
+  "sudhahastaya dhimahi"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "गायत्री छंद में भगवान धन्वंतरि का ध्यान मंत्र।",
+ "about_en": "A meditation on Lord Dhanvantari in the Gayatri form.",
+ "when": "धनतेरस की पूजा में",
+ "days": [],
+ "festivals": [
+  "dhanteras"
+ ],
+ "jaap": 108,
+ "moment": "health",
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ वासुदेवाय विद्महे सुधाहस्ताय धीमहि",
+    "तन्नो धन्वन्तरिः प्रचोदयात् ॥"
+   ],
+   "meaning": "हम भगवान वासुदेव को जानें और हाथ में अमृत लिए प्रभु का ध्यान करें। वे धन्वंतरि भगवान हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know Vasudeva and meditate on the Lord who holds nectar in his hand. May Dhanvantari guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/sri-dhanvantari-mantra-in-sanskrit/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

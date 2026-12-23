@@ -1,0 +1,43 @@
+{
+ "id": "vamshi-vibhushita-karat",
+ "kind": "shloka",
+ "god": "krishna",
+ "also": [],
+ "title": "वंशीविभूषितकरात्",
+ "title_en": "Vamshi Vibhushita Karat",
+ "alt": [
+  "krishnat param kimapi tattvam aham na jane",
+  "banshi shloka"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "बाँसुरी वाले श्रीकृष्ण के प्रेम में लिखा गया श्लोक, जो मधुसूदन सरस्वती का माना जाता है।",
+ "about_en": "A verse of love for flute-playing Krishna, attributed to Madhusudana Saraswati.",
+ "when": "कृष्ण पूजा में",
+ "days": [],
+ "festivals": [
+  "janmashtami"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "वंशीविभूषितकरान्नवनीरदाभात्",
+    "पीताम्बरादरुणबिम्बफलाधरोष्ठात् ।",
+    "पूर्णेन्दुसुन्दरमुखादरविन्दनेत्रात्",
+    "कृष्णात्परं किमपि तत्त्वमहं न जाने ॥"
+   ],
+   "meaning": "जिनके हाथ में बाँसुरी शोभा देती है, जो नए बादल जैसे साँवले हैं, पीले वस्त्र पहनते हैं, जिनके होंठ लाल बिंब फल जैसे हैं, मुख पूर्णिमा के चाँद जैसा और नेत्र कमल जैसे हैं, उन श्रीकृष्ण से बढ़कर कोई सत्य मैं नहीं जानता।",
+   "meaning_en": "The flute adorns his hand, he is dark as a fresh cloud and robed in yellow, his lips red as the bimba fruit, his face lovely as the full moon, his eyes like the lotus. Beyond Krishna I know no other truth."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/vamshi-vibhushita-karat"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

@@ -1,0 +1,48 @@
+{
+ "id": "lokabhiramam",
+ "kind": "shloka",
+ "god": "ram",
+ "also": [],
+ "title": "लोकाभिरामं रणरङ्गधीरम्",
+ "title_en": "Lokabhiramam Ranarangadhiram",
+ "alt": [
+  "ram raksha shloka",
+  "shri ramchandram sharanam prapadye",
+  "राम वंदना"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "राम रक्षा स्तोत्र का प्रसिद्ध श्लोक, जिसमें श्रीराम की शरण ली जाती है।",
+ "about_en": "A famous verse of the Ram Raksha Stotra, taking shelter in Shri Rama.",
+ "when": "राम पूजा और रामनवमी को",
+ "days": [],
+ "festivals": [
+  "ram-navami"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "लोकाभिरामं रणरङ्गधीरं",
+    "राजीवनेत्रं रघुवंशनाथम् ।",
+    "कारुण्यरूपं करुणाकरं तं",
+    "श्रीरामचन्द्रं शरणं प्रपद्ये ॥"
+   ],
+   "meaning": "जो सब लोगों को प्यारे लगते हैं, युद्ध में धीर हैं, कमल जैसे नेत्रों वाले, रघुवंश के स्वामी, दया की मूर्ति और करुणा के भंडार हैं, उन श्री रामचंद्र जी की मैं शरण लेता हूँ।",
+   "meaning_en": "Delight of all people, steady in battle, lotus-eyed, lord of the Raghu line, kindness itself and giver of mercy: in that Shri Ramachandra I take refuge."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/lokabhiramam"
+  },
+  {
+   "name": "स्तोत्र रत्नावली, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zeFv_stotra-ratnavali-gita-press/Stotra%20Ratnavali%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

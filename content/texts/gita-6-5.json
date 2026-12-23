@@ -1,0 +1,50 @@
+{
+  "id": "gita-6-5",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "उद्धरेदात्मनात्मानम्",
+  "title_en": "Uddhared Atmanatmanam",
+  "alt": [
+    "gita 6.5",
+    "geeta 6 5",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 2,
+  "about": "श्रीमद्भगवद्गीता के छठे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 5 of chapter 6 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "उद्धरेदात्मनाऽऽत्मानं नात्मानमवसादयेत् ।",
+        "आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः ॥"
+      ],
+      "meaning": "मनुष्य को चाहिए कि वह अपने आप को स्वयं ऊपर उठाए, अपने को गिराए नहीं। मनुष्य आप ही अपना मित्र है और आप ही अपना शत्रु।",
+      "meaning_en": "Lift yourself up by your own self, and do not let yourself sink. You alone are your own friend, and you alone your own enemy."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "6.5"
+}

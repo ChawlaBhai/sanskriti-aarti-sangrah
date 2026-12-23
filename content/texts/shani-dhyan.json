@@ -1,0 +1,48 @@
+{
+ "id": "shani-dhyan",
+ "kind": "shloka",
+ "god": "shani",
+ "also": [
+  "navgrah"
+ ],
+ "title": "शनि ध्यान श्लोक",
+ "title_en": "Shani Dhyan Shloka",
+ "alt": [
+  "navagraha stotra",
+  "shani shloka",
+  "शनि ग्रह प्रार्थना"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "व्यास जी के नवग्रह स्तोत्र का यह श्लोक शनिदेव के रूप का ध्यान कराता है।",
+ "about_en": "This verse from the Navagraha Stotra, attributed to Vyasa, pictures the form of Shani, the planet Saturn.",
+ "when": "शनिवार की शाम",
+ "days": [
+  6
+ ],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "नीलाञ्जनसमाभासं रविपुत्रं यमाग्रजम् ।",
+    "छायामार्ताण्डसम्भूतं तं नमामि शनैश्चरम् ॥"
+   ],
+   "meaning": "जो नीले काजल जैसे साँवले हैं, सूर्यदेव के पुत्र और यमराज के बड़े भाई हैं, छाया माता और सूर्य से जन्मे हैं, उन शनिदेव को मैं नमन करता हूँ।",
+   "meaning_en": "I bow to Shani, dark as blue kohl, son of the Sun, elder brother of Yama, born of Chhaya and the Sun."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/navagraha-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/navagraha-stotram"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

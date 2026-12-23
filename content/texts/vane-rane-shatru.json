@@ -1,0 +1,47 @@
+{
+ "id": "vane-rane-shatru",
+ "kind": "shloka",
+ "god": "all",
+ "also": [],
+ "title": "वने रणे शत्रुजलाग्निमध्ये",
+ "title_en": "Vane Rane Shatru Jalagni Madhye",
+ "alt": [
+  "yatra raksha shloka",
+  "bhartrihari niti",
+  "safety shloka"
+ ],
+ "lang": "sa",
+ "author": "भर्तृहरि",
+ "rank": 2,
+ "about": "भर्तृहरि के नीतिशतक का श्लोक, जो बताता है कि अच्छे कर्म हर जगह रक्षा करते हैं।",
+ "about_en": "From Bhartrihari's Niti Shataka, saying that good deeds protect us everywhere.",
+ "when": "यात्रा या कठिन रास्ते पर निकलते समय",
+ "days": [],
+ "festivals": [],
+ "moment": "travel",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "वने रणे शत्रुजलाग्निमध्ये",
+    "महार्णवे पर्वतमस्तके वा ।",
+    "सुप्तं प्रमत्तं विषमस्थितं वा",
+    "रक्षन्ति पुण्यानि पुराकृतानि ॥"
+   ],
+   "meaning": "वन में, युद्ध में, शत्रुओं के बीच, जल और आग में, बड़े समुद्र में या पहाड़ की चोटी पर, सोते हुए, असावधान या संकट में पड़े मनुष्य की रक्षा उसके पहले किए हुए अच्छे कर्म ही करते हैं।",
+   "meaning_en": "In forest or battle, among enemies, in water or fire, on the wide ocean or a mountain top, asleep, careless or in danger, a person is protected by the good deeds done before."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/vane-rane-shatru-jalagni-madhye"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/wiki/नीतिशतकम्"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

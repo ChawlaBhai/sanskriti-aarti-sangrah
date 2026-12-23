@@ -1,0 +1,42 @@
+{
+ "id": "chandra-darshan",
+ "kind": "shloka",
+ "god": "chandra",
+ "also": [
+  "lakshmi"
+ ],
+ "title": "चंद्र दर्शन श्लोक (दूज का चाँद)",
+ "title_en": "Chandra Darshan Shloka (Second-Day Moon)",
+ "alt": [
+  "dooj ka chand",
+  "chand dekhne ka mantra",
+  "बाल चंद्र"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "दूज का नया चाँद देखकर हाथ जोड़कर बोला जाने वाला श्लोक।",
+ "about_en": "Said with joined hands on seeing the young moon of the second day.",
+ "when": "शाम को दूज का चाँद देखकर",
+ "days": [],
+ "festivals": [],
+ "moment": "evening",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "क्षीरसागरसम्पन्न लक्ष्मीप्रियसहोदर ।",
+    "हिरण्यमकुटाभास्वद्बालचन्द्र नमोऽस्तु ते ॥"
+   ],
+   "meaning": "हे क्षीरसागर से प्रकट हुए, लक्ष्मी जी के प्यारे भाई, सोने के मुकुट जैसे चमकते हुए बाल चंद्र! आपको नमस्कार।",
+   "meaning_en": "Young moon, born of the milk ocean, dear brother of Lakshmi, shining like a golden crown, I bow to you."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/nitya-parayana-sloka-in-hindi/"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

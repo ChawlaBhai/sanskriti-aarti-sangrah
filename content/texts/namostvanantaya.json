@@ -1,0 +1,44 @@
+{
+ "id": "namostvanantaya",
+ "kind": "shloka",
+ "god": "vishnu",
+ "also": [],
+ "title": "नमोऽस्त्वनन्ताय सहस्रमूर्तये",
+ "title_en": "Namostvanantaya Sahasramurtaye",
+ "alt": [
+  "vishnu pranam",
+  "sahasra kotiyuga dharine namah",
+  "अनंत नमस्कार"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "भगवान अनंत को प्रणाम करने का श्लोक, जो पूजा के अंतिम नमस्कार में बोला जाता है।",
+ "about_en": "A verse bowing to the endless Lord, said with the final bow of worship.",
+ "when": "पूजा के अंत में साष्टांग प्रणाम करते समय",
+ "days": [],
+ "festivals": [
+  "anant-chaturdashi"
+ ],
+ "moment": "aarti-end",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "नमोऽस्त्वनन्ताय सहस्रमूर्तये",
+    "सहस्रपादाक्षिशिरोरुबाहवे ।",
+    "सहस्रनाम्ने पुरुषाय शाश्वते",
+    "सहस्रकोटीयुगधारिणे नमः ॥"
+   ],
+   "meaning": "हज़ारों रूपों वाले, हज़ारों पैर, आँख, सिर, जाँघ और भुजाओं वाले, हज़ारों नामों वाले, सदा रहने वाले और करोड़ों युगों को धारण करने वाले अनंत भगवान को नमस्कार।",
+   "meaning_en": "I bow to the endless Lord of a thousand forms, a thousand feet, eyes, heads, thighs and arms, a thousand names, the eternal person who holds thousands of crores of ages."
+  }
+ ],
+ "sources": [
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

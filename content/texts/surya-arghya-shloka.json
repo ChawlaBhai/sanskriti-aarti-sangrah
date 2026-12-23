@@ -1,0 +1,50 @@
+{
+ "id": "surya-arghya-shloka",
+ "kind": "shloka",
+ "god": "surya",
+ "also": [],
+ "title": "सूर्य अर्घ्य श्लोक (एहि सूर्य)",
+ "title_en": "Surya Arghya Shloka (Ehi Surya)",
+ "alt": [
+  "surya ko jal",
+  "surya arghya mantra",
+  "ehi surya sahasramsho",
+  "छठ अर्घ्य"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "सुबह लोटे से सूर्यदेव को जल चढ़ाते हुए यह श्लोक बोला जाता है।",
+ "about_en": "Said while offering water from a lota to the rising Sun.",
+ "when": "सुबह सूर्य को जल चढ़ाते समय",
+ "days": [
+  0
+ ],
+ "festivals": [
+  "chhath",
+  "makar-sankranti"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "एहि सूर्य सहस्रांशो तेजोराशे जगत्पते ।",
+    "अनुकम्पय मां भक्त्या गृहाणार्घ्यं दिवाकर ॥"
+   ],
+   "meaning": "हे हज़ार किरणों वाले सूर्यदेव, हे तेज के भंडार, हे जगत के स्वामी, पधारिए। मुझ भक्त पर दया कीजिए और मेरा यह अर्घ्य स्वीकार कीजिए।",
+   "meaning_en": "Come, O Sun of a thousand rays, store of all light, lord of the world. Be kind to me and accept this water I offer with devotion."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/surya-arghya-pradana-mantra"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

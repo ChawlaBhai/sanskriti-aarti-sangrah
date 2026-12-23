@@ -1,0 +1,50 @@
+{
+ "id": "sarasija-nilaye",
+ "kind": "shloka",
+ "god": "lakshmi",
+ "also": [],
+ "title": "सरसिजनिलये सरोजहस्ते",
+ "title_en": "Sarasija Nilaye Saroja Haste",
+ "alt": [
+  "lakshmi stuti",
+  "kanakadhara",
+  "bhagavati hari vallabhe"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "माँ लक्ष्मी से प्रसन्न होने की विनती, जो श्रीसूक्त के साथ भी बोली जाती है।",
+ "about_en": "A plea for Mother Lakshmi's grace, also recited along with the Shri Sukta.",
+ "when": "शुक्रवार और दिवाली की पूजा में",
+ "days": [
+  5
+ ],
+ "festivals": [
+  "diwali"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "सरसिजनिलये सरोजहस्ते",
+    "धवलतमांशुकगन्धमाल्यशोभे ।",
+    "भगवति हरिवल्लभे मनोज्ञे",
+    "त्रिभुवनभूतिकरि प्रसीद मह्यम् ॥"
+   ],
+   "meaning": "हे कमल में रहने वाली, हाथ में कमल लिए, उजले वस्त्र, चंदन और माला से शोभित माँ! हे हरि की प्रिया, मन को जानने वाली, तीनों लोकों को वैभव देने वाली भगवती, मुझ पर प्रसन्न हों।",
+   "meaning_en": "Mother who lives in the lotus and holds lotuses, lovely in white silk, sandal paste and garlands, beloved of Hari, knower of hearts, giver of glory to the three worlds, be gracious to me."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/sarasija-nilaye"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

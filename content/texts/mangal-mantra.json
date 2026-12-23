@@ -1,0 +1,47 @@
+{
+ "id": "mangal-mantra",
+ "kind": "mantra",
+ "god": "mangal",
+ "also": [
+  "navgrah"
+ ],
+ "title": "मंगल मंत्र",
+ "title_en": "Mangal Mantra",
+ "alt": [
+  "mangal graha mantra",
+  "mangal naam mantra",
+  "मंगल ग्रह"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "नवग्रह पूजा में मंगलदेव को प्रणाम करने का सरल नाम मंत्र।",
+ "about_en": "A simple name mantra bowing to Mangal, the planet Mars, used in Navagraha worship.",
+ "when": "मंगलवार की सुबह",
+ "days": [
+  2
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ अं अङ्गारकाय नमः ॥"
+   ],
+   "meaning": "'अं' अंगारक यानी मंगलदेव का बीज अक्षर है। मंगलदेव को मेरा नमस्कार।",
+   "meaning_en": "Am is the seed sound of Mangal, also called Angaraka. I bow to Mangal, the planet Mars."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/mangal-mantra"
+  },
+  {
+   "name": "AstroSage",
+   "url": "https://astrosage.com/mantra/navgrah-mantra.asp"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

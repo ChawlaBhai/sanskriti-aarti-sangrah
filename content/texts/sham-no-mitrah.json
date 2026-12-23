@@ -1,0 +1,57 @@
+{
+ "id": "sham-no-mitrah",
+ "kind": "mantra",
+ "god": "all",
+ "also": [],
+ "title": "ॐ शं नो मित्रः",
+ "title_en": "Sham No Mitrah",
+ "alt": [
+  "shanti mantra",
+  "taittiriya upanishad",
+  "sham varunah"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "तैत्तिरीय उपनिषद का शांति मंत्र, जिसे विद्या के आरंभ में बोला जाता था। इसमें सच बोलने का प्रण भी है।",
+ "about_en": "The peace mantra of the Taittiriya Upanishad, said at the start of study. It also holds a promise to speak the truth.",
+ "when": "पढ़ाई या पाठ के आरंभ में",
+ "days": [],
+ "festivals": [],
+ "moment": "peace",
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ शं नो मित्रः शं वरुणः ।",
+    "शं नो भवत्वर्यमा ।",
+    "शं न इन्द्रो बृहस्पतिः ।",
+    "शं नो विष्णुरुरुक्रमः ।",
+    "नमो ब्रह्मणे ।",
+    "नमस्ते वायो ।",
+    "त्वमेव प्रत्यक्षं ब्रह्मासि ।",
+    "त्वामेव प्रत्यक्षं ब्रह्म वदिष्यामि ।",
+    "ऋतं वदिष्यामि ।",
+    "सत्यं वदिष्यामि ।",
+    "तन्मामवतु ।",
+    "तद्वक्तारमवतु ।",
+    "अवतु माम् ।",
+    "अवतु वक्तारम् ।",
+    "ॐ शान्तिः शान्तिः शान्तिः ॥"
+   ],
+   "meaning": "मित्र, वरुण, अर्यमा, इन्द्र, बृहस्पति और बड़े-बड़े डग भरने वाले विष्णु हमारा कल्याण करें। ब्रह्म को नमस्कार, हे वायु आपको नमस्कार। आप ही सामने दिखने वाले ब्रह्म हैं, मैं आपको ही ब्रह्म कहूँगा। मैं ठीक बात कहूँगा, मैं सच बोलूँगा। वह मेरी रक्षा करे, वह बोलने वाले गुरु की रक्षा करे। ॐ शांति, शांति, शांति।",
+   "meaning_en": "May Mitra, Varuna, Aryaman, Indra, Brihaspati and wide-striding Vishnu be kind to us. Salutations to Brahman, salutations to you, O Wind. You are Brahman seen before us, and I will call you so. I will speak what is right, I will speak the truth. May that protect me, may that protect my teacher. Om, peace, peace, peace."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/sham-no-mitrah-sham-varunah"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/maha-narayana-upanishat-in-hindi/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

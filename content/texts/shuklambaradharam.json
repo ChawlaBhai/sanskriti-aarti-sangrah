@@ -1,0 +1,46 @@
+{
+ "id": "shuklambaradharam",
+ "kind": "shloka",
+ "god": "ganesh",
+ "also": [
+  "vishnu"
+ ],
+ "title": "शुक्लाम्बरधरं विष्णुम्",
+ "title_en": "Shuklambaradharam Vishnum",
+ "alt": [
+  "ganesh dhyan",
+  "shashi varnam chaturbhujam",
+  "sarva vighnopashantaye"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "पूजा के आरंभ में विघ्नों की शांति के लिए बोला जाने वाला श्लोक।",
+ "about_en": "Said at the beginning of worship for the quieting of all obstacles.",
+ "when": "पूजा और पाठ के आरंभ में",
+ "days": [],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "शुक्लाम्बरधरं विष्णुं शशिवर्णं चतुर्भुजम् ।",
+    "प्रसन्नवदनं ध्यायेत् सर्वविघ्नोपशान्तये ॥"
+   ],
+   "meaning": "सफेद वस्त्र पहने, सबमें व्यापक, चंद्रमा जैसे उजले, चार भुजाओं वाले और प्रसन्न मुख वाले प्रभु का ध्यान करना चाहिए, जिससे सब विघ्न शांत हों।",
+   "meaning_en": "For the quieting of all obstacles, meditate on the Lord robed in white, present everywhere, bright as the moon, four-armed and smiling."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/shuklambaradharam-vishnum"
+  },
+  {
+   "name": "स्तोत्र रत्नावली, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zeFv_stotra-ratnavali-gita-press/Stotra%20Ratnavali%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "कहीं 'विष्णुं' की जगह 'देवं' पाठ मिलता है।"
+}

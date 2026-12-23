@@ -1,0 +1,43 @@
+{
+ "id": "anayasena-maranam",
+ "kind": "shloka",
+ "god": "shiv",
+ "also": [],
+ "title": "अनायासेन मरणम्",
+ "title_en": "Anayasena Maranam",
+ "alt": [
+  "shambho bhakti",
+  "bina kasht",
+  "shiv prarthana",
+  "vina dainyena jivanam"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "मंदिर में दर्शन के बाद सीढ़ी पर बैठकर बड़े-बुज़ुर्ग भगवान शिव से यह प्रार्थना करते आए हैं।",
+ "about_en": "Elders sit on the temple steps after darshan and say this prayer to Lord Shiva.",
+ "when": "मंदिर में दर्शन के बाद बैठकर",
+ "days": [
+  1
+ ],
+ "festivals": [],
+ "moment": "health",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अनायासेन मरणं विना दैन्येन जीवनम् ।",
+    "देहि मे कृपया शम्भो त्वयि भक्तिमचञ्चलाम् ॥"
+   ],
+   "meaning": "हे शंभु! कृपा करके मुझे बिना कष्ट की मृत्यु दीजिए, बिना लाचारी का जीवन दीजिए और अपने चरणों में अटल भक्ति दीजिए।",
+   "meaning_en": "O Shambhu, in your mercy give me a death without suffering, a life without helplessness, and steady devotion to you."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/anayasena-maranam"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

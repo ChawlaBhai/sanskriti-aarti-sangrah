@@ -1,0 +1,47 @@
+{
+ "id": "ganesh-mantra",
+ "kind": "mantra",
+ "god": "ganesh",
+ "also": [],
+ "title": "गणेश मंत्र",
+ "title_en": "Ganesh Mantra",
+ "alt": [
+  "om gam ganapataye namah",
+  "ganpati mantra",
+  "गणपति मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "किसी भी नए काम, यात्रा या पूजा से पहले गणपति जी को याद करने का सबसे सरल मंत्र।",
+ "about_en": "The simplest mantra to remember Lord Ganesha before new work, a journey or any puja.",
+ "when": "कोई भी शुभ काम शुरू करने से पहले, बुधवार को",
+ "days": [
+  3
+ ],
+ "festivals": [
+  "ganesh-chaturthi"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ गं गणपतये नमः ॥"
+   ],
+   "meaning": "'गं' गणेश जी का बीज अक्षर है। गणों के स्वामी श्री गणपति को मेरा नमस्कार।",
+   "meaning_en": "Gam is the seed sound of Ganesha. I bow to Ganapati, the lord of all the ganas."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/ganesh-mantra"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/ganesha"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

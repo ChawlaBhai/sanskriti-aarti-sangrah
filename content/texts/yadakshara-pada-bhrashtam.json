@@ -1,0 +1,44 @@
+{
+ "id": "yadakshara-pada-bhrashtam",
+ "kind": "shloka",
+ "god": "all",
+ "also": [],
+ "title": "यदक्षरपदभ्रष्टम्",
+ "title_en": "Yadakshara Pada Bhrashtam",
+ "alt": [
+  "path ke baad kshama",
+  "matraheenam cha yad bhavet",
+  "पाठ की क्षमा"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "पाठ करते समय कोई अक्षर या मात्रा छूट गई हो तो उसके लिए क्षमा माँगने का श्लोक।",
+ "about_en": "Said after any recitation, asking pardon for letters or sounds that were missed.",
+ "when": "किसी भी पाठ के अंत में",
+ "days": [],
+ "festivals": [],
+ "moment": "forgiveness",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "यदक्षरपदभ्रष्टं मात्राहीनं च यद्भवेत् ।",
+    "तत्सर्वं क्षम्यतां देव प्रसीद परमेश्वर ॥"
+   ],
+   "meaning": "हे परमेश्वर! मेरे पाठ में जो अक्षर या शब्द छूट गए हों, जो मात्रा की भूल हुई हो, वह सब क्षमा कीजिए और प्रसन्न हों।",
+   "meaning_en": "O Lord, whatever letters or words slipped, whatever sounds were wrong, please forgive it all and be gracious."
+  }
+ ],
+ "sources": [
+  {
+   "name": "स्तोत्र रत्नावली, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zeFv_stotra-ratnavali-gita-press/Stotra%20Ratnavali%20-%20Gita%20Press_djvu.txt"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/durga-saptasati-aparadha-kshamapana-stotram-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "स्तोत्र रत्नावली में 'यदक्षरं पदं भ्रष्टं' छपा है। यहाँ अधिक बोला जाने वाला पाठ रखा है।"
+}

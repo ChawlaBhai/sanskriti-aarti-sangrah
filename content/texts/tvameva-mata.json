@@ -1,0 +1,49 @@
+{
+ "id": "tvameva-mata",
+ "kind": "shloka",
+ "god": "krishna",
+ "also": [
+  "vishnu"
+ ],
+ "title": "त्वमेव माता च पिता त्वमेव",
+ "title_en": "Tvameva Mata Cha Pita Tvameva",
+ "alt": [
+  "twameva mata",
+  "tumhi ho mata",
+  "prarthana",
+  "त्वमेव माता"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "भगवान को अपना सब कुछ मानकर की जाने वाली प्रार्थना, जो आरती के बाद घर-घर में बोली जाती है।",
+ "about_en": "A prayer that takes God as one's everything, said after aarti in countless homes.",
+ "when": "आरती और पूजा के अंत में",
+ "days": [],
+ "festivals": [],
+ "moment": "aarti-end",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "त्वमेव माता च पिता त्वमेव",
+    "त्वमेव बन्धुश्च सखा त्वमेव ।",
+    "त्वमेव विद्या द्रविणं त्वमेव",
+    "त्वमेव सर्वं मम देव देव ॥"
+   ],
+   "meaning": "हे देवों के देव! आप ही मेरी माता हैं, आप ही पिता हैं, आप ही भाई-बंधु और सखा हैं, आप ही मेरी विद्या और धन हैं। आप ही मेरे सब कुछ हैं।",
+   "meaning_en": "God of gods, you alone are my mother and my father, you alone my family and my friend, you alone my learning and my wealth. You are my everything."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/twameva-mata"
+  },
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/guru-stotram-in-sanskrit/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

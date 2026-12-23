@@ -1,0 +1,41 @@
+{
+ "id": "agastyam-kumbhakarnam",
+ "kind": "shloka",
+ "god": "all",
+ "also": [],
+ "title": "अगस्त्यं कुम्भकर्णं च (भोजन के बाद)",
+ "title_en": "Agastyam Kumbhakarnam Cha (After Meals)",
+ "alt": [
+  "khane ke baad",
+  "bhojan ke baad mantra",
+  "pachan mantra",
+  "पाचन श्लोक"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "भोजन के बाद दादी-नानी पेट पर हाथ फेरकर यह श्लोक बोलती आई हैं। इसमें अच्छी भूख और पाचन वालों को याद किया जाता है।",
+ "about_en": "After meals grandmothers pass a hand over the stomach and say this, remembering those famed for strong digestion.",
+ "when": "भोजन के बाद, पेट पर हाथ फेरते हुए",
+ "days": [],
+ "festivals": [],
+ "moment": "food",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अगस्त्यं कुम्भकर्णं च शनिं च वडवानलम् ।",
+    "आहारपरिणामार्थं स्मरामि च वृकोदरम् ॥"
+   ],
+   "meaning": "भोजन अच्छी तरह पच जाए, इसके लिए मैं अगस्त्य मुनि, कुंभकर्ण, शनि, समुद्र की अग्नि और भीम को याद करता हूँ।",
+   "meaning_en": "So that my food digests well, I remember the sage Agastya, Kumbhakarna, Shani, the fire within the ocean, and Bhima."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/agastyam-kumbhakarnam"
+  }
+ ],
+ "checked": "one-source",
+ "notes": "'कुम्भकर्णं' की जगह नित्यकर्म पूजा प्रकाश में 'वैनतेयं' पाठ मिलता है। 'बडबानलम्' को 'वडवानलम्' किया गया।"
+}

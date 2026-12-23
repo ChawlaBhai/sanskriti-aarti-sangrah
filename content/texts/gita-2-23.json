@@ -1,0 +1,50 @@
+{
+  "id": "gita-2-23",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "नैनं छिन्दन्ति शस्त्राणि",
+  "title_en": "Nainam Chhindanti Shastrani",
+  "alt": [
+    "gita 2.23",
+    "geeta 2 23",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 1,
+  "about": "श्रीमद्भगवद्गीता के दूसरे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 23 of chapter 2 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः ।",
+        "न चैनं क्लेदयन्त्यापो न शोषयति मारुतः ॥"
+      ],
+      "meaning": "इस आत्मा को शस्त्र काट नहीं सकते, आग जला नहीं सकती, पानी भिगो नहीं सकता और हवा सुखा नहीं सकती।",
+      "meaning_en": "Weapons do not cut the soul, fire does not burn it, water does not wet it and wind does not dry it."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "2.23"
+}

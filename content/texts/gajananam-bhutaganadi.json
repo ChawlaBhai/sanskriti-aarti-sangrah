@@ -1,0 +1,50 @@
+{
+ "id": "gajananam-bhutaganadi",
+ "kind": "shloka",
+ "god": "ganesh",
+ "also": [],
+ "title": "गजाननं भूतगणादिसेवितम्",
+ "title_en": "Gajananam Bhutaganadi Sevitam",
+ "alt": [
+  "ganesh dhyan",
+  "kapittha jambu phal",
+  "गणेश ध्यान"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "गणेश जी के रूप का ध्यान कराने वाला प्रिय श्लोक।",
+ "about_en": "A much-loved verse that pictures the form of Lord Ganesha.",
+ "when": "गणेश पूजा में",
+ "days": [
+  3
+ ],
+ "festivals": [
+  "ganesh-chaturthi"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "गजाननं भूतगणादिसेवितं",
+    "कपित्थजम्बूफलचारुभक्षणम् ।",
+    "उमासुतं शोकविनाशकारणं",
+    "नमामि विघ्नेश्वरपादपङ्कजम् ॥"
+   ],
+   "meaning": "जिनका मुख हाथी का है, भूतगण जिनकी सेवा करते हैं, जो कैथ और जामुन के फल प्रेम से खाते हैं, जो माँ उमा के पुत्र और शोक मिटाने वाले हैं, उन विघ्नेश्वर के चरण कमलों को मैं नमस्कार करता हूँ।",
+   "meaning_en": "I bow to the lotus feet of Vighneshwara, the elephant-faced one served by the ganas, who enjoys wood apple and jamun, son of Uma, who ends all sorrow."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/gajananam-bhuta-ganadi-sevitam"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/nitya-karma-puja-prakash-gita-press-gorakhpur_202012/Nitya%20Karma%20Puja%20Prakash%20-%20Gita%20Press%20Gorakhpur_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

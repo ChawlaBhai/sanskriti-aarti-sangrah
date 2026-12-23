@@ -1,0 +1,46 @@
+{
+ "id": "ashwatthama-balir-vyaso",
+ "kind": "shloka",
+ "god": "hanuman",
+ "also": [],
+ "title": "सात चिरंजीवी श्लोक (जन्मदिन)",
+ "title_en": "Seven Chiranjeevi Shloka (Birthday)",
+ "alt": [
+  "birthday shloka",
+  "saptachiranjeevi",
+  "janmdin shloka",
+  "जन्मदिन श्लोक",
+  "ashwathama bali vyas"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "जन्मदिन पर सात चिरंजीवियों को याद करने की परंपरा है। बड़े लोग इसी के साथ लंबी आयु का आशीर्वाद देते हैं।",
+ "about_en": "On birthdays it is customary to remember the seven immortals. Elders bless the family for a long life with this verse.",
+ "when": "जन्मदिन पर और सुबह उठकर",
+ "days": [],
+ "festivals": [],
+ "moment": "festival",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "अश्वत्थामा बलिर्व्यासो हनूमांश्च विभीषणः ।",
+    "कृपः परशुरामश्च सप्तैते चिरजीविनः ॥"
+   ],
+   "meaning": "अश्वत्थामा, राजा बलि, व्यास जी, हनुमान जी, विभीषण, कृपाचार्य और परशुराम जी, ये सात चिरंजीवी हैं।",
+   "meaning_en": "Ashwatthama, King Bali, Vyasa, Hanuman, Vibhishana, Kripacharya and Parashurama: these seven live on through the ages."
+  }
+ ],
+ "sources": [
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  },
+  {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hanuman"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

@@ -1,0 +1,49 @@
+{
+ "id": "tridalam-trigunakaram",
+ "kind": "shloka",
+ "god": "shiv",
+ "also": [],
+ "title": "त्रिदलं त्रिगुणाकारम् (बेलपत्र)",
+ "title_en": "Tridalam Trigunakaram (Bel Patra)",
+ "alt": [
+  "bel patra mantra",
+  "bilva patra",
+  "ek bilvam shivarpanam",
+  "बेलपत्र मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "शिवलिंग पर बेलपत्र चढ़ाते हुए बोला जाने वाला श्लोक।",
+ "about_en": "Said while placing a bel leaf on the Shivling.",
+ "when": "शिवलिंग पर बेलपत्र चढ़ाते समय",
+ "days": [
+  1
+ ],
+ "festivals": [
+  "mahashivratri"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "त्रिदलं त्रिगुणाकारं त्रिनेत्रं च त्रियायुधम् ।",
+    "त्रिजन्मपापसंहारं एकबिल्वं शिवार्पणम् ॥"
+   ],
+   "meaning": "तीन पत्तियों वाला, तीन गुणों का रूप, तीन नेत्रों और तीन शस्त्रों जैसा, तीन जन्मों के पाप हरने वाला यह एक बेलपत्र मैं भगवान शिव को चढ़ाता हूँ।",
+   "meaning_en": "Three-leaved, holding the three qualities, like the three eyes and three weapons of Shiva, remover of the sins of three births: this one bel leaf I offer to Lord Shiva."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/tridalam-trigunakaram"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/belpatra-mantra"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "'त्रियायुधम्' की जगह 'त्रिधायुधम्' भी मिलता है।"
+}

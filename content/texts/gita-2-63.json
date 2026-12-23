@@ -1,0 +1,50 @@
+{
+  "id": "gita-2-63",
+  "kind": "shloka",
+  "god": "krishna",
+  "also": [
+    "vishnu"
+  ],
+  "title": "क्रोधाद्भवति सम्मोहः",
+  "title_en": "Krodhad Bhavati Sammohah",
+  "alt": [
+    "gita 2.63",
+    "geeta 2 63",
+    "गीता श्लोक"
+  ],
+  "lang": "sa",
+  "author": "महर्षि वेदव्यास",
+  "rank": 2,
+  "about": "श्रीमद्भगवद्गीता के दूसरे अध्याय का यह श्लोक भगवान श्रीकृष्ण ने अर्जुन से कहा था।",
+  "about_en": "Shri Krishna spoke this verse to Arjuna. It is verse 63 of chapter 2 of the Bhagavad Gita.",
+  "when": "जब मन चाहे",
+  "days": [],
+  "festivals": [
+    "gita-jayanti"
+  ],
+  "sections": [
+    {
+      "type": "verse",
+      "lines": [
+        "क्रोधाद्भवति संमोहः संमोहात्स्मृतिविभ्रमः ।",
+        "स्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशात्प्रणश्यति ॥"
+      ],
+      "meaning": "क्रोध से समझ धुँधली होती है, उससे याद बिगड़ती है, याद बिगड़ने से बुद्धि नष्ट होती है, और बुद्धि नष्ट होने से मनुष्य का पतन हो जाता है।",
+      "meaning_en": "From anger comes confusion, from confusion the loss of memory, from that the ruin of good sense, and when good sense is lost, the person is lost."
+    }
+  ],
+  "sources": [
+    {
+      "name": "gita/gita dataset (Unlicense)",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "name": "विकिस्रोत, भगवद्गीता",
+      "url": "https://sa.wikisource.org/wiki/भगवद्गीता"
+    }
+  ],
+  "checked": "two-source",
+  "notes": "",
+  "moment": "peace",
+  "ref": "2.63"
+}

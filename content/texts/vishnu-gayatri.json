@@ -1,0 +1,45 @@
+{
+ "id": "vishnu-gayatri",
+ "kind": "mantra",
+ "god": "vishnu",
+ "also": [],
+ "title": "विष्णु गायत्री मंत्र",
+ "title_en": "Vishnu Gayatri Mantra",
+ "alt": [
+  "narayanaya vidmahe",
+  "नारायण गायत्री"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "गायत्री छंद में भगवान विष्णु का ध्यान मंत्र।",
+ "about_en": "A meditation on Lord Vishnu in the Gayatri form.",
+ "when": "गुरुवार और एकादशी को",
+ "days": [
+  4
+ ],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ नारायणाय विद्महे वासुदेवाय धीमहि ।",
+    "तन्नो विष्णुः प्रचोदयात् ॥"
+   ],
+   "meaning": "हम भगवान नारायण को जानें और वासुदेव का ध्यान करें। वे विष्णु भगवान हमारी बुद्धि को सही राह दिखाएँ।",
+   "meaning_en": "May we know Narayana and meditate on Vasudeva. May Vishnu guide our minds."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/vishnu-gayatri-mantra"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/vishnu"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

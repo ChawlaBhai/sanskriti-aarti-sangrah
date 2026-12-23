@@ -1,0 +1,48 @@
+{
+ "id": "lakshmi-mantra",
+ "kind": "mantra",
+ "god": "lakshmi",
+ "also": [],
+ "title": "महालक्ष्मी मंत्र",
+ "title_en": "Mahalakshmi Mantra",
+ "alt": [
+  "om shreem hreem shreem kamale kamalalaye",
+  "laxmi mantra",
+  "कमले कमलालये"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "माँ लक्ष्मी को प्रसन्न होने की विनती करने वाला मंत्र, जो दिवाली और शुक्रवार की पूजा में जपा जाता है।",
+ "about_en": "A mantra asking Mother Lakshmi to be gracious, repeated on Diwali and in Friday worship.",
+ "when": "शुक्रवार और दिवाली की पूजा में",
+ "days": [
+  5
+ ],
+ "festivals": [
+  "diwali"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ श्रीं ह्रीं श्रीं कमले कमलालये प्रसीद प्रसीद",
+    "ॐ श्रीं ह्रीं श्रीं महालक्ष्म्यै नमः ॥"
+   ],
+   "meaning": "हे कमल पर विराजने वाली, कमल में निवास करने वाली माँ! आप मुझ पर प्रसन्न हों, प्रसन्न हों। श्री महालक्ष्मी को मेरा नमस्कार।",
+   "meaning_en": "O Mother seated on the lotus, whose home is the lotus, be gracious, be gracious. I bow to Mahalakshmi."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/lakshmi-mantra"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/lakshmi"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

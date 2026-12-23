@@ -1,0 +1,50 @@
+{
+ "id": "sahana-vavatu",
+ "kind": "mantra",
+ "god": "all",
+ "also": [
+  "guru"
+ ],
+ "title": "ॐ सह नाववतु",
+ "title_en": "Om Sahana Vavatu",
+ "alt": [
+  "bhojan mantra",
+  "school prayer",
+  "भोजन मंत्र",
+  "shanti mantra"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "उपनिषद का यह शांति मंत्र गुरु और शिष्य साथ बोलते थे। बहुत से घरों और विद्यालयों में इसे भोजन से पहले बोला जाता है।",
+ "about_en": "An Upanishad peace mantra once said by teacher and student together. Many homes and schools say it before a meal.",
+ "when": "भोजन से पहले, पढ़ाई शुरू करते समय",
+ "days": [],
+ "festivals": [],
+ "moment": "food",
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ सह नाववतु ।",
+    "सह नौ भुनक्तु ।",
+    "सह वीर्यं करवावहै ।",
+    "तेजस्वि नावधीतमस्तु मा विद्विषावहै ।",
+    "ॐ शान्तिः शान्तिः शान्तिः ॥"
+   ],
+   "meaning": "भगवान हम दोनों की साथ-साथ रक्षा करें, साथ-साथ पालन करें। हम मिलकर मेहनत करें। हमारी पढ़ाई तेज से भरी हो और हम आपस में कभी बैर न रखें।",
+   "meaning_en": "May God protect us both together and nourish us both together. May we work together with strength. May our study shine, and may we never dislike each other."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/om-sahana-vavatu"
+  },
+  {
+   "name": "Hindi Wikipedia",
+   "url": "https://hi.wikipedia.org/wiki/शान्ति_मंत्र"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

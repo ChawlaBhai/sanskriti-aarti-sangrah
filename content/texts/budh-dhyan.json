@@ -1,0 +1,48 @@
+{
+ "id": "budh-dhyan",
+ "kind": "shloka",
+ "god": "budh",
+ "also": [
+  "navgrah"
+ ],
+ "title": "बुध ध्यान श्लोक",
+ "title_en": "Budh Dhyan Shloka",
+ "alt": [
+  "navagraha stotra",
+  "budh shloka",
+  "बुध ग्रह प्रार्थना"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "व्यास जी के नवग्रह स्तोत्र का यह श्लोक बुधदेव के रूप का ध्यान कराता है।",
+ "about_en": "This verse from the Navagraha Stotra, attributed to Vyasa, pictures the form of Budh, the planet Mercury.",
+ "when": "बुधवार की सुबह",
+ "days": [
+  3
+ ],
+ "festivals": [],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "प्रियङ्गुकलिकाश्यामं रूपेणाप्रतिमं बुधम् ।",
+    "सौम्यं सौम्यगुणोपेतं तं बुधं प्रणमाम्यहम् ॥"
+   ],
+   "meaning": "जो प्रियंगु की कली जैसे साँवले हैं, जिनके रूप की कोई बराबरी नहीं, जो सोम के पुत्र हैं और शांत गुणों वाले हैं, उन बुधदेव को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Budh, dark as the priyangu bud, matchless in form, the gentle son of the Moon."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stotra Nidhi",
+   "url": "https://stotranidhi.com/hi/navagraha-stotram-in-sanskrit/"
+  },
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/navagraha-stotram"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

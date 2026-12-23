@@ -1,0 +1,42 @@
+{
+ "id": "kreem-beej-mantra",
+ "kind": "mantra",
+ "god": "kali",
+ "also": [],
+ "title": "क्रीं बीज मंत्र",
+ "title_en": "Kreem Beej Mantra",
+ "alt": [
+  "kali beej",
+  "काली बीज"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "एक अक्षर का यह बीज मंत्र माँ काली का है।",
+ "about_en": "This one-syllable seed mantra belongs to Mother Kali.",
+ "when": "काली पूजा और नवरात्रि में",
+ "days": [],
+ "festivals": [],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ क्रीं ॥"
+   ],
+   "meaning": "'क्रीं' में अज्ञान को काटने वाली माँ काली का स्मरण है।",
+   "meaning_en": "Kreem calls to mind Mother Kali, who cuts through ignorance."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/kreem-kali-beej-mantra"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/kali"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

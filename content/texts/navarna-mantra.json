@@ -1,0 +1,49 @@
+{
+ "id": "navarna-mantra",
+ "kind": "mantra",
+ "god": "durga",
+ "also": [
+  "kali",
+  "lakshmi",
+  "saraswati"
+ ],
+ "title": "नवार्ण मंत्र",
+ "title_en": "Navarna Mantra",
+ "alt": [
+  "chamunda mantra",
+  "aim hreem kleem chamundaye viche",
+  "चामुण्डा मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "नौ अक्षरों का यह मंत्र माँ चामुण्डा का है। दुर्गा सप्तशती के पाठ से पहले और बाद में इसे जपने की परंपरा है।",
+ "about_en": "A nine-syllable mantra of Mother Chamunda, traditionally repeated before and after reading the Durga Saptashati.",
+ "when": "नवरात्रि में, दुर्गा सप्तशती के पाठ के साथ",
+ "days": [],
+ "festivals": [
+  "navratri"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे ॥"
+   ],
+   "meaning": "ऐं माँ सरस्वती का, ह्रीं माँ लक्ष्मी का और क्लीं माँ काली का बीज अक्षर है। तीनों रूपों वाली माँ चामुण्डा को मैं प्रणाम करता हूँ, वे मेरा अज्ञान दूर करें।",
+   "meaning_en": "Aim, Hreem and Kleem are the seed sounds of Saraswati, Lakshmi and Kali. I bow to Mother Chamunda, who is all three; may she cut away my ignorance."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/chamunda-mantra"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/durga"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "नौ अक्षर बिना ॐ के गिने जाते हैं।"
+}

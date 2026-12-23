@@ -1,0 +1,46 @@
+{
+ "id": "bhadram-karnebhih",
+ "kind": "mantra",
+ "god": "all",
+ "also": [],
+ "title": "ॐ भद्रं कर्णेभिः",
+ "title_en": "Bhadram Karnebhih",
+ "alt": [
+  "shanti mantra",
+  "bhadram karnebhi shrunuyama"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "वेद का यह शांति मंत्र अच्छा सुनने, अच्छा देखने और भगवान के काम में जीवन बिताने की प्रार्थना है। गणपति अथर्वशीर्ष इसी से शुरू होता है।",
+ "about_en": "This Vedic peace mantra prays to hear good, see good and spend life in God's service. The Ganapati Atharvashirsha opens with it.",
+ "when": "पूजा या पाठ के आरंभ में",
+ "days": [],
+ "festivals": [],
+ "moment": "peace",
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ भद्रं कर्णेभिः शृणुयाम देवाः ।",
+    "भद्रं पश्येमाक्षभिर्यजत्राः ।",
+    "स्थिरैरङ्गैस्तुष्टुवांसस्तनूभिः ।",
+    "व्यशेम देवहितं यदायुः ॥",
+    "ॐ शान्तिः शान्तिः शान्तिः ॥"
+   ],
+   "meaning": "हे देवताओं, हम कानों से अच्छा ही सुनें और आँखों से अच्छा ही देखें। मज़बूत अंगों और शरीर से आपकी स्तुति करते हुए वह पूरी आयु बिताएँ जो भगवान ने हमें दी है। ॐ शांति, शांति, शांति।",
+   "meaning_en": "O gods, may we hear only good with our ears and see only good with our eyes. With strong limbs and body, singing your praise, may we live the full life God has given us. Om, peace, peace, peace."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/bhadram-karnebhih"
+  },
+  {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shanti_Mantra"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

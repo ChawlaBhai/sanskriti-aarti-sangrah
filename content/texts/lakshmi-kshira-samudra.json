@@ -1,0 +1,47 @@
+{
+ "id": "lakshmi-kshira-samudra",
+ "kind": "shloka",
+ "god": "lakshmi",
+ "also": [],
+ "title": "लक्ष्मीं क्षीरसमुद्रराजतनयाम्",
+ "title_en": "Lakshmim Kshira Samudra Raja Tanayam",
+ "alt": [
+  "lakshmi dhyan",
+  "lakshmi vandana",
+  "vande mukunda priyam",
+  "लक्ष्मी ध्यान"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "क्षीरसागर से प्रकट हुई माँ लक्ष्मी का ध्यान श्लोक।",
+ "about_en": "A meditation on Mother Lakshmi, who rose from the ocean of milk.",
+ "when": "शुक्रवार और दिवाली की पूजा में",
+ "days": [
+  5
+ ],
+ "festivals": [
+  "diwali"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "लक्ष्मीं क्षीरसमुद्रराजतनयां श्रीरङ्गधामेश्वरीं",
+    "दासीभूतसमस्तदेववनितां लोकैकदीपाङ्कुराम् ।",
+    "श्रीमन्मन्दकटाक्षलब्धविभवब्रह्मेन्द्रगङ्गाधरां",
+    "त्वां त्रैलोक्यकुटुम्बिनीं सरसिजां वन्दे मुकुन्दप्रियाम् ॥"
+   ],
+   "meaning": "जो क्षीरसागर के राजा की पुत्री और श्रीरंगधाम की स्वामिनी हैं, देवताओं की सब स्त्रियाँ जिनकी सेवा करती हैं, जो सब लोकों का एक ही दीपक हैं, जिनकी कृपा की एक मंद दृष्टि से ब्रह्मा, इन्द्र और शिव ने वैभव पाया, तीनों लोक जिनका परिवार हैं, कमल से प्रकट हुई उन मुकुंद की प्रिया माँ लक्ष्मी को मैं प्रणाम करता हूँ।",
+   "meaning_en": "I bow to Lakshmi, daughter of the king of the milk ocean, lady of Shri Ranga, served by all the wives of the gods, the one lamp of the worlds, by whose gentle glance Brahma, Indra and Shiva gained their glory, mother of the family of three worlds, lotus-born, beloved of Mukunda."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/kshira-samudra-raja-tanaya"
+  }
+ ],
+ "checked": "one-source",
+ "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+ "id": "svasti-na-indro",
+ "kind": "mantra",
+ "god": "all",
+ "also": [],
+ "title": "स्वस्ति वाचन (स्वस्ति न इन्द्रो)",
+ "title_en": "Swasti Vachan (Svasti Na Indro)",
+ "alt": [
+  "swastivachan",
+  "swasti mantra",
+  "स्वस्तिवाचन"
+ ],
+ "lang": "sa",
+ "rank": 2,
+ "about": "ऋग्वेद का यह मंगल मंत्र हर शुभ काम के आरंभ में बोला जाता है।",
+ "about_en": "This blessing mantra from the Rig Veda is said at the start of every auspicious work.",
+ "when": "पूजा, विवाह, गृह प्रवेश और हर शुभ काम के आरंभ में",
+ "days": [],
+ "festivals": [],
+ "moment": "peace",
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "स्वस्ति न इन्द्रो वृद्धश्रवाः",
+    "स्वस्ति नः पूषा विश्ववेदाः ।",
+    "स्वस्ति नस्तार्क्ष्यो अरिष्टनेमिः",
+    "स्वस्ति नो बृहस्पतिर्दधातु ॥"
+   ],
+   "meaning": "बड़े यश वाले इन्द्र हमारा कल्याण करें। सब कुछ जानने वाले पूषा हमारा कल्याण करें। जिनकी गति कोई रोक नहीं सकता वे गरुड़ जी हमारा कल्याण करें। देवगुरु बृहस्पति हमारा कल्याण करें।",
+   "meaning_en": "May glorious Indra bless us. May all-knowing Pushan bless us. May Garuda, whose flight no one can stop, bless us. May Brihaspati, teacher of the gods, bless us."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/svasti-na-indro-vriddhashravah"
+  },
+  {
+   "name": "Hindi Wikipedia",
+   "url": "https://hi.wikipedia.org/wiki/शान्ति_मंत्र"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

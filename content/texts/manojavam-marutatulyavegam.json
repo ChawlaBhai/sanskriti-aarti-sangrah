@@ -1,0 +1,53 @@
+{
+ "id": "manojavam-marutatulyavegam",
+ "kind": "shloka",
+ "god": "hanuman",
+ "also": [
+  "ram"
+ ],
+ "title": "मनोजवं मारुततुल्यवेगम्",
+ "title_en": "Manojavam Marutatulyavegam",
+ "alt": [
+  "hanuman shloka",
+  "shri ram dootam sharanam prapadye",
+  "हनुमान वंदना"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "हनुमान जी की शरण लेने का सबसे प्रसिद्ध श्लोक, जो चालीसा के साथ भी बोला जाता है।",
+ "about_en": "The most famous verse for taking shelter in Hanuman, often said along with the Chalisa.",
+ "when": "मंगलवार और शनिवार को, चालीसा से पहले",
+ "days": [
+  2,
+  6
+ ],
+ "festivals": [
+  "hanuman-jayanti"
+ ],
+ "moment": "puja",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "मनोजवं मारुततुल्यवेगं",
+    "जितेन्द्रियं बुद्धिमतां वरिष्ठम् ।",
+    "वातात्मजं वानरयूथमुख्यं",
+    "श्रीरामदूतं शरणं प्रपद्ये ॥"
+   ],
+   "meaning": "जो मन जैसे तेज़ और हवा जैसे वेग वाले हैं, जिन्होंने अपनी इंद्रियों को जीत लिया है, जो बुद्धिमानों में सबसे श्रेष्ठ हैं, पवन के पुत्र और वानर सेना के मुखिया हैं, उन श्रीराम के दूत हनुमान जी की मैं शरण लेता हूँ।",
+   "meaning_en": "Swift as thought, fast as the wind, master of his senses, foremost of the wise, son of the Wind and leader of the monkey army: in that messenger of Shri Rama I take refuge."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/manojavam-maruta-tulya-vegam"
+  },
+  {
+   "name": "Shubh Panchang",
+   "url": "https://shubhpanchang.com/hi/mantra/hanuman"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

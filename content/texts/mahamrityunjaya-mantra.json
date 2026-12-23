@@ -1,0 +1,48 @@
+{
+ "id": "mahamrityunjaya-mantra",
+ "kind": "mantra",
+ "god": "shiv",
+ "also": [],
+ "title": "महामृत्युंजय मंत्र",
+ "title_en": "Mahamrityunjaya Mantra",
+ "alt": [
+  "mahamrityunjay",
+  "triyambakam yajamahe",
+  "त्र्यम्बक मंत्र"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "यह भगवान शिव का वैदिक मंत्र है। परंपरा में इसे कठिन समय में मन को बल देने और भय से मुक्ति की प्रार्थना के रूप में जपा जाता है।",
+ "about_en": "A Vedic mantra to Lord Shiva. By tradition it is recited in difficult times as a prayer for strength and freedom from fear.",
+ "when": "सुबह स्नान के बाद, सोमवार और सावन में",
+ "days": [
+  1
+ ],
+ "festivals": [
+  "mahashivratri"
+ ],
+ "jaap": 108,
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् ।",
+    "उर्वारुकमिव बन्धनान् मृत्योर्मुक्षीय माऽमृतात् ॥"
+   ],
+   "meaning": "हम तीन नेत्रों वाले भगवान शिव की पूजा करते हैं, जो सुगंध की तरह सबमें बसे हैं और सबका पोषण करते हैं। जैसे पका हुआ खरबूजा अपनी बेल से सहज अलग हो जाता है, वैसे ही हम मृत्यु के बंधन से छूट जाएँ, पर अमृत से कभी अलग न हों।",
+   "meaning_en": "We worship the three-eyed Lord Shiva, fragrant in all beings, who nourishes everyone. As a ripe cucumber comes free of its vine, may we be freed from the bondage of death, but never parted from immortality."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/mahamrityunjaya-mantra"
+  },
+  {
+   "name": "Hindi Wikipedia",
+   "url": "https://hi.wikipedia.org/wiki/महामृत्युंजय_मंत्र"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

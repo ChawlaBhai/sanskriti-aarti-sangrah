@@ -1,0 +1,45 @@
+{
+ "id": "mangalam-bhagwan-vishnu",
+ "kind": "shloka",
+ "god": "vishnu",
+ "also": [],
+ "title": "मङ्गलं भगवान् विष्णुः",
+ "title_en": "Mangalam Bhagwan Vishnu",
+ "alt": [
+  "shaadi mantra",
+  "mangalam garudadhwaja",
+  "विवाह मंगल श्लोक",
+  "mangal shloka"
+ ],
+ "lang": "sa",
+ "rank": 1,
+ "about": "विवाह के कार्ड से लेकर कथा के अंत तक, हर मंगल अवसर पर बोला जाने वाला श्लोक।",
+ "about_en": "Heard on every happy occasion, from wedding cards to the end of a katha.",
+ "when": "विवाह, पूजा और हर मंगल काम में",
+ "days": [],
+ "festivals": [],
+ "moment": "festival",
+ "sections": [
+  {
+   "type": "verse",
+   "lines": [
+    "मङ्गलं भगवान् विष्णुः मङ्गलं गरुडध्वजः ।",
+    "मङ्गलं पुण्डरीकाक्षः मङ्गलायतनो हरिः ॥"
+   ],
+   "meaning": "भगवान विष्णु मंगल हैं, गरुड़ की ध्वजा वाले प्रभु मंगल हैं, कमल जैसे नेत्रों वाले प्रभु मंगल हैं। श्री हरि तो मंगल का घर ही हैं।",
+   "meaning_en": "Lord Vishnu is all good. He of the Garuda banner is all good. The lotus-eyed one is all good. Hari is the very home of all that is good."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/mangalam-bhagavan-vishnu"
+  },
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/mantra/shri-vishnu-mantra"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}

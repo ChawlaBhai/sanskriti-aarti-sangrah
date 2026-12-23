@@ -1,0 +1,43 @@
+{
+ "id": "a-no-bhadrah",
+ "kind": "mantra",
+ "god": "all",
+ "also": [],
+ "title": "आ नो भद्राः क्रतवो यन्तु विश्वतः",
+ "title_en": "Aa No Bhadrah Kratavo",
+ "alt": [
+  "noble thoughts mantra",
+  "स्वस्तिवाचन"
+ ],
+ "lang": "sa",
+ "rank": 3,
+ "about": "ऋग्वेद की यह सुंदर प्रार्थना है कि अच्छे विचार हर दिशा से हमारे पास आएँ।",
+ "about_en": "A beautiful Rig Veda prayer that good thoughts may come to us from every side.",
+ "when": "पूजा के आरंभ में",
+ "days": [],
+ "festivals": [],
+ "moment": "peace",
+ "sections": [
+  {
+   "type": "mantra",
+   "lines": [
+    "आ नो भद्राः क्रतवो यन्तु विश्वतोऽदब्धासो अपरीतास उद्भिदः ।",
+    "देवा नो यथा सदमिद् वृधे असन्नप्रायुवो रक्षितारो दिवेदिवे ॥"
+   ],
+   "meaning": "हर ओर से हमारे पास ऐसे शुभ विचार आएँ जिन्हें कोई दबा न सके, कोई रोक न सके और जो आगे बढ़ाने वाले हों। देवता प्रतिदिन बिना चूके हमारी रक्षा करें और हमें सदा आगे बढ़ाएँ।",
+   "meaning_en": "May good thoughts come to us from every side, thoughts that cannot be crushed or stopped and that help us grow. May the gods guard us day after day without fail and always help us forward."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Mantra Tips",
+   "url": "https://mantra.tips/hi/mantras/a-no-bhadrah-kratavo-yantu"
+  },
+  {
+   "name": "नित्यकर्म पूजा प्रकाश, गीता प्रेस (archive.org)",
+   "url": "https://archive.org/download/zubk_nitya-karma-puja-prakash-by-lalvihari-mishra-gita-press/Nitya%20Karma%20Puja%20Prakash%20by%20Lalvihari%20Mishra%20-%20Gita%20Press_djvu.txt"
+  }
+ ],
+ "checked": "two-source",
+ "notes": ""
+}
