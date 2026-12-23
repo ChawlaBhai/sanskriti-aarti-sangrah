@@ -1,0 +1,461 @@
+{
+ "id": "durga-chalisa",
+ "kind": "chalisa",
+ "god": "durga",
+ "also": [
+  "kali",
+  "lakshmi",
+  "saraswati",
+  "parvati"
+ ],
+ "title": "श्री दुर्गा चालीसा",
+ "title_en": "Durga Chalisa",
+ "alt": [
+  "namo namo durge sukh karni",
+  "durga maa chalisa",
+  "mata rani chalisa"
+ ],
+ "lang": "awa",
+ "author": "देवीदास",
+ "rank": 1,
+ "about": "माँ दुर्गा के अनेक रूपों और उनके पराक्रम की स्तुति। नवरात्रि में और दुख-भय दूर करने के लिए घर-घर में इसका पाठ होता है।",
+ "about_en": "A praise of Maa Durga in her many forms and of her victories. It is recited in homes during Navratri and in times of fear or trouble.",
+ "when": "नवरात्रि, अष्टमी, मंगलवार और शुक्रवार",
+ "days": [],
+ "festivals": [
+  "navratri",
+  "durga-ashtami"
+ ],
+ "sections": [
+  {
+   "type": "chaupai",
+   "lines": [
+    "नमो नमो दुर्गे सुख करनी।",
+    "नमो नमो अम्बे दुःख हरनी॥"
+   ],
+   "n": 1,
+   "meaning": "सुख देने वाली माँ दुर्गा को नमस्कार है। दुख हरने वाली माँ अंबा को नमस्कार है।",
+   "meaning_en": "I bow to Durga, who gives happiness. I bow to Amba, who takes away sorrow."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "निरंकार है ज्योति तुम्हारी।",
+    "तिहूँ लोक फैली उजियारी॥"
+   ],
+   "n": 2,
+   "meaning": "आपकी ज्योति निराकार है और उसका उजाला तीनों लोकों में फैला है।",
+   "meaning_en": "Your light has no form, and its brightness fills the three worlds."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "शशि ललाट मुख महाविशाला।",
+    "नेत्र लाल भृकुटि विकराला॥"
+   ],
+   "n": 3,
+   "meaning": "आपके माथे पर चंद्रमा है, मुख बहुत विशाल है, नेत्र लाल हैं और भौंहें विकराल हैं।",
+   "meaning_en": "The moon is on your forehead, your face is vast, your eyes are red and your brows are fierce."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "रूप मातु को अधिक सुहावे।",
+    "दरश करत जन अति सुख पावे॥"
+   ],
+   "n": 4,
+   "meaning": "माँ का रूप बहुत सुहावना है। उनके दर्शन से भक्तों को बड़ा सुख मिलता है।",
+   "meaning_en": "The Mother's form is lovely, and seeing her gives people the greatest joy."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "तुम संसार शक्ति लै कीना।",
+    "पालन हेतु अन्न धन दीना॥"
+   ],
+   "n": 5,
+   "meaning": "संसार की सारी शक्ति आपमें है। पालन करने के लिए आप ही अन्न और धन देती हैं।",
+   "meaning_en": "You hold all the power of the world, and you give food and wealth to sustain it."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "अन्नपूर्णा हुई जग पाला।",
+    "तुम ही आदि सुन्दरी बाला॥"
+   ],
+   "n": 6,
+   "meaning": "आप अन्नपूर्णा बनकर जगत का पालन करती हैं और आप ही आदि सुंदरी बाला हैं।",
+   "meaning_en": "As Annapurna you nourish the world, and you are the first and ever-young beauty."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "प्रलयकाल सब नाशन हारी।",
+    "तुम गौरी शिवशंकर प्यारी॥"
+   ],
+   "n": 7,
+   "meaning": "प्रलय के समय आप सबका अंत करती हैं। आप ही शिव शंकर की प्यारी गौरी हैं।",
+   "meaning_en": "At the end of time you dissolve everything, and you are Gauri, the beloved of Shiv."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "शिव योगी तुम्हरे गुण गावें।",
+    "ब्रह्मा विष्णु तुम्हें नित ध्यावें॥"
+   ],
+   "n": 8,
+   "meaning": "शिव जी और योगी आपके गुण गाते हैं। ब्रह्मा और विष्णु रोज़ आपका ध्यान करते हैं।",
+   "meaning_en": "Shiv and the yogis sing of you, and Brahma and Vishnu meditate on you every day."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "रूप सरस्वती को तुम धारा।",
+    "दे सुबुद्धि ऋषि मुनिन उबारा॥"
+   ],
+   "n": 9,
+   "meaning": "आपने सरस्वती का रूप लिया और ऋषि-मुनियों को अच्छी बुद्धि देकर उनका उद्धार किया।",
+   "meaning_en": "You became Saraswati, and by giving good understanding you saved the sages."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "धरयो रूप नरसिंह को अम्बा।",
+    "परगट भई फाड़कर खम्बा॥"
+   ],
+   "n": 10,
+   "meaning": "हे अंबा, आपने नरसिंह का रूप धरा और खंभा फाड़कर प्रकट हुईं।",
+   "meaning_en": "Mother, you took the form of Narasimha and appeared by bursting out of the pillar."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "रक्षा करि प्रह्लाद बचायो।",
+    "हिरण्याक्ष को स्वर्ग पठायो॥"
+   ],
+   "n": 11,
+   "meaning": "आपने प्रह्लाद की रक्षा की और दैत्य का संहार करके उसे भी स्वर्ग भेज दिया।",
+   "meaning_en": "You protected Prahlad, and you destroyed the demon and sent even him to heaven."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "लक्ष्मी रूप धरो जग माहीं।",
+    "श्री नारायण अंग समाहीं॥"
+   ],
+   "n": 12,
+   "meaning": "जगत में आपने लक्ष्मी का रूप लिया और श्री नारायण के साथ विराजीं।",
+   "meaning_en": "In this world you took the form of Lakshmi and became one with Narayan."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "क्षीरसिन्धु में करत विलासा।",
+    "दयासिन्धु दीजै मन आसा॥"
+   ],
+   "n": 13,
+   "meaning": "आप क्षीरसागर में निवास करती हैं। हे दया की सागर, मेरे मन की आशा पूरी कीजिए।",
+   "meaning_en": "You dwell in the ocean of milk. Ocean of kindness, fulfil the hope of my heart."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "हिंगलाज में तुम्हीं भवानी।",
+    "महिमा अमित न जात बखानी॥"
+   ],
+   "n": 14,
+   "meaning": "हिंगलाज में भी आप ही भवानी हैं। आपकी महिमा इतनी बड़ी है कि कही नहीं जा सकती।",
+   "meaning_en": "At Hinglaj too it is you, Bhavani. Your glory is so great that it cannot be told."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "मातंगी अरु धूमावति माता।",
+    "भुवनेश्वरी बगला सुख दाता॥"
+   ],
+   "n": 15,
+   "meaning": "मातंगी, धूमावती, भुवनेश्वरी और सुख देने वाली बगलामुखी, सब आपके ही रूप हैं।",
+   "meaning_en": "Matangi, Dhumavati, Bhuvaneshwari and Bagala, giver of happiness, are all your forms."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "श्री भैरव तारा जग तारिणी।",
+    "छिन्न भाल भव दुःख निवारिणी॥"
+   ],
+   "n": 16,
+   "meaning": "भैरवी और जगत को तारने वाली तारा आप हैं। छिन्नमस्ता बनकर आप संसार के दुख दूर करती हैं।",
+   "meaning_en": "You are Bhairavi, and Tara who carries the world across. As Chhinnamasta you remove the sorrows of life."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "केहरि वाहन सोह भवानी।",
+    "लांगुर वीर चलत अगवानी॥"
+   ],
+   "n": 17,
+   "meaning": "हे भवानी, आप सिंह पर सवार होकर शोभा पाती हैं और वीर लांगुर आपके आगे चलते हैं।",
+   "meaning_en": "Bhavani, you are splendid on your lion, and brave Langur walks ahead of you."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "कर में खप्पर खड्ग विराजै।",
+    "जाको देख काल डर भाजै॥"
+   ],
+   "n": 18,
+   "meaning": "आपके हाथ में खप्पर और तलवार है, जिन्हें देखकर काल भी डरकर भाग जाता है।",
+   "meaning_en": "In your hands are the skull-bowl and the sword, and at the sight of them even Death runs away."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "सोहै अस्त्र और त्रिशूला।",
+    "जाते उठत शत्रु हिय शूला॥"
+   ],
+   "n": 19,
+   "meaning": "आपके अस्त्र और त्रिशूल को देखकर शत्रु के हृदय में पीड़ा उठती है।",
+   "meaning_en": "Your weapons and your trident bring pain to the heart of the enemy."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "नगरकोट में तुम्हीं विराजत।",
+    "तिहुँलोक में डंका बाजत॥"
+   ],
+   "n": 20,
+   "meaning": "नगरकोट में आप ही विराजती हैं और तीनों लोकों में आपका डंका बजता है।",
+   "meaning_en": "You are enthroned at Nagarkot, and the drum of your fame sounds in all three worlds."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "शुम्भ निशुम्भ दानव तुम मारे।",
+    "रक्तबीज शंखन संहारे॥"
+   ],
+   "n": 21,
+   "meaning": "आपने शुंभ और निशुंभ दानवों को मारा और रक्तबीज के अनगिनत रूपों का संहार किया।",
+   "meaning_en": "You killed the demons Shumbh and Nishumbh and destroyed Raktabeej in his countless forms."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "महिषासुर नृप अति अभिमानी।",
+    "जेहि अघ भार मही अकुलानी॥"
+   ],
+   "n": 22,
+   "meaning": "राजा महिषासुर बहुत अभिमानी था। उसके पापों के भार से धरती व्याकुल हो गई थी।",
+   "meaning_en": "King Mahishasur was full of pride, and the earth was in distress under the weight of his sins."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "रूप कराल कालिका धारा।",
+    "सेन सहित तुम तिहि संहारा॥"
+   ],
+   "n": 23,
+   "meaning": "आपने काली का भयंकर रूप धरा और सेना सहित उसका नाश कर दिया।",
+   "meaning_en": "You took the terrible form of Kali and destroyed him together with his army."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "परी गाढ़ सन्तन पर जब जब।",
+    "भई सहाय मातु तुम तब तब॥"
+   ],
+   "n": 24,
+   "meaning": "संतों पर जब-जब भारी संकट आया, हे माता, तब-तब आपने उनकी सहायता की।",
+   "meaning_en": "Whenever good people were in deep trouble, Mother, you came to their help."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "अमरपुरी अरु बासव लोका।",
+    "तव महिमा सब रहें अशोका॥"
+   ],
+   "n": 25,
+   "meaning": "देवताओं की नगरी अमरपुरी और दूसरे सब लोक आपकी महिमा से ही शोक से मुक्त रहते हैं।",
+   "meaning_en": "By your glory the city of the gods and all the other worlds stay free of sorrow."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "ज्वाला में है ज्योति तुम्हारी।",
+    "तुम्हें सदा पूजें नरनारी॥"
+   ],
+   "n": 26,
+   "meaning": "ज्वाला जी में आपकी ही ज्योति है। नर और नारी सदा आपकी पूजा करते हैं।",
+   "meaning_en": "The flame at Jwala Ji is yours, and men and women worship you always."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "प्रेम भक्ति से जो यश गावें।",
+    "दुःख दारिद्र निकट नहिं आवें॥"
+   ],
+   "n": 27,
+   "meaning": "जो प्रेम और भक्ति से आपका यश गाते हैं, दुख और गरीबी उनके पास नहीं आती।",
+   "meaning_en": "Sorrow and poverty do not come near those who sing of you with love and devotion."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "ध्यावे तुम्हें जो नर मन लाई।",
+    "जन्ममरण ताकौ छुटि जाई॥"
+   ],
+   "n": 28,
+   "meaning": "जो मन लगाकर आपका ध्यान करता है, वह जन्म और मरण के चक्र से छूट जाता है।",
+   "meaning_en": "One who meditates on you with a steady mind is freed from birth and death."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "जोगी सुर मुनि कहत पुकारी।",
+    "योग न हो बिन शक्ति तुम्हारी॥"
+   ],
+   "n": 29,
+   "meaning": "योगी, देवता और मुनि पुकारकर कहते हैं कि आपकी शक्ति के बिना योग नहीं हो सकता।",
+   "meaning_en": "Yogis, gods and sages all declare that without your power there can be no yoga."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "शंकर आचारज तप कीनो।",
+    "काम अरु क्रोध जीति सब लीनो॥"
+   ],
+   "n": 30,
+   "meaning": "शंकराचार्य जी ने तप किया और काम और क्रोध को पूरी तरह जीत लिया।",
+   "meaning_en": "Shankaracharya did penance and completely overcame desire and anger."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "निशिदिन ध्यान धरो शंकर को।",
+    "काहु काल नहिं सुमिरो तुमको॥"
+   ],
+   "n": 31,
+   "meaning": "वे दिन-रात शंकर जी का ध्यान करते रहे, पर उन्होंने आपका स्मरण कभी नहीं किया।",
+   "meaning_en": "Day and night he meditated on Shankar, but he never remembered you."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "शक्ति रूप का मरम न पायो।",
+    "शक्ति गई तब मन पछितायो॥"
+   ],
+   "n": 32,
+   "meaning": "उन्होंने आपके शक्ति रूप का भेद नहीं समझा। जब उनकी शक्ति चली गई, तब वे मन में पछताए।",
+   "meaning_en": "He had not understood the secret of your power, and when his strength left him he was sorry."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "शरणागत हुई कीर्ति बखानी।",
+    "जय जय जय जगदम्ब भवानी॥"
+   ],
+   "n": 33,
+   "meaning": "तब उन्होंने आपकी शरण में आकर आपका यश गाया और कहा कि जगदंब भवानी की जय हो।",
+   "meaning_en": "Then he took shelter with you, sang of your glory and cried, \"Victory to Bhavani, Mother of the world.\""
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "भई प्रसन्न आदि जगदम्बा।",
+    "दई शक्ति नहिं कीन विलम्बा॥"
+   ],
+   "n": 34,
+   "meaning": "हे आदि जगदंबा, आप प्रसन्न हुईं और तुरंत उनकी शक्ति लौटा दी।",
+   "meaning_en": "You were pleased, first Mother of all, and gave him back his strength without delay."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "मोको मातु कष्ट अति घेरो।",
+    "तुम बिन कौन हरै दुःख मेरो॥"
+   ],
+   "n": 35,
+   "meaning": "हे माता, मुझे बड़े कष्टों ने घेर रखा है। आपके सिवा मेरा दुख कौन दूर करेगा।",
+   "meaning_en": "Mother, great troubles surround me. Who but you can take away my sorrow?"
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "आशा तृष्णा निपट सतावें।",
+    "मोह मदादिक सब बिनशावें॥"
+   ],
+   "n": 36,
+   "meaning": "आशा और तृष्णा मुझे सताती हैं। आपकी कृपा से मोह और घमंड जैसे सब दोष नष्ट हों।",
+   "meaning_en": "Longing and greed torment me. By your grace may delusion, pride and all such faults be destroyed."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "शत्रु नाश कीजै महारानी।",
+    "सुमिरौं इकचित तुम्हें भवानी॥"
+   ],
+   "n": 37,
+   "meaning": "हे महारानी, मेरे शत्रुओं का नाश कीजिए। मैं एक मन से आपका स्मरण करता हूँ।",
+   "meaning_en": "Great queen, destroy what is hostile to me. With a single mind I remember you, Bhavani."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "करो कृपा हे मातु दयाला।",
+    "ऋद्धिसिद्धि दै करहु निहाला॥"
+   ],
+   "n": 38,
+   "meaning": "हे दयालु माता, कृपा कीजिए और ऋद्धि-सिद्धि देकर मुझे सुखी कीजिए।",
+   "meaning_en": "Kind Mother, be gracious. Give me prosperity and success and make me happy."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "जब लगि जिऊँ दया फल पाऊँ।",
+    "तुम्हरो यश मैं सदा सुनाऊँ॥"
+   ],
+   "n": 39,
+   "meaning": "जब तक मैं जीवित रहूँ, आपकी दया पाता रहूँ और सदा आपका यश सुनाता रहूँ।",
+   "meaning_en": "As long as I live may I have your kindness, and may I always tell of your glory."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "दुर्गा चालीसा जो कोई गावै।",
+    "सब सुख भोग परमपद पावै॥"
+   ],
+   "n": 40,
+   "meaning": "जो कोई यह दुर्गा चालीसा गाता है, वह सब सुख भोगकर परम पद पाता है।",
+   "meaning_en": "Whoever sings this Durga Chalisa enjoys every happiness and reaches the highest state."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "देवीदास शरण निज जानी।",
+    "करहु कृपा जगदम्ब भवानी॥"
+   ],
+   "n": 41,
+   "meaning": "देवीदास को अपनी शरण में जानकर, हे जगदंब भवानी, कृपा कीजिए।",
+   "meaning_en": "Know that Devidas has taken shelter with you, and be merciful, Bhavani, Mother of the world."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/chalisa/shri-durga-chalisa"
+  },
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/durga-chalisa-hindi/"
+  },
+  {
+   "name": "Aaj Tak",
+   "url": "https://www.aajtak.in/religion/chalisa/durga-chalisa-2443793"
+  },
+  {
+   "name": "Chalisa Sangrah",
+   "url": "https://chalisasangrah.in/Chalisa/Durga-Chalisa"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "This chalisa traditionally has no opening or closing doha. Second line: 5 of 8 sources read \"नमो नमो अम्बे दुःख हरनी\", 3 read \"दुर्गे\". \"मोह मदादिक सब बिनशावें\" is printed in many books as \"रिपु मूरख मोही डरपावे\". A few modern pages add a closing couplet \"शरणागत रक्षा करे, भक्त रहे निःशंक\"; most sources end at \"देवीदास शरण निज जानी\", so it was left out. Words on the base page that were corrected: नमो नमो दुर्गे दुःख हरनी → नमो नमो अम्बे दुःख हरनी; श्री दुर्गा चालीसा जो कोई → दुर्गा चालीसा जो कोई; कहु कृपा → करहु कृपा; तब महिमा सब → तव महिमा सब."
+}

@@ -1,0 +1,492 @@
+{
+ "id": "shiv-chalisa",
+ "kind": "chalisa",
+ "god": "shiv",
+ "also": [
+  "parvati",
+  "ganesh"
+ ],
+ "title": "श्री शिव चालीसा",
+ "title_en": "Shiv Chalisa",
+ "alt": [
+  "shiva chalisa",
+  "jai girija pati deen dayala",
+  "bholenath chalisa"
+ ],
+ "lang": "awa",
+ "author": "अयोध्यादास",
+ "rank": 1,
+ "about": "भोलेनाथ की महिमा और उनके उपकारों का गुणगान। दुख, चिंता और कर्ज़ से छुटकारे और घर की शांति के लिए भक्त इसे पढ़ते हैं।",
+ "about_en": "A hymn to Lord Shiv that recalls how he rescued gods and devotees. People recite it for relief from sorrow, worry and debt, and for peace at home.",
+ "when": "सोमवार, प्रदोष, शिवरात्रि और सावन में",
+ "days": [
+  1
+ ],
+ "festivals": [
+  "mahashivratri",
+  "sawan",
+  "pradosh"
+ ],
+ "sections": [
+  {
+   "type": "doha",
+   "label": "दोहा",
+   "lines": [
+    "जय गणेश गिरिजा सुवन, मंगल मूल सुजान।",
+    "कहत अयोध्यादास तुम, देहु अभय वरदान॥"
+   ],
+   "meaning": "पार्वती जी के पुत्र, मंगल के मूल और ज्ञानी श्री गणेश की जय हो। अयोध्यादास कहते हैं कि आप निडर होने का वरदान दीजिए।",
+   "meaning_en": "Victory to wise Ganesh, son of Girija and root of all good. Ayodhyadas asks you for the gift of fearlessness."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "जय गिरिजा पति दीन दयाला।",
+    "सदा करत सन्तन प्रतिपाला॥"
+   ],
+   "n": 1,
+   "meaning": "हे पार्वती के पति, दीनों पर दया करने वाले, आपकी जय हो। आप सदा संतों का पालन करते हैं।",
+   "meaning_en": "Victory to you, lord of Girija, kind to the poor and humble. You always care for the saintly."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "भाल चन्द्रमा सोहत नीके।",
+    "कानन कुण्डल नागफनी के॥"
+   ],
+   "n": 2,
+   "meaning": "आपके माथे पर सुंदर चंद्रमा है और कानों में नागफनी के कुंडल हैं।",
+   "meaning_en": "The moon shines on your forehead and you wear serpent-hood rings in your ears."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "अंग गौर शिर गंग बहाये।",
+    "मुण्डमाल तन क्षार लगाए॥"
+   ],
+   "n": 3,
+   "meaning": "आपका शरीर गोरा है, सिर से गंगा जी बहती हैं, गले में मुंडों की माला है और शरीर पर भस्म लगी है।",
+   "meaning_en": "Your body is fair, Ganga flows from your head, you wear a garland of skulls and are covered with ash."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "वस्त्र खाल बाघम्बर सोहे।",
+    "छवि को देखि नाग मन मोहे॥"
+   ],
+   "n": 4,
+   "meaning": "आप बाघ की खाल पहनते हैं। आपका यह रूप देखकर नागों का मन भी मोहित हो जाता है।",
+   "meaning_en": "You wear the skin of a tiger, and even the serpents are charmed at the sight of you."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "मैना मातु की ह्वै दुलारी।",
+    "बाम अंग सोहत छवि न्यारी॥"
+   ],
+   "n": 5,
+   "meaning": "माता मैना की लाड़ली पार्वती जी आपके बाएँ ओर बैठी हैं और उनकी शोभा निराली है।",
+   "meaning_en": "Parvati, the dear daughter of Maina, sits at your left side with a beauty all her own."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "कर त्रिशूल सोहत छवि भारी।",
+    "करत सदा शत्रुन क्षयकारी॥"
+   ],
+   "n": 6,
+   "meaning": "आपके हाथ में त्रिशूल बहुत सुंदर लगता है, जो सदा शत्रुओं का नाश करता है।",
+   "meaning_en": "The trident is splendid in your hand and always destroys the enemy."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "नन्दि गणेश सोहै तहँ कैसे।",
+    "सागर मध्य कमल हैं जैसे॥"
+   ],
+   "n": 7,
+   "meaning": "वहाँ नंदी और गणेश जी ऐसे शोभा देते हैं जैसे सागर के बीच कमल खिले हों।",
+   "meaning_en": "Nandi and Ganesh look as lovely beside you as lotuses in the middle of the ocean."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "कार्तिक श्याम और गणराऊ।",
+    "या छवि को कहि जात न काऊ॥"
+   ],
+   "n": 8,
+   "meaning": "कार्तिकेय, गणेश और सब गणों के साथ आपकी इस छवि का वर्णन कोई नहीं कर सकता।",
+   "meaning_en": "With Kartikeya, Ganesh and all your attendants near you, no one can describe the sight."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "देवन जबहीं जाय पुकारा।",
+    "तब ही दुख प्रभु आप निवारा॥"
+   ],
+   "n": 9,
+   "meaning": "देवताओं ने जब भी आपको पुकारा, हे प्रभु, आपने तभी उनका दुख दूर किया।",
+   "meaning_en": "Whenever the gods called out to you, Lord, you took away their sorrow at once."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "किया उपद्रव तारक भारी।",
+    "देवन सब मिलि तुमहिं जुहारी॥"
+   ],
+   "n": 10,
+   "meaning": "तारकासुर ने जब बड़ा उपद्रव किया, तब सब देवताओं ने मिलकर आपसे विनती की।",
+   "meaning_en": "When the demon Tarak caused great destruction, all the gods together appealed to you."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "तुरत षडानन आप पठायउ।",
+    "लवनिमेष महँ मारि गिरायउ॥"
+   ],
+   "n": 11,
+   "meaning": "आपने तुरंत कार्तिकेय जी को भेजा और उन्होंने पल भर में उसे मार गिराया।",
+   "meaning_en": "At once you sent Kartikeya, and he struck the demon down in the blink of an eye."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "आप जलंधर असुर संहारा।",
+    "सुयश तुम्हार विदित संसारा॥"
+   ],
+   "n": 12,
+   "meaning": "आपने जलंधर राक्षस का संहार किया। आपका यह यश सारा संसार जानता है।",
+   "meaning_en": "You destroyed the demon Jalandhar, and the whole world knows your fame."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "त्रिपुरासुर सन युद्ध मचाई।",
+    "सबहिं कृपा कर लीन बचाई॥"
+   ],
+   "n": 13,
+   "meaning": "आपने त्रिपुरासुर से युद्ध किया और कृपा करके सबको बचा लिया।",
+   "meaning_en": "You fought the demon Tripurasur and in your mercy saved everyone."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "किया तपहिं भागीरथ भारी।",
+    "पुरब प्रतिज्ञा तासु पुरारी॥"
+   ],
+   "n": 14,
+   "meaning": "राजा भगीरथ ने भारी तप किया और आपने गंगा को धारण करके उनकी प्रतिज्ञा पूरी की।",
+   "meaning_en": "King Bhagirath did hard penance, and you fulfilled his vow by receiving Ganga on your head."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "दानिन महँ तुम सम कोउ नाहीं।",
+    "सेवक स्तुति करत सदाहीं॥"
+   ],
+   "n": 15,
+   "meaning": "दान देने वालों में आपके समान कोई नहीं। सेवक सदा आपकी स्तुति करते हैं।",
+   "meaning_en": "No giver is equal to you, and your servants praise you always."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "वेद माहि महिमा तुम गाई।",
+    "अकथ अनादि भेद नहिं पाई॥"
+   ],
+   "n": 16,
+   "meaning": "वेदों ने आपकी महिमा गाई है, पर आप ऐसे अनादि हैं कि आपका भेद कोई नहीं पा सका।",
+   "meaning_en": "The Vedas have sung your greatness, yet you are without beginning and beyond words, and no one knows your mystery."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "प्रकटी उदधि मंथन में ज्वाला।",
+    "जरत सुरासुर भए विहाला॥"
+   ],
+   "n": 17,
+   "meaning": "समुद्र मंथन से जब विष की ज्वाला निकली, तब देवता और दानव जलने लगे और घबरा गए।",
+   "meaning_en": "When the fire of poison rose from the churning of the ocean, gods and demons burned and were in distress."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "कीन्ही दया तहं करी सहाई।",
+    "नीलकण्ठ तब नाम कहाई॥"
+   ],
+   "n": 18,
+   "meaning": "आपने दया करके वह विष पी लिया और सबकी सहायता की, तभी से आप नीलकंठ कहलाए।",
+   "meaning_en": "In pity you came to their help and drank it, and from then on you were called Neelkanth, the blue-throated."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "पूजन रामचन्द्र जब कीन्हा।",
+    "जीत के लंक विभीषण दीन्हा॥"
+   ],
+   "n": 19,
+   "meaning": "श्री राम ने जब आपकी पूजा की, तब उन्होंने लंका जीतकर विभीषण को दे दी।",
+   "meaning_en": "When Shri Ram had worshipped you, he won Lanka and gave it to Vibhishan."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "सहस कमल में हो रहे धारी।",
+    "कीन्ह परीक्षा तबहिं पुरारी॥"
+   ],
+   "n": 20,
+   "meaning": "श्री राम हज़ार कमल चढ़ा रहे थे, तब हे शिव, आपने उनकी परीक्षा ली।",
+   "meaning_en": "While he was offering you a thousand lotuses, you chose to test him."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "एक कमल प्रभु राखेउ जोई।",
+    "कमल नयन पूजन चहं सोई॥"
+   ],
+   "n": 21,
+   "meaning": "आपने एक कमल छिपा लिया, तब कमलनयन श्री राम ने उसकी जगह अपना नेत्र चढ़ाना चाहा।",
+   "meaning_en": "You hid one of the flowers, and lotus-eyed Ram was ready to offer his own eye in its place."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "कठिन भक्ति देखी प्रभु शंकर।",
+    "भए प्रसन्न दिए इच्छित वर॥"
+   ],
+   "n": 22,
+   "meaning": "ऐसी कठिन भक्ति देखकर हे शंकर, आप प्रसन्न हुए और उन्हें मनचाहा वर दिया।",
+   "meaning_en": "Seeing such firm devotion, Shankar, you were pleased and gave him the boon he wished."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "जय जय जय अनन्त अविनाशी।",
+    "करत कृपा सब के घटवासी॥"
+   ],
+   "n": 23,
+   "meaning": "हे अनंत और अविनाशी, आपकी जय हो। आप सबके हृदय में रहकर कृपा करते हैं।",
+   "meaning_en": "Victory to you, endless and undying. You live in every heart and show mercy to all."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "दुष्ट सकल नित मोहि सतावै।",
+    "भ्रमत रहौं मोहि चैन न आवै॥"
+   ],
+   "n": 24,
+   "meaning": "दुष्ट लोग मुझे रोज़ सताते हैं। मैं भटकता रहता हूँ और मुझे चैन नहीं मिलता।",
+   "meaning_en": "Wicked forces trouble me daily. I wander about and find no peace."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "त्राहि त्राहि मैं नाथ पुकारो।",
+    "यहि अवसर मोहि आन उबारो॥"
+   ],
+   "n": 25,
+   "meaning": "हे नाथ, मैं पुकारता हूँ, मेरी रक्षा कीजिए। इस समय आकर मुझे उबार लीजिए।",
+   "meaning_en": "I cry out, Lord, save me. Come now and rescue me."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "लै त्रिशूल शत्रुन को मारो।",
+    "संकट ते मोहि आन उबारो॥"
+   ],
+   "n": 26,
+   "meaning": "त्रिशूल लेकर मेरे शत्रुओं को मारिए और मुझे संकट से बाहर निकालिए।",
+   "meaning_en": "Take up your trident, strike down what harms me, and lift me out of trouble."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "मात-पिता भ्राता सब होई।",
+    "संकट में पूछत नहिं कोई॥"
+   ],
+   "n": 27,
+   "meaning": "माता, पिता और भाई सब होते हैं, पर संकट में कोई नहीं पूछता।",
+   "meaning_en": "There are mother, father and brothers, yet in hard times no one asks after us."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "स्वामी एक है आस तुम्हारी।",
+    "आय हरहु मम संकट भारी॥"
+   ],
+   "n": 28,
+   "meaning": "हे स्वामी, अब एक आपकी ही आशा है। आकर मेरा भारी संकट दूर कीजिए।",
+   "meaning_en": "You are my one hope, Lord. Come and take away this heavy trouble."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "धन निर्धन को देत सदाहीं।",
+    "जो कोई जांचे सो फल पाहीं॥"
+   ],
+   "n": 29,
+   "meaning": "आप निर्धन को सदा धन देते हैं। जो आपसे जो माँगता है, वही फल पाता है।",
+   "meaning_en": "You always give wealth to the poor, and whoever asks of you receives."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "अस्तुति केहि विधि करैं तुम्हारी।",
+    "क्षमहु नाथ अब चूक हमारी॥"
+   ],
+   "n": 30,
+   "meaning": "हम आपकी स्तुति किस तरह करें, हमें नहीं आता। हे नाथ, हमारी भूल क्षमा कीजिए।",
+   "meaning_en": "How should we praise you? We do not know. Forgive our mistakes, Lord."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "शंकर हो संकट के नाशन।",
+    "मंगल कारण विघ्न विनाशन॥"
+   ],
+   "n": 31,
+   "meaning": "हे शंकर, आप संकट मिटाने वाले, मंगल करने वाले और विघ्न दूर करने वाले हैं।",
+   "meaning_en": "Shankar, you end trouble, bring good and remove every obstacle."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "योगी यति मुनि ध्यान लगावैं।",
+    "शारद नारद शीश नवावैं॥"
+   ],
+   "n": 32,
+   "meaning": "योगी, यति और मुनि आपका ध्यान करते हैं। सरस्वती जी और नारद जी आपको सिर झुकाते हैं।",
+   "meaning_en": "Yogis, ascetics and sages meditate on you, and Saraswati and Narad bow to you."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "नमो नमो जय नमः शिवाय।",
+    "सुर ब्रह्मादिक पार न पाय॥"
+   ],
+   "n": 33,
+   "meaning": "शिव जी को बार-बार नमस्कार है। ब्रह्मा आदि देवता भी आपका पार नहीं पाते।",
+   "meaning_en": "Again and again I bow to Shiv. Even Brahma and the gods cannot know your limits."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "जो यह पाठ करे मन लाई।",
+    "ता पर होत है शम्भु सहाई॥"
+   ],
+   "n": 34,
+   "meaning": "जो यह पाठ मन लगाकर करता है, शंभु उसकी सहायता करते हैं।",
+   "meaning_en": "Shambhu helps the one who recites this with full attention."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "ऋनियां जो कोई हो अधिकारी।",
+    "पाठ करे सो पावन हारी॥"
+   ],
+   "n": 35,
+   "meaning": "जो कर्ज़ में डूबा हो, वह इसका पाठ करे तो पवित्र होकर उससे छूट जाता है।",
+   "meaning_en": "One who is burdened with debt is made pure and set free by reciting this."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "पुत्र होन कर इच्छा जोई।",
+    "निश्चय शिव प्रसाद तेहि होई॥"
+   ],
+   "n": 36,
+   "meaning": "जिसे संतान की इच्छा हो, उसे शिव जी की कृपा से निश्चय ही संतान मिलती है।",
+   "meaning_en": "One who longs for a child will surely receive that blessing by the grace of Shiv."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "पण्डित त्रयोदशी को लावे।",
+    "ध्यान पूर्वक होम करावे॥"
+   ],
+   "n": 37,
+   "meaning": "त्रयोदशी को पंडित को बुलाकर ध्यान से हवन कराना चाहिए।",
+   "meaning_en": "On the thirteenth lunar day a priest should be called and a fire offering made with care."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "त्रयोदशी व्रत करै हमेशा।",
+    "ताके तन नहीं रहै कलेशा॥"
+   ],
+   "n": 38,
+   "meaning": "जो सदा त्रयोदशी का व्रत करता है, उसके शरीर में कोई कष्ट नहीं रहता।",
+   "meaning_en": "No suffering stays in the body of one who always keeps the fast of the thirteenth day."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "धूप दीप नैवेद्य चढ़ावे।",
+    "शंकर सम्मुख पाठ सुनावे॥"
+   ],
+   "n": 39,
+   "meaning": "धूप, दीप और नैवेद्य चढ़ाकर शंकर जी के सामने यह पाठ सुनाना चाहिए।",
+   "meaning_en": "Offer incense, a lamp and food, and recite this before Shankar."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "जन्म जन्म के पाप नसावे।",
+    "अन्त धाम शिवपुर में पावे॥"
+   ],
+   "n": 40,
+   "meaning": "ऐसा करने से जन्म-जन्म के पाप मिट जाते हैं और अंत में शिवलोक मिलता है।",
+   "meaning_en": "The sins of many births are wiped away, and at the end one reaches the city of Shiv."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "कहैं अयोध्यादास आस तुम्हारी।",
+    "जानि सकल दुःख हरहु हमारी॥"
+   ],
+   "n": 41,
+   "meaning": "अयोध्यादास कहते हैं कि हमें आपकी ही आशा है। हमारे सब दुख जानकर उन्हें दूर कीजिए।",
+   "meaning_en": "Ayodhyadas says: our hope is in you. You know all our sorrows; take them away."
+  },
+  {
+   "type": "doha",
+   "label": "दोहा",
+   "lines": [
+    "नित्त नेम कर प्रातः ही, पाठ करौं चालीसा।",
+    "तुम मेरी मनोकामना, पूर्ण करो जगदीश॥"
+   ],
+   "meaning": "मैं रोज़ सुबह नियम से यह चालीसा पढ़ता हूँ। हे जगदीश, मेरी मनोकामना पूरी कीजिए।",
+   "meaning_en": "Each morning I faithfully recite this Chalisa. Lord of the world, fulfil the wish of my heart."
+  },
+  {
+   "type": "doha",
+   "label": "दोहा",
+   "lines": [
+    "मगसर छठि हेमन्त ऋतु, संवत चौसठ जान।",
+    "अस्तुति चालीसा शिवहि, पूर्ण कीन कल्याण॥"
+   ],
+   "meaning": "हेमंत ऋतु में मगसर महीने की छठ को, संवत चौंसठ में, शिव जी की यह कल्याणकारी स्तुति पूरी हुई।",
+   "meaning_en": "This Chalisa in praise of Shiv, which brings good to all, was completed in the cold season, on the sixth day of Magsar, in the year sixty-four."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/chalisa/shiv-chalisa"
+  },
+  {
+   "name": "Chalisa Sangrah",
+   "url": "https://chalisasangrah.in/Chalisa/Shiv-Chalisa"
+  },
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/shiv-chalisa-hindi/"
+  },
+  {
+   "name": "Bhajan Ganga",
+   "url": "https://bhajanganga.com/bhajan/lyrics/id/1643/title/shiv-chalisa-jai-girija-pati-deen-dayala-sada-karat-santan-pratipala"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "Readings that differ between books: \"वेद माहि महिमा तुम गाई\" / \"वेद नाम महिमा तव गाई\"; \"पुत्र होन कर इच्छा जोई\" / \"पुत्र हीन कर इच्छा जोई\"; \"संकट ते\" / \"संकट से\". Words on the base page that were corrected: हवे दुलारी → ह्वै दुलारी; येहि अवसर → यहि अवसर; पुत्र हीन कर इच्छा → पुत्र होन कर इच्छा; वेद नाम महिमा तव गाई → वेद माहि महिमा तुम गाई; संकट से मोहि → संकट ते मोहि."
+}

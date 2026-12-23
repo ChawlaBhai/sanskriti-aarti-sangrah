@@ -1,0 +1,461 @@
+{
+ "id": "ganesh-chalisa",
+ "kind": "chalisa",
+ "god": "ganesh",
+ "also": [
+  "shiv",
+  "parvati"
+ ],
+ "title": "श्री गणेश चालीसा",
+ "title_en": "Ganesh Chalisa",
+ "alt": [
+  "ganpati chalisa",
+  "jai ganpati sadgun sadan",
+  "ganesha chalisa"
+ ],
+ "lang": "awa",
+ "author": "राम सुन्दर प्रभुदास",
+ "rank": 1,
+ "about": "विघ्न हरने वाले गणपति जी के जन्म, बुद्धि और कृपा की कथा। किसी भी शुभ काम से पहले और बुधवार को इसे पढ़ते हैं।",
+ "about_en": "The story of the birth, wisdom and grace of Ganesh, who removes obstacles. It is read before beginning anything new and on Wednesdays.",
+ "when": "बुधवार, चतुर्थी और हर शुभ काम से पहले",
+ "days": [
+  3
+ ],
+ "festivals": [
+  "ganesh-chaturthi",
+  "sankashti-chaturthi"
+ ],
+ "sections": [
+  {
+   "type": "doha",
+   "label": "दोहा",
+   "lines": [
+    "जय गणपति सद्गुण सदन, कविवर बदन कृपाल।",
+    "विघ्न हरण मंगल करण, जय जय गिरिजालाल॥"
+   ],
+   "meaning": "सद्गुणों के घर, कवियों में श्रेष्ठ और कृपालु गणपति जी की जय हो। विघ्न हरने और मंगल करने वाले पार्वती नंदन की जय हो।",
+   "meaning_en": "Victory to Ganpati, home of every virtue, best of poets, full of kindness. Victory to Girija's son, who removes obstacles and brings good."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "जय जय जय गणपति गणराजू।",
+    "मंगल भरण करण शुभ काजू॥"
+   ],
+   "n": 1,
+   "meaning": "गणों के राजा गणपति जी की जय हो। आप सबका मंगल करते हैं और काम शुभ बनाते हैं।",
+   "meaning_en": "Victory to Ganpati, king of the ganas, who fills life with good and makes every task auspicious."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "जय गजबदन सदन सुखदाता।",
+    "विश्व विनायक बुद्धि विधाता॥"
+   ],
+   "n": 2,
+   "meaning": "हाथी के मुख वाले, सुख के घर, आपकी जय हो। आप सारे विश्व के विनायक और बुद्धि देने वाले हैं।",
+   "meaning_en": "Victory to the elephant-faced one, home of happiness, leader of the world and giver of wisdom."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "वक्र तुण्ड शुचि शुण्ड सुहावन।",
+    "तिलक त्रिपुण्ड भाल मन भावन॥"
+   ],
+   "n": 3,
+   "meaning": "आपकी टेढ़ी सूँड़ पवित्र और सुंदर है और माथे का त्रिपुंड तिलक मन को भाता है।",
+   "meaning_en": "Your curved trunk is pure and lovely, and the three-lined mark on your forehead delights the mind."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "राजत मणि मुक्तन उर माला।",
+    "स्वर्ण मुकुट शिर नयन विशाला॥"
+   ],
+   "n": 4,
+   "meaning": "आपके गले में मणि और मोतियों की माला, सिर पर सोने का मुकुट और बड़े-बड़े नेत्र हैं।",
+   "meaning_en": "You wear a garland of gems and pearls and a crown of gold, and your eyes are large."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "पुस्तक पाणि कुठार त्रिशूलं।",
+    "मोदक भोग सुगन्धित फूलं॥"
+   ],
+   "n": 5,
+   "meaning": "आपके हाथों में पुस्तक, कुठार और त्रिशूल हैं। आपको लड्डू का भोग और सुगंधित फूल प्रिय हैं।",
+   "meaning_en": "In your hands are a book, an axe and a trident. You love an offering of modaks and fragrant flowers."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "सुन्दर पीताम्बर तन साजित।",
+    "चरण पादुका मुनि मन राजित॥"
+   ],
+   "n": 6,
+   "meaning": "आपके शरीर पर सुंदर पीले वस्त्र सजते हैं और आपकी खड़ाऊँ मुनियों का मन मोह लेती हैं।",
+   "meaning_en": "Fine yellow garments adorn you, and your sandals charm the hearts of sages."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "धनि शिव सुवन षडानन भ्राता।",
+    "गौरी लालन विश्व-विख्याता॥"
+   ],
+   "n": 7,
+   "meaning": "हे शिव जी के पुत्र और कार्तिकेय के भाई, आप धन्य हैं। गौरी के लाल के रूप में आपको सारा जगत जानता है।",
+   "meaning_en": "Blessed are you, son of Shiv and brother of Kartikeya. The whole world knows you as Gauri's darling."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "ऋद्धि-सिद्धि तव चंवर सुधारे।",
+    "मूषक वाहन सोहत द्वारे॥"
+   ],
+   "n": 8,
+   "meaning": "ऋद्धि और सिद्धि आपको चँवर डुलाती हैं और आपका वाहन मूषक द्वार पर शोभा देता है।",
+   "meaning_en": "Riddhi and Siddhi wave the fan for you, and your mouse stands handsomely at the door."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "कहौ जन्म शुभ कथा तुम्हारी।",
+    "अति शुचि पावन मंगलकारी॥"
+   ],
+   "n": 9,
+   "meaning": "अब मैं आपके जन्म की शुभ कथा कहता हूँ, जो बहुत पवित्र और मंगल करने वाली है।",
+   "meaning_en": "Now I tell the happy story of your birth, which is most pure and brings good fortune."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "एक समय गिरिराज कुमारी।",
+    "पुत्र हेतु तप कीन्हा भारी॥"
+   ],
+   "n": 10,
+   "meaning": "एक समय पर्वतराज की पुत्री पार्वती जी ने पुत्र पाने के लिए भारी तप किया।",
+   "meaning_en": "Once Parvati, daughter of the mountain king, did great penance to have a son."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "भयो यज्ञ जब पूर्ण अनूपा।",
+    "तब पहुंच्यो तुम धरि द्विज रूपा॥"
+   ],
+   "n": 11,
+   "meaning": "जब उनका यज्ञ अच्छी तरह पूरा हुआ, तब आप ब्राह्मण का रूप धरकर वहाँ पहुँचे।",
+   "meaning_en": "When her sacrifice was perfectly completed, you came there in the form of a Brahmin."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "अतिथि जानि कै गौरी सुखारी।",
+    "बहुविधि सेवा करी तुम्हारी॥"
+   ],
+   "n": 12,
+   "meaning": "आपको अतिथि जानकर गौरी जी प्रसन्न हुईं और उन्होंने कई तरह से आपकी सेवा की।",
+   "meaning_en": "Gauri was glad to have a guest and served you in many ways."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "अति प्रसन्न ह्वै तुम वर दीन्हा।",
+    "मातु पुत्र हित जो तप कीन्हा॥"
+   ],
+   "n": 13,
+   "meaning": "आपने बहुत प्रसन्न होकर माता को वर दिया, क्योंकि उन्होंने पुत्र के लिए तप किया था।",
+   "meaning_en": "You were very pleased and gave her a boon, for she had done her penance for a son."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "मिलहि पुत्र तुहि, बुद्धि विशाला।",
+    "बिना गर्भ धारण यहि काला॥"
+   ],
+   "n": 14,
+   "meaning": "आपने कहा कि आपको बड़ा बुद्धिमान पुत्र मिलेगा, और वह बिना गर्भ के इसी समय मिलेगा।",
+   "meaning_en": "\"You will have a son of great wisdom,\" you said, \"at this very time and without bearing him in the womb.\""
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "गणनायक गुण ज्ञान निधाना।",
+    "पूजित प्रथम रूप भगवाना॥"
+   ],
+   "n": 15,
+   "meaning": "वह गणों का नायक, गुण और ज्ञान का भंडार होगा और भगवान के रूप में सबसे पहले पूजा जाएगा।",
+   "meaning_en": "\"He will lead the ganas, be a treasure of virtue and knowledge, and be worshipped first as a form of God.\""
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "अस कहि अन्तर्धान रूप ह्वै।",
+    "पालना पर बालक स्वरूप ह्वै॥"
+   ],
+   "n": 16,
+   "meaning": "ऐसा कहकर आप अदृश्य हो गए और पालने में बालक के रूप में प्रकट हुए।",
+   "meaning_en": "Saying this you vanished, and appeared in the cradle as a baby."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "बनि शिशु रुदन जबहिं तुम ठाना।",
+    "लखि मुख सुख नहिं गौरी समाना॥"
+   ],
+   "n": 17,
+   "meaning": "जब आप शिशु बनकर रोने लगे, तब आपका मुख देखकर गौरी जी को अपार सुख हुआ।",
+   "meaning_en": "When you began to cry as an infant, Gauri looked at your face and no joy was equal to hers."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "सकल मगन, सुखमंगल गावहिं।",
+    "नाभ ते सुरन, सुमन वर्षावहिं॥"
+   ],
+   "n": 18,
+   "meaning": "सब लोग आनंद में मंगल गीत गाने लगे और आकाश से देवता फूल बरसाने लगे।",
+   "meaning_en": "Everyone was full of joy and sang songs of blessing, and the gods rained flowers from the sky."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "शम्भु, उमा, बहुदान लुटावहिं।",
+    "सुर मुनिजन, सुत देखन आवहिं॥"
+   ],
+   "n": 19,
+   "meaning": "शिव जी और उमा जी ने बहुत दान दिया और देवता और मुनि बालक को देखने आए।",
+   "meaning_en": "Shambhu and Uma gave many gifts, and gods and sages came to see the child."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "लखि अति आनन्द मंगल साजा।",
+    "देखन भी आये शनि राजा॥"
+   ],
+   "n": 20,
+   "meaning": "यह आनंद और मंगल देखकर शनि देव भी वहाँ दर्शन के लिए आए।",
+   "meaning_en": "Seeing such joy and celebration, King Shani also came to look."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "निज अवगुण गुनि शनि मन माहीं।",
+    "बालक, देखन चाहत नाहीं॥"
+   ],
+   "n": 21,
+   "meaning": "अपनी दृष्टि का दोष सोचकर शनि देव मन में बालक को देखना नहीं चाहते थे।",
+   "meaning_en": "Shani, thinking of the harm in his own glance, did not want to look at the child."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "गिरिजा कछु मन भेद बढ़ायो।",
+    "उत्सव मोर, न शनि तुहि भायो॥"
+   ],
+   "n": 22,
+   "meaning": "पार्वती जी के मन में कुछ शंका हुई। उन्होंने कहा, शनि, तुम्हें मेरा यह उत्सव अच्छा नहीं लगा।",
+   "meaning_en": "Girija felt some doubt and said, \"Shani, my celebration does not please you.\""
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "कहन लगे शनि, मन सकुचाई।",
+    "का करिहौ, शिशु मोहि दिखाई॥"
+   ],
+   "n": 23,
+   "meaning": "शनि देव सकुचाकर बोले कि मुझे शिशु दिखाकर आप क्या करेंगी।",
+   "meaning_en": "Shani was uneasy and said, \"What good will come of showing me the baby?\""
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "नहिं विश्वास, उमा उर भयऊ।",
+    "शनि सों बालक देखन कहयऊ॥"
+   ],
+   "n": 24,
+   "meaning": "उमा जी को विश्वास नहीं हुआ और उन्होंने शनि देव से बालक को देखने के लिए कहा।",
+   "meaning_en": "Uma was not convinced, and she told Shani to look at the child."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "पड़तहिं शनि दृग कोण प्रकाशा।",
+    "बालक सिर उड़ि गयो अकाशा॥"
+   ],
+   "n": 25,
+   "meaning": "शनि देव की दृष्टि पड़ते ही बालक का सिर आकाश में उड़ गया।",
+   "meaning_en": "The moment the corner of Shani's eye fell on him, the child's head flew off into the sky."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "गिरिजा गिरी विकल ह्वै धरणी।",
+    "सो दुःख दशा गयो नहिं वरणी॥"
+   ],
+   "n": 26,
+   "meaning": "पार्वती जी व्याकुल होकर धरती पर गिर पड़ीं। उनके दुख का वर्णन नहीं किया जा सकता।",
+   "meaning_en": "Girija fell to the ground in anguish, and her sorrow was beyond words."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "हाहाकार मच्यौ कैलाशा।",
+    "शनि कीन्हों लखि सुत को नाशा॥"
+   ],
+   "n": 27,
+   "meaning": "कैलाश पर हाहाकार मच गया कि शनि ने देखकर बालक का नाश कर दिया।",
+   "meaning_en": "A great cry went up on Kailash that Shani's look had destroyed the son."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "तुरत गरुड़ चढ़ि विष्णु सिधाये।",
+    "काटि चक्र सो गज सिर लाये॥"
+   ],
+   "n": 28,
+   "meaning": "विष्णु जी तुरंत गरुड़ पर चढ़कर गए और चक्र से काटकर हाथी का सिर ले आए।",
+   "meaning_en": "At once Vishnu set out on Garud, and with his discus he cut and brought the head of an elephant."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "बालक के धड़ ऊपर धारयो।",
+    "प्राण मन्त्र पढ़ि शंकर डारयो॥"
+   ],
+   "n": 29,
+   "meaning": "उन्होंने वह सिर बालक के धड़ पर रखा और शंकर जी ने प्राण मंत्र पढ़कर उसे जीवित कर दिया।",
+   "meaning_en": "It was placed on the child's body, and Shankar spoke the mantra of life over him."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "नाम गणेश शम्भु तब कीन्हे।",
+    "प्रथम पूज्य बुद्धि निधि, वर दीन्हे॥"
+   ],
+   "n": 30,
+   "meaning": "तब शिव जी ने आपका नाम गणेश रखा और वर दिया कि बुद्धि के भंडार, आप सबसे पहले पूजे जाएँगे।",
+   "meaning_en": "Then Shambhu named you Ganesh and gave you the boon of being worshipped first, as the treasure of wisdom."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "बुद्धि परीक्षा जब शिव कीन्हा।",
+    "पृथ्वी कर प्रदक्षिणा लीन्हा॥"
+   ],
+   "n": 31,
+   "meaning": "जब शिव जी ने बुद्धि की परीक्षा ली, तब दोनों भाइयों को पृथ्वी की परिक्रमा करने को कहा।",
+   "meaning_en": "To test their wisdom, Shiv asked the two brothers to go around the earth."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "चले षडानन, भरमि भुलाई।",
+    "रचे बैठ तुम बुद्धि उपाई॥"
+   ],
+   "n": 32,
+   "meaning": "कार्तिकेय जी भ्रम में दौड़ पड़े, पर आपने बैठकर बुद्धि से उपाय सोचा।",
+   "meaning_en": "Kartikeya set off and was led astray, while you sat down and thought of a wise way."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "चरण मातु-पितु के धर लीन्हें।",
+    "तिनके सात प्रदक्षिण कीन्हें॥"
+   ],
+   "n": 33,
+   "meaning": "आपने माता-पिता के चरण पकड़े और उनकी सात परिक्रमा कर ली।",
+   "meaning_en": "You touched the feet of your mother and father, and walked around them seven times."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "धनि गणेश कहि शिव हिये हरषे।",
+    "नभ ते सुरन सुमन बहु बरसे॥"
+   ],
+   "n": 34,
+   "meaning": "शिव जी ने प्रसन्न होकर कहा, गणेश तुम धन्य हो। तब आकाश से देवताओं ने बहुत फूल बरसाए।",
+   "meaning_en": "\"Blessed are you, Ganesh,\" said Shiv with joy in his heart, and the gods poured down flowers from the sky."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "तुम्हरी महिमा बुद्धि बड़ाई।",
+    "शेष सहसमुख सके न गाई॥"
+   ],
+   "n": 35,
+   "meaning": "आपकी महिमा और बुद्धि की बड़ाई हज़ार मुख वाले शेषनाग भी नहीं गा सकते।",
+   "meaning_en": "Even Shesh with his thousand mouths cannot sing all your greatness and wisdom."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "मैं मतिहीन मलीन दुखारी।",
+    "करहूं कौन विधि विनय तुम्हारी॥"
+   ],
+   "n": 36,
+   "meaning": "मैं बुद्धिहीन, मलिन और दुखी हूँ। मैं आपकी विनती किस तरह करूँ।",
+   "meaning_en": "I am without wisdom, impure and unhappy. How shall I pray to you?"
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "भजत रामसुन्दर प्रभुदासा।",
+    "जग प्रयाग, ककरा, दुर्वासा॥"
+   ],
+   "n": 37,
+   "meaning": "राम सुन्दर प्रभुदास आपका भजन करता है, जो प्रयाग में दुर्वासा ऋषि के ककरा गाँव का रहने वाला है।",
+   "meaning_en": "Ramsundar Prabhudas, who lives at Kakra, the place of the sage Durvasa near Prayag, worships you."
+  },
+  {
+   "type": "chaupai",
+   "lines": [
+    "अब प्रभु दया दीन पर कीजै।",
+    "अपनी शक्ति भक्ति कुछ दीजै॥"
+   ],
+   "n": 38,
+   "meaning": "हे प्रभु, अब इस दीन पर दया कीजिए और अपनी शक्ति और भक्ति का कुछ अंश दीजिए।",
+   "meaning_en": "Lord, now be kind to this humble one, and give me a little of your strength and of devotion to you."
+  },
+  {
+   "type": "doha",
+   "label": "दोहा",
+   "lines": [
+    "श्री गणेश यह चालीसा, पाठ करै कर ध्यान।",
+    "नित नव मंगल गृह बसै, लहे जगत सन्मान॥"
+   ],
+   "meaning": "जो ध्यान से यह गणेश चालीसा पढ़ता है, उसके घर में रोज़ नया मंगल होता है और उसे जगत में सम्मान मिलता है।",
+   "meaning_en": "One who reads this Ganesh Chalisa with attention sees new blessings in the home each day and is honoured in the world."
+  },
+  {
+   "type": "doha",
+   "label": "दोहा",
+   "lines": [
+    "सम्वत् अपन सहस्र दश, ऋषि पंचमी दिनेश।",
+    "पूरण चालीसा भयो, मंगल मूर्ति गणेश॥"
+   ],
+   "meaning": "संवत दो हज़ार दस में ऋषि पंचमी के दिन मंगलमूर्ति गणेश जी की यह चालीसा पूरी हुई।",
+   "meaning_en": "This Chalisa of Ganesh, the form of all blessing, was completed on Rishi Panchami in the year 2010 of the Vikram era."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bhakti Bharat",
+   "url": "https://www.bhaktibharat.com/chalisa/ganesh-chalisa"
+  },
+  {
+   "name": "Aaj Tak",
+   "url": "https://www.aajtak.in/religion/chalisa/ganesh-chalisa-2442933"
+  },
+  {
+   "name": "Hindu Nidhi",
+   "url": "https://hindunidhi.com/shri-ganesh-chalisa-hindi/"
+  },
+  {
+   "name": "Chalisa.co.in",
+   "url": "https://chalisa.co.in/2025/04/suresh-wadkar-ganesh-chalisa-lyrics/"
+  }
+ ],
+ "checked": "two-source",
+ "notes": "The printed text has 38 chaupais in every source compared. \"जय\" / \"जै\" and \"शुचि\" / \"शुची\" vary. The closing doha dates the poem to about Vikram Samvat 2010 (1953); the poet's dates could not be found. Words on the base page that were corrected: जै गजबदन → जय गजबदन; विनायका → विनायक; शुची शुण्ड सुहावना → शुचि शुण्ड सुहावन; दया दीना पर → दया दीन पर; मूर्ती → मूर्ति; शुभः काजू → शुभ काजू; मुषक → मूषक; अति शुची → अति शुचि; धरी द्विज → धरि द्विज; जानी के गौरी → जानि कै गौरी; अस कही → अस कहि; बढायो → बढ़ायो; पदतहिं → पड़तहिं; काटी चक्र → काटि चक्र; कही शिव → कहि शिव; सदगुण → सद्गुण; सम्बन्ध अपने सहस्र → सम्वत् अपन सहस्र; तुही भायो → तुहि भायो; नहीं वरणी → नहिं वरणी; विष्णु सिधायो → विष्णु सिधाये; कहत लगे → कहन लगे."
+}
