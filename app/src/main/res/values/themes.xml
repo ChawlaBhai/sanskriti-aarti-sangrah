@@ -1,0 +1,6 @@
+<resources>
+    <color name="ink">#0B0A0C</color>
+    <color name="saffron">#FF9A3D</color>
+    <style name="Theme.Sanskriti" parent="android:Theme.Material.NoActionBar"><item name="android:windowBackground">@color/ink</item><item name="android:statusBarColor">@android:color/transparent</item><item name="android:navigationBarColor">@android:color/transparent</item></style>
+    <style name="Theme.Sanskriti.Start" parent="Theme.SplashScreen"><item name="windowSplashScreenBackground">@color/ink</item><item name="windowSplashScreenAnimatedIcon">@drawable/ic_front</item><item name="postSplashScreenTheme">@style/Theme.Sanskriti</item></style>
+</resources>

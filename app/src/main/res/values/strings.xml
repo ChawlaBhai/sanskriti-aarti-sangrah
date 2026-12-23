@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">संस्कृति</string>
+
+    <string name="w_today">आज के भगवान</string>
+    <string name="w_today_d">आज के देवता, उनकी आरती, चालीसा और मंत्र</string>
+    <string name="w_all">पूरी संस्कृति</string>
+    <string name="w_all_d">आज का दिन, नित्य पाठ, त्योहार और जाप, सब एक जगह</string>
+    <string name="w_path">मेरा नित्य पाठ</string>
+    <string name="w_path_d">रोज़ के पाठ, पढ़कर निशान लगाइए</string>
+    <string name="w_one">मेरा एक पाठ</string>
+    <string name="w_one_d">जो सबसे ज़्यादा पढ़ते हैं, एक बार छूकर खोलिए</string>
+    <string name="w_shloka">आज का श्लोक</string>
+    <string name="w_shloka_d">हर दिन एक श्लोक, अर्थ के साथ</string>
+    <string name="w_jaap">जाप माला</string>
+    <string name="w_jaap_d">यहीं छूकर 108 तक गिनिए</string>
+    <string name="w_festival">अगला पर्व</string>
+    <string name="w_festival_d">कौन सा व्रत या त्योहार आ रहा है</string>
+    <string name="w_gods">सभी भगवान</string>
+    <string name="w_gods_d">आठ देवता, एक बार छूकर खोलिए</string>
+    <string name="w_date">आज की तिथि</string>
+    <string name="w_date_d">तारीख़ और हिन्दू तिथि</string>
+</resources>
