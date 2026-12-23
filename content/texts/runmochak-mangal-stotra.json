@@ -115,11 +115,12 @@
   {
    "type": "verse",
    "lines": [
+    "विरिञ्चिशक्रविष्णूनां मनुष्याणां तु का कथा।",
     "तेन त्वं सर्वसत्त्वेन ग्रहराजो महाबलः॥"
    ],
    "n": 10,
-   "meaning": "इसलिए अपने पूरे बल के कारण आप ग्रहों के महाबली राजा हैं।",
-   "meaning_en": "And so, by all your might, you are the most powerful king among the planets."
+   "meaning": "ब्रह्मा, इंद्र और विष्णु पर भी आपका असर होता है, फिर मनुष्यों की तो बात ही क्या। इसलिए अपने पूरे बल के कारण आप ग्रहों के महाबली राजा हैं।",
+   "meaning_en": "Your power reaches even Brahma, Indra and Vishnu, so what to say of human beings. And so, by all your might, you are the most powerful king among the planets."
   },
   {
    "type": "verse",
@@ -153,5 +154,5 @@
   }
  ],
  "checked": "two-source",
- "notes": "Spelling slips on Bhakti Bharat were corrected from Hindu Nidhi. Hindu Nidhi reads \"लोहिताङ्गश्च\" for \"लोहिताक्षश्च\" and \"सर्वकर्मावरोधकः\" for \"सर्वकर्मविरोधकः\". Verse 10 is only half a shlok on both pages."
+ "notes": "Spelling slips on Bhakti Bharat were corrected from Hindu Nidhi. Hindu Nidhi reads \"लोहिताङ्गश्च\" for \"लोहिताक्षश्च\" and \"सर्वकर्मावरोधकः\" for \"सर्वकर्मविरोधकः\". Verse 10: the missing first line \"विरिञ्चिशक्रविष्णूनां मनुष्याणां तु का कथा\" was put back; it is on both source pages and on bhajanganga.com, chalisa.co.in and mantra.tips."
 }

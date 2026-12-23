@@ -27,7 +27,7 @@
       "type": "refrain",
       "lines": [
         "जसोदा हरि पालनैं झुलावै ।",
-        "हलरावै, दुलराइ मल्हावै, जोइ-जोइ कछु गावै ॥"
+        "हलरावै, दुलराइ मल्हावै, जोइ-सोइ कछु गावै ॥"
       ],
       "meaning": "यशोदा जी हरि को पालने में झुला रही हैं। कभी हिलाती हैं, कभी दुलारती-पुचकारती हैं और जो मन में आए वह गाती हैं।",
       "meaning_en": "Yashoda rocks Hari in the cradle. She sways him, fondles him, and sings whatever comes to her."
@@ -74,5 +74,5 @@
     }
   ],
   "checked": "two-source",
-  "notes": "By Surdas (16th century)."
+  "notes": "By Surdas (16th century). Proofread: जोइ-जोइ → जोइ-सोइ, as in the Gita Press book and on bhajanlyrics.com."
 }

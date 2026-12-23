@@ -88,7 +88,7 @@
   {
    "type": "verse",
    "lines": [
-    "रावण त्रास दई सिय को तब,",
+    "रावण त्रास दई सिय को सब,",
     "राक्षसि सों कहि सोक निवारो।",
     "ताहि समय हनुमान महाप्रभु,",
     "जाय महा रजनीचर मारो।",
@@ -208,5 +208,5 @@
   }
  ],
  "checked": "two-source",
- "notes": "The refrain is printed in full after every verse. \"सिय को तब\" is \"सिय को सब\" on the base page; \"बज्र देह\" is also printed \"वज्र देह\"."
+ "notes": "The refrain is printed in full after every verse. Some books print \"सिय को तब\" for \"सिय को सब\"; \"बज्र देह\" is also printed \"वज्र देह\"."
 }

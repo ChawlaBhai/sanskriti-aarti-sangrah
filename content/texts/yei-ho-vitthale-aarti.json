@@ -48,7 +48,7 @@
       "type": "verse",
       "lines": [
         "पिवळा पीतांबर कैसा गगनीं झळकला।",
-        "गरूडावरी बैसोनि माझा केवारी आला॥"
+        "गरुडावरी बैसोनि माझा कैवारी आला॥"
       ],
       "n": 2
     },
@@ -94,5 +94,5 @@
     }
   ],
   "checked": "one-source",
-  "notes": "Only one readable source found that allows automated reading. Three scan errors corrected (ठेवुनि, कृपादृष्टी, तुझिया). Many sing the verse 'विठोबाचे राज्य' last, since it carries the poet's name."
+  "notes": "Only one readable source found that allows automated reading. Three scan errors corrected (ठेवुनि, कृपादृष्टी, तुझिया). Many sing the verse 'विठोबाचे राज्य' last, since it carries the poet's name. Proofread: केवारी → कैवारी (protector) and गरूडावरी → गरुडावरी, as on hindunidhi.com and mantra.tips."
 }

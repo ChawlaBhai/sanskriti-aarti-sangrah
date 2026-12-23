@@ -233,13 +233,13 @@
    "lines": [
     "अष्टौ ब्राह्मणान् सम्यग् ग्राहयित्वा सूर्यवर्चस्वी भवति।",
     "सूर्यग्रहे महानद्यां प्रतिमासन्निधौ वा जप्त्वा सिद्धमन्त्रो भवति।",
-    "महाविघ्नात् प्रमुच्यते। महादोषात् प्रमुच्यते।",
+    "महाविघ्नात् प्रमुच्यते। महादोषात् प्रमुच्यते। महापापात् प्रमुच्यते।",
     "महाप्रत्यवायात् प्रमुच्यते।",
     "स सर्वविद्भवति स सर्वविद्भवति।",
     "य एवं वेद। इत्युपनिषत्॥"
    ],
    "n": 14,
-   "meaning": "जो आठ ब्राह्मणों को यह ठीक से सिखाता है वह सूर्य जैसा तेजस्वी होता है। सूर्यग्रहण में बड़ी नदी के किनारे या मूर्ति के पास जपने से मंत्र सिद्ध होता है। वह बड़े विघ्न, दोष और हानि से छूट जाता है और सब कुछ जानने वाला बनता है। यही उपनिषद है।",
+   "meaning": "जो आठ ब्राह्मणों को यह ठीक से सिखाता है वह सूर्य जैसा तेजस्वी होता है। सूर्यग्रहण में बड़ी नदी के किनारे या मूर्ति के पास जपने से मंत्र सिद्ध होता है। वह बड़े विघ्न, दोष, पाप और हानि से छूट जाता है और सब कुछ जानने वाला बनता है। यही उपनिषद है।",
    "meaning_en": "One who teaches it well to eight Brahmins shines like the sun. Chanted at a solar eclipse by a great river or near the image, the mantra bears fruit. He is freed from great obstacles, great faults and great harm, and comes to know all. This is the Upanishad."
   },
   {
@@ -290,5 +290,5 @@
   }
  ],
  "checked": "two-source",
- "notes": "Vedic accent marks are left out for easy reading. \"ब्रह्माद्यावरणं\" (Stotra Nidhi) is printed \"ब्रह्माद्याचरणं\" on Drik Panchang and Wikisource. \"सर्वत्राधीयानोऽपविघ्नो भवति\" is missing on Drik Panchang, which adds \"महापापात् प्रमुच्यते\". The nasal in \"तुष्टुवां सस्तनूभिः\" is chanted \"तुष्टुवाग्ं\"."
+ "notes": "Vedic accent marks are left out for easy reading. \"ब्रह्माद्यावरणं\" (Stotra Nidhi) is printed \"ब्रह्माद्याचरणं\" on Drik Panchang and Wikisource. \"सर्वत्राधीयानोऽपविघ्नो भवति\" is missing on Drik Panchang. The nasal in \"तुष्टुवां सस्तनूभिः\" is chanted \"तुष्टुवाग्ं\". Verse 14: \"महापापात् प्रमुच्यते\" added; Stotra Nidhi leaves it out, but Drik Panchang, Wikisource, hindunidhi.com and vedadhara.com have it."
 }
